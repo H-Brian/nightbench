@@ -1,0 +1,327 @@
+{
+  "layouts": 80,
+  "fit_seeds": 10,
+  "already_inside": [
+    22105
+  ],
+  "scale_changes": [
+    3,
+    10,
+    3,
+    3,
+    3,
+    4,
+    7,
+    2,
+    4,
+    8
+  ],
+  "groups": {
+    "all": {
+      "hits": 317,
+      "ends": 301,
+      "hits_outside": 307,
+      "hits_per_seed": [
+        34,
+        23,
+        28,
+        37,
+        37,
+        31,
+        26,
+        31,
+        40,
+        30
+      ],
+      "heldout_mae": 0.3125096368189973,
+      "later": 317.3,
+      "mean_demo_reward": -11.914365005493163,
+      "tracker_misses": [
+        571,
+        0
+      ]
+    },
+    "score": {
+      "hits": 489,
+      "ends": 458,
+      "hits_outside": 479,
+      "hits_per_seed": [
+        52,
+        48,
+        42,
+        53,
+        43,
+        54,
+        51,
+        48,
+        43,
+        55
+      ],
+      "heldout_mae": 0.3725304907414405,
+      "later": 151.6,
+      "mean_demo_reward": -5.782635116577149,
+      "tracker_misses": [
+        486,
+        0
+      ]
+    },
+    "order": {
+      "hits": 437,
+      "ends": 405,
+      "hits_outside": 427,
+      "hits_per_seed": [
+        42,
+        46,
+        32,
+        51,
+        40,
+        43,
+        44,
+        40,
+        51,
+        48
+      ],
+      "heldout_mae": 0.3590849500469975,
+      "later": 151.6,
+      "mean_demo_reward": -7.898163890838623,
+      "tracker_misses": [
+        547,
+        0
+      ]
+    },
+    "random": {
+      "hits": 262,
+      "ends": 216,
+      "hits_outside": 252,
+      "hits_per_seed": [
+        19,
+        22,
+        26,
+        35,
+        26,
+        24,
+        17,
+        34,
+        32,
+        27
+      ],
+      "heldout_mae": 0.35021512086424855,
+      "later": 81.7,
+      "mean_demo_reward": -11.781883907318115,
+      "tracker_misses": [
+        558,
+        0
+      ]
+    },
+    "train_scale": {
+      "hits": 298,
+      "ends": 284,
+      "hits_outside": 288,
+      "hits_per_seed": [
+        33,
+        23,
+        25,
+        36,
+        30,
+        27,
+        30,
+        29,
+        34,
+        31
+      ],
+      "heldout_mae": 0.3116897710298553,
+      "later": 317.3,
+      "mean_demo_reward": -11.914365005493163,
+      "tracker_misses": [
+        439,
+        0
+      ]
+    },
+    "full_scale": {
+      "hits": 298,
+      "ends": 286,
+      "hits_outside": 288,
+      "hits_per_seed": [
+        30,
+        25,
+        21,
+        33,
+        32,
+        33,
+        32,
+        27,
+        36,
+        29
+      ],
+      "heldout_mae": 0.3117524607999648,
+      "later": 317.3,
+      "mean_demo_reward": -11.914365005493163,
+      "tracker_misses": [
+        375,
+        0
+      ]
+    }
+  },
+  "comparisons": {
+    "score-all": {
+      "ever": {
+        "n": 800,
+        "gain": 193,
+        "loss": 21,
+        "positive_seeds": 10,
+        "zero_seeds": 0,
+        "pp": 21.5,
+        "interval_pp": [
+          12.5,
+          30.75
+        ]
+      },
+      "outside": {
+        "n": 790,
+        "gain": 193,
+        "loss": 21,
+        "positive_seeds": 10,
+        "zero_seeds": 0,
+        "pp": 21.77215,
+        "interval_pp": [
+          12.5316,
+          31.1392
+        ]
+      },
+      "finish": {
+        "n": 800,
+        "gain": 188,
+        "loss": 31,
+        "positive_seeds": 10,
+        "zero_seeds": 0,
+        "pp": 19.625,
+        "interval_pp": [
+          11.125,
+          28.625
+        ]
+      },
+      "mae_change": 0.06002085392244314,
+      "lower_error_seeds": 0
+    },
+    "score-random": {
+      "ever": {
+        "n": 800,
+        "gain": 245,
+        "loss": 18,
+        "positive_seeds": 10,
+        "zero_seeds": 0,
+        "pp": 28.375,
+        "interval_pp": [
+          19.375,
+          37.875
+        ]
+      },
+      "outside": {
+        "n": 790,
+        "gain": 245,
+        "loss": 18,
+        "positive_seeds": 10,
+        "zero_seeds": 0,
+        "pp": 28.73418,
+        "interval_pp": [
+          19.7437,
+          38.1013
+        ]
+      },
+      "finish": {
+        "n": 800,
+        "gain": 267,
+        "loss": 25,
+        "positive_seeds": 10,
+        "zero_seeds": 0,
+        "pp": 30.25,
+        "interval_pp": [
+          20.5,
+          40.25
+        ]
+      },
+      "mae_change": 0.022315369877191942,
+      "lower_error_seeds": 0
+    },
+    "score-order": {
+      "ever": {
+        "n": 800,
+        "gain": 98,
+        "loss": 46,
+        "positive_seeds": 9,
+        "zero_seeds": 0,
+        "pp": 6.5,
+        "interval_pp": [
+          0.125,
+          13.125
+        ]
+      },
+      "outside": {
+        "n": 790,
+        "gain": 98,
+        "loss": 46,
+        "positive_seeds": 9,
+        "zero_seeds": 0,
+        "pp": 6.58228,
+        "interval_pp": [
+          0.0,
+          13.038
+        ]
+      },
+      "finish": {
+        "n": 800,
+        "gain": 112,
+        "loss": 59,
+        "positive_seeds": 9,
+        "zero_seeds": 0,
+        "pp": 6.625,
+        "interval_pp": [
+          0.25,
+          13.25
+        ]
+      },
+      "mae_change": 0.013445540694443026,
+      "lower_error_seeds": 1
+    },
+    "full_scale-train_scale": {
+      "ever": {
+        "n": 800,
+        "gain": 25,
+        "loss": 25,
+        "positive_seeds": 5,
+        "zero_seeds": 0,
+        "pp": 0.0,
+        "interval_pp": [
+          -3.25,
+          3.375
+        ]
+      },
+      "outside": {
+        "n": 790,
+        "gain": 25,
+        "loss": 25,
+        "positive_seeds": 5,
+        "zero_seeds": 0,
+        "pp": 0.0,
+        "interval_pp": [
+          -3.1646,
+          3.4177
+        ]
+      },
+      "finish": {
+        "n": 800,
+        "gain": 30,
+        "loss": 28,
+        "positive_seeds": 6,
+        "zero_seeds": 0,
+        "pp": 0.25,
+        "interval_pp": [
+          -3.25,
+          3.875
+        ]
+      },
+      "mae_change": 6.268977010956411e-05,
+      "lower_error_seeds": 4
+    }
+  }
+}
