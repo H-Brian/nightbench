@@ -1,0 +1,54 @@
+{
+  "svla": {
+    "repo": "lerobot/svla_so101_pickplace",
+    "revision": "f641879e22172be7e8161d5e6c1503c2d2feb657",
+    "files": {
+      "data/chunk-000/file-000.parquet": "579ad57e2454359fa9f2c0e83525991bd2e0305b7b2914d0b1181da3c6ad9949",
+      "meta/info.json": "254909942a6cbfb4692a239e4d0aa5c68ec8eb16f81b6593985ea7f2bb2823e3",
+      "meta/stats.json": "4ae86bed785e0f98914812e87736e216139a22b43cf2b990e68384d85168c3c8"
+    },
+    "robot_type": "so100_follower",
+    "total_episodes": 50,
+    "total_frames": 11939,
+    "fps": 30
+  },
+  "easy": {
+    "repo": "MSSerg/so101-easy-task-v1",
+    "revision": "2c9956c0678b8d0a34a4b4659da0dbf49a386708",
+    "files": {
+      "data/chunk-000/file-000.parquet": "06cfda1ed67e747647ecc79feb2d6441616b436c689c5fecfc2b6f780e6d8bb1",
+      "meta/info.json": "5c0a7188c8cfd3978cfe0d1271dd5a80e08dded8ff6cbfc2de707061a4a5f7be",
+      "meta/stats.json": "8f059f74af2434a4b1c0e5561e97bbb974222c8b7798af98c7392c871e8d7e0b"
+    },
+    "robot_type": "so101",
+    "total_episodes": 200,
+    "total_frames": 74826,
+    "fps": 30
+  },
+  "shape": {
+    "repo": "MSSerg/so101-figure-shape-placement-v1",
+    "revision": "b3cee3f76b8e46dcbc3ef6388016db0ae4383537",
+    "files": {
+      "data/chunk-000/file-000.parquet": "3e949609d2fedd0250daa764cf50ebb43636fa3d867a1d747ab440323486384e",
+      "meta/info.json": "0e08ba2ef22f34a85addb6809d57cc67d4deb5ec34fee7e8daa3f662efaa73ca",
+      "meta/stats.json": "b6477f441e1730f0cd391d1ecebe7feca3bc4c313d7ca7d297f65cd4c1d30295"
+    },
+    "robot_type": "so101",
+    "total_episodes": 300,
+    "total_frames": 105145,
+    "fps": 30
+  },
+  "pickup": {
+    "repo": "yutammy/pickup_100_vision",
+    "revision": "99d176d04a3ce3e830aa7de7b718d573514a67bf",
+    "files": {
+      "data/chunk-000/file-000.parquet": "959e79e5d53cc33d72f53c8ffdc7b682f3dc2914d1c33a9094d27cf9bb7e8831",
+      "meta/info.json": "6763a18eedf62563e91c5b52b045c1b2d8bda02bf2734daf3651a7a5ff31519b",
+      "meta/stats.json": "f4da4c304c9c3ddf967fc17e8c63e9dfa2b75180d43ba6a78a61a15002f79228"
+    },
+    "robot_type": "so101_follower",
+    "total_episodes": 100,
+    "total_frames": 49807,
+    "fps": 30
+  }
+}
