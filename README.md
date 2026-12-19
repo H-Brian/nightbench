@@ -1,14 +1,15 @@
 # Nightbench
 
-**Find robot demonstrations that share frames across training and testing.**
+**Find repeated robot demonstrations before training or testing a model.**
 
-Imagine you film a robot arm sorting a dozen objects. You cut the recording into twelve short clips, then use ten to train a model and two to test it. If the cuts overlap, the model may have already seen part of its test. That can make a new model look better than it will perform on a fresh recording.
+A robot arm sorts twelve objects in one recording. You cut it into a dozen demonstrations. Two cuts share frames, and one lands in training while the other lands in evaluation. The model has now seen part of its test. Another way this happens is when a public dataset already contains your validation set under new episode numbers.
 
-Nightbench checks for that overlap before you spend time training. It works with LeRobot, a format for storing robot demonstrations. It can compare video timestamps, look for matching sequences of arm positions and commands, or do both. You can see which clips cross your train/test split, inspect the evidence and ask for a new split that keeps linked clips together.
+Nightbench checks LeRobot data on a CPU. You can use it without a robot, GPU or video player.
 
-Run Nightbench after cutting a long demonstration into shorter clips, before publishing a dataset or when comparing two models. If you know which clips came from the same recording, keep them together even when the check finds no matches.
-
-The checker runs locally on a CPU. It reads one dataset at a time and needs no robot, GPU or video download. The optional sorting example below downloads a small set of public files.
+| Question | Command |
+|---|---|
+| Which clips in one dataset share frames? | [`nightbench check`](#check-a-split) compares video intervals and exact motion at clip boundaries. |
+| How much new motion does a second dataset add? | [`nightbench mix`](MIX.md) finds repeated whole episodes, estimates sampling weights and flags copies across training and evaluation. |
 
 ## Try it with three synthetic clips
 
@@ -31,6 +32,25 @@ The demo creates three temporary clips. Episodes 0 and 1 share ten frames. Episo
   }
 }
 ```
+
+## Compare datasets with Mix
+
+Two 400-episode simulation releases contained **551 distinct motions**. The second release added 151, and the shared motions would receive 62.25% of draws with uniform episode sampling. Mix found all 249 shared pairs using joint states and actions alone. The publisher's episode manifests independently confirmed every pair.
+
+Try the [pinned verification example](examples/verify_mix.py) from the repository root after installing Nightbench. It downloads about 63 MB of public files, checks the simulation releases and tests two sorting splits.
+
+```sh
+python examples/verify_mix.py
+```
+
+For your own data, replace the example folders with local dataset roots.
+
+```sh
+nightbench mix ./collection-a ./collection-b --format text --csv review.csv
+nightbench mix ./training --evaluation ./validation --fail-on-overlap > report.json
+```
+
+Mix is an experimental, read-only tool. The same motion can carry different instructions, camera views or rewards. Review the evidence before removing anything. The [Mix guide](MIX.md) covers pinned Hugging Face inputs, CSV review lists, interpretation and limits.
 
 ## Check a split
 

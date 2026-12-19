@@ -1,0 +1,49 @@
+{
+  "v1": {
+    "repo": "Towa25/so101_sim_cube_bowl_newton_paired_high_release_v1",
+    "revision": "45c9e76549b45487bf51a409d4742cd63c9da314",
+    "files": {
+      "data/chunk-000/file-000.parquet": "34c3f1a43feabc75602908d722501693b2fd862c09f22b75136bc4b8e27788ff",
+      "episodes_manifest.json": "2d2bb530e20d7e46a2284bf6dbb2b2ef0be54eba44058761e676890500cda4ed",
+      "meta/episodes/chunk-000/file-000.parquet": "0d0f993a93146d35a93c48ca97839c15148fdcf4e85657f9a721c512d6a3c8e2",
+      "meta/info.json": "91c0fd373c64a024083c3bea8919fa01f21d180e6b2af979164835a1f16facb8"
+    }
+  },
+  "v2": {
+    "repo": "Towa25/so101_sim_cube_bowl_newton_paired_high_release_v2",
+    "revision": "be06eb55e30a54af75aa0882706e80e2d3a94471",
+    "files": {
+      "data/chunk-000/file-000.parquet": "f3f74e3a4da9bab0d5e848c2bc7d282e912bd45daed0778b7cef66356d3fbcf6",
+      "episodes_manifest.json": "2e7d3f202117900167968f42d2b0856470d5c36d1ea54bb416c0e5c9fe1512ca",
+      "meta/episodes/chunk-000/file-000.parquet": "fe509a641cc25c941e82fcfa6e795dc1c881c52d1e5bc40897bfedbe4fb8de2a",
+      "meta/info.json": "367138eed0ad2b4618609aaa91135fa20188f4c398a2330f031a4a4a7604a1b1"
+    }
+  },
+  "600": {
+    "repo": "usvz-ccu/so101_sort_600",
+    "revision": "c745ae5205ca6f4f77c4d3039a6dc937d7316b4e",
+    "files": {
+      "data/chunk-000/file-000.parquet": "0402ee1ac4f61905221d45030de16dfe15d5a3062604d71af856629d1ab4fe7d",
+      "meta/episodes/chunk-000/file-000.parquet": "9781fb2cc8e740322a5bb9ad77403807f84b20f95a13cf375a4b26922100786d",
+      "meta/info.json": "0f802ec2acd9eafa955ce1253f06b123fe50dd84920110d134b5079cc1c2acde"
+    }
+  },
+  "588": {
+    "repo": "usvz-ccu/so101_sort_588",
+    "revision": "88c31814eb73a71e929d5a0b860ca67aa99204d3",
+    "files": {
+      "data/chunk-000/file-000.parquet": "66f98a22e0b9ac03a6e9854cd55a266169090b2a38a0199c0658729d893674eb",
+      "meta/episodes/chunk-000/file-000.parquet": "2a71e7fc878e3474e791ac1a97ebd175d46c26e848348f99eab254892afbbeb6",
+      "meta/info.json": "89e027b23ddc96ba8541ae7d3a27078c38f4aadfc3cb21489e564a67f9e73255"
+    }
+  },
+  "val12": {
+    "repo": "usvz-ccu/so101_sort_val12",
+    "revision": "9e7aaa17ebca3e747767efd2647e74445685df54",
+    "files": {
+      "data/chunk-000/file-000.parquet": "822d616c5ba85bf647c9eaea1147c2814d0c6a98bd7c5a809ae577732c3e00f9",
+      "meta/episodes/chunk-000/file-000.parquet": "89428c444fd6382bc88adc6d133c25e8ae4088b2bf8b4e4000dedb9805666d3b",
+      "meta/info.json": "788c9a06c9243dd460b09b207b79a6cff1f2ac159a3a892d82fd49b723873ef1"
+    }
+  }
+}

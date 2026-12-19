@@ -1,4 +1,4 @@
-"""Audit a local LeRobot dataset without loading videos or training a model."""
+"""Audit LeRobot splits and training mixtures on a CPU."""
 
 import argparse
 import json
@@ -38,10 +38,50 @@ def main(argv=None):
         action="store_true",
         help="Exit 1 on direct or connected exposure in --split",
     )
+    blend = subs.add_parser("mix", help="Compare whole motions across LeRobot sources")
+    blend.add_argument("train", nargs="+", help="Training roots in order of addition")
+    blend.add_argument(
+        "--evaluation",
+        action="append",
+        default=[],
+        metavar="ROOT",
+        help="Held-out dataset root (repeat for more sources)",
+    )
+    blend.add_argument(
+        "--sampling",
+        choices=["episode", "frame"],
+        default="episode",
+        help="Draw uniformly from pooled episodes or frames",
+    )
+    blend.add_argument("--format", choices=["text", "json"], default="json")
+    blend.add_argument(
+        "--csv", type=Path, metavar="FILE", help="Create an episode review list"
+    )
+    blend.add_argument(
+        "--fail-on-overlap",
+        action="store_true",
+        help="Exit 1 if any eligible evaluation motion occurs in training",
+    )
     args = cli.parse_args(argv)
+    if args.command == "mix" and args.fail_on_overlap and not args.evaluation:
+        cli.error("--fail-on-overlap requires --evaluation for mix")
     if args.command == "check" and args.fail_on_overlap and not args.split:
         cli.error("--fail-on-overlap requires --split")
     try:
+        if args.command == "mix":
+            from .mix import describe, mix
+
+            result = mix(
+                args.train, args.evaluation, sampling=args.sampling, csv_path=args.csv
+            )
+            print(
+                describe(result)
+                if args.format == "text"
+                else json.dumps(result, indent=2)
+            )
+            return int(
+                args.fail_on_overlap and result["evaluation"]["exposed_episodes"] > 0
+            )
         if args.command == "demo":
             result = demo()
         else:
