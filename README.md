@@ -4,6 +4,8 @@
 
 [Try it in your browser](https://huggingface.co/spaces/H-Brian/nightbench) · [Choose a check](#which-tool-should-i-use) · [Run it locally](#try-it-with-three-synthetic-clips)
 
+**Do duplicates change what the robot learns?** In an [xArm pushing experiment](studies/xarm-push/), the arm reached its target in 337 of 800 trials with one copy of each training attempt and 338 with two. Which attempts we kept mattered more. The study includes the code and a way to check the results without a simulator.
+
 ## How does a robot learn to pick up a cube?
 
 Imagine a robot arm reaching for a cube. Its gripper is still a few inches above the table. Should it close now or move lower?

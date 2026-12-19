@@ -75,6 +75,10 @@ The Hub client requests public files anonymously and caches the needed Parquet a
 
 In these three PushT releases, all 618 entries reduce to 206 recorded motion sequences. The reward sequence differs in every group and the success flag differs in one. To see which source differs, omit `--format text` and inspect `matches[].variants`. For example, `"next.reward": [1, 2, 1]` means the first and third occurrences have the same rewards, while the second differs. The numbers are group-local labels in occurrence order. A null means unavailable. They say nothing about which annotation is correct.
 
+## Does a match matter for training?
+
+In [two xArm releases](studies/xarm-push/METHODS.md#check-the-source-data-with-nightbench-mix), Mix found 1,600 entries and 800 distinct motions. Doubling every example leaves each one's chance of being sampled unchanged. Doubling only a subset gives those examples more influence. We [trained and tested both cases](studies/xarm-push/) in simulation. If a match crosses into the test set, keep the copies together so you can measure performance on unseen attempts.
+
 ## How matching works
 
 Mix reads `meta/info.json` and the complete `data/` Parquet tree for LeRobot datasets. It orders rows by episode and frame, checks zero-based consecutive frame indices and validates total episode and frame counts. It hashes the dimensions and little-endian float32 bytes of the entire `observation.state` and `action` arrays in order. Episode numbers can change. The reader needs sufficient memory or temporary disk for DuckDB to sort the selected columns.
