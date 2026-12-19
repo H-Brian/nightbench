@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://huggingface.co/datasets/usvz-ccu/so101_sort_600/resolve/c745ae5205ca6f4f77c4d3039a6dc937d7316b4e/data/chunk-000/file-000.parquet",
+    "sha256": "0402ee1ac4f61905221d45030de16dfe15d5a3062604d71af856629d1ab4fe7d",
+    "path": "data/chunk-000/file-000.parquet"
+  },
+  {
+    "url": "https://huggingface.co/datasets/usvz-ccu/so101_sort_600/resolve/c745ae5205ca6f4f77c4d3039a6dc937d7316b4e/meta/episodes/chunk-000/file-000.parquet",
+    "sha256": "9781fb2cc8e740322a5bb9ad77403807f84b20f95a13cf375a4b26922100786d",
+    "path": "meta/episodes/chunk-000/file-000.parquet"
+  },
+  {
+    "url": "https://huggingface.co/datasets/usvz-ccu/so101_sort_600/resolve/c745ae5205ca6f4f77c4d3039a6dc937d7316b4e/meta/info.json",
+    "sha256": "0f802ec2acd9eafa955ce1253f06b123fe50dd84920110d134b5079cc1c2acde",
+    "path": "meta/info.json"
+  },
+  {
+    "url": "https://huggingface.co/datasets/usvz-ccu/so101_sort_600/resolve/c745ae5205ca6f4f77c4d3039a6dc937d7316b4e/meta/split_order.json",
+    "sha256": "4829cf66082a0bef26fe45286fee77307ec954470e34671e1a62684ef0caed0b",
+    "path": "meta/split_order.json"
+  }
+]
