@@ -1,69 +1,49 @@
 # Nightbench
 
-**Nightbench checks the examples people use to teach robots.** It finds repeated movements and warns when a robot’s training data includes part of its test.
+**Check a LeRobot split before publishing a benchmark, or audit a training mixture before merging datasets.** Nightbench shows which clips share frames, which movements you would sample twice and whether the same motion has different labels. It runs locally on a CPU and leaves the recordings untouched.
 
-[Try it in your browser](https://huggingface.co/spaces/H-Brian/nightbench) · [Choose a check](#which-tool-should-i-use) · [Run it locally](#try-it-with-three-synthetic-clips)
+[Try Mix in your browser](https://huggingface.co/spaces/H-Brian/nightbench) · [Run locally](#try-it-with-three-synthetic-clips) · [New to robot training?](TRAINING.md)
 
-## How does a robot learn to pick up a cube?
+## Can you trust the split?
 
-Imagine a robot arm reaching for a cube. Its gripper is still a few inches above the table. Should it close now or move lower?
+One recording can become several short demonstrations, or *episodes*. If you train on one and test on its neighbor, the test may reuse movements or even frames the model has already seen.
 
-One way to teach the arm is to show it. You steer it down, close the gripper around the cube, lift it and drop it into a bowl. Then you move the cube to a different spot and try again. Each recorded attempt is a **demonstration**, also called an **episode**.
+- **Overlapping cuts.** On [600 sorting clips](#what-the-checker-misses), video references alone found 550 overlapping pairs. A separate pass using just joint readings and commands found the same pairs. Either method reproduced all 50 known recordings. The publisher kept validation separate.
+- **Hidden repeats.** On [300 mug clips](examples/CONTINUITY.md#the-mug-recordings), both default checks returned zero. Ignoring 50 verified copies of the final row per clip and lowering the minimum match from nine to five frames exposed 50 exact overlaps. The source map confirmed all 50.
+- **Adjacent cuts.** The experimental [continuity check](examples/CONTINUITY.md) flagged 106 of 131 clean joins on the mug data. It missed every gap and failed to reconstruct any complete six-clip recording. Use it to inspect candidates. Keep trusted recording IDs for splitting.
 
-### What gets recorded?
+## What changes when you merge datasets?
 
-Each **frame** captures a moment in the attempt. Here’s what the robot’s recording might contain just as you grasp the cube.
+[Mix](MIX.md) takes training and evaluation sources separately. It lists every copy, estimates sampling shares and flags differences in instructions, rewards and success labels where available.
 
-- **Camera image** — the cube sits between the gripper’s fingers.
-- **State** — the angles of the arm’s joints and how far apart the fingers are.
-- **Action** — the command you send to close the fingers.
+- Two [cube-to-bowl releases](MIX.md#try-the-real-examples) contain 800 entries but only 551 distinct movements. The 249 shared movements get **62.25% of draws** under uniform episode sampling, compared with **45.19%** if each distinct movement gets one entry.
+- Across three [PushT releases](MIX.md#compare-public-hugging-face-datasets-directly), 618 entries represent 206 distinct movements. Every group has a reward difference. Check what the labels mean before discarding a copy.
 
-At 30 frames per second, a ten-second attempt produces 300 frames. That’s still **one attempt** to pick up the cube.
-
-### What happens during training?
-
-A computer program called a **model** practices predicting the next command from the camera image and the robot’s state. Suppose it predicts “close” while the gripper is still above the cube. Your recorded command was “move lower.” The training software uses that difference to adjust the model.
-
-Learning from demonstrations this way is called **imitation learning**. After training, the arm takes a small step, checks the camera and joint readings again, and chooses its next move. The rule it learned for choosing what to do is called a **policy**. The goal is to pick up the cube even when someone puts it in a new spot.
-
-## Why check the data first?
-
-A collection of recorded attempts is a **dataset**. You can [record your own with LeRobot](https://huggingface.co/docs/lerobot/il_robots), an open-source robotics toolkit, or use a simulator to record a virtual arm. You can also download datasets from other builders. Two downloads with different names can contain the same attempts.
-
-**Extra practice can crowd out variety.** If you choose episodes at random, a recording that appears twice gets twice as many chances to teach the model. You might give the arm more practice picking up a cube on the left when you wanted more examples on the right.
-
-**A familiar test can inflate the score.** Builders usually set some recordings aside to test how well the model predicts commands on examples it hasn’t seen. That division into training and test data is called a **split**. If the same attempt turns up on both sides, the model can score well on a movement it already practiced. This is **test leakage**. A high score on those recordings tells you less about how the arm will do on a fresh attempt.
-
-## How 800 entries became 551 distinct movements
-
-Two [cube-to-bowl simulation datasets](MIX.md#try-the-real-examples) each listed 400 episodes. Nightbench compared the joint positions and commands, step by step, and found **551 distinct movements across 800 entries**.
-
-The second collection added 151 movements. Its other 249 matched the first collection, sometimes under different episode numbers. The publisher’s records confirmed every match.
-
-[Open the cube example](https://huggingface.co/spaces/H-Brian/nightbench) and choose **Only in B** to see what the second collection adds. Repeated movements can still have useful camera angles or instructions. Nightbench shows you the evidence and leaves your data untouched.
+**How often did we see it?** A [filtered public sample](examples/SURVEY.md) found no shared camera intervals within 48 datasets. Only the known cube-to-bowl pair shared whole motions among 325 dataset pairs. In a [matched test on the mug clips](examples/MUG_ERROR.md), neither of two simple models consistently predicted commands better after seeing other clips from the same recording. These results support checking a specific split or mixture. They give little evidence for widespread accidental leakage.
 
 ## Which tool should I use?
 
 | Your question | Start here | What it checks |
 |---|---|---|
+| Did I cut one recording into overlapping clips? | [Split checker](#check-a-split) | Looks for shared video intervals or an exact sequence of movements at clip edges. |
+| Could these clips be neighbors even without shared frames? | [Continuity experiment](examples/CONTINUITY.md) | Lists possible joins for manual review. It cannot create a split or trigger an overlap failure. |
 | What will another dataset add? | [Mix](MIX.md) | Compares the robot’s positions and commands from start to finish. Shows which whole episodes repeat and how often they would be sampled. |
 | Is my test set already in another collection? | [Mix with a test set](MIX.md#start-with-local-files) | Lists test episodes whose complete motion also appears in training. |
-| Did I cut one recording into overlapping clips? | [Split checker](#check-a-split) | Looks for clips in one dataset that use the same video frames or share an exact sequence of movements at their edges. |
 
 You can try a browser example without installing anything. For private files or larger collections, the steps below run on your computer. You do not need a robot or a graphics card.
 
 ## Try it with three synthetic clips
 
-The demo makes three small, artificial clips and shows you what an overlap looks like. To run it, install Python 3.10 or newer. If you use Git, run these commands in your terminal. If you already have the project folder, start with the install command inside it.
+Use Python 3.10 or newer. Install from this review branch to try the experimental features. If you already have this branch checked out, start with the install command inside the repository.
 
 ```sh
-git clone https://github.com/H-Brian/nightbench.git
+git clone --branch study/recording-boundaries https://github.com/H-Brian/nightbench.git
 cd nightbench
 python -m pip install .
 nightbench demo
 ```
 
-Episodes 0 and 1 share ten frames. Episode 0 is in training and episode 1 is in the test, so the report flags episode 1. Episode 2 is unrelated. The report uses JSON, a text format that pairs each result with a label. Here are the key lines.
+Episodes 0 and 1 share ten frames. Episode 0 is in training and episode 1 is in the test, so the report flags episode 1. Episode 2 is unrelated. The JSON report includes these fields.
 
 ```json
 {
@@ -117,6 +97,8 @@ Each folder contains files describing the recordings. These descriptions are cal
 
 For motion matching, frame numbers must start at 0 and increase by 1 without gaps in each episode. The positions and commands must be lists of finite 32-bit floating-point numbers in `observation.state` and `action`. It holds numeric trajectories in memory. The default minimum is nine consecutive rows. Set `--minimum` to change it. The scanner excludes matches that consume an entire clip.
 
+For clips with a documented fixed hold, `--trailing-hold N` ignores N extra copies of the last state and action row in memory for motion matching. Every episode must pass the repeat check or the scan stops. Video intervals are unchanged. Use this only when the dataset construction is known. [See the mug example](examples/CONTINUITY.md#the-mug-recordings).
+
 ### Interpret the report
 
 - `same_episode` identifies IDs explicitly listed on both sides.
@@ -143,7 +125,7 @@ Two development examples illustrate the difference.
 | [SO-101 sorting](https://huggingface.co/datasets/usvz-ccu/so101_sort_600/tree/c745ae5205ca6f4f77c4d3039a6dc937d7316b4e) | 600 | 550 | 550 | 50 |
 | [Cube into mug](https://huggingface.co/datasets/IgnatiosBekis/so101-cube-into-mug-subtasks/tree/85a53d6d7f224e083d889e0bd45718c952f95ac1) | 300 | 0 | 0 | 50 |
 
-On sorting, each method recovered all 50 groups in the publisher’s source map. The nine-frame threshold was chosen after inspecting this collection. The publisher kept a complete recording together for validation. The check illustrates a risk when creating a new split. On the mug data, the publisher's source map is essential because both methods missed those connections.
+On sorting, each method recovered all 50 groups in the publisher’s source map. The nine-frame threshold was chosen after inspecting this collection. The publisher kept a complete recording together for validation. The check illustrates a risk when creating a new split. On the mug data, both defaults missed the short overlaps. Even with the [hold adjustment](examples/CONTINUITY.md#the-mug-recordings), the publisher’s map is needed to keep all six clips together.
 
 To reproduce the sorting comparison, run the optional example below. It downloads four pinned public files (about 7 MB) into a temporary directory, verifies their digests and compares the inferred groups to the publisher's map. No recordings or third-party data are included in this repository.
 
@@ -151,8 +133,20 @@ To reproduce the sorting comparison, run the optional example below. It download
 python examples/verify_sorting.py
 ```
 
+## Related tools
+
+Choose based on the evidence you have. The links point to the implementation or documentation reviewed. Several tools address overlapping problems.
+
+| Tool | Useful for | Where Nightbench fits |
+|---|---|---|
+| [lerobot-doctor](https://github.com/jashshah999/lerobot-doctor/blob/38681941b6866c6d97d49502ab991c21dfbb9d9b/src/lerobot_doctor/checks/identity.py) | Copied episodes, conflicting labels and declared split conflicts in a dataset | Measure how adding another source changes sampling shares before merging. |
+| [Calibra](https://github.com/Calibra-Robotics/Calibra/blob/5e7954be23affb393c96a04fd49072646cf3d422/calibra/leakage.py) | Exact and near-copy validation episodes compared with training | Inspect partial clip overlaps within a dataset or list every occurrence in a proposed mixture. |
+| [EpisodeFence](https://github.com/Sakura2589/episode-fence/blob/9f494eba3306fe8599822a7c91b89cb10b62c65c/README.md) | Overlapping observation and action windows using supplied source mappings for sliced clips | Look for shared video intervals or identical motion at clip edges when a separate map is missing. |
+| [Retake](https://github.com/TheNandinee/retake/blob/31c9a7ae6cd5811b7ad5a7df3f0825f761b758f0/evidence/HEADLINE.md) | Quality review and a reported scan of 1,754 subsets using [rounded state sequences](https://github.com/TheNandinee/retake/blob/31c9a7ae6cd5811b7ad5a7df3f0825f761b758f0/scripts/13_integrity_scan.py) | Compare complete state and action sequences at float32 precision, with explicit training and evaluation roles. |
+
 ## Where to find things
 
+- [Training primer](TRAINING.md) walks through a robot learning to pick up a cube.
 - [Mix guide](MIX.md) explains the comparison results, downloads and limits.
 - [Examples](examples/) let you repeat the checks on specific public dataset versions.
 - [Python source](nightbench/) contains the commands and the matching logic. Start with [cli.py](nightbench/cli.py) to see how each command runs.
