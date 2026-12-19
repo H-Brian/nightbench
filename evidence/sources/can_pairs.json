@@ -1,0 +1,25 @@
+{
+  "source": "https://downloads.cs.stanford.edu/downloads/rt_benchmark/can/paired/low_dim_v141.hdf5",
+  "sha256": "8ce694cf6f7439b2c726779108dfbf1c613050705818dcaaf50531fb072614cb",
+  "episodes": 200,
+  "train": 180,
+  "valid": 20,
+  "pairs": 100,
+  "pairs_with_opposite_outcomes": 100,
+  "cross_split": 0,
+  "largest_paired_distance": 2.220446049250313e-16,
+  "smallest_other_distance": 0.03206338695923394,
+  "all_candidate_pairs": 19900,
+  "thresholds": [
+    {
+      "absolute_tolerance": 0,
+      "matched_pairs": 84,
+      "other_links": 0
+    },
+    {
+      "absolute_tolerance": 1e-12,
+      "matched_pairs": 100,
+      "other_links": 0
+    }
+  ]
+}

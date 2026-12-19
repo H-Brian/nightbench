@@ -1,0 +1,47 @@
+[
+  {
+    "source": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224",
+    "revision": "a784645f9ce367ba6953dd20a7a7f0310c85747c",
+    "mode": "MEAN_STD",
+    "epsilon": 1e-08,
+    "image_stats": {
+      "observation.images.image.mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "observation.images.image.std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "observation.images.image2.mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "observation.images.image2.std": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "tokenizer": "."
+  },
+  {
+    "source": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224",
+    "revision": "1109a007640a02dde205df09ef0c2470de244bf4",
+    "mode": "MEAN_STD",
+    "epsilon": 1e-08,
+    "image_stats": {},
+    "tokenizer": "Wan-AI/Wan2.2-TI2V-5B"
+  },
+  {
+    "source": "https://huggingface.co/lerobot/fastwam_libero_uncond_2cam224",
+    "revision": "53983e1249b4eb4d89ab42b40b8678a882d331ad",
+    "mode": "IDENTITY",
+    "epsilon": 1e-08,
+    "image_stats": {},
+    "tokenizer": "google/umt5-xxl"
+  }
+]

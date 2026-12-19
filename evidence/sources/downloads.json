@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224/resolve/a784645f9ce367ba6953dd20a7a7f0310c85747c/policy_preprocessor.json",
+    "sha256": "2406b21d6b8148602facbb5d69e596dc5e349930efdb905cf15ea90bc5855989",
+    "local": "a784645f.policy_preprocessor.json"
+  },
+  {
+    "url": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224/resolve/a784645f9ce367ba6953dd20a7a7f0310c85747c/policy_preprocessor_step_3_normalizer_processor.safetensors",
+    "sha256": "9e61cdc994cc372f5c2b337fa91789ca07d6d8c728f322ddcf4d5a83b930776e",
+    "local": "a784645f.policy_preprocessor_step_3_normalizer_processor.safetensors"
+  },
+  {
+    "url": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224/resolve/a784645f9ce367ba6953dd20a7a7f0310c85747c/config.json",
+    "sha256": "6c3b3f6110fb568c44358b1b787e8ee097868873863075492c33eaa9e517f74e",
+    "local": "a784645f.config.json"
+  },
+  {
+    "url": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224/resolve/1109a007640a02dde205df09ef0c2470de244bf4/policy_preprocessor.json",
+    "sha256": "1880095c723d18fb3f3e08f2e06af1061f154541b6cc052db64fdd89c016001b",
+    "local": "1109a007.policy_preprocessor.json"
+  },
+  {
+    "url": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224/resolve/1109a007640a02dde205df09ef0c2470de244bf4/policy_preprocessor_step_3_normalizer_processor.safetensors",
+    "sha256": "62551308e48835e1c687ba959187c8e0b6a9bc0cd870825fd8a72b951046d290",
+    "local": "1109a007.policy_preprocessor_step_3_normalizer_processor.safetensors"
+  },
+  {
+    "url": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224/resolve/1109a007640a02dde205df09ef0c2470de244bf4/config.json",
+    "sha256": "0e29423e19c29745244eec9ac6415589c1799a7f481841887e1c0df962736a01",
+    "local": "1109a007.config.json"
+  },
+  {
+    "url": "https://huggingface.co/lerobot/fastwam_libero_uncond_2cam224/resolve/53983e1249b4eb4d89ab42b40b8678a882d331ad/policy_preprocessor.json",
+    "sha256": "3f025858901a978ec0b44a294f9a6b8d974921958a52fc1798a3ea17a5ff0fd1",
+    "local": "53983e12.policy_preprocessor.json"
+  },
+  {
+    "url": "https://huggingface.co/lerobot/fastwam_libero_uncond_2cam224/resolve/53983e1249b4eb4d89ab42b40b8678a882d331ad/policy_preprocessor_step_3_normalizer_processor.safetensors",
+    "sha256": "62551308e48835e1c687ba959187c8e0b6a9bc0cd870825fd8a72b951046d290",
+    "local": "53983e12.policy_preprocessor_step_3_normalizer_processor.safetensors"
+  },
+  {
+    "url": "https://huggingface.co/lerobot/fastwam_libero_uncond_2cam224/resolve/53983e1249b4eb4d89ab42b40b8678a882d331ad/config.json",
+    "sha256": "e5682b69d27af9a884fe7279e1e9f18855495bdb83a0372c75d59fc21a5f4eb2",
+    "local": "53983e12.config.json"
+  }
+]
