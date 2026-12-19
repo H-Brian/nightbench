@@ -4,6 +4,8 @@
 
 [Try it in your browser](https://huggingface.co/spaces/H-Brian/nightbench) · [Choose a check](#which-tool-should-i-use) · [Run it locally](#try-it-with-three-synthetic-clips)
 
+**[Can a training copy change which model wins?](studies/xarm-video/)** In an xArm video test, 132 of 160 entries also appeared in training. We retested two models on the same 798 recordings. One led on familiar videos, the other on videos it had never seen. The study includes the predictions and a Python check you can run offline.
+
 ## How does a robot learn to pick up a cube?
 
 Imagine a robot arm reaching for a cube. Its gripper is still a few inches above the table. Should it close now or move lower?
