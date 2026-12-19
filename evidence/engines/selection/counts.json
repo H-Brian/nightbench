@@ -1,0 +1,67 @@
+{
+  "all": {
+    "hits": [
+      184,
+      180,
+      189
+    ],
+    "total_hits": 553,
+    "percent": 72.00520833333333,
+    "difference_vs_all_pp": 0.0,
+    "avg_train_start_mm": 154.34120921280083
+  },
+  "top": {
+    "hits": [
+      188,
+      196,
+      226
+    ],
+    "total_hits": 610,
+    "percent": 79.42708333333333,
+    "difference_vs_all_pp": 7.421875,
+    "avg_train_start_mm": 134.01187789039994,
+    "paired_layout_interval_pp": [
+      4.166666666666667,
+      10.807291666666666
+    ]
+  },
+  "random": {
+    "hits": [
+      177,
+      182,
+      179
+    ],
+    "total_hits": 538,
+    "percent": 70.05208333333333,
+    "difference_vs_all_pp": -1.953125,
+    "avg_train_start_mm": 152.48075011365148
+  },
+  "close": {
+    "hits": [
+      44,
+      111,
+      157
+    ],
+    "total_hits": 312,
+    "percent": 40.625,
+    "difference_vs_all_pp": -31.380208333333332,
+    "avg_train_start_mm": 99.56383545292397
+  },
+  "matched": {
+    "hits": [
+      190,
+      178,
+      168
+    ],
+    "total_hits": 536,
+    "percent": 69.79166666666667,
+    "difference_vs_all_pp": -2.2135416666666665,
+    "avg_train_start_mm": 134.08038019145633
+  },
+  "top_minus_matched_pp": 9.635416666666666,
+  "top_minus_matched_interval_pp": [
+    6.380208333333333,
+    13.020833333333334
+  ],
+  "top_and_close_overlap": 47
+}
