@@ -1,0 +1,38 @@
+{
+  "files": [
+    {
+      "local": "lerobot_xarm_push_medium_replay_image_file-000.parquet",
+      "sha256": "db526679ba1d39069faf06505a272a279dc47d2510e11ef435c64e3fc0853abf",
+      "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay_image/resolve/66545a69ebf4e648ab7ce5ffbe39956e680f6dc8/data/chunk-000/file-000.parquet"
+    },
+    {
+      "local": "lerobot_xarm_lift_medium_replay_image_file-000.parquet",
+      "sha256": "db526679ba1d39069faf06505a272a279dc47d2510e11ef435c64e3fc0853abf",
+      "url": "https://huggingface.co/datasets/lerobot/xarm_lift_medium_replay_image/resolve/d139df0acc86a5a82375bbc9b07737327f78776d/data/chunk-000/file-000.parquet"
+    },
+    {
+      "local": "pre_file-000.parquet",
+      "sha256": "c5265319be809e01db74e7a34e2296b9aad513018565deb497b80847c2402344",
+      "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay_image/resolve/3a5e05ff2f34d592afbbc25065045fd08e9aca33/data/chunk-000/file-000.parquet"
+    },
+    {
+      "local": "pre_file-001.parquet",
+      "sha256": "80a3e84b0643f3295d90ab6f9130ed267117eee0491bce6117d5a8ca76a520a1",
+      "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay_image/resolve/3a5e05ff2f34d592afbbc25065045fd08e9aca33/data/chunk-000/file-001.parquet"
+    },
+    {
+      "local": "pre_file-002.parquet",
+      "sha256": "96656269c5f12b1c548834fe1639a4fbc0475834514853b26c340e20b7db1382",
+      "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay_image/resolve/3a5e05ff2f34d592afbbc25065045fd08e9aca33/data/chunk-000/file-002.parquet"
+    },
+    {
+      "local": "pre_file-003.parquet",
+      "sha256": "76277e51003ddfe4c135739ecb4972efa10826bb44a298a20a4ca4c8d0e6549a",
+      "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay_image/resolve/3a5e05ff2f34d592afbbc25065045fd08e9aca33/data/chunk-000/file-003.parquet"
+    }
+  ],
+  "sim": {
+    "url": "https://codeload.github.com/yunhaif/fowm/zip/bf7985876eb4baa827f41567cb6fb47b5da93ed4",
+    "sha256": "75c735773a3830214a37396d53f63d96149ff1cf6a77cb0f514667dffab356ab"
+  }
+}

@@ -1,0 +1,13 @@
+numpy==2.3.5
+duckdb==2.0.1
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+mujoco==3.3.7
+absl-py==2.5.1
+etils==1.15.0
+glfw==2.11.1
+PyOpenGL==4.0.0
+opencv-python==4.14.0.94
+Pillow==13.0.0
