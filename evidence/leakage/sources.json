@@ -1,0 +1,24 @@
+{
+  "repos": {
+    "lerobot/xarm_push_medium_replay_image": "3a5e05ff2f34d592afbbc25065045fd08e9aca33",
+    "lerobot/xarm_lift_medium_replay_image": "0b2a77b60b88d5a6e88cdca81fe5fb2c1daa3730"
+  },
+  "sha256": [
+    "c5265319be809e01db74e7a34e2296b9aad513018565deb497b80847c2402344",
+    "80a3e84b0643f3295d90ab6f9130ed267117eee0491bce6117d5a8ca76a520a1",
+    "96656269c5f12b1c548834fe1639a4fbc0475834514853b26c340e20b7db1382",
+    "76277e51003ddfe4c135739ecb4972efa10826bb44a298a20a4ca4c8d0e6549a"
+  ],
+  "source": "2949adefe611a7a8d6f64fe6ec56ca36dcd45e05",
+  "model": "timm/vit_small_patch16_224.augreg_in21k_ft_in1k",
+  "model_ref": "7e2c55630205e1266030f18370f4c6ed1a514b52",
+  "model_sha256": "79c03c635cdfd798a364a9d8c4e5c0b7255b975ea2c9616046d4f77ab01435aa",
+  "pusht_image": [
+    "1b84c4882e2ab57ccfa3135e4becec6448a32f22",
+    "1fc5d0fe21b73c2cd4aadbb7b5584b04bd6bde3d5593277ae7ec99a85ca67dbf"
+  ],
+  "pusht": [
+    "7628202a2180972f291ba1bc6723834921e72c19",
+    "9abc0431f12d10c33b5b37b1bf1e6e557c8ae1c8c29fb86658969e48fcbbbf01"
+  ]
+}

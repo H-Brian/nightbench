@@ -1,0 +1,622 @@
+{
+  "20261219": {
+    "selected": {
+      "n": 618,
+      "always_negative": 432,
+      "final": {
+        "familiar": 454,
+        "new": 432,
+        "gain": 38,
+        "lost": 16,
+        "familiar_accuracy": 0.7346278317152104,
+        "new_accuracy": 0.6990291262135923,
+        "advantage_points": 3.559870550161812,
+        "familiar_balanced_accuracy": 0.7152777777777777,
+        "familiar_brier": 0.1775854431940463,
+        "new_balanced_accuracy": 0.6668533452807647,
+        "new_brier": 0.20813754462054213
+      },
+      "average": {
+        "familiar": 418,
+        "new": 383,
+        "gain": 43,
+        "lost": 8,
+        "familiar_accuracy": 0.6763754045307443,
+        "new_accuracy": 0.6197411003236246,
+        "advantage_points": 5.663430420711974,
+        "familiar_balanced_accuracy": 0.7057571684587813,
+        "familiar_brier": 0.22302191102549762,
+        "new_balanced_accuracy": 0.6438172043010753,
+        "new_brier": 0.23431024925347205
+      },
+      "familiar_difference": 36,
+      "new_difference": 49,
+      "xarm_direction": false,
+      "by_seed": [
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 149,
+            "new": 139,
+            "gain": 16,
+            "lost": 6,
+            "familiar_accuracy": 0.7233009708737864,
+            "new_accuracy": 0.6747572815533981,
+            "advantage_points": 4.854368932038835,
+            "familiar_balanced_accuracy": 0.7102374551971327,
+            "familiar_brier": 0.18437251796745752,
+            "new_balanced_accuracy": 0.6433691756272402,
+            "new_brier": 0.21471789413174047
+          },
+          "average": {
+            "familiar": 146,
+            "new": 131,
+            "gain": 19,
+            "lost": 4,
+            "familiar_accuracy": 0.7087378640776699,
+            "new_accuracy": 0.6359223300970874,
+            "advantage_points": 7.281553398058253,
+            "familiar_balanced_accuracy": 0.7365591397849462,
+            "familiar_brier": 0.22072052204898393,
+            "new_balanced_accuracy": 0.6523297491039427,
+            "new_brier": 0.23222756795954777
+          },
+          "familiar_difference": 3,
+          "new_difference": 8,
+          "xarm_direction": false
+        },
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 148,
+            "new": 138,
+            "gain": 12,
+            "lost": 2,
+            "familiar_accuracy": 0.7184466019417476,
+            "new_accuracy": 0.6699029126213593,
+            "advantage_points": 4.854368932038835,
+            "familiar_balanced_accuracy": 0.7021729390681004,
+            "familiar_brier": 0.1840284367970354,
+            "new_balanced_accuracy": 0.639896953405018,
+            "new_brier": 0.21345709926285347
+          },
+          "average": {
+            "familiar": 136,
+            "new": 128,
+            "gain": 8,
+            "lost": 0,
+            "familiar_accuracy": 0.6601941747572816,
+            "new_accuracy": 0.6213592233009708,
+            "advantage_points": 3.883495145631068,
+            "familiar_balanced_accuracy": 0.6788754480286738,
+            "familiar_brier": 0.2225753166760288,
+            "new_balanced_accuracy": 0.6373207885304659,
+            "new_brier": 0.2343517509636971
+          },
+          "familiar_difference": 12,
+          "new_difference": 10,
+          "xarm_direction": false
+        },
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 157,
+            "new": 155,
+            "gain": 10,
+            "lost": 8,
+            "familiar_accuracy": 0.7621359223300971,
+            "new_accuracy": 0.7524271844660194,
+            "advantage_points": 0.970873786407767,
+            "familiar_balanced_accuracy": 0.7334229390681004,
+            "familiar_brier": 0.16435537481764598,
+            "new_balanced_accuracy": 0.7172939068100359,
+            "new_brier": 0.1962376404670325
+          },
+          "average": {
+            "familiar": 136,
+            "new": 124,
+            "gain": 16,
+            "lost": 4,
+            "familiar_accuracy": 0.6601941747572816,
+            "new_accuracy": 0.6019417475728155,
+            "advantage_points": 5.825242718446602,
+            "familiar_balanced_accuracy": 0.7018369175627239,
+            "familiar_brier": 0.22576989435148012,
+            "new_balanced_accuracy": 0.6418010752688172,
+            "new_brier": 0.23635142883717128
+          },
+          "familiar_difference": 21,
+          "new_difference": 31,
+          "xarm_direction": false
+        }
+      ],
+      "seeds_xarm_direction": 0,
+      "omissions_xarm_direction": 0,
+      "omit_one_ranges_points": {
+        "final": [
+          2.3550724637681157,
+          4.121863799283154
+        ],
+        "average": [
+          5.197132616487456,
+          6.093189964157706
+        ],
+        "familiar_difference": [
+          2.150537634408602,
+          7.885304659498208
+        ],
+        "new_difference": [
+          4.301075268817204,
+          9.782608695652174
+        ]
+      }
+    },
+    "last": {
+      "n": 618,
+      "always_negative": 432,
+      "final": {
+        "familiar": 504,
+        "new": 449,
+        "gain": 57,
+        "lost": 2,
+        "familiar_accuracy": 0.8155339805825242,
+        "new_accuracy": 0.7265372168284789,
+        "advantage_points": 8.89967637540453,
+        "familiar_balanced_accuracy": 0.7869250298685783,
+        "familiar_brier": 0.13698242534480864,
+        "new_balanced_accuracy": 0.6895908004778972,
+        "new_brier": 0.1892384298586974
+      },
+      "average": {
+        "familiar": 444,
+        "new": 401,
+        "gain": 45,
+        "lost": 2,
+        "familiar_accuracy": 0.7184466019417476,
+        "new_accuracy": 0.6488673139158576,
+        "advantage_points": 6.957928802588997,
+        "familiar_balanced_accuracy": 0.7251344086021505,
+        "familiar_brier": 0.2029329480656027,
+        "new_balanced_accuracy": 0.6370967741935484,
+        "new_brier": 0.21870051749620154
+      },
+      "familiar_difference": 60,
+      "new_difference": 48,
+      "xarm_direction": false,
+      "by_seed": [
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 166,
+            "new": 149,
+            "gain": 17,
+            "lost": 0,
+            "familiar_accuracy": 0.8058252427184466,
+            "new_accuracy": 0.7233009708737864,
+            "advantage_points": 8.25242718446602,
+            "familiar_balanced_accuracy": 0.7784498207885304,
+            "familiar_brier": 0.140186222846573,
+            "new_balanced_accuracy": 0.6780913978494624,
+            "new_brier": 0.19305762634994936
+          },
+          "average": {
+            "familiar": 153,
+            "new": 134,
+            "gain": 20,
+            "lost": 1,
+            "familiar_accuracy": 0.7427184466019418,
+            "new_accuracy": 0.6504854368932039,
+            "advantage_points": 9.223300970873787,
+            "familiar_balanced_accuracy": 0.7562724014336917,
+            "familiar_brier": 0.20134916772683029,
+            "new_balanced_accuracy": 0.6397849462365591,
+            "new_brier": 0.21715591124588443
+          },
+          "familiar_difference": 13,
+          "new_difference": 15,
+          "xarm_direction": false
+        },
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 168,
+            "new": 146,
+            "gain": 23,
+            "lost": 1,
+            "familiar_accuracy": 0.8155339805825242,
+            "new_accuracy": 0.7087378640776699,
+            "advantage_points": 10.679611650485437,
+            "familiar_balanced_accuracy": 0.785394265232975,
+            "familiar_brier": 0.13823506705776975,
+            "new_balanced_accuracy": 0.6722670250896057,
+            "new_brier": 0.19091276149164543
+          },
+          "average": {
+            "familiar": 145,
+            "new": 133,
+            "gain": 13,
+            "lost": 1,
+            "familiar_accuracy": 0.7038834951456311,
+            "new_accuracy": 0.6456310679611651,
+            "advantage_points": 5.825242718446602,
+            "familiar_balanced_accuracy": 0.7009408602150538,
+            "familiar_brier": 0.20450007574973353,
+            "new_balanced_accuracy": 0.6271281362007168,
+            "new_brier": 0.2205138438576356
+          },
+          "familiar_difference": 23,
+          "new_difference": 13,
+          "xarm_direction": false
+        },
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 170,
+            "new": 154,
+            "gain": 17,
+            "lost": 1,
+            "familiar_accuracy": 0.8252427184466019,
+            "new_accuracy": 0.7475728155339806,
+            "advantage_points": 7.766990291262136,
+            "familiar_balanced_accuracy": 0.7969310035842294,
+            "familiar_brier": 0.13252598613008312,
+            "new_balanced_accuracy": 0.7184139784946236,
+            "new_brier": 0.18374490173449742
+          },
+          "average": {
+            "familiar": 146,
+            "new": 134,
+            "gain": 12,
+            "lost": 0,
+            "familiar_accuracy": 0.7087378640776699,
+            "new_accuracy": 0.6504854368932039,
+            "advantage_points": 5.825242718446602,
+            "familiar_balanced_accuracy": 0.7181899641577061,
+            "familiar_brier": 0.2029496007202442,
+            "new_balanced_accuracy": 0.6443772401433692,
+            "new_brier": 0.2184317973850846
+          },
+          "familiar_difference": 24,
+          "new_difference": 20,
+          "xarm_direction": false
+        }
+      ],
+      "seeds_xarm_direction": 0,
+      "omissions_xarm_direction": 0,
+      "omit_one_ranges_points": {
+        "final": [
+          8.152173913043478,
+          9.782608695652174
+        ],
+        "average": [
+          6.451612903225806,
+          7.526881720430108
+        ],
+        "familiar_difference": [
+          8.064516129032258,
+          11.469534050179211
+        ],
+        "new_difference": [
+          5.555555555555555,
+          9.96376811594203
+        ]
+      }
+    }
+  },
+  "20261220": {
+    "selected": {
+      "n": 618,
+      "always_negative": 432,
+      "final": {
+        "familiar": 476,
+        "new": 440,
+        "gain": 49,
+        "lost": 13,
+        "familiar_accuracy": 0.7702265372168284,
+        "new_accuracy": 0.7119741100323624,
+        "advantage_points": 5.825242718446602,
+        "familiar_balanced_accuracy": 0.7514560931899642,
+        "familiar_brier": 0.16375746506520325,
+        "new_balanced_accuracy": 0.680704898446834,
+        "new_brier": 0.19368854563963186
+      },
+      "average": {
+        "familiar": 423,
+        "new": 386,
+        "gain": 59,
+        "lost": 22,
+        "familiar_accuracy": 0.6844660194174758,
+        "new_accuracy": 0.6245954692556634,
+        "advantage_points": 5.9870550161812295,
+        "familiar_balanced_accuracy": 0.7115442054958183,
+        "familiar_brier": 0.21691637039239436,
+        "new_balanced_accuracy": 0.6442278972520908,
+        "new_brier": 0.22943732833073233
+      },
+      "familiar_difference": 53,
+      "new_difference": 54,
+      "xarm_direction": false,
+      "by_seed": [
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 160,
+            "new": 144,
+            "gain": 20,
+            "lost": 4,
+            "familiar_accuracy": 0.7766990291262136,
+            "new_accuracy": 0.6990291262135923,
+            "advantage_points": 7.766990291262136,
+            "familiar_balanced_accuracy": 0.7530241935483871,
+            "familiar_brier": 0.16571118657691924,
+            "new_balanced_accuracy": 0.6561379928315412,
+            "new_brier": 0.19762794788665003
+          },
+          "average": {
+            "familiar": 142,
+            "new": 130,
+            "gain": 17,
+            "lost": 5,
+            "familiar_accuracy": 0.6893203883495146,
+            "new_accuracy": 0.6310679611650486,
+            "advantage_points": 5.825242718446602,
+            "familiar_balanced_accuracy": 0.7180779569892473,
+            "familiar_brier": 0.21632456897430843,
+            "new_balanced_accuracy": 0.6580421146953406,
+            "new_brier": 0.22938873121728037
+          },
+          "familiar_difference": 18,
+          "new_difference": 14,
+          "xarm_direction": false
+        },
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 156,
+            "new": 145,
+            "gain": 14,
+            "lost": 3,
+            "familiar_accuracy": 0.7572815533980582,
+            "new_accuracy": 0.7038834951456311,
+            "advantage_points": 5.339805825242719,
+            "familiar_balanced_accuracy": 0.7483198924731183,
+            "familiar_brier": 0.1698845731236072,
+            "new_balanced_accuracy": 0.6779793906810037,
+            "new_brier": 0.19739827509636865
+          },
+          "average": {
+            "familiar": 139,
+            "new": 125,
+            "gain": 26,
+            "lost": 12,
+            "familiar_accuracy": 0.6747572815533981,
+            "new_accuracy": 0.6067961165048543,
+            "advantage_points": 6.796116504854369,
+            "familiar_balanced_accuracy": 0.7122535842293907,
+            "familiar_brier": 0.2186194644566081,
+            "new_balanced_accuracy": 0.6269041218637992,
+            "new_brier": 0.231266832583732
+          },
+          "familiar_difference": 17,
+          "new_difference": 20,
+          "xarm_direction": false
+        },
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 160,
+            "new": 151,
+            "gain": 15,
+            "lost": 6,
+            "familiar_accuracy": 0.7766990291262136,
+            "new_accuracy": 0.7330097087378641,
+            "advantage_points": 4.368932038834951,
+            "familiar_balanced_accuracy": 0.7530241935483871,
+            "familiar_brier": 0.15567663549508334,
+            "new_balanced_accuracy": 0.707997311827957,
+            "new_brier": 0.18603941393587695
+          },
+          "average": {
+            "familiar": 142,
+            "new": 131,
+            "gain": 16,
+            "lost": 5,
+            "familiar_accuracy": 0.6893203883495146,
+            "new_accuracy": 0.6359223300970874,
+            "advantage_points": 5.339805825242719,
+            "familiar_balanced_accuracy": 0.7043010752688172,
+            "familiar_brier": 0.21580507774626667,
+            "new_balanced_accuracy": 0.6477374551971327,
+            "new_brier": 0.22765642119118462
+          },
+          "familiar_difference": 18,
+          "new_difference": 20,
+          "xarm_direction": false
+        }
+      ],
+      "seeds_xarm_direction": 0,
+      "omissions_xarm_direction": 0,
+      "omit_one_ranges_points": {
+        "final": [
+          3.763440860215054,
+          6.810035842293907
+        ],
+        "average": [
+          4.480286738351254,
+          6.810035842293907
+        ],
+        "familiar_difference": [
+          6.521739130434782,
+          10.507246376811594
+        ],
+        "new_difference": [
+          7.246376811594203,
+          10.57347670250896
+        ]
+      }
+    },
+    "last": {
+      "n": 618,
+      "always_negative": 432,
+      "final": {
+        "familiar": 496,
+        "new": 456,
+        "gain": 40,
+        "lost": 0,
+        "familiar_accuracy": 0.8025889967637541,
+        "new_accuracy": 0.7378640776699029,
+        "advantage_points": 6.472491909385114,
+        "familiar_balanced_accuracy": 0.7853195937873357,
+        "familiar_brier": 0.14017719834670783,
+        "new_balanced_accuracy": 0.7068772401433692,
+        "new_brier": 0.19050534016899578
+      },
+      "average": {
+        "familiar": 470,
+        "new": 426,
+        "gain": 45,
+        "lost": 1,
+        "familiar_accuracy": 0.7605177993527508,
+        "new_accuracy": 0.6893203883495146,
+        "advantage_points": 7.119741100323624,
+        "familiar_balanced_accuracy": 0.7521654719235364,
+        "familiar_brier": 0.19959812426615606,
+        "new_balanced_accuracy": 0.6736857825567503,
+        "new_brier": 0.2152386575466036
+      },
+      "familiar_difference": 26,
+      "new_difference": 30,
+      "xarm_direction": false,
+      "by_seed": [
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 167,
+            "new": 153,
+            "gain": 14,
+            "lost": 0,
+            "familiar_accuracy": 0.8106796116504854,
+            "new_accuracy": 0.7427184466019418,
+            "advantage_points": 6.796116504854369,
+            "familiar_balanced_accuracy": 0.7956989247311828,
+            "familiar_brier": 0.13989830559041816,
+            "new_balanced_accuracy": 0.7011648745519714,
+            "new_brier": 0.1909745112849325
+          },
+          "average": {
+            "familiar": 160,
+            "new": 144,
+            "gain": 16,
+            "lost": 0,
+            "familiar_accuracy": 0.7766990291262136,
+            "new_accuracy": 0.6990291262135923,
+            "advantage_points": 7.766990291262136,
+            "familiar_balanced_accuracy": 0.7713933691756272,
+            "familiar_brier": 0.1976812229632385,
+            "new_balanced_accuracy": 0.6790994623655914,
+            "new_brier": 0.2129002353290154
+          },
+          "familiar_difference": 7,
+          "new_difference": 9,
+          "xarm_direction": false
+        },
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 164,
+            "new": 152,
+            "gain": 12,
+            "lost": 0,
+            "familiar_accuracy": 0.7961165048543689,
+            "new_accuracy": 0.7378640776699029,
+            "advantage_points": 5.825242718446602,
+            "familiar_balanced_accuracy": 0.771505376344086,
+            "familiar_brier": 0.1430901995993387,
+            "new_balanced_accuracy": 0.7068772401433692,
+            "new_brier": 0.19252551500908138
+          },
+          "average": {
+            "familiar": 156,
+            "new": 140,
+            "gain": 17,
+            "lost": 1,
+            "familiar_accuracy": 0.7572815533980582,
+            "new_accuracy": 0.6796116504854369,
+            "advantage_points": 7.766990291262136,
+            "familiar_balanced_accuracy": 0.7437275985663083,
+            "familiar_brier": 0.20304864348522383,
+            "new_balanced_accuracy": 0.6606182795698925,
+            "new_brier": 0.21890436578323932
+          },
+          "familiar_difference": 8,
+          "new_difference": 12,
+          "xarm_direction": false
+        },
+        {
+          "n": 206,
+          "always_negative": 144,
+          "final": {
+            "familiar": 165,
+            "new": 151,
+            "gain": 14,
+            "lost": 0,
+            "familiar_accuracy": 0.8009708737864077,
+            "new_accuracy": 0.7330097087378641,
+            "advantage_points": 6.796116504854369,
+            "familiar_balanced_accuracy": 0.7887544802867383,
+            "familiar_brier": 0.13754308985036665,
+            "new_balanced_accuracy": 0.7125896057347669,
+            "new_brier": 0.18801599421297352
+          },
+          "average": {
+            "familiar": 154,
+            "new": 142,
+            "gain": 12,
+            "lost": 0,
+            "familiar_accuracy": 0.7475728155339806,
+            "new_accuracy": 0.6893203883495146,
+            "advantage_points": 5.825242718446602,
+            "familiar_balanced_accuracy": 0.7413754480286738,
+            "familiar_brier": 0.1980645063500059,
+            "new_balanced_accuracy": 0.6813396057347669,
+            "new_brier": 0.21391137152755602
+          },
+          "familiar_difference": 11,
+          "new_difference": 9,
+          "xarm_direction": false
+        }
+      ],
+      "seeds_xarm_direction": 0,
+      "omissions_xarm_direction": 0,
+      "omit_one_ranges_points": {
+        "final": [
+          4.659498207885305,
+          7.168458781362007
+        ],
+        "average": [
+          6.630824372759856,
+          7.706093189964157
+        ],
+        "familiar_difference": [
+          2.1739130434782608,
+          5.913978494623656
+        ],
+        "new_difference": [
+          2.6881720430107525,
+          6.272401433691757
+        ]
+      }
+    }
+  }
+}

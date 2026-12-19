@@ -1,0 +1,11 @@
+{
+  "xarm_unique_encoded_images": 20000,
+  "pusht_unique_encoded_images": 25613,
+  "shared_encoded_images": 0,
+  "distinct_clips": 206,
+  "selected_distinct_images": 1854,
+  "label_totals": [
+    62,
+    206
+  ]
+}
