@@ -1,21 +1,46 @@
 # Nightbench
 
-**Before you train a robot, find out how many different demonstrations you have and whether any of them also appear in your test.**
+**Nightbench checks the examples people use to teach robots.** It finds repeated movements and warns when a robot’s training data includes part of its test.
 
-Imagine teaching a robot arm to put a cube in a bowl. You download two collections of 400 successful attempts each. How many different movements will the robot learn from?
+[Try it in your browser](https://huggingface.co/spaces/H-Brian/nightbench) · [Choose a check](#which-tool-should-i-use) · [Run it locally](#try-it-with-three-synthetic-clips)
 
-In a [real pair of simulation datasets](MIX.md#try-the-real-examples), Nightbench found **551 distinct movements across 800 entries**. The second collection added 151. Its other 249 movements also appeared in the first collection, sometimes under new numbers. The publisher’s records confirmed every match.
+## How does a robot learn to pick up a cube?
 
-[Try Nightbench in your browser](https://huggingface.co/spaces/H-Brian/nightbench) · [Compare collections](#compare-datasets-with-mix) · [Check one collection](#check-a-split) · [See the limits](#what-the-checker-misses)
+Imagine a robot arm reaching for a cube. Its gripper is still a few inches above the table. Should it close now or move lower?
 
-## Why a repeated movement matters
+One way to teach the arm is to show it. You steer it down, close the gripper around the cube, lift it and drop it into a bowl. Then you move the cube to a different spot and try again. Each recorded attempt is a **demonstration**, also called an **episode**.
 
-A **dataset** is a collection of examples. In [LeRobot](https://github.com/huggingface/lerobot), a toolkit for teaching robots from examples, one recorded attempt is called an **episode**. Each step in an episode is a **frame**. It can include a camera image, the robot’s measured joint positions (its **state**) and the commands sent to its motors (its **action**).
+### What gets recorded?
 
-- **During training**, a model learns from examples. If you pick episodes at random, a movement that appears twice gets twice as many chances to teach the model. That can be useful if you meant to give it extra practice.
-- **During evaluation**, you test the model on examples you set aside. The division between training and testing is called a **split**. If a test example slips into training, the score can make the model look better than it is on unfamiliar situations. This is called **test leakage**.
+Each **frame** captures a moment in the attempt. Here’s what the robot’s recording might contain just as you grasp the cube.
 
-Two clips can share the same movements and still offer different camera angles or instructions. Nightbench shows you what matches so you can decide what to keep. It leaves the original data untouched.
+- **Camera image** — the cube sits between the gripper’s fingers.
+- **State** — the angles of the arm’s joints and how far apart the fingers are.
+- **Action** — the command you send to close the fingers.
+
+At 30 frames per second, a ten-second attempt produces 300 frames. That’s still **one attempt** to pick up the cube.
+
+### What happens during training?
+
+A computer program called a **model** practices predicting the next command from the camera image and the robot’s state. Suppose it predicts “close” while the gripper is still above the cube. Your recorded command was “move lower.” The training software uses that difference to adjust the model.
+
+Learning from demonstrations this way is called **imitation learning**. After training, the arm takes a small step, checks the camera and joint readings again, and chooses its next move. The rule it learned for choosing what to do is called a **policy**. The goal is to pick up the cube even when someone puts it in a new spot.
+
+## Why check the data first?
+
+A collection of recorded attempts is a **dataset**. You can [record your own with LeRobot](https://huggingface.co/docs/lerobot/il_robots), an open-source robotics toolkit, or use a simulator to record a virtual arm. You can also download datasets from other builders. Two downloads with different names can contain the same attempts.
+
+**Extra practice can crowd out variety.** If you choose episodes at random, a recording that appears twice gets twice as many chances to teach the model. You might give the arm more practice picking up a cube on the left when you wanted more examples on the right.
+
+**A familiar test can inflate the score.** Builders usually set some recordings aside to test how well the model predicts commands on examples it hasn’t seen. That division into training and test data is called a **split**. If the same attempt turns up on both sides, the model can score well on a movement it already practiced. This is **test leakage**. A high score on those recordings tells you less about how the arm will do on a fresh attempt.
+
+## How 800 entries became 551 distinct movements
+
+Two [cube-to-bowl simulation datasets](MIX.md#try-the-real-examples) each listed 400 episodes. Nightbench compared the joint positions and commands, step by step, and found **551 distinct movements across 800 entries**.
+
+The second collection added 151 movements. Its other 249 matched the first collection, sometimes under different episode numbers. The publisher’s records confirmed every match.
+
+[Open the cube example](https://huggingface.co/spaces/H-Brian/nightbench) and choose **Only in B** to see what the second collection adds. Repeated movements can still have useful camera angles or instructions. Nightbench shows you the evidence and leaves your data untouched.
 
 ## Which tool should I use?
 
