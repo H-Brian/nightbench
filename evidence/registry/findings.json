@@ -1,0 +1,438 @@
+[
+  {
+    "id": "NB-001",
+    "claim": "Does the FastWAM image pipeline rescale twice?",
+    "scope": "Two ZibinDong revisions and the LeRobot mirror with the v0.6.0 image path.",
+    "evidence_type": "configuration arithmetic",
+    "verdict": "version dependent",
+    "observation": "On a784645f, 0, 0.5 and 1 become approximately −3, −1 and 1. On 1109a007 and 53983e12 they become −1, 0 and 1.",
+    "interpretation": "Check image statistics as well as the visual mode. Current documentation points to the mirror.",
+    "caveat": "The original reporter identified the problem. These file checks cannot explain every failure or confirm any policy score.",
+    "inputs": [
+      {
+        "id": "fastwam-zibindong",
+        "ref": "a784645f9ce367ba6953dd20a7a7f0310c85747c",
+        "url": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224/tree/a784645f9ce367ba6953dd20a7a7f0310c85747c"
+      },
+      {
+        "id": "fastwam-lerobot",
+        "ref": "53983e1249b4eb4d89ab42b40b8678a882d331ad",
+        "url": "https://huggingface.co/lerobot/fastwam_libero_uncond_2cam224/tree/53983e1249b4eb4d89ab42b40b8678a882d331ad"
+      },
+      {
+        "id": "fastwam-earlier",
+        "ref": "1109a007640a02dde205df09ef0c2470de244bf4",
+        "url": "https://huggingface.co/ZibinDong/fastwam_libero_uncond_2cam224/tree/1109a007640a02dde205df09ef0c2470de244bf4"
+      },
+      {
+        "id": "lerobot",
+        "ref": "30da8e687a6dfc617fcd94afc367ac7071c376ce",
+        "url": "https://github.com/huggingface/lerobot/blob/30da8e687a6dfc617fcd94afc367ac7071c376ce/src/lerobot/processor/normalize_processor.py"
+      },
+      {
+        "id": "fastwam-encoder",
+        "ref": "30da8e687a6dfc617fcd94afc367ac7071c376ce",
+        "url": "https://github.com/huggingface/lerobot/blob/30da8e687a6dfc617fcd94afc367ac7071c376ce/src/lerobot/policies/fastwam/wan/modular.py"
+      },
+      {
+        "id": "fastwam-doc",
+        "ref": "b17112c5beabb19c8653763061a3f5477ec5c885",
+        "url": "https://github.com/huggingface/lerobot/blob/b17112c5beabb19c8653763061a3f5477ec5c885/docs/source/policy_fastwam_README.md"
+      }
+    ],
+    "evidence": [
+      "sources/settings.json",
+      "sources/fastwam.py",
+      "sources/downloads.json",
+      "sources/README.md"
+    ],
+    "checked": "2026-12-19",
+    "counts": {
+      "files": 9,
+      "revisions": 3
+    }
+  },
+  {
+    "id": "NB-002",
+    "claim": "Does the published LIBERO version comparison add up?",
+    "scope": "VLA-JEPA, LIBERO Spatial task 5, 50 paired starts, MuJoCo 3.3.7 and 3.8.1.",
+    "evidence_type": "external result reanalysis",
+    "verdict": "counts reproduced",
+    "observation": "47 vs 35 successes. Fourteen losses and two gains. The support indicator changed on every reset.",
+    "interpretation": "Preserve engine and reset settings alongside the policy. See merged huggingface/LIBERO change 6.",
+    "caveat": "We recounted the publisher’s outputs. We did not run VLA-JEPA. Both reset and subsequent physics vary.",
+    "inputs": [
+      {
+        "id": "libero-rows",
+        "ref": "8ad42091bde400f6f0960a12bf193423609cc535",
+        "url": "https://github.com/Maximellerbach/LIBERO/blob/8ad42091bde400f6f0960a12bf193423609cc535/paired-results.csv"
+      },
+      {
+        "id": "mujoco",
+        "ref": "3.3.7",
+        "url": "https://pypi.org/project/mujoco/3.3.7/"
+      },
+      {
+        "id": "mujoco-later",
+        "ref": "3.8.1",
+        "url": "https://pypi.org/project/mujoco/3.8.1/"
+      },
+      {
+        "id": "vla-jepa",
+        "ref": "735d9f692981e286ade093b5046627eda876e5d0",
+        "url": "https://huggingface.co/lerobot/VLA-JEPA-LIBERO/tree/735d9f692981e286ade093b5046627eda876e5d0"
+      }
+    ],
+    "evidence": [
+      "sources/paired.json",
+      "sources/libero.py",
+      "sources/README.md"
+    ],
+    "checked": "2026-12-19",
+    "counts": {
+      "layouts": 50,
+      "earlier_success": 47,
+      "later_success": 35,
+      "losses": 14,
+      "gains": 2
+    }
+  },
+  {
+    "id": "NB-003",
+    "claim": "Can changing the simulator change how often the same controller succeeds?",
+    "scope": "Synthetic fingertip push, seed 73, same weights and 256 matched layouts, planar final tolerance 20 mm.",
+    "evidence_type": "paired simulation",
+    "verdict": "sensitive to scoring",
+    "observation": "96 MuJoCo hits vs 79 Bullet hits. 35 verdicts changed. At 30 mm the results are 127 vs 130.",
+    "interpretation": "Record the threshold, solver settings and paired failures. The direction depends on scoring.",
+    "caveat": "Native contact implementations differ. Primary Bullet runs show penetration. No physical accuracy ranking.",
+    "inputs": [
+      {
+        "id": "mujoco",
+        "ref": "3.3.7",
+        "url": "https://pypi.org/project/mujoco/3.3.7/"
+      },
+      {
+        "id": "pybullet",
+        "ref": "3.2.7",
+        "url": "https://pypi.org/project/pybullet/3.2.7/"
+      }
+    ],
+    "evidence": [
+      "engines/DESIGN.md",
+      "engines/experiment.py",
+      "engines/results/outcomes.csv",
+      "engines/results/fit-73.json",
+      "engines/results/counts.json",
+      "engines/check.py",
+      "engines/score.py"
+    ],
+    "checked": "2026-12-19",
+    "counts": {
+      "layouts": 256,
+      "mujoco": 96,
+      "bullet": 79,
+      "mujoco_only": 26,
+      "bullet_only": 9
+    }
+  },
+  {
+    "id": "NB-004",
+    "claim": "Does familiarity flip which video classifier wins on PushT?",
+    "scope": "206 clips, two paired classifiers, three seeds. Test clips deliberately copied, or kept unseen.",
+    "evidence_type": "transfer experiment",
+    "verdict": "ranking reversal absent",
+    "observation": "Final frame 432 to 454 correct. Eight frames 383 to 418. Both denominators 618. Zero reversals across four pooled variants.",
+    "interpretation": "Both models gained accuracy on familiar videos. The earlier xArm ranking change did not carry over.",
+    "caveat": "Accuracy on one release’s reward label. The final-frame score on fresh clips ties an always-negative baseline. The four variants reuse clips.",
+    "inputs": [
+      {
+        "id": "pusht-image",
+        "ref": "1b84c4882e2ab57ccfa3135e4becec6448a32f22",
+        "url": "https://huggingface.co/datasets/lerobot/pusht_image/tree/1b84c4882e2ab57ccfa3135e4becec6448a32f22"
+      },
+      {
+        "id": "pusht",
+        "ref": "7628202a2180972f291ba1bc6723834921e72c19",
+        "url": "https://huggingface.co/datasets/lerobot/pusht/tree/7628202a2180972f291ba1bc6723834921e72c19"
+      },
+      {
+        "id": "lerobot/xarm_push_medium_replay_image",
+        "ref": "3a5e05ff2f34d592afbbc25065045fd08e9aca33",
+        "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay_image/tree/3a5e05ff2f34d592afbbc25065045fd08e9aca33"
+      },
+      {
+        "id": "lerobot/xarm_lift_medium_replay_image",
+        "ref": "0b2a77b60b88d5a6e88cdca81fe5fb2c1daa3730",
+        "url": "https://huggingface.co/datasets/lerobot/xarm_lift_medium_replay_image/tree/0b2a77b60b88d5a6e88cdca81fe5fb2c1daa3730"
+      },
+      {
+        "id": "vit",
+        "ref": "7e2c55630205e1266030f18370f4c6ed1a514b52",
+        "url": "https://huggingface.co/timm/vit_small_patch16_224.augreg_in21k_ft_in1k/tree/7e2c55630205e1266030f18370f4c6ed1a514b52"
+      }
+    ],
+    "evidence": [
+      "leakage/PLAN.md",
+      "leakage/predictions.csv",
+      "leakage/assignments.json",
+      "leakage/summary.csv",
+      "leakage/sources.json",
+      "leakage/check.py",
+      "leakage/train.py",
+      "leakage/screen.json"
+    ],
+    "checked": "2026-12-19",
+    "counts": {
+      "attempts": 206,
+      "decisions_per_condition": 618,
+      "final_new": 432,
+      "final_seen": 454,
+      "average_new": 383,
+      "average_seen": 418
+    }
+  },
+  {
+    "id": "NB-005",
+    "claim": "Do held-out recordings change the reference arm’s scaling limits?",
+    "scope": "svla_so101_pickplace, first 40 recordings vs all 50. Metadata identifies so100_follower.",
+    "evidence_type": "numerical reproduction",
+    "verdict": "range differences reproduced",
+    "observation": "Three of six state ranges and three of six action ranges widen. The narrowest ratios are 0.84276 and 0.84198.",
+    "interpretation": "A training split needs its own scaling statistics when testing generalization.",
+    "caveat": "Full-collection metadata is legitimate. A split can leak only if someone uses those statistics for training.",
+    "inputs": [
+      {
+        "id": "svla",
+        "ref": "f641879e22172be7e8161d5e6c1503c2d2feb657",
+        "url": "https://huggingface.co/datasets/lerobot/svla_so101_pickplace/tree/f641879e22172be7e8161d5e6c1503c2d2feb657"
+      }
+    ],
+    "evidence": [
+      "scaling/ranges.csv",
+      "scaling/coverage.csv",
+      "scaling/sources.json",
+      "scaling/ranges.py",
+      "scaling/README.md"
+    ],
+    "checked": "2026-12-19",
+    "counts": {
+      "training": 40,
+      "test": 10,
+      "frames_outside": 1097,
+      "test_frames": 2759
+    }
+  },
+  {
+    "id": "NB-006",
+    "claim": "Does full-collection scaling consistently flatter the prediction score?",
+    "scope": "Four public robot-arm collections, 650 recordings, paired state-to-command fits under two scaling methods.",
+    "evidence_type": "paired model training",
+    "verdict": "mixed",
+    "observation": "Min–max mean error changes over five holdout blocks are −0.020%, +0.123%, −0.029% and +0.319% for svla, easy, shape and pickup, respectively. The reference last block alone was +1.56%.",
+    "interpretation": "Measure the downstream effect separately from the preprocessing concern.",
+    "caveat": "This is a small model predicting recorded actions. Copying current state beats the network on pickup. No arm was run.",
+    "inputs": [
+      {
+        "id": "svla",
+        "ref": "f641879e22172be7e8161d5e6c1503c2d2feb657",
+        "url": "https://huggingface.co/datasets/lerobot/svla_so101_pickplace/tree/f641879e22172be7e8161d5e6c1503c2d2feb657"
+      },
+      {
+        "id": "easy",
+        "ref": "2c9956c0678b8d0a34a4b4659da0dbf49a386708",
+        "url": "https://huggingface.co/datasets/MSSerg/so101-easy-task-v1/tree/2c9956c0678b8d0a34a4b4659da0dbf49a386708"
+      },
+      {
+        "id": "shape",
+        "ref": "b3cee3f76b8e46dcbc3ef6388016db0ae4383537",
+        "url": "https://huggingface.co/datasets/MSSerg/so101-figure-shape-placement-v1/tree/b3cee3f76b8e46dcbc3ef6388016db0ae4383537"
+      },
+      {
+        "id": "pickup",
+        "ref": "99d176d04a3ce3e830aa7de7b718d573514a67bf",
+        "url": "https://huggingface.co/datasets/yutammy/pickup_100_vision/tree/99d176d04a3ce3e830aa7de7b718d573514a67bf"
+      }
+    ],
+    "evidence": [
+      "scaling/DESIGN.md",
+      "scaling/sources.json",
+      "scaling/errors.csv",
+      "scaling/summary.csv",
+      "scaling/learn.py",
+      "scaling/verify.py"
+    ],
+    "checked": "2026-12-19",
+    "counts": {
+      "collections": 4,
+      "recordings": 650,
+      "network_fits": 400
+    }
+  },
+  {
+    "id": "NB-007",
+    "claim": "Does keeping the best quarter improve xArm Push success?",
+    "scope": "Highest recorded return, 160 vs 640, matched 2,000 updates, ten fits per condition and 80 new layouts.",
+    "evidence_type": "repeat on fresh layouts",
+    "verdict": "supported here",
+    "observation": "Top 489/800 vs all 317/800. Random 262, order-matched 437. Top vs all +21.50 points.",
+    "interpretation": "Compare against a size-matched order control before recommending filtering.",
+    "caveat": "A replay buffer contains a mix of ability levels. Selection changes the training distribution. These are not 800 independent scenes.",
+    "inputs": [
+      {
+        "id": "xarm-push",
+        "ref": "66545a69ebf4e648ab7ce5ffbe39956e680f6dc8",
+        "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay_image/tree/66545a69ebf4e648ab7ce5ffbe39956e680f6dc8"
+      },
+      {
+        "id": "xarm-lift",
+        "ref": "d139df0acc86a5a82375bbc9b07737327f78776d",
+        "url": "https://huggingface.co/datasets/lerobot/xarm_lift_medium_replay_image/tree/d139df0acc86a5a82375bbc9b07737327f78776d"
+      },
+      {
+        "id": "fowm",
+        "ref": "bf7985876eb4baa827f41567cb6fb47b5da93ed4",
+        "url": "https://github.com/yunhaif/fowm/tree/bf7985876eb4baa827f41567cb6fb47b5da93ed4"
+      },
+      {
+        "id": "mujoco",
+        "ref": "3.3.7",
+        "url": "https://pypi.org/project/mujoco/3.3.7/"
+      }
+    ],
+    "evidence": [
+      "xarm/DESIGN.md",
+      "xarm/prepare.py",
+      "xarm/features.py",
+      "xarm/manifest.json",
+      "xarm/experiment.py",
+      "xarm/env.py",
+      "xarm/analyze.py",
+      "xarm/results/trials.csv",
+      "xarm/results/fits.json",
+      "xarm/results/summary.json"
+    ],
+    "checked": "2026-12-19",
+    "counts": {
+      "per_group": 800,
+      "top": 489,
+      "all": 317,
+      "random": 262,
+      "order": 437
+    }
+  },
+  {
+    "id": "NB-008",
+    "claim": "Does a top-quarter advantage recur in a second pushing setup?",
+    "scope": "Synthetic controller demonstrations ranked by terminal distance, same 256 evaluation layouts over three fits.",
+    "evidence_type": "transfer experiment",
+    "verdict": "direction repeated",
+    "observation": "610/768 hits with the best 160 vs 553 with all 640. Random 538, starting-distance matched 536.",
+    "interpretation": "The direction repeats under a different scoring rule and controller within pushing.",
+    "caveat": "One fixed demonstration pool, three fits, no grasping or real hardware. The matched control was exploratory.",
+    "inputs": [
+      {
+        "id": "mujoco",
+        "ref": "3.3.7",
+        "url": "https://pypi.org/project/mujoco/3.3.7/"
+      }
+    ],
+    "evidence": [
+      "engines/SELECTION.md",
+      "engines/select_demo.py",
+      "engines/selection/demonstrations.csv",
+      "engines/selection/outcomes.csv",
+      "engines/selection/counts.json",
+      "engines/check_selection.py"
+    ],
+    "checked": "2026-12-19",
+    "counts": {
+      "per_group": 768,
+      "top": 610,
+      "all": 553,
+      "random": 538,
+      "distance_matched": 536
+    }
+  },
+  {
+    "id": "NB-009",
+    "claim": "Does including the offline holdout in input scaling change simulated success?",
+    "scope": "xArm, 640 training episodes, 160 offline holdouts, raw targets. Independent simulated layouts.",
+    "evidence_type": "paired simulation",
+    "verdict": "aggregate tie",
+    "observation": "Full scale 298/800 vs training scale 298/800. Difference +0.00 points. Interval [-3.25, 3.375] points.",
+    "interpretation": "The totals tie despite 25 gains and 25 losses. The simulator layouts are absent from both estimates.",
+    "caveat": "A comparison on one replay collection and feature extractor cannot settle the effect of scaling in other models.",
+    "inputs": [
+      {
+        "id": "xarm-push",
+        "ref": "66545a69ebf4e648ab7ce5ffbe39956e680f6dc8",
+        "url": "https://huggingface.co/datasets/lerobot/xarm_push_medium_replay_image/tree/66545a69ebf4e648ab7ce5ffbe39956e680f6dc8"
+      },
+      {
+        "id": "xarm-lift",
+        "ref": "d139df0acc86a5a82375bbc9b07737327f78776d",
+        "url": "https://huggingface.co/datasets/lerobot/xarm_lift_medium_replay_image/tree/d139df0acc86a5a82375bbc9b07737327f78776d"
+      },
+      {
+        "id": "fowm",
+        "ref": "bf7985876eb4baa827f41567cb6fb47b5da93ed4",
+        "url": "https://github.com/yunhaif/fowm/tree/bf7985876eb4baa827f41567cb6fb47b5da93ed4"
+      },
+      {
+        "id": "mujoco",
+        "ref": "3.3.7",
+        "url": "https://pypi.org/project/mujoco/3.3.7/"
+      }
+    ],
+    "evidence": [
+      "xarm/DESIGN.md",
+      "xarm/prepare.py",
+      "xarm/features.py",
+      "xarm/manifest.json",
+      "xarm/experiment.py",
+      "xarm/env.py",
+      "xarm/analyze.py",
+      "xarm/results/trials.csv",
+      "xarm/results/fits.json",
+      "xarm/results/summary.json"
+    ],
+    "checked": "2026-12-19",
+    "counts": {
+      "per_group": 800,
+      "train": 298,
+      "full": 298
+    }
+  },
+  {
+    "id": "NB-010",
+    "claim": "Can two different attempts start in the same scene even when some coordinates differ?",
+    "scope": "Stanford robomimic Can Paired, low-dimensional robosuite 1.4.1 data. All 19,900 pairs of 200 recordings compared.",
+    "evidence_type": "starting state comparison",
+    "verdict": "sensitive to numerical precision",
+    "observation": "Exact equality linked 84 of 100 inferred pairs. Allowing a difference of up to 1e-12 on each of 71 values linked all 100 and no others. No inferred pair crossed the supplied split.",
+    "interpretation": "Keep the two outcomes. Group related starts for tests of unfamiliar scenes.",
+    "caveat": "Adjacent ID pairs are the inferred reference. The small tolerance was chosen after inspection. This does not identify training copies or quantify an effect on a model.",
+    "checked": "2026-12-19",
+    "inputs": [
+      {
+        "id": "robomimic-can-paired",
+        "ref": "8ce694cf6f7439b2c726779108dfbf1c613050705818dcaaf50531fb072614cb",
+        "url": "https://downloads.cs.stanford.edu/downloads/rt_benchmark/can/paired/low_dim_v141.hdf5"
+      }
+    ],
+    "evidence": [
+      "sources/can_pairs.py",
+      "sources/can_pairs.json",
+      "sources/README.md"
+    ],
+    "counts": {
+      "episodes": 200,
+      "reference_pairs": 100,
+      "exact_pairs": 84,
+      "tolerance_pairs": 100,
+      "other_pairs_linked": 0,
+      "crossing": 0
+    }
+  }
+]

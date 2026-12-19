@@ -1,8 +1,32 @@
 # Nightbench
 
-**Nightbench checks the examples people use to teach robots.** It finds repeated movements and warns when a robot’s training data includes part of its test.
+**Nightbench tests how the examples you give a robot change what it learns.** You can check your own recordings for overlap or explore experiments that show when a data problem actually changes a robot’s performance.
 
-[Try it in your browser](https://huggingface.co/spaces/H-Brian/nightbench) · [Choose a check](#which-tool-should-i-use) · [Run it locally](#try-it-with-three-synthetic-clips)
+[Explore the findings](evidence/README.md) · [Try the data checker](https://huggingface.co/spaces/H-Brian/nightbench) · [Learn how training works](#how-does-a-robot-learn-to-pick-up-a-cube) · [Run a check](#which-tool-should-i-use)
+
+## Would you train on all 640 attempts or keep the best 160?
+
+We trained a simulated robot arm to push a cube to a target by copying recorded attempts, called demonstrations. Then we tried each trained model on the same new starting positions. All groups got the same number of training steps.
+
+| Examples used for practice | Reached the target |
+| --- | ---: |
+| 160 picked at random | 32.8% |
+| All 640 available attempts | 39.6% |
+| 160 sampled from the same stages as the best attempts | 54.6% |
+| 160 with the highest recorded scores | **61.1%** |
+
+The later recordings generally had better scores. Almost 95% of the top attempts came from the later half of the collection. Sampling from the same stages captured much of the improvement. **If your demonstrations improved as you collected them, try a simple comparison like this before throwing any away.**
+
+These numbers cover ten training runs per group on the same 80 layouts, all in simulation. A hit means the cube got within 5 cm of the target after any of 25 moves. The best group reached the target more often even though it copied the recorded commands less accurately. [See the xArm results, controls and uncertainty](evidence/xarm/README.md).
+
+## What else can change the answer?
+
+- **The starting scene.** [Two different attempts to move a can](evidence/sources/README.md#paired-can-attempts) can start in the same scene. Tiny rounding differences hid 16 of 100 likely pairs in a Stanford dataset.
+- **The test videos.** Models recognized attempts better if a copy was in training. [The winning model changed on xArm but stayed the same on PushT.](evidence/leakage/README.md)
+- **The success rule.** The same controller scored differently in two simulators. [Change how close the cube must finish](evidence/README.md#try-it-in-a-minute) and see what happens.
+- **The way data is prepared.** [Four arm datasets](evidence/scaling/README.md) show why giving training a peek at test data can change a calculation while barely moving the average score.
+
+Each [finding](evidence/README.md) says what was measured, where it applies and how to check it. Some are new experiments. Others are checks of published numbers or model settings. [The next question](evidence/README.md#does-the-advice-travel) is whether the same lessons apply when an arm has to grasp and lift an object.
 
 ## How does a robot learn to pick up a cube?
 
