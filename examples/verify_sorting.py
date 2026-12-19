@@ -6,7 +6,12 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.request import urlopen
 
-from nightbench.checks import scan
+try:
+    from nightbench.checks import scan
+except ModuleNotFoundError as exc:
+    raise SystemExit(
+        "From the repository root run python -m pip install . first."
+    ) from exc
 
 
 def main():

@@ -25,6 +25,13 @@ def main(argv=None):
         help="Minimum consecutive motion frames (default 9)",
     )
     run.add_argument(
+        "--trailing-hold",
+        type=int,
+        default=0,
+        metavar="N",
+        help="Ignore N verified repeated final rows per episode for motion only",
+    )
+    run.add_argument(
         "--split", type=Path, help="JSON with train and evaluation episode lists"
     )
     run.add_argument(
@@ -37,6 +44,13 @@ def main(argv=None):
         "--fail-on-overlap",
         action="store_true",
         help="Exit 1 on direct or connected exposure in --split",
+    )
+    review = subs.add_parser(
+        "continuity", help="Review possible joins in motion data (experimental)"
+    )
+    review.add_argument("root", type=Path)
+    review.add_argument(
+        "--split", type=Path, help="Flag candidates across a proposed split"
     )
     blend = subs.add_parser("mix", help="Compare whole motions across LeRobot sources")
     blend.add_argument("train", nargs="+", help="Training roots in order of addition")
@@ -82,10 +96,23 @@ def main(argv=None):
             return int(
                 args.fail_on_overlap and result["evaluation"]["exposed_episodes"] > 0
             )
-        if args.command == "demo":
+        if args.command == "continuity":
+            from .continuity import review as review_boundaries
+
+            split = (
+                json.loads(args.split.read_text(encoding="utf-8"))
+                if args.split
+                else None
+            )
+            if args.split and split is None:
+                raise ValueError("Expected a split object")
+            result = review_boundaries(args.root, split)
+        elif args.command == "demo":
             result = demo()
         else:
-            result = scan(args.root, args.method, args.minimum)
+            result = scan(
+                args.root, args.method, args.minimum, trailing_hold=args.trailing_hold
+            )
             if args.split:
                 result["assessment"] = check(
                     result, json.loads(args.split.read_text(encoding="utf-8"))

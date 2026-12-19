@@ -77,6 +77,10 @@ def video(paths, fps):
 
 
 def trajectories(paths):
+    return _read_rows(paths)[0]
+
+
+def _read_rows(paths):
     if not paths:
         raise ValueError("Motion scan needs local data/ Parquet files.")
     with duckdb.connect() as db:
@@ -109,7 +113,33 @@ def trajectories(paths):
         if not np.array_equal(r["frame_index"][lo:hi], np.arange(hi - lo)):
             raise ValueError(f"Noncontiguous frame indices for episode {episode}")
         out[int(episode)] = data[lo:hi]
-    return out
+    return out, parts[0].shape[1]
+
+
+def read_motion(root, info=None):
+    root = Path(root)
+    if info is None:
+        info = _info(root)
+    seq, width = _read_rows(sorted((root / "data").rglob("*.parquet")))
+    if len(seq) != info["total_episodes"] or sum(map(len, seq.values())) != info.get(
+        "total_frames"
+    ):
+        raise ValueError("Trajectory counts differ from meta/info.json")
+    return seq, width
+
+
+def skip_holds(episodes, count):
+    """Ignore a declared number of extra copies after the last original sample."""
+    if type(count) is not int or count < 0:
+        raise ValueError("Expected a nonnegative integer trailing hold")
+    if not count:
+        return episodes
+    trimmed = {}
+    for key, clip in episodes.items():
+        if len(clip) <= count or not np.all(clip[-count:] == clip[-count - 1]):
+            raise ValueError(f"Episode {key} lacks {count} repeated final rows")
+        trimmed[key] = clip[:-count]
+    return trimmed
 
 
 def motion(episodes, minimum):
@@ -174,16 +204,24 @@ def combine(ids, hits):
     }
 
 
-def scan(root, method="video", minimum=9):
-    root = Path(root)
+def _info(root):
     info = json.loads((root / "meta/info.json").read_text(encoding="utf-8"))
     if not isinstance(info, dict):
         raise TypeError("Invalid meta/info.json")
     total = info.get("total_episodes")
     if type(total) is not int or total < 1:
         raise ValueError("Missing or invalid total_episodes in meta/info.json")
+    return info
+
+
+def scan(root, method="video", minimum=9, *, trailing_hold=0):
+    root = Path(root)
+    info = _info(root)
+    total = info["total_episodes"]
     if method not in ("motion", "video", "both"):
         raise ValueError("Unknown method")
+    if trailing_hold and method == "video":
+        raise ValueError("Use --trailing-hold with motion or both")
     hits = []
     ids = None
     if method in ("video", "both"):
@@ -198,17 +236,17 @@ def scan(root, method="video", minimum=9):
         if len(ids) != total:
             raise ValueError("Incomplete episode metadata")
     if method in ("motion", "both"):
-        seq = trajectories(sorted((root / "data").rglob("*.parquet")))
+        seq, _ = read_motion(root, info)
         if ids is not None and set(seq) != ids:
             raise ValueError("Motion and video episode IDs disagree")
-        if len(seq) != total or sum(map(len, seq.values())) != info.get("total_frames"):
-            raise ValueError("Trajectory counts differ from meta/info.json")
         ids = set(seq)
-        hits.extend(motion(seq, minimum))
+        hits.extend(motion(skip_holds(seq, trailing_hold), minimum))
     result = combine(ids, hits)
     result["method"] = method
     if method != "video":
         result["minimum_motion_frames"] = minimum
+    if trailing_hold:
+        result["ignored_trailing_rows_per_episode"] = trailing_hold
     result["scope"] = (
         "Evidence of overlap only. Unlinked clips may still share a recording."
     )
