@@ -1,0 +1,440 @@
+{
+  "mug": {
+    "clips": 300,
+    "estimated_hold": 50,
+    "correct": 124,
+    "wrong": 0,
+    "missed": 126,
+    "sources": 50,
+    "components": 176,
+    "intact_sources": 0,
+    "by_boundary": {
+      "gap": {
+        "found": 0,
+        "total": 69
+      },
+      "touching": {
+        "found": 106,
+        "total": 131
+      },
+      "overlap": {
+        "found": 18,
+        "total": 50
+      }
+    },
+    "endpoint_baseline": {
+      "clips": 300,
+      "estimated_hold": 50,
+      "correct": 233,
+      "wrong": 0,
+      "missed": 17,
+      "sources": 50,
+      "components": 67,
+      "intact_sources": 35,
+      "by_boundary": {
+        "gap": {
+          "found": 54,
+          "total": 69
+        },
+        "touching": {
+          "found": 131,
+          "total": 131
+        },
+        "overlap": {
+          "found": 48,
+          "total": 50
+        }
+      }
+    },
+    "video_pairs": 0,
+    "motion_pairs": 0,
+    "raw_min_5": 0,
+    "trimmed_min_9": 0,
+    "trimmed_min_5": {
+      "correct": 50,
+      "wrong": 0,
+      "missed": 0
+    },
+    "first_only_wrong": 0,
+    "last_only_wrong": 0,
+    "mixed_negative_control": {
+      "endpoints": {
+        "draws": 300,
+        "total_wrong": 2876,
+        "draws_with_errors": 300,
+        "min_wrong": 2,
+        "max_wrong": 18
+      },
+      "continuity": {
+        "draws": 300,
+        "total_wrong": 0,
+        "draws_with_errors": 0,
+        "min_wrong": 0,
+        "max_wrong": 0
+      }
+    }
+  },
+  "pick_a": {
+    "clips": 24,
+    "estimated_hold": 0,
+    "correct": 12,
+    "wrong": 0,
+    "missed": 0,
+    "sources": 12,
+    "components": 12,
+    "intact_sources": 12,
+    "by_boundary": {
+      "touching": {
+        "found": 12,
+        "total": 12
+      }
+    }
+  },
+  "pick_b": {
+    "clips": 24,
+    "estimated_hold": 0,
+    "correct": 10,
+    "wrong": 0,
+    "missed": 2,
+    "sources": 12,
+    "components": 14,
+    "intact_sources": 10,
+    "by_boundary": {
+      "touching": {
+        "found": 10,
+        "total": 12
+      }
+    }
+  },
+  "isaac": {
+    "clips": 100,
+    "estimated_hold": 0,
+    "correct": 32,
+    "wrong": 0,
+    "missed": 18,
+    "sources": 50,
+    "components": 68,
+    "intact_sources": 32,
+    "by_boundary": {
+      "touching": {
+        "found": 32,
+        "total": 50
+      }
+    }
+  },
+  "sim_lift": {
+    "uncut": {
+      "clips": 258,
+      "estimated_hold": 0,
+      "correct": 0,
+      "wrong": 0,
+      "missed": 0,
+      "sources": 258,
+      "components": 258,
+      "intact_sources": 258,
+      "by_boundary": {}
+    },
+    "missing_0": {
+      "clips": 516,
+      "estimated_hold": 0,
+      "correct": 251,
+      "wrong": 0,
+      "missed": 7,
+      "sources": 258,
+      "components": 265,
+      "intact_sources": 251,
+      "by_boundary": {
+        "touching": {
+          "found": 251,
+          "total": 258
+        }
+      }
+    },
+    "missing_3": {
+      "clips": 516,
+      "estimated_hold": 0,
+      "correct": 80,
+      "wrong": 5,
+      "missed": 178,
+      "sources": 258,
+      "components": 431,
+      "intact_sources": 80,
+      "by_boundary": {
+        "gap": {
+          "found": 80,
+          "total": 258
+        }
+      }
+    }
+  },
+  "box": {
+    "uncut": {
+      "clips": 50,
+      "estimated_hold": 0,
+      "correct": 0,
+      "wrong": 0,
+      "missed": 0,
+      "sources": 50,
+      "components": 50,
+      "intact_sources": 50,
+      "by_boundary": {}
+    },
+    "missing_0": {
+      "clips": 100,
+      "estimated_hold": 0,
+      "correct": 47,
+      "wrong": 0,
+      "missed": 3,
+      "sources": 50,
+      "components": 53,
+      "intact_sources": 47,
+      "by_boundary": {
+        "touching": {
+          "found": 47,
+          "total": 50
+        }
+      }
+    },
+    "missing_3": {
+      "clips": 100,
+      "estimated_hold": 0,
+      "correct": 9,
+      "wrong": 0,
+      "missed": 41,
+      "sources": 50,
+      "components": 91,
+      "intact_sources": 9,
+      "by_boundary": {
+        "gap": {
+          "found": 9,
+          "total": 50
+        }
+      }
+    }
+  },
+  "rebel": {
+    "uncut": {
+      "clips": 250,
+      "estimated_hold": 0,
+      "correct": 0,
+      "wrong": 0,
+      "missed": 0,
+      "sources": 250,
+      "components": 250,
+      "intact_sources": 250,
+      "by_boundary": {}
+    },
+    "missing_0": {
+      "clips": 500,
+      "estimated_hold": 0,
+      "correct": 236,
+      "wrong": 0,
+      "missed": 14,
+      "sources": 250,
+      "components": 264,
+      "intact_sources": 236,
+      "by_boundary": {
+        "touching": {
+          "found": 236,
+          "total": 250
+        }
+      }
+    },
+    "missing_3": {
+      "clips": 500,
+      "estimated_hold": 0,
+      "correct": 34,
+      "wrong": 0,
+      "missed": 216,
+      "sources": 250,
+      "components": 466,
+      "intact_sources": 34,
+      "by_boundary": {
+        "gap": {
+          "found": 34,
+          "total": 250
+        }
+      }
+    }
+  },
+  "towa": {
+    "uncut": {
+      "clips": 400,
+      "estimated_hold": 0,
+      "correct": 0,
+      "wrong": 0,
+      "missed": 0,
+      "sources": 400,
+      "components": 400,
+      "intact_sources": 400,
+      "by_boundary": {}
+    },
+    "missing_0": {
+      "clips": 800,
+      "estimated_hold": 0,
+      "correct": 363,
+      "wrong": 0,
+      "missed": 37,
+      "sources": 400,
+      "components": 437,
+      "intact_sources": 363,
+      "by_boundary": {
+        "touching": {
+          "found": 363,
+          "total": 400
+        }
+      }
+    },
+    "missing_3": {
+      "clips": 800,
+      "estimated_hold": 0,
+      "correct": 4,
+      "wrong": 0,
+      "missed": 396,
+      "sources": 400,
+      "components": 796,
+      "intact_sources": 4,
+      "by_boundary": {
+        "gap": {
+          "found": 4,
+          "total": 400
+        }
+      }
+    }
+  },
+  "so101-002": {
+    "uncut": {
+      "clips": 200,
+      "estimated_hold": 0,
+      "correct": 0,
+      "wrong": 0,
+      "missed": 0,
+      "sources": 200,
+      "components": 200,
+      "intact_sources": 200,
+      "by_boundary": {}
+    },
+    "missing_0": {
+      "clips": 400,
+      "estimated_hold": 0,
+      "correct": 196,
+      "wrong": 1,
+      "missed": 4,
+      "sources": 200,
+      "components": 203,
+      "intact_sources": 196,
+      "by_boundary": {
+        "touching": {
+          "found": 196,
+          "total": 200
+        }
+      }
+    },
+    "missing_3": {
+      "clips": 400,
+      "estimated_hold": 0,
+      "correct": 117,
+      "wrong": 0,
+      "missed": 83,
+      "sources": 200,
+      "components": 283,
+      "intact_sources": 117,
+      "by_boundary": {
+        "gap": {
+          "found": 117,
+          "total": 200
+        }
+      }
+    }
+  },
+  "so101-029": {
+    "uncut": {
+      "clips": 100,
+      "estimated_hold": 0,
+      "correct": 0,
+      "wrong": 11,
+      "missed": 0,
+      "sources": 100,
+      "components": 89,
+      "intact_sources": 79,
+      "by_boundary": {}
+    },
+    "missing_0": {
+      "clips": 200,
+      "estimated_hold": 0,
+      "correct": 88,
+      "wrong": 12,
+      "missed": 12,
+      "sources": 100,
+      "components": 100,
+      "intact_sources": 69,
+      "by_boundary": {
+        "touching": {
+          "found": 88,
+          "total": 100
+        }
+      }
+    },
+    "missing_3": {
+      "clips": 200,
+      "estimated_hold": 0,
+      "correct": 21,
+      "wrong": 20,
+      "missed": 79,
+      "sources": 100,
+      "components": 159,
+      "intact_sources": 15,
+      "by_boundary": {
+        "gap": {
+          "found": 21,
+          "total": 100
+        }
+      }
+    }
+  },
+  "so101-030": {
+    "uncut": {
+      "clips": 155,
+      "estimated_hold": 0,
+      "correct": 0,
+      "wrong": 5,
+      "missed": 0,
+      "sources": 155,
+      "components": 150,
+      "intact_sources": 146,
+      "by_boundary": {}
+    },
+    "missing_0": {
+      "clips": 310,
+      "estimated_hold": 0,
+      "correct": 134,
+      "wrong": 5,
+      "missed": 21,
+      "sources": 155,
+      "components": 171,
+      "intact_sources": 126,
+      "by_boundary": {
+        "touching": {
+          "found": 134,
+          "total": 155
+        }
+      }
+    },
+    "missing_3": {
+      "clips": 310,
+      "estimated_hold": 0,
+      "correct": 20,
+      "wrong": 5,
+      "missed": 135,
+      "sources": 155,
+      "components": 285,
+      "intact_sources": 20,
+      "by_boundary": {
+        "gap": {
+          "found": 20,
+          "total": 155
+        }
+      }
+    }
+  }
+}
