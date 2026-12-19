@@ -1,26 +1,44 @@
 # Nightbench
 
-**Find repeated robot demonstrations before training or testing a model.**
+**Before you train a robot, find out how many different demonstrations you have and whether any of them also appear in your test.**
 
-A robot arm sorts twelve objects in one recording. You cut it into a dozen demonstrations. Two cuts share frames, and one lands in training while the other lands in evaluation. The model has now seen part of its test. Another way this happens is when a public dataset already contains your validation set under new episode numbers.
+Imagine teaching a robot arm to put a cube in a bowl. You download two collections of 400 successful attempts each. How many different movements will the robot learn from?
 
-Nightbench checks LeRobot data on a CPU. You can use it without a robot, GPU or video player.
+In a [real pair of simulation datasets](MIX.md#try-the-real-examples), Nightbench found **551 distinct movements across 800 entries**. The second collection added 151. Its other 249 movements also appeared in the first collection, sometimes under new numbers. The publisher’s records confirmed every match.
 
-| Question | Command |
-|---|---|
-| Which clips in one dataset share frames? | [`nightbench check`](#check-a-split) compares video intervals and exact motion at clip boundaries. |
-| How much new motion does a second dataset add? | [`nightbench mix`](MIX.md) finds repeated whole episodes, estimates sampling weights and flags copies across training and evaluation. |
+[Try Nightbench in your browser](https://huggingface.co/spaces/H-Brian/nightbench) · [Compare collections](#compare-datasets-with-mix) · [Check one collection](#check-a-split) · [See the limits](#what-the-checker-misses)
+
+## Why a repeated movement matters
+
+A **dataset** is a collection of examples. In [LeRobot](https://github.com/huggingface/lerobot), a toolkit for teaching robots from examples, one recorded attempt is called an **episode**. Each step in an episode is a **frame**. It can include a camera image, the robot’s measured joint positions (its **state**) and the commands sent to its motors (its **action**).
+
+- **During training**, a model learns from examples. If you pick episodes at random, a movement that appears twice gets twice as many chances to teach the model. That can be useful if you meant to give it extra practice.
+- **During evaluation**, you test the model on examples you set aside. The division between training and testing is called a **split**. If a test example slips into training, the score can make the model look better than it is on unfamiliar situations. This is called **test leakage**.
+
+Two clips can share the same movements and still offer different camera angles or instructions. Nightbench shows you what matches so you can decide what to keep. It leaves the original data untouched.
+
+## Which tool should I use?
+
+| Your question | Start here | What it checks |
+|---|---|---|
+| What will another dataset add? | [Mix](MIX.md) | Compares the robot’s positions and commands from start to finish. Shows which whole episodes repeat and how often they would be sampled. |
+| Is my test set already in another collection? | [Mix with a test set](MIX.md#start-with-local-files) | Lists test episodes whose complete motion also appears in training. |
+| Did I cut one recording into overlapping clips? | [Split checker](#check-a-split) | Looks for clips in one dataset that use the same video frames or share an exact sequence of movements at their edges. |
+
+You can try a browser example without installing anything. For private files or larger collections, the steps below run on your computer. You do not need a robot or a graphics card.
 
 ## Try it with three synthetic clips
 
-From the repository root in a Python 3.10+ environment, run these commands.
+The demo makes three small, artificial clips and shows you what an overlap looks like. To run it, install Python 3.10 or newer. If you use Git, run these commands in your terminal. If you already have the project folder, start with the install command inside it.
 
 ```sh
+git clone https://github.com/H-Brian/nightbench.git
+cd nightbench
 python -m pip install .
 nightbench demo
 ```
 
-The demo creates three temporary clips. Episodes 0 and 1 share ten frames. Episode 0 is in training, episode 1 is in evaluation, and episode 2 is unrelated. Both checks detect the same pair. Look for these fields in the JSON output.
+Episodes 0 and 1 share ten frames. Episode 0 is in training and episode 1 is in the test, so the report flags episode 1. Episode 2 is unrelated. The report uses JSON, a text format that pairs each result with a label. Here are the key lines.
 
 ```json
 {
@@ -35,7 +53,7 @@ The demo creates three temporary clips. Episodes 0 and 1 share ten frames. Episo
 
 ## Compare datasets with Mix
 
-Two 400-episode simulation releases contained **551 distinct motions**. The second release added 151, and the shared motions would receive 62.25% of draws with uniform episode sampling. Mix found all 249 shared pairs using joint states and actions alone. The publisher's episode manifests independently confirmed every pair.
+In the cube example, each of the 249 shared movements appears twice. If you choose randomly from all 800 episodes, those movements account for 498 of 800 choices, or **62.25%**. If each distinct movement counts once, their share drops to **45.19%**.
 
 Try the [pinned verification example](examples/verify_mix.py) from the repository root after installing Nightbench. It downloads about 63 MB of public files, checks the simulation releases and tests two sorting splits.
 
@@ -54,7 +72,7 @@ Mix is an experimental, read-only tool. The same motion can carry different inst
 
 ## Check a split
 
-Create a file named `split.json` with the integer episode IDs in your split. Replace the example IDs with your own.
+Use this when you know which episodes you plan to train on and which ones you plan to test. Create a text file named `split.json` with the episode numbers from your dataset. In this example, episodes 0 and 2 go into training. Episode 1 is the test.
 
 ```json
 {"train": [0, 2], "evaluation": [1]}
@@ -64,7 +82,7 @@ Create a file named `split.json` with the integer episode IDs in your split. Rep
 nightbench check /path/to/dataset --split split.json > report.json
 ```
 
-The default check needs only `meta/info.json` and the complete `meta/episodes/` directory of a LeRobot v3 dataset. Give it the dataset root. Omit `--split` to inspect the entire collection for possible overlap.
+Each folder contains files describing the recordings. These descriptions are called **metadata**. The default check needs only `meta/info.json` and the complete `meta/episodes/` directory of a LeRobot v3 dataset. Give it the dataset root. Omit `--split` to inspect the entire collection for possible overlap.
 
 | Method | What it looks for | Inputs |
 |---|---|---|
@@ -72,7 +90,7 @@ The default check needs only `meta/info.json` and the complete `meta/episodes/` 
 | `--method motion` | An exact, nonconstant sequence at the end of one clip and start of another | Complete `data/` Parquet files plus `meta/info.json` |
 | `--method both` | The union of those links, with evidence for each method | Both sets of inputs |
 
-Motion matching expects contiguous zero-based frame indices and finite float32 vectors in `observation.state` and `action`. It holds numeric trajectories in memory. The default minimum is nine consecutive rows. Set `--minimum` to change it. The scanner excludes matches that consume an entire clip.
+For motion matching, frame numbers must start at 0 and increase by 1 without gaps in each episode. The positions and commands must be lists of finite 32-bit floating-point numbers in `observation.state` and `action`. It holds numeric trajectories in memory. The default minimum is nine consecutive rows. Set `--minimum` to change it. The scanner excludes matches that consume an entire clip.
 
 ### Interpret the report
 
@@ -107,6 +125,13 @@ To reproduce the sorting comparison, run the optional example below. It download
 ```sh
 python examples/verify_sorting.py
 ```
+
+## Where to find things
+
+- [Mix guide](MIX.md) explains the comparison results, downloads and limits.
+- [Examples](examples/) let you repeat the checks on specific public dataset versions.
+- [Python source](nightbench/) contains the commands and the matching logic. Start with [cli.py](nightbench/cli.py) to see how each command runs.
+- [Tests](tests/) use small artificial datasets to check the results without downloading anything.
 
 ## Contributing
 

@@ -2,7 +2,11 @@
 
 **How much new motion does another dataset add?** If a smaller collection is already part of a larger one, pooling the two gives the shared demonstrations extra weight. If one collection is your test set, a copy in training can make your score misleading. Mix checks for both before you train.
 
-Mix is an experimental, read-only comparison. It reports exact whole-episode matches. Use [nightbench check](README.md#check-a-split) for clips that overlap at their edges within a dataset.
+**How to read a match.** One recorded attempt is an *episode*. Mix compares the position of every joint and every command sent to the robot, step by step. If those two sequences agree from start to finish, Mix groups the episodes together, even if their numbers differ. Check the camera views and instructions before deciding whether to keep both.
+
+For example, a *reward* is a score attached to a step of a task. Two copies of the same movement can have different rewards. A model learning from those scores would receive different guidance depending on which copy you chose.
+
+Mix is experimental and leaves your files untouched. Use [nightbench check](README.md#check-a-split) for clips that overlap at their edges within a dataset.
 
 ## Start with local files
 
@@ -17,7 +21,7 @@ nightbench mix ./v1 ./v2 --evaluation ./held-out --fail-on-overlap --format text
 
 All positional folders are training sources. Use one or more `--evaluation` options for separate held-out sources. Supply at least two sources in total, including at least one for training. The command reads the entire contents of each source and uses your roles even if its card describes it as a training split.
 
-JSON is the default output. Local folders get names like `train_1`, `train_2` and `evaluation_1` in input order. Keep your own record of the corresponding paths. The optional CSV lists every source and episode ID, frame count, motion fingerprint, number of training and evaluation copies and a review tag. Choose a fresh filename. Mix refuses to overwrite an existing CSV.
+Use `--format text` for a short summary. The default is JSON, a structured text report for reading the details or passing them to another program. A CSV is a table you can open in a spreadsheet. Local folders get names like `train_1`, `train_2` and `evaluation_1` in input order. Keep your own record of the corresponding paths. The optional CSV lists every source and episode ID, frame count, motion fingerprint, number of training and evaluation copies and a review tag. Choose a fresh filename. Mix refuses to overwrite an existing CSV.
 
 | CSV tag | How to use it |
 |---|---|
