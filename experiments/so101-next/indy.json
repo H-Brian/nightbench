@@ -1,0 +1,40 @@
+{
+  "source": "https://raw.githubusercontent.com/SIRLab-RobotArm/indy7-act-spatial-coverage/69c0fd61b3e1885bb485efb532152c027a501429/experiment/evaluation/main_recollection_20260817/results/rollouts.csv",
+  "sha256": "ede3a438136b653ad0e31af8a127fe97940d425720d89f53f3e790046e4c2e93",
+  "study": "SIRLab Indy7 ACT spatial coverage",
+  "corrected_rows": 5,
+  "outcomes": {
+    "A": {
+      "demonstrations": 60,
+      "locations": 1,
+      "tests": 120,
+      "successes": 15,
+      "unseen_tests": 60,
+      "unseen_successes": 0
+    },
+    "B": {
+      "demonstrations": 60,
+      "locations": 3,
+      "tests": 120,
+      "successes": 74,
+      "unseen_tests": 60,
+      "unseen_successes": 27
+    },
+    "C": {
+      "demonstrations": 60,
+      "locations": 9,
+      "tests": 120,
+      "successes": 96,
+      "unseen_tests": 60,
+      "unseen_successes": 44
+    },
+    "D": {
+      "demonstrations": 180,
+      "locations": 9,
+      "tests": 120,
+      "successes": 116,
+      "unseen_tests": 60,
+      "unseen_successes": 58
+    }
+  }
+}

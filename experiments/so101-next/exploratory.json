@@ -1,0 +1,147 @@
+{
+ "scope": "Exploratory. Restrict tests to the true working interval and examine repeated IDs across additions.",
+ "training": {
+  "new": {
+   "before": {
+    "unique_ids": 192,
+    "mean_worst_gap_cm": 5.76922,
+    "mean_over_grid_cm": 1.59634
+   },
+   "gap": {
+    "unique_ids": 96,
+    "mean_worst_gap_cm": 1.85952,
+    "mean_over_grid_cm": 0.66111
+   },
+   "fixed": {
+    "unique_ids": 96,
+    "mean_worst_gap_cm": 2.86399,
+    "mean_over_grid_cm": 0.90473
+   },
+   "random": {
+    "unique_ids": 96,
+    "mean_worst_gap_cm": 4.38309,
+    "mean_over_grid_cm": 1.08618
+   }
+  },
+  "archive": {
+   "before": {
+    "unique_ids": 50,
+    "mean_worst_gap_cm": 4.62729,
+    "mean_over_grid_cm": 1.34502
+   },
+   "gap": {
+    "unique_ids": 28,
+    "mean_worst_gap_cm": 1.85211,
+    "mean_over_grid_cm": 0.66961
+   },
+   "fixed": {
+    "unique_ids": 9,
+    "mean_worst_gap_cm": 2.58262,
+    "mean_over_grid_cm": 0.85456
+   },
+   "random": {
+    "unique_ids": 42,
+    "mean_worst_gap_cm": 3.97498,
+    "mean_over_grid_cm": 1.00924
+   }
+  }
+ },
+ "restricted": {
+  "exact": {
+   "trials_per_method": 1860,
+   "within_range_hits": {
+    "before": 1719,
+    "gap": 1854,
+    "fixed": 1852,
+    "random": 1797
+   },
+   "paired": {
+    "gap-before": {
+     "delta_pp": 7.25806,
+     "interval_pp": [
+      4.45755,
+      11.06352
+     ]
+    },
+    "gap-random": {
+     "delta_pp": 3.06452,
+     "interval_pp": [
+      1.90525,
+      4.36658
+     ]
+    },
+    "gap-fixed": {
+     "delta_pp": 0.10753,
+     "interval_pp": [
+      -0.16077,
+      0.37594
+     ]
+    }
+   }
+  },
+  "archive": {
+   "trials_per_method": 1864,
+   "within_range_hits": {
+    "before": 1454,
+    "gap": 1684,
+    "fixed": 1770,
+    "random": 1620
+   },
+   "paired": {
+    "gap-before": {
+     "delta_pp": 12.33906,
+     "interval_pp": [
+      9.31976,
+      15.52929
+     ]
+    },
+    "gap-random": {
+     "delta_pp": 3.43348,
+     "interval_pp": [
+      0.64274,
+      6.15317
+     ]
+    },
+    "gap-fixed": {
+     "delta_pp": -4.61373,
+     "interval_pp": [
+      -8.01938,
+      -1.98285
+     ]
+    }
+   }
+  },
+  "noise": {
+   "trials_per_method": 1860,
+   "within_range_hits": {
+    "before": 1570,
+    "gap": 1689,
+    "fixed": 1684,
+    "random": 1637
+   },
+   "paired": {
+    "gap-before": {
+     "delta_pp": 6.39785,
+     "interval_pp": [
+      3.86676,
+      9.83528
+     ]
+    },
+    "gap-random": {
+     "delta_pp": 2.7957,
+     "interval_pp": [
+      1.56166,
+      4.19355
+     ]
+    },
+    "gap-fixed": {
+     "delta_pp": 0.26882,
+     "interval_pp": [
+      -0.54025,
+      1.07585
+     ]
+    }
+   }
+  }
+ }
+}

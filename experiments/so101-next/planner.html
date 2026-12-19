@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b32">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Nightbench · What should I record next?</title>
+<meta name="referrer" content="no-referrer">
+<style>
+:root{--ink:#102e38;--muted:#4a626d;--brand:#006858;--mint:#a4f1ce;--line:#d5e0e2;--pale:#e4f6ee;--blue:#536e91;--dark:#0d2932;--paper:#f2f5f4;--warn:#93471b;--accent:#ffa151;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}button,input,textarea,select{font:inherit;color:inherit;min-width:0}button,summary,label.file{cursor:pointer}
+h1,h2,h3,p,ul,figure{margin:0}h1{font-size:clamp(33px,4.3vw,55px);line-height:1.06;letter-spacing:-.046em;max-width:930px}h2{letter-spacing:-.037em;font-size:clamp(24px,2.6vw,33px);line-height:1.15}h3{font-size:19px;letter-spacing:-.025em;line-height:1.3}a,summary,.action{color:var(--brand);font-weight:650;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}small,.small{font-size:14px;line-height:1.5;color:var(--muted)}
+[hidden]{display:none!important}.wrap{width:min(1110px,92%);margin:auto}header{background:var(--dark);color:white}header .wrap,.row,.logo,nav,.actions,.legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.between,header .wrap{justify-content:space-between}.logo{font-size:21px;font-weight:760;letter-spacing:-.65px;gap:10px}.logo svg{width:31px;height:31px}.submark{font-size:15px;color:var(--mint);font-weight:500;letter-spacing:0;border-left:1px solid #45616a;padding-left:12px;margin-left:3px}
+nav{gap:24px}nav button{border:0;border-bottom:3px solid transparent;background:transparent;color:#c9dada;font-size:15px;font-weight:620;padding:22px 0 18px}nav button[aria-pressed=true]{color:#aaefcf;border-color:var(--mint)}nav button:hover{color:white}.intro{padding:38px 0 26px}.intro p{max-width:810px;color:var(--muted);font-size:18px;margin-top:13px;line-height:1.45}.eyebrow{font:700 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.11em;color:var(--brand);margin-bottom:12px}
+.split{display:grid;grid-template-columns:minmax(300px,34%) 1fr;gap:18px;align-items:start}.card{background:white;border:1px solid var(--line);border-radius:19px;padding:25px;min-width:0}.flow>*+*{margin-top:17px}.wide{margin-top:18px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px;min-width:0}label,.lbl{font-size:14px;font-weight:650}
+textarea,select,input{border:1px solid #bdcecf;padding:10px 11px;line-height:1.35;background:#f9fbfb;width:100%;border-radius:9px;min-height:44px}textarea{resize:vertical;display:block;font-size:16px;min-height:94px;line-height:1.5}select{padding-right:5px}.btn,.file,.lite{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:var(--brand);border:1px solid var(--brand);border-radius:9px;color:white;padding:11px 16px;font-weight:670;font-size:15px;line-height:1.35;text-decoration:none;min-height:44px}.btn:hover{background:#004f42}.lite,.file{background:white;color:var(--brand);border-color:#bdd5d1;font-size:14px;padding:9px 13px}.lite:hover,.file:hover{background:#edf7f4}button:disabled{opacity:.5;cursor:default}.btn.full{width:100%}.action{background:none;border:none;padding:3px 0;font-size:14px;text-decoration:underline}button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,select:focus-visible,.file:focus-within{outline:3px solid #e28c45;outline-offset:3px}.sr{position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap}.chip{font:600 11px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;border-radius:6px;background:var(--pale);color:var(--brand);padding:6px 9px}
+.error,.caution{padding:12px 14px;border-radius:8px;background:#fff3e5;color:#75370c;font-size:14px}.sep{border-top:1px solid var(--line);padding-top:16px}.hero{background:#12333b;color:white;border-radius:14px;padding:19px 21px 12px;overflow:hidden}.hero .eyebrow{color:var(--mint);margin-bottom:2px}.distance{font-size:clamp(36px,5vw,54px);font-weight:720;letter-spacing:-.06em;line-height:1.2}.distance span{font-size:.52em;letter-spacing:-.02em}.hero p{color:#d3e6e8;font-size:15px;max-width:330px}
+#map svg{width:100%;height:auto;display:block}.legend{gap:17px;font-size:13px;color:#d6e7ea;margin:2px 0 5px}.key{display:inline-block;margin-right:6px;width:9px;height:9px;background:#bad2e1;border-radius:10px}.key.new{background:var(--accent);border-radius:2px}.key.act{background:var(--mint)}
+#tasks{display:grid;gap:9px}.task{padding:10px 15px;border:1px solid var(--line);border-radius:11px;display:grid;grid-template-columns:24px 100px 1fr auto;align-items:center;gap:11px}.task.current{border-color:#70b6a0;background:#f0faf6}.task .number{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;color:var(--brand);font:650 13px var(--mono);background:var(--pale)}.task.current .number{background:var(--brand);color:white}.task strong{font-size:19px;letter-spacing:-.02em}.task button{min-height:39px}.done{background:#f6f7f7}.done .number{background:var(--pale)}#logger{border:1px solid #9acaba;border-radius:10px;padding:16px;background:#f0faf6}.loggrid{display:flex;align-items:end;gap:9px;flex-wrap:wrap}.loggrid label{width:145px}.note{padding:14px 17px;border-radius:9px;background:#eef5f7;color:#2c515d;font-size:15px}.green{background:var(--pale);color:#105849}.actions{gap:9px}
+details{padding:16px 0 0;border-top:1px solid var(--line)}summary{font-size:16px}details p,details ul,details .small{margin-top:10px}p+p{margin-top:12px}ul,ol{padding-left:20px}li+li{margin-top:6px}.prose{max-width:830px}.prose p,.prose li{color:#395563}.prose h2,.prose h3{margin-bottom:9px}.prose h3{margin-top:22px}.research{display:grid;grid-template-columns:1fr 1fr;gap:15px}.research article p{color:#3f5966;margin:10px 0 15px}.research article{display:flex;flex-direction:column;align-items:start}.research article>div:last-child{margin-top:auto}.research .eyebrow{margin-top:0}.research a{font-size:15px}
+.scorebody{display:grid;grid-template-columns:1.32fr 1fr;gap:32px;align-items:start}.pickers{max-width:900px}.bars{display:grid;gap:13px}.barlabel{font-size:15px;font-weight:660;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px}.barlabel span:last-child{font-weight:700}.barlabel small{font-size:13px;font-weight:400}.track{height:13px;overflow:hidden;border-radius:4px;background:#ecf2f3;margin-top:5px}.fill{height:100%;border-radius:4px;background:var(--blue)}.bg-gap{background:var(--brand)}.bg-before{background:#95aab2}.bg-fixed{background:#a96a24}.bigdelta{font-size:44px;line-height:1;font-weight:750;letter-spacing:-.055em;margin-bottom:10px}.summary{background:#edf6f3;padding:20px;border-radius:13px}.summary strong{color:var(--brand)}
+.legend.light{color:var(--muted)}.legend.light span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}.win:before,.win.box{background:#c4efdd}.tie:before,.tie.box{background:#e7eef1}.loss:before,.loss.box{background:#ffe0c7}#blocks{display:grid;grid-template-columns:repeat(12,1fr);gap:7px}.box{border:2px solid transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;min-height:58px;font-weight:650;border-radius:8px;font-size:17px;padding:4px 0}.box[aria-pressed=true]{border-color:#163f4a}.box small{font-size:12px}.linkrow{display:flex;gap:16px;flex-wrap:wrap}.extra{padding:14px 0 2px;font-size:14px;color:var(--muted)}footer{margin:28px auto;padding:18px 0;border-top:1px solid #c8d7d7;color:var(--muted);font-size:13px}
+@media(max-width:880px){.split{grid-template-columns:minmax(268px,35%) 1fr;gap:12px}.card{padding:19px}.hero p{max-width:none}.task{grid-template-columns:23px 1fr auto;gap:4px 10px}.task .small{grid-column:2}.task button{grid-column:3;grid-row:1/3}.scorebody{gap:18px}.wrap{width:94%}.hero{padding:15px}.logo{font-size:19px}nav{gap:17px}}
+@media(max-width:720px){.wrap{width:92%}header .wrap{gap:1px}.logo{padding:13px 0 5px}nav{width:100%;gap:22px}nav button{font-size:14px;padding:10px 0 11px}.split,.scorebody,.research{grid-template-columns:1fr}.intro{padding:24px 0 19px}.intro p{font-size:16px;margin-top:9px}.formgrid{gap:10px}.flow>*+*{margin-top:14px}.card{padding:17px;border-radius:15px}.hero{padding:14px 12px}.task{padding:9px}.task .small{font-size:13px}.legend{gap:11px;font-size:12px}.task strong{font-size:18px}.wide{margin-top:12px}.formgrid.pickers{grid-template-columns:1fr}#blocks{grid-template-columns:repeat(6,1fr);gap:5px}.barlabel small{font-size:12px}.submark{font-size:14px}.eyebrow{font-size:11px}.btn,.lite,.file{padding:9px 12px}.summary{padding:17px}.bigdelta{font-size:37px}.hero .row{gap:4px}.hero p{font-size:14px}.hero .legend{font-size:11.5px}.field label,label.field{font-size:14px}.loggrid label{width:140px}}
+@media(max-width:369px){.card{padding:13px}.task{gap:3px 8px}.wrap{width:94%}nav{gap:15px}.task strong{font-size:16px}.hero .legend{gap:6px}.hero .key{margin-right:3px}.task .small{grid-column:1/-1}.task button{grid-row:1}.field label,label.field,.barlabel{font-size:13px}}
+@media print{header,footer,#setup,.noprint,.task button,button,.file,details{display:none!important}.split,.scorebody{display:block}.hero{print-color-adjust:exact}.card{break-inside:avoid;padding:12px}body{background:white;font-size:13px}.wrap{width:100%}.intro{padding-top:8px}h1{font-size:29px}.task{display:flex}.task:after{content:' Recorded at __________ cm';margin-left:auto}#tasks{gap:6px}#map{max-width:475px}.intro:before{content:'Nightbench   /   SO-101 field sheet';font-weight:700}}
+#modebuttons{gap:4px;padding:4px;background:#e8f1f0;border-radius:11px}#modebuttons .lite{flex:1;min-height:38px;padding:6px 8px;background:none;border:1px solid transparent;color:var(--muted)}
+#modebuttons .lite[aria-pressed=true]{background:#fff;border:1px solid #b4d1ca;color:var(--brand);box-shadow:0px 1px 3px #1a4b3c12}
+#measurements{display:none}
+@media(max-width:720px){
+#measurements{display:flex;justify-content:space-between}#measurements:after{content:'+';font-size:20px}
+#measurements[aria-expanded=true]:after{content:'−'}
+#measurements[aria-expanded=false]+#setup{display:none}
+}
+@page{margin:12mm}
+@media print{
+body{margin:0;color:black;font-size:10pt;line-height:1.35;background:white}
+main.wrap{width:178mm}
+#planner,#measurements,#modebuttons{display:none!important}
+#sheet:not([hidden]){display:block!important;width:178mm}
+#sheet h2{font-size:17pt}#sheetAbout{font-size:10pt;margin:3mm 0}
+#sheetRows{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm;margin:4mm 0 6mm}
+#sheetRows div{font-size:9.5pt;display:flex;justify-content:space-between;padding:2.3mm 0;border-bottom:.2mm solid #bbc8ce}
+#ruler p{margin:3mm 0 4mm;font-size:9pt}
+#strips svg{display:block;margin:0 auto 4mm}
+#sheetFooter{margin-top:6mm;font-size:9pt}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#a4f1ce" stroke-width="2"/><path d="M3 19h7l4-9 5 16 4-12 3 5h7" fill="none" stroke="#a4f1ce" stroke-width="2.2" stroke-linejoin="round"/></svg>Nightbench<span class="submark">SO-101</span></div><nav aria-label="Sections"><button data-panel="planner" aria-pressed="true">Plan pickups</button><button data-panel="evidence" aria-pressed="false">Test results</button><button data-panel="sources" aria-pressed="false">Related work</button></nav></div></header>
+<main class="wrap">
+<section id="sheet" hidden>
+<div class="row between"><h2>Nightbench &nbsp; / &nbsp; SO-101</h2><strong>Pickup checklist</strong></div>
+<div id="sheetAbout"></div><div id="sheetRows"></div>
+<section id="ruler">
+<div class="row between"><strong>Placement ruler</strong><span>Check before use &nbsp; · &nbsp; 5 cm <i style="display:inline-block;width:50mm;height:2.5mm;border:0.35mm solid black;border-top:none;vertical-align:2px"></i></span></div>
+<p>Print at <b>100% / actual size</b>. Check the 5 cm line with a real ruler. Cut along the outlines. Overlap the sections at matching numbers 15–16 and 30–31. Align the 0 mark with the vertical axis of the shoulder. The triangles mark the suggested distances to the cube’s center.</p>
+<div id="strips"></div></section>
+<div id="sheetFooter">Use a range you have already checked. The distances come from your inputs. No physical reachability checks are performed.</div>
+</section>
+<section id="planner">
+<div class="intro"><div class="eyebrow">Experimental collection planner &nbsp; / &nbsp; tabletop lifting</div><h1>What should I record next?</h1><p>Enter the distances you’ve tried. Get a short list of places to put the cube for your next recordings. All calculations stay on your device.</p></div>
+<div class="split">
+<button type="button" id="measurements" class="lite" aria-controls="setup" aria-expanded="false">Edit distances and plan</button>
+<form id="setup" class="card flow" novalidate>
+<div class="row between"><h3>Your recordings</h3><span id="badge" class="chip">Example 01</span></div>
+<div class="field"><label for="points">Starting distances in cm</label><textarea id="points" aria-describedby="how" spellcheck="false" placeholder="22.0, 27.5, 31.0" rows="3"></textarea><small id="how">Measure across the tabletop from the arm’s shoulder rotation axis to the center of the cube. Separate numbers with commas or spaces.</small></div>
+<div class="row between"><label class="file">Import CSV<input id="csv" class="sr" type="file" accept=".csv,text/csv"></label><button type="button" class="action" id="clear">Clear</button><button type="button" class="action" id="example">Load example</button></div>
+<div class="formgrid sep"><label class="field">Nearest (cm)<input type="number" id="min" step="0.1" value="16" min="0.1" inputmode="decimal"></label><label class="field">Farthest (cm)<input id="max" type="number" step="0.1" value="39.5" inputmode="decimal"></label></div>
+<p class="small">Set a range you’ve already verified for your own setup. The example limits come from simulation.</p>
+<div class="formgrid"><label class="field">New recordings<select id="count"></select></label><label class="field">Plan<select id="method"><option value="fixed">Even spacing</option><option value="gap">Fill gaps</option></select></label></div>
+<p role="alert" id="err" class="error" hidden></p>
+<button type="submit" class="btn full" id="generate">Make a new plan</button>
+<details><summary>Which measurements work?</summary><p class="small">Use one task and one arm setup at a time. Include one number per recorded attempt, regardless of success. A simple CSV needs a column named <b>distance_cm</b>. Files use decimal points and commas between columns.</p><p class="small">You can start with an empty list. Fill gaps begins in the middle, then adds the least represented distances. An even plan spans the interval for two or more targets. A single target uses the midpoint. The test used eight starting attempts and four additions.</p><p class="small">Each suggestion gives a distance. Choose the angle yourself and stay within the workspace you have verified. This tool does not send commands to the robot or check reachability.</p></details>
+</form>
+<section class="card flow" id="output">
+<div class="small" id="origin"></div>
+<div class="row between"><h3 id="title">Your pickup list</h3><span class="chip" id="nrecord"></span></div>
+<div class="hero" aria-live="polite"><div class="row between"><div><div class="eyebrow" id="step"></div><div id="distance" class="distance"></div></div><p id="explain"></p></div><figure id="map"></figure><div class="legend"><span><i class="key"></i>Recorded</span><span><i class="key new"></i>Planned</span><span><i class="key act"></i>Next</span></div></div>
+<div id="pending" hidden class="caution">This list belongs to the previous plan. Apply your changes to update it.</div>
+<div id="modebuttons" class="row noprint" aria-label="Switch plan"><button class="lite" id="fixedbutton" aria-pressed="true">Even spacing</button><button class="lite" id="gapbutton" aria-pressed="false">Fill gaps</button></div>
+<p id="desc" class="small"></p>
+<div id="tasks"></div>
+<div id="logger" class="flow" hidden><h3 id="logtitle"></h3><div class="loggrid"><label class="field">Measured (cm)<input type="number" id="actual" step="any" min="0.1" inputmode="decimal"></label><button id="confirm" class="btn">Save distance</button><button class="action" id="cancel">Cancel</button></div><p role="alert" id="logerr" class="error" hidden></p></div>
+<div class="actions noprint"><button class="lite" id="export">Save checklist CSV</button><button class="lite" id="observations">Save recordings CSV</button><button class="action" id="print">Print field sheet</button></div>
+<p class="small">Log the actual distance after each attempt. Your batch stays fixed until you make another plan. Save your recordings before closing this page. For ranges up to 46 cm the printed sheet includes a cut-out ruler at actual size.</p>
+<p class="note" id="teaser"></p>
+</section>
+</div>
+<div class="card wide prose" style="max-width:none"><h3 style="margin-top:0">How to use a suggestion</h3><p>Keep the arm, cube and task the same. Put the cube at the requested distance, demonstrate a pickup and lift, then log the distance you actually used. A gap shows where you have few nearby recordings. It cannot tell you which attempt will succeed.</p><p>Start with even spacing. It performed about as well as filling gaps with newly recorded movements and better in the archive. When you switch plans, any logged recordings become part of the starting set for a new batch. The first example uses the eight starting distances from one simulation run. Change the list as much as you like. <button class="action" data-go="evidence">See the measured results</button> to compare plans across all 24 starting sets.</p></div>
+</section>
+<section id="evidence" hidden>
+<div class="intro"><div class="eyebrow">Matched experiment &nbsp; / &nbsp; SO-101 in MuJoCo</div><h1>Did four more recordings help?</h1><p>We started with eight attempts, then taught the arm from four more. Each plan faced the same 80 new cube positions per starting set. We repeated that comparison 24 times.</p></div>
+<div class="card flow">
+<div class="formgrid pickers">
+<label class="field">Which test?<select id="phase"><option value="exact">New attempts · exact position</option><option value="noise">New attempts · position error</option><option value="archive">Existing recordings · exact position</option></select></label>
+<label class="field">What counts as a lift?<select id="criterion"><option value="0">Grip and lift at any point</option><option value="1">Hold for at least 0.2 seconds</option><option value="2">Still holding at the finish</option><option value="3">Hold for the last 0.2 seconds</option></select></label></div>
+<p id="setting" class="note"></p>
+<div class="scorebody">
+<div class="flow"><h2>Successful lifts</h2><div id="bars" class="bars"></div><p class="small">Every bar spans 0–100%. A lift requires the fingers to pinch the cube while it is more than 5 cm above its starting height.</p></div>
+<div class="summary flow" aria-live="polite"><label class="field">Compare plans<select id="contrast"><option value="gap-random">Fill gaps vs. random</option><option value="gap-before">Fill gaps vs. starting eight</option><option value="gap-fixed">Fill gaps vs. even spacing</option><option value="fixed-random">Even spacing vs. random</option><option value="fixed-before">Even spacing vs. starting eight</option><option value="random-before">Random vs. starting eight</option></select></label><div id="delta"></div><p id="verdict" class="small"></p></div>
+</div>
+<p class="small" id="testnote"></p>
+</div>
+<div class="card flow wide"><h2>Did it work every time?</h2><p id="blocksummary"></p><p class="small">Each square shows how many extra lifts the first plan earned out of 80. Select a square to see its starting distances and outcomes.</p>
+<div id="blocks"></div>
+<div class="legend light"><span class="win">More lifts</span><span class="tie">Same</span><span class="loss">Fewer lifts</span></div>
+<div id="blockdetail" class="note"></div><details><summary>What was actually recorded in this set?</summary><div id="comparepoints"></div><p class="small">Each number is the measured starting distance in centimeters. The simulator or archive may not have an exact match for a target. An asterisk indicates that a new teaching attempt failed. Failed attempts stayed in the training sets.</p></details><div class="actions"><button type="button" class="lite" id="tryset">Open these eight distances in planner</button><small>Replaces the current checklist</small></div>
+</div>
+<div class="card flow wide">
+<h2>Where did the difference come from?</h2>
+<p>We sorted the 1,920 test positions by reach and split them into four equal groups. The numbers below count extra lifts for the first plan in the comparison, out of 480 per group.</p>
+<div id="byreach" class="bars"></div><p class="small">We added this breakdown to help explain the results. Groups are based on actual position, even when the arm received an inaccurate estimate.</p>
+</div>
+<div class="card flow wide">
+<h2>What the experiment can tell us</h2>
+<p id="interpret"></p>
+<p id="sensitive"></p>
+<details><summary>Did testing beyond the requested range skew the result?</summary><p>We also excluded the 60 positions outside the planned range in the exact-position test. On the remaining 1,860 scenes, filling gaps got 1,854 lifts, even spacing got 1,852 and random got 1,797. Both targeted plans still led random. We added this check after seeing the main result.</p></details>
+<details><summary>How the new demonstrations were collected</summary><p>We used <a href="https://github.com/johnsutor/so101-nexus">SO-101 Nexus</a> with the MuJoCo physics simulator. A teacher learned movements from <a href="https://huggingface.co/datasets/johnsutor/MuJoCoPickLift-Black-Arm/tree/cec436ea9b8d585769331aeb5d25ff062767164b">50 recorded simulated pickups</a>. It executed new attempts at the planned placements. For each attempt, we recorded the teacher’s commands, including failed attempts. All four students in a comparison started with the same eight examples.</p><p>Each set had 600 potential scenes. We kept starting distances from 16 to 39.5 cm. The first eight qualified scenes became the starter, the next four the random additions. For each suggestion we selected the closest unused position in that set. The planner saw only distances. No demonstrated outcome or test result went into choosing the next recordings.</p><p>The methods sometimes used the same scenes. We recorded 440 unique attempts. Nine failed. Among the additional 96 attempts per strategy, the gap plan had five failures, even spacing had eight, and random had one. The two targeted methods shared 37 of their 96 additional scenes. Average placement error was under one millimeter for each targeted method.</p></details>
+<details><summary>What the students learned and where this could fail</summary><p>A student learns how the six motor commands change as the distance to the cube changes. It gives more weight to examples near the requested distance and uses the direction to set the base angle. Once motion begins the plan is fixed. The arm cannot see or correct a slip. Position errors here affect the starting coordinates supplied to the model.</p><p>The teacher and students use the same kind of model. This can make imitation easier. Distance is also the very quantity the learner uses. A camera policy, a different gripper, a person recording by hand or a task that depends on orientation could behave differently. We did not test hardware.</p><p>The archive comparison trains directly on recordings from the original pool without a simulated teacher. Across 96 additions, even spacing reused just nine different recordings. Filling gaps used 28. A few particularly effective examples could explain part of the advantage for even spacing. It checks the selection idea within a familiar collection. It reuses the same source as the teacher, so it is not independent evidence from another task.</p></details>
+<details><summary>How to interpret the uncertainty</summary><p>We specified the main comparison before testing. It uses newly collected demonstrations with exact coordinates, counts any qualifying lift and compares filling gaps with random collection. We required a positive lower bound for the difference and no decrease in lifts held for 0.2 seconds. Everything else is a secondary check.</p><p>We drew 20,000 samples of 24 complete groups with replacement. Each group includes one starting set and its 80 paired test scenes. A 95% interval that includes zero leaves the winner unclear. These intervals describe variation within this experiment. They do not measure uncertainty about real hardware or other training methods.</p><p>The 23,040 student trials cover 3,840 distinct test scenes. The exact and noisy tests share 1,920 scenes, and the archive uses another 1,920. Each scene is compared across four plans. All test poses were separate from the training poses.</p></details>
+</div>
+</section>
+<section id="sources" hidden>
+<div class="intro"><div class="eyebrow">Research notes &nbsp; / &nbsp; December 2026</div><h1>Who else guides data collection?</h1><p>Several teams already recommend the next recording. Their methods differ in what you need to supply and the kind of advice you get.</p></div>
+<div class="research">
+<article class="card"><div class="eyebrow">Closest method · Stanford</div><h2>Mulligan</h2><p>Starts with cases a trained robot failed, then fills the remaining budget with placements far from past examples. Its Algorithm 2 includes the same farthest-point principle used here. It also covers multiple coordinates and orientation.</p><div class="linkrow"><a href="https://mulligan.page/">Project</a><a href="https://mulligan.page/assets/paper.pdf#page=5">Algorithm 2</a><a href="https://github.com/ankile/mulligan">Code</a></div></article>
+<article class="card"><div class="eyebrow">Closest operator workflow</div><h2>DreamCoach</h2><p>Uses a nine-cell workspace. After an operator labels baseline trials, it points to a cell with failures and no accepted demonstration. The source also describes an SO-101 recording workflow.</p><div class="linkrow"><a href="https://github.com/liamlangedev/Dreamcoach/blob/main/coach/src/teach_task_coach/coverage.py">Cell selection code</a><a href="https://github.com/liamlangedev/Dreamcoach/blob/main/coach/README.md">Setup</a></div></article>
+<article class="card"><div class="eyebrow">LeRobot data profiler</div><h2>ORBIT</h2><p>Profiles visual and motion coverage, ranks tasks and suggests how many demonstrations to collect. Its reporting code uses a task score to set that number. A tabletop placement plan can complement those task priorities.</p><div class="linkrow"><a href="https://github.com/Rahillasne/Orbit">Project</a><a href="https://github.com/Rahillasne/Orbit/blob/main/orbit/profile/report.py#L25-L62">Ranking code</a></div></article>
+<article class="card"><div class="eyebrow">Allocating a budget · UT Austin</div><h2>GUILD</h2><p>Uses a model that understands images and text to propose tasks, then estimates which demonstrations help the intended deployment. It adjusts the next round of collection using those estimates.</p><div><a href="https://robin-lab.cs.utexas.edu/guild2026/">Project and paper</a></div></article>
+</div>
+<article class="card wide flow"><h2>What happened on a physical arm?</h2><p>We recounted <a href="https://github.com/SIRLab-RobotArm/indy7-act-spatial-coverage/blob/69c0fd61b3e1885bb485efb532152c027a501429/experiment/evaluation/main_recollection_20260817/results/rollouts.csv">480 trial records from SIRLab</a>. The team trained an Indy7 arm to grasp a pipe. With 60 demonstrations in each condition, it succeeded 15 times in 120 tries after training at one spot, 74 times after training at three spots, and 96 times after training at nine spots. Another condition used 180 demonstrations at nine spots and reached 116 of 120.</p><p>Their <a href="https://huggingface.co/datasets/SIRLab-HGU/indy7-act-spatial-coverage">experiment</a> provides separate evidence that placement can matter. They used a camera and a different robot. We checked the published counts, and no one tested this planner on that arm as part of this study.</p></article>
+<article class="card wide flow"><h2>A physical SO-101 caution</h2><p>In a <a href="https://github.com/Angdupsilon/failure-driven-il#results">cylinder-to-bowl experiment</a>, 20 targeted examples left the overall result at 8 successes in 20 tries. The operator saw changes in gripper timing. The test used few trials, the starting positions varied and the equal-budget random comparison was never run. Motion quality and task design deserve a check alongside placement.</p></article>
+<article class="card wide flow"><h2>What Nightbench adds</h2><p>This experiment isolates a decision a hobbyist can make before training or scoring a single attempt. Should you measure what you already recorded and fill gaps, or would an evenly spaced checklist do just as well?</p><p>For an example of why this matters outside a simulator, <a href="https://furqi98.github.io/project-so101.html">one SO-101 builder</a> marked a sheet with starting positions and orientations by hand. That experience motivates the question. It does not validate this planner.</p><button class="lite" data-go="evidence">See the comparison</button></article>
+</section>
+<footer class="row between"><span>Nightbench &nbsp; / &nbsp; SO-101 cube lift &nbsp; · &nbsp; Prototype 0.1</span><span>Offline calculations &nbsp; · &nbsp; No robot connection</span></footer>
+</main>
+<script>
+'use strict'
+const data=__STUDY__, $=s=>document.getElementById(s)
+const names={before:'Starting eight',gap:'Fill gaps',fixed:'Even spacing',random:'Random'}
+const fmt=x=>Number(x.toFixed(2)).toString()
+const signed=(x,d=1)=>(x>0?'+':x<0?'−':'')+Math.abs(x).toFixed(d)
+const pp=x=>signed(x,2)
+const pct=(x,n=1920)=>(x*100/n).toFixed(1)+'%'
+let state=null, dirty=false, editing=-1, currentBlock=0
+function panel(id) {
+ for (const b of document.querySelectorAll('[data-panel]')){
+  const active=b.dataset.panel===id
+  b.setAttribute('aria-pressed',active)
+  $(b.dataset.panel).hidden=!active
+ }
+ if(id==='planner'&&state)drawMap()
+ window.scrollTo(0,0)
+}
+document.querySelectorAll('[data-panel],[data-go]').forEach(b=>b.onclick=()=>panel(b.dataset.panel||b.dataset.go))
+for(let i=1;i<=12;i++)$('count').add(new Option(i,i))
+function nearest(a,x){let best=Infinity;for(let p of a)best=Math.min(best,Math.abs(p-x));return best}
+function suggest(v,lo,hi,n,mode){
+ const a=Math.ceil(lo*10-1e-9),b=Math.floor(hi*10+1e-9), copy=v.slice(),out=[]
+ if(!(lo>0&&hi>lo&&hi<=500)||b-a<Math.max(1,n-1))throw Error('Choose a positive working range with room for every target at 1 mm spacing.')
+ if(!Number.isInteger(n)||n<1||n>12)throw Error('Choose 1 to 12 recordings.')
+ // Keep a vector of minimum distances. This avoids a full rescan on each addition.
+ const len=b-a+1
+ let min=Array(len).fill(Infinity)
+ const add=x=>{for(let i=0;i<len;i++)min[i]=Math.min(min[i],Math.abs(x-(a+i)/10))}
+ if(mode==='gap')v.forEach(add)
+ for(let i=0;i<n;i++){
+  let t
+  if(mode==='fixed'||!copy.length){
+   const f=mode==='fixed'&&n>1?i/(n-1):.5
+   t=Math.floor(a+(b-a)*f+.5)/10
+  }else{
+   let best=-1
+   for(let j=0;j<len;j++){let key=Math.round(min[j]*1e8);if(key>best){best=key;t=(a+j)/10}}
+  }
+  const gap=nearest(copy,t)
+  if(mode==='gap'&&gap<1e-8)break
+  out.push({target:t,gap,actual:null})
+  copy.push(t);if(mode==='gap')add(t)
+ }
+ return out
+}
+function num(x){
+ if(!/^(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?$/i.test(x.trim())||!Number.isFinite(Number(x))||Number(x)>500)throw Error('Use distances from 0 to 500 cm, with a decimal point. Remove units or extra text.')
+ return Number(x)
+}
+function parse(text){
+ const list=text.trim()?text.trim().split(/[\s,;]+/).filter(Boolean).map(num):[]
+ if(text.trim()&&!list.length)throw Error('Enter numbers or clear the box.')
+ if(list.length>5000)throw Error('Import 5,000 or fewer distances at once.')
+ return list
+}
+function fromcsv(text){
+ const rows=text.replace(/^\uFEFF/,'').trim().split(/\r?\n/).filter(s=>s.trim())
+ const cols=s=>s.split(',').map(c=>c.trim().replace(/^"([^"]*)"$/,'$1').trim())
+ const header=cols(rows.shift()||'')
+ const i=header.indexOf('distance_cm')
+ if(i<0||!rows.length||header.lastIndexOf('distance_cm')!==i)throw Error('Include one distance_cm column and at least one data row.')
+ const v=rows.map((line,j)=>{const col=cols(line);if(col.length!==header.length||!col[i])throw Error('Please check CSV row '+(j+2)+'. Use a simple comma-separated file.');return num(col[i])})
+ if(v.length>5000)throw Error('Use at most 5,000 rows.')
+ return v
+}
+function error(msg,id='err'){$(id).hidden=!msg;$(id).textContent=msg}
+function edit(){
+ dirty=true;error('');$('measurements').textContent='Changes pending · edit plan';$('badge').textContent='Editing';$('fixedbutton').disabled=true;$('gapbutton').disabled=true;$('pending').hidden=false
+ $('logger').hidden=true;editing=-1;document.querySelectorAll('#tasks button,#export,#observations,#print').forEach(b=>b.disabled=true)
+}
+for(const x of ['points','min','max','count','method'])$(x).addEventListener('input',edit)
+$('csv').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return
+ try{if(f.size>2000000)throw Error('Use a CSV smaller than 2 MB.');const v=fromcsv(await f.text());$('points').value=v.join(', ');edit();$('badge').textContent='Imported'}
+ catch(e){error(e.message)}finally{$('csv').value=''}
+}
+$('clear').onclick=()=>{$('points').value='';edit();$('points').focus()}
+function generate(label){
+ try{
+ const v=parse($('points').value),lo=+$('min').value,hi=+$('max').value,n=+$('count').value,mode=$('method').value
+ const rows=suggest(v,lo,hi,n,mode)
+ state={v,lo,hi,n,mode,rows};dirty=false;editing=-1;error('');$('pending').hidden=true;$('logger').hidden=true
+ $('badge').textContent=label;render()
+ return true
+ }catch(e){error(e.message);return false}
+}
+$('measurements').onclick=()=>{$('measurements').setAttribute('aria-expanded',$('measurements').getAttribute('aria-expanded')!=='true')}
+$('setup').onsubmit=e=>{e.preventDefault();if(generate('Custom plan')&&window.innerWidth<=720){$('measurements').setAttribute('aria-expanded','false');$('measurements').scrollIntoView({block:'start'})}}
+function loadExample(i=0,archive=false,mode='fixed'){
+ const v=data.examples[archive?'archive':'new'][i]
+ $('points').value=v.join(', ');$('min').value=16;$('max').value=39.5;$('count').value=4;$('method').value=mode
+ generate((archive?'Archive ':'Example ')+String(i+1).padStart(2,'0'))
+}
+$('example').onclick=()=>loadExample()
+for(const m of ['gap','fixed'])$(m+'button').onclick=()=>{
+ if(dirty||m===state.mode)return
+ $('method').value=m
+ generate($('badge').textContent)
+}
+function current(){return state.rows.findIndex(o=>o.actual===null)}
+function recorded(){return [...state.v,...state.rows.filter(o=>o.actual!==null).map(o=>o.actual)]}
+function drawMap(){
+ const {lo,hi,rows}=state
+ const w=Math.max(264,$('map').clientWidth||500),h=135
+ const left=21,right=w-21,x=v=>left+(v-lo)*(right-left)/(hi-lo)
+ const points=recorded().filter(p=>p>=lo&&p<=hi)
+ let d='<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="Recorded and planned distances on a horizontal ruler from '+lo+' to '+hi+' centimeters."><g font-family="Arial, sans-serif" font-size="12" text-anchor="middle">'
+ const line=(x1,y1,x2,y2,c,width=1,dash='')=>'<line x1="'+x1+'" x2="'+x2+'" y1="'+y1+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+width+'" stroke-dasharray="'+dash+'"/>'
+ const text=(xx,yy,t,c,b=500)=>'<text x="'+xx+'" y="'+yy+'" font-weight="'+b+'" fill="'+c+'">'+t+'</text>'
+ d+=line(left,70,right,70,'#9eb4bb',1.5)
+ for(let i=0;i<=20;i++){
+ const v=lo+(hi-lo)*i/20,xx=x(v),major=i%5===0
+ d+=line(xx,70,xx,major?82:76,'#90adb6')
+ if(major&&(i%10===0||w>400))d+=text(xx,98,fmt(v),'#d6e7ec')
+ }
+ const bins=new Map()
+ for(const p of points){
+ const pixel=Math.round(x(p)),bin=Math.round(pixel/9),count=(bins.get(bin)||0)+1;bins.set(bin,count)
+ d+=line(pixel,64,pixel,64-5*Math.min(5,count),'#bdd5e6',2)
+ d+='<circle cx="'+pixel+'" cy="'+(64-5*Math.min(5,count))+'" r="3.4" fill="#bed7e7"/>'
+ }
+ rows.forEach((p,i)=>{if(p.actual!==null)return
+ const cx=x(p.target),col=i===current()?'#a4f1ce':'#ffa151'
+ d+=line(cx,36,cx,69,col,i===current()?2.4:1.4,'3 3')
+ d+='<path d="M'+(cx-5)+' 66h10l-5 7z" fill="'+col+'"/>'
+ if(i===current()||rows.every((q,j)=>j===i||q.actual!==null||Math.abs(x(q.target)-cx)>22)){
+ d+='<circle cx="'+cx+'" cy="24" r="11" fill="'+col+'"/>'+text(cx,28,i+1,'#102e38',700)
+ }
+ })
+ d+=text(w/2,123,'Distance from shoulder (cm)','#d1e5ea')
+ $('map').innerHTML=d+'</g></svg>'
+}
+function render(){
+ const {v,lo,hi,rows,mode}=state,i=current(),all=recorded(),outside=all.filter(p=>p<lo||p>hi).length
+ $('origin').textContent=$('badge').textContent==='Custom plan'?'Your plan · Verify each placement before use.':$('badge').textContent+' from simulation · Set your own limits before using a physical arm.'
+ $('measurements').textContent='Edit '+all.length+' distances · '+lo+'–'+hi+' cm'
+ for(const m of ['gap','fixed']){$(m+'button').setAttribute('aria-pressed',m===mode);$(m+'button').disabled=dirty}
+ $('title').textContent=names[mode]+' · '+rows.length+' target'+(rows.length===1?'':'s')
+ $('nrecord').textContent=all.length+' recorded'
+ $('step').textContent=i===-1?'Checklist complete':'Record next  /  '+(i+1)+' of '+rows.length
+ $('distance').innerHTML=i===-1?'Done':rows[i].target.toFixed(1)+' <span>cm</span>'
+ $('explain').textContent=i===-1?(rows.length?'Save the measurements or make a new plan.':'Every distance on this grid is already covered.'):
+ 'Place the cube’s center this far from the shoulder axis. Demonstrate a pickup and lift.'
+ drawMap()
+ $('desc').textContent=(mode==='gap'?'Each step fills the biggest remaining gap. The gap is measured to the closest recorded or earlier planned reach.':'Start here for four attempts. The targets span your range, even if you already covered a spot. Choose Fill gaps to account for earlier recordings.')+(outside?' '+outside+' past distances are outside the ruler. They still count in the calculation.':'')
+ $('tasks').innerHTML=rows.map((t,j)=>{
+ const done=t.actual!==null
+ return '<div class="task '+(done?'done':j===i?'current':'')+'"><span class="number">'+(done?'✓':j+1)+'</span><strong>'+t.target.toFixed(1)+' cm</strong><span class="small">'+(done?'Recorded at '+fmt(t.actual)+' cm':Number.isFinite(t.gap)?'Gap of '+fmt(t.gap)+' cm':'First point')+'</span><button class="lite" data-id="'+j+'" aria-label="'+(done?'Undo recording':'Log distance')+' for step '+(j+1)+'">'+(done?'Undo':'Log')+'</button></div>'
+ }).join('')
+ document.querySelectorAll('#tasks button').forEach(b=>b.onclick=()=>log(+b.dataset.id))
+ for(const a of ['export','observations','print'])$(a).disabled=dirty
+ $('observations').disabled=dirty||!all.length
+}
+function update(){
+ $('points').value=recorded().join(', ');$('logger').hidden=true;editing=-1;render()
+}
+function log(i){
+ if(dirty)return
+ if(state.rows[i].actual!==null){state.rows[i].actual=null;update();return}
+ editing=i;$('logtitle').textContent='Add recording '+(i+1)
+ $('logger').hidden=false;error('','logerr');$('actual').value=state.rows[i].target.toFixed(1);$('actual').focus();$('actual').select()
+}
+$('confirm').onclick=()=>{
+ if(editing<0||dirty)return
+ const x=+$('actual').value
+ if(!(x>=state.lo&&x<=state.hi)){error('Enter a distance inside your working range.','logerr');return}
+ state.rows[editing].actual=x;update()
+}
+$('cancel').onclick=()=>{editing=-1;$('logger').hidden=true}
+$('actual').onkeydown=e=>{if(e.key==='Enter')$('confirm').click();if(e.key==='Escape')$('cancel').click()}
+function save(filename,rows){
+ const link=document.createElement('a')
+ const u=URL.createObjectURL(new Blob([rows.map(r=>r.join(',')).join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}))
+ link.href=u;link.download=filename;document.body.appendChild(link);link.click();link.remove()
+ setTimeout(()=>URL.revokeObjectURL(u),5000)
+}
+$('export').onclick=()=>save('Nightbench-plan.csv',[['order','target_cm','nearest_cm','measured_cm','status','plan','min_cm','max_cm'],...state.rows.map((r,i)=>[i+1,r.target,Number.isFinite(r.gap)?r.gap.toFixed(4):'',r.actual??'',r.actual===null?'planned':'recorded',state.mode,state.lo,state.hi])])
+$('observations').onclick=()=>save('Nightbench-recordings.csv',[['distance_cm'],...recorded().map(p=>[p])])
+function sheet(){
+ const {rows,v,mode,lo,hi}=state
+ $('sheetAbout').textContent=names[mode]+'    /    '+v.length+' starting attempts    /    '+lo+'–'+hi+' cm    /    Date _________________'
+ $('sheetRows').innerHTML=rows.map((r,i)=>'<div><span>'+(r.actual===null?'□':'✓')+' &nbsp; '+(i+1)+'. &nbsp; <b>'+r.target.toFixed(1)+' cm</b></span><span>Actual &nbsp;'+(r.actual===null?'________':fmt(r.actual))+' cm</span></div>').join('')
+ $('ruler').hidden=hi>46
+ $('strips').innerHTML=[0,15,30].map((origin,idx)=>{
+  const x=i=>7+i
+  const start=idx===0?1:7,stop=idx===2?173:167
+  let d='<svg width="174mm" height="25mm" viewBox="0 0 174 25" xmlns="http://www.w3.org/2000/svg"><rect x="'+start+'" y="0.5" width="'+(stop-start)+'" height="24" fill="none" stroke="#35474a" stroke-width="0.16" stroke-dasharray="1 0.7"/>'
+  d+='<text x="26" y="21" font-size="3" font-weight="bold" fill="#263c44">NIGHTBENCH    /    '+['A','B','C'][idx]+'   ·   '+origin+'–'+(origin+16)+' cm</text>'
+  for(let j=0;j<=160;j++){
+   const xx=x(j),major=j%10===0
+   d+='<path d="M'+xx+' 1v'+(major?6:j%5===0?4:2)+'" stroke="#102e38" stroke-width="'+(major?.35:.17)+'"/>'
+   if(major)d+='<text x="'+xx+'" y="10.5" font-size="3.1" font-weight="bold" text-anchor="middle">'+(origin+j/10)+'</text>'
+  }
+  if(idx>0)d+='<path d="M17 1v23" stroke="#667f82" stroke-width="0.15" stroke-dasharray="0.65 0.7"/>'
+  if(idx<2)d+='<path d="M157 1v23" stroke="#667f82" stroke-width="0.15" stroke-dasharray="0.65 0.7"/>'
+  for(const {target:t} of rows){
+    if(t<origin||t>origin+16)continue
+    const pos=x(Math.round((t-origin)*10))
+    d+='<path d="M'+pos+' 6.5v7m0 -3.2l-1.3 3.2h2.6Z" stroke="#006858" stroke-width=".22" fill="#006858" transform="translate(0 4.3)"/>'
+  }
+  return d+'</svg>'
+ }).join('')
+}
+
+$('print').onclick=()=>{sheet();$('sheet').hidden=false;window.print();$('sheet').hidden=true}
+window.addEventListener('beforeprint',()=>{if(!$('planner').hidden&&state&&!dirty){sheet();$('sheet').hidden=false}})
+window.addEventListener('afterprint',()=>{$('sheet').hidden=true})
+window.addEventListener('resize',()=>{if(!$('planner').hidden&&state)drawMap()})
+if(window.ResizeObserver)new ResizeObserver(()=>{if(!$('planner').hidden&&state)drawMap()}).observe($('map'))
+function result(){
+ const phase=$('phase').value,q=+$('criterion').value,contrast=$('contrast').value
+ const [a,b]=contrast.split('-'),r=data[phase],p=r.pairs[contrast]
+ const primary=phase==='exact'&&q===0&&contrast==='gap-random'
+ const [lo,hi]=p.interval[q],n=p.gains[q]-p.lost[q]
+ $('setting').textContent=phase==='exact'?'A simulated teacher made new attempts at the requested distances. The student knew the cube’s starting coordinates and had to do the lift itself.':
+ phase==='noise'?'Same controllers, same scenes. Here the students received slightly inaccurate starting coordinates. We added random position error with a standard deviation of 5 mm on each horizontal axis.':
+ 'A separate check using 50 previously recorded demonstrations. We picked the nearest available recording for each target and tested the trained arms on fresh scenes. No new demonstrations were recorded in this check.'
+ $('bars').innerHTML=['before','random','fixed','gap'].map(m=>{
+ const hit=r.hits[m][q]
+ return '<div><div class="barlabel"><span>'+names[m]+' <small>· '+(m==='before'?8:12)+'</small></span><span><small>'+hit+' / 1920 &nbsp;</small> '+pct(hit)+'</span></div><div class="track"><div class="fill bg-'+m+'" style="width:'+pct(hit)+'"></div></div></div>'
+ }).join('')
+ $('delta').innerHTML='<div class="bigdelta">'+pp(p.delta[q])+'</div><b>percentage points</b><p style="margin-top:8px">'+Math.abs(n)+' '+(n<0?'fewer':n>0?'more':'net')+' lifts in 1,920 attempts</p>'
+ $('verdict').textContent='Estimated 95% interval from '+pp(lo)+' to '+pp(hi)+' points. '+(lo>0?'The first plan led on this test.':hi<0?'The second plan led on this test.':'The test leaves the winner uncertain.')
+ $('testnote').textContent=(primary?'Planned main comparison. ':'Exploratory comparison. ')+names[a]+' succeeded alone on '+p.gains[q]+' scenes. '+names[b]+' succeeded alone on '+p.lost[q]+'. Both had the same outcome on '+(1920-p.gains[q]-p.lost[q])+'.'
+ $('blocksummary').textContent='Across 24 starting sets, '+names[a]+' beat '+names[b]+' on '+p.wins[q]+', tied on '+p.ties[q]+' and lost on '+p.losses[q]+'.'
+ $('blocks').innerHTML=r.blocks[a].map((row,i)=>{
+ const d=row[q]-r.blocks[b][i][q]
+ return '<button class="box '+(d>0?'win':d<0?'loss':'tie')+'" aria-label="Set '+(i+1)+', difference '+d+' lifts" aria-pressed="'+(currentBlock===i)+'" data-block="'+i+'"><small>'+String(i+1).padStart(2,'0')+'</small>'+signed(d,0)+'</button>'
+ }).join('')
+ document.querySelectorAll('[data-block]').forEach(el=>el.onclick=()=>{currentBlock=+el.dataset.block;result();document.querySelector('[data-block="'+currentBlock+'"]').focus({preventScroll:true})})
+ const readings=data.examples[phase==='archive'?'archive':'new'][currentBlock].map(s=>(+s).toFixed(1))
+ $('blockdetail').innerHTML='<strong>Set '+(currentBlock+1)+' · '+names[a]+' '+r.blocks[a][currentBlock][q]+'/80 &nbsp; · &nbsp; '+names[b]+' '+r.blocks[b][currentBlock][q]+'/80</strong><p style="margin-top:5px">The eight starting distances were '+readings.join(', ')+' cm.</p>'
+ const cs=data.additions[phase==='archive'?'archive':'new'][currentBlock]
+ $('comparepoints').innerHTML=['gap','random','fixed'].map(k=>'<p><b>'+names[k]+'</b> &nbsp; '+cs[k].map(([cm,fail])=>cm.toFixed(2)+(fail?'*':'')).join(' · ')+'</p>').join('')
+ $('byreach').innerHTML=r.quartiles.map((bin,i)=>{
+ const diff=bin.hits[a][q]-bin.hits[b][q]
+ return '<div class="barlabel sep"><span>'+['Nearest','Near middle','Far middle','Farthest'][i]+' <small>· '+bin.low.toFixed(1)+'–'+bin.high.toFixed(1)+' cm</small></span><span>'+signed(diff,0)+' <small>('+bin.hits[a][q]+' vs. '+bin.hits[b][q]+')</small></span></div>'
+ }).join('')
+}
+for(let id of ['phase','criterion','contrast'])$(id).onchange=result
+$('tryset').onclick=()=>{panel('planner');loadExample(currentBlock,$('phase').value==='archive',$('contrast').value.startsWith('fixed')?'fixed':'gap')}
+$('teaser').textContent=data.teaser
+$('interpret').textContent=data.interpret
+$('sensitive').textContent=data.sensitive||''
+result();loadExample()
+</script>
+</body>
+</html>

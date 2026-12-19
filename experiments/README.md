@@ -1,0 +1,23 @@
+# Nightbench experiments
+
+These early studies test decisions you can make while recording or selecting robot demonstrations. They sit outside the main findings registry while we check how well the results carry over to other tasks.
+
+## What should I collect next?
+
+[**Nightbench Next**](so101-next/) suggests where to place a cube for the next few SO-101 pickups. Start with **even spacing**. Use **Fill gaps** to tailor the next distances to the ones you have already covered. The planner works before training a model and uses no success labels.
+
+In our simulator, both plans beat four more randomly placed attempts. They were too close to pick a winner on fresh recordings. Even spacing performed better when we selected from the original archive. The planner only considers distance. The model knows the cube’s initial position and cannot correct a slip.
+
+- [Planner and code](so101-next/) · [Placement choices](so101-next/collection.csv) · [23,040 trial outcomes](so101-next/trials.csv)
+- [Two replays with opposite outcomes](so101-next/Nightbench-Next.mp4) · [Protocol](so101-next/plan.md)
+
+## Earlier studies
+
+Open [Nightbench on Hugging Face](https://huggingface.co/spaces/H-Brian/nightbench) or download the HTML files below from GitHub and open them locally. These are self-contained reports with saved numbers. Changing a filter recalculates the displayed results without training a new model. The source links and scope of each study are inside the reports.
+
+| Question | Result | Interactive report |
+| --- | --- | --- |
+| Can arm movements reveal a successful pickup without its score? | The top 25 were successful pen pickups. Clip length alone found 24. The rule failed to trigger in two green-cube collections. In a separate cube simulation, changing one long reach in the training set helped on fresh scenes. | [SO-101 pickup selection](reports/Nightbench-SO101.html) |
+| How many demonstrations should a camera-based xArm model use? | The top 80 scored 400 hits out of 800, compared with 237 for all 640 and 418 for the top 160. These were new test scenes, so the totals differ from the [earlier xArm experiment](../evidence/xarm/). | [xArm selection study](reports/Nightbench-xArm.html) |
+
+The two earlier studies are report snapshots. The Next directory includes the working planner, training code and simulation protocol. The archive in the SO-101 selection report also supplied the new study’s simulated teacher. The two results share source data.

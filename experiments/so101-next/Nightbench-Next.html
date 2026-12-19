@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b32">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Nightbench · What should I record next?</title>
+<meta name="referrer" content="no-referrer">
+<style>
+:root{--ink:#102e38;--muted:#4a626d;--brand:#006858;--mint:#a4f1ce;--line:#d5e0e2;--pale:#e4f6ee;--blue:#536e91;--dark:#0d2932;--paper:#f2f5f4;--warn:#93471b;--accent:#ffa151;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}button,input,textarea,select{font:inherit;color:inherit;min-width:0}button,summary,label.file{cursor:pointer}
+h1,h2,h3,p,ul,figure{margin:0}h1{font-size:clamp(33px,4.3vw,55px);line-height:1.06;letter-spacing:-.046em;max-width:930px}h2{letter-spacing:-.037em;font-size:clamp(24px,2.6vw,33px);line-height:1.15}h3{font-size:19px;letter-spacing:-.025em;line-height:1.3}a,summary,.action{color:var(--brand);font-weight:650;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}small,.small{font-size:14px;line-height:1.5;color:var(--muted)}
+[hidden]{display:none!important}.wrap{width:min(1110px,92%);margin:auto}header{background:var(--dark);color:white}header .wrap,.row,.logo,nav,.actions,.legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.between,header .wrap{justify-content:space-between}.logo{font-size:21px;font-weight:760;letter-spacing:-.65px;gap:10px}.logo svg{width:31px;height:31px}.submark{font-size:15px;color:var(--mint);font-weight:500;letter-spacing:0;border-left:1px solid #45616a;padding-left:12px;margin-left:3px}
+nav{gap:24px}nav button{border:0;border-bottom:3px solid transparent;background:transparent;color:#c9dada;font-size:15px;font-weight:620;padding:22px 0 18px}nav button[aria-pressed=true]{color:#aaefcf;border-color:var(--mint)}nav button:hover{color:white}.intro{padding:38px 0 26px}.intro p{max-width:810px;color:var(--muted);font-size:18px;margin-top:13px;line-height:1.45}.eyebrow{font:700 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.11em;color:var(--brand);margin-bottom:12px}
+.split{display:grid;grid-template-columns:minmax(300px,34%) 1fr;gap:18px;align-items:start}.card{background:white;border:1px solid var(--line);border-radius:19px;padding:25px;min-width:0}.flow>*+*{margin-top:17px}.wide{margin-top:18px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px;min-width:0}label,.lbl{font-size:14px;font-weight:650}
+textarea,select,input{border:1px solid #bdcecf;padding:10px 11px;line-height:1.35;background:#f9fbfb;width:100%;border-radius:9px;min-height:44px}textarea{resize:vertical;display:block;font-size:16px;min-height:94px;line-height:1.5}select{padding-right:5px}.btn,.file,.lite{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:var(--brand);border:1px solid var(--brand);border-radius:9px;color:white;padding:11px 16px;font-weight:670;font-size:15px;line-height:1.35;text-decoration:none;min-height:44px}.btn:hover{background:#004f42}.lite,.file{background:white;color:var(--brand);border-color:#bdd5d1;font-size:14px;padding:9px 13px}.lite:hover,.file:hover{background:#edf7f4}button:disabled{opacity:.5;cursor:default}.btn.full{width:100%}.action{background:none;border:none;padding:3px 0;font-size:14px;text-decoration:underline}button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible,select:focus-visible,.file:focus-within{outline:3px solid #e28c45;outline-offset:3px}.sr{position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap}.chip{font:600 11px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;border-radius:6px;background:var(--pale);color:var(--brand);padding:6px 9px}
+.error,.caution{padding:12px 14px;border-radius:8px;background:#fff3e5;color:#75370c;font-size:14px}.sep{border-top:1px solid var(--line);padding-top:16px}.hero{background:#12333b;color:white;border-radius:14px;padding:19px 21px 12px;overflow:hidden}.hero .eyebrow{color:var(--mint);margin-bottom:2px}.distance{font-size:clamp(36px,5vw,54px);font-weight:720;letter-spacing:-.06em;line-height:1.2}.distance span{font-size:.52em;letter-spacing:-.02em}.hero p{color:#d3e6e8;font-size:15px;max-width:330px}
+#map svg{width:100%;height:auto;display:block}.legend{gap:17px;font-size:13px;color:#d6e7ea;margin:2px 0 5px}.key{display:inline-block;margin-right:6px;width:9px;height:9px;background:#bad2e1;border-radius:10px}.key.new{background:var(--accent);border-radius:2px}.key.act{background:var(--mint)}
+#tasks{display:grid;gap:9px}.task{padding:10px 15px;border:1px solid var(--line);border-radius:11px;display:grid;grid-template-columns:24px 100px 1fr auto;align-items:center;gap:11px}.task.current{border-color:#70b6a0;background:#f0faf6}.task .number{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;color:var(--brand);font:650 13px var(--mono);background:var(--pale)}.task.current .number{background:var(--brand);color:white}.task strong{font-size:19px;letter-spacing:-.02em}.task button{min-height:39px}.done{background:#f6f7f7}.done .number{background:var(--pale)}#logger{border:1px solid #9acaba;border-radius:10px;padding:16px;background:#f0faf6}.loggrid{display:flex;align-items:end;gap:9px;flex-wrap:wrap}.loggrid label{width:145px}.note{padding:14px 17px;border-radius:9px;background:#eef5f7;color:#2c515d;font-size:15px}.green{background:var(--pale);color:#105849}.actions{gap:9px}
+details{padding:16px 0 0;border-top:1px solid var(--line)}summary{font-size:16px}details p,details ul,details .small{margin-top:10px}p+p{margin-top:12px}ul,ol{padding-left:20px}li+li{margin-top:6px}.prose{max-width:830px}.prose p,.prose li{color:#395563}.prose h2,.prose h3{margin-bottom:9px}.prose h3{margin-top:22px}.research{display:grid;grid-template-columns:1fr 1fr;gap:15px}.research article p{color:#3f5966;margin:10px 0 15px}.research article{display:flex;flex-direction:column;align-items:start}.research article>div:last-child{margin-top:auto}.research .eyebrow{margin-top:0}.research a{font-size:15px}
+.scorebody{display:grid;grid-template-columns:1.32fr 1fr;gap:32px;align-items:start}.pickers{max-width:900px}.bars{display:grid;gap:13px}.barlabel{font-size:15px;font-weight:660;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px}.barlabel span:last-child{font-weight:700}.barlabel small{font-size:13px;font-weight:400}.track{height:13px;overflow:hidden;border-radius:4px;background:#ecf2f3;margin-top:5px}.fill{height:100%;border-radius:4px;background:var(--blue)}.bg-gap{background:var(--brand)}.bg-before{background:#95aab2}.bg-fixed{background:#a96a24}.bigdelta{font-size:44px;line-height:1;font-weight:750;letter-spacing:-.055em;margin-bottom:10px}.summary{background:#edf6f3;padding:20px;border-radius:13px}.summary strong{color:var(--brand)}
+.legend.light{color:var(--muted)}.legend.light span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}.win:before,.win.box{background:#c4efdd}.tie:before,.tie.box{background:#e7eef1}.loss:before,.loss.box{background:#ffe0c7}#blocks{display:grid;grid-template-columns:repeat(12,1fr);gap:7px}.box{border:2px solid transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;min-height:58px;font-weight:650;border-radius:8px;font-size:17px;padding:4px 0}.box[aria-pressed=true]{border-color:#163f4a}.box small{font-size:12px}.linkrow{display:flex;gap:16px;flex-wrap:wrap}.extra{padding:14px 0 2px;font-size:14px;color:var(--muted)}footer{margin:28px auto;padding:18px 0;border-top:1px solid #c8d7d7;color:var(--muted);font-size:13px}
+@media(max-width:880px){.split{grid-template-columns:minmax(268px,35%) 1fr;gap:12px}.card{padding:19px}.hero p{max-width:none}.task{grid-template-columns:23px 1fr auto;gap:4px 10px}.task .small{grid-column:2}.task button{grid-column:3;grid-row:1/3}.scorebody{gap:18px}.wrap{width:94%}.hero{padding:15px}.logo{font-size:19px}nav{gap:17px}}
+@media(max-width:720px){.wrap{width:92%}header .wrap{gap:1px}.logo{padding:13px 0 5px}nav{width:100%;gap:22px}nav button{font-size:14px;padding:10px 0 11px}.split,.scorebody,.research{grid-template-columns:1fr}.intro{padding:24px 0 19px}.intro p{font-size:16px;margin-top:9px}.formgrid{gap:10px}.flow>*+*{margin-top:14px}.card{padding:17px;border-radius:15px}.hero{padding:14px 12px}.task{padding:9px}.task .small{font-size:13px}.legend{gap:11px;font-size:12px}.task strong{font-size:18px}.wide{margin-top:12px}.formgrid.pickers{grid-template-columns:1fr}#blocks{grid-template-columns:repeat(6,1fr);gap:5px}.barlabel small{font-size:12px}.submark{font-size:14px}.eyebrow{font-size:11px}.btn,.lite,.file{padding:9px 12px}.summary{padding:17px}.bigdelta{font-size:37px}.hero .row{gap:4px}.hero p{font-size:14px}.hero .legend{font-size:11.5px}.field label,label.field{font-size:14px}.loggrid label{width:140px}}
+@media(max-width:369px){.card{padding:13px}.task{gap:3px 8px}.wrap{width:94%}nav{gap:15px}.task strong{font-size:16px}.hero .legend{gap:6px}.hero .key{margin-right:3px}.task .small{grid-column:1/-1}.task button{grid-row:1}.field label,label.field,.barlabel{font-size:13px}}
+@media print{header,footer,#setup,.noprint,.task button,button,.file,details{display:none!important}.split,.scorebody{display:block}.hero{print-color-adjust:exact}.card{break-inside:avoid;padding:12px}body{background:white;font-size:13px}.wrap{width:100%}.intro{padding-top:8px}h1{font-size:29px}.task{display:flex}.task:after{content:' Recorded at __________ cm';margin-left:auto}#tasks{gap:6px}#map{max-width:475px}.intro:before{content:'Nightbench   /   SO-101 field sheet';font-weight:700}}
+#modebuttons{gap:4px;padding:4px;background:#e8f1f0;border-radius:11px}#modebuttons .lite{flex:1;min-height:38px;padding:6px 8px;background:none;border:1px solid transparent;color:var(--muted)}
+#modebuttons .lite[aria-pressed=true]{background:#fff;border:1px solid #b4d1ca;color:var(--brand);box-shadow:0px 1px 3px #1a4b3c12}
+#measurements{display:none}
+@media(max-width:720px){
+#measurements{display:flex;justify-content:space-between}#measurements:after{content:'+';font-size:20px}
+#measurements[aria-expanded=true]:after{content:'−'}
+#measurements[aria-expanded=false]+#setup{display:none}
+}
+@page{margin:12mm}
+@media print{
+body{margin:0;color:black;font-size:10pt;line-height:1.35;background:white}
+main.wrap{width:178mm}
+#planner,#measurements,#modebuttons{display:none!important}
+#sheet:not([hidden]){display:block!important;width:178mm}
+#sheet h2{font-size:17pt}#sheetAbout{font-size:10pt;margin:3mm 0}
+#sheetRows{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm;margin:4mm 0 6mm}
+#sheetRows div{font-size:9.5pt;display:flex;justify-content:space-between;padding:2.3mm 0;border-bottom:.2mm solid #bbc8ce}
+#ruler p{margin:3mm 0 4mm;font-size:9pt}
+#strips svg{display:block;margin:0 auto 4mm}
+#sheetFooter{margin-top:6mm;font-size:9pt}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#a4f1ce" stroke-width="2"/><path d="M3 19h7l4-9 5 16 4-12 3 5h7" fill="none" stroke="#a4f1ce" stroke-width="2.2" stroke-linejoin="round"/></svg>Nightbench<span class="submark">SO-101</span></div><nav aria-label="Sections"><button data-panel="planner" aria-pressed="true">Plan pickups</button><button data-panel="evidence" aria-pressed="false">Test results</button><button data-panel="sources" aria-pressed="false">Related work</button></nav></div></header>
+<main class="wrap">
+<section id="sheet" hidden>
+<div class="row between"><h2>Nightbench &nbsp; / &nbsp; SO-101</h2><strong>Pickup checklist</strong></div>
+<div id="sheetAbout"></div><div id="sheetRows"></div>
+<section id="ruler">
+<div class="row between"><strong>Placement ruler</strong><span>Check before use &nbsp; · &nbsp; 5 cm <i style="display:inline-block;width:50mm;height:2.5mm;border:0.35mm solid black;border-top:none;vertical-align:2px"></i></span></div>
+<p>Print at <b>100% / actual size</b>. Check the 5 cm line with a real ruler. Cut along the outlines. Overlap the sections at matching numbers 15–16 and 30–31. Align the 0 mark with the vertical axis of the shoulder. The triangles mark the suggested distances to the cube’s center.</p>
+<div id="strips"></div></section>
+<div id="sheetFooter">Use a range you have already checked. The distances come from your inputs. No physical reachability checks are performed.</div>
+</section>
+<section id="planner">
+<div class="intro"><div class="eyebrow">Experimental collection planner &nbsp; / &nbsp; tabletop lifting</div><h1>What should I record next?</h1><p>Enter the distances you’ve tried. Get a short list of places to put the cube for your next recordings. All calculations stay on your device.</p></div>
+<div class="split">
+<button type="button" id="measurements" class="lite" aria-controls="setup" aria-expanded="false">Edit distances and plan</button>
+<form id="setup" class="card flow" novalidate>
+<div class="row between"><h3>Your recordings</h3><span id="badge" class="chip">Example 01</span></div>
+<div class="field"><label for="points">Starting distances in cm</label><textarea id="points" aria-describedby="how" spellcheck="false" placeholder="22.0, 27.5, 31.0" rows="3"></textarea><small id="how">Measure across the tabletop from the arm’s shoulder rotation axis to the center of the cube. Separate numbers with commas or spaces.</small></div>
+<div class="row between"><label class="file">Import CSV<input id="csv" class="sr" type="file" accept=".csv,text/csv"></label><button type="button" class="action" id="clear">Clear</button><button type="button" class="action" id="example">Load example</button></div>
+<div class="formgrid sep"><label class="field">Nearest (cm)<input type="number" id="min" step="0.1" value="16" min="0.1" inputmode="decimal"></label><label class="field">Farthest (cm)<input id="max" type="number" step="0.1" value="39.5" inputmode="decimal"></label></div>
+<p class="small">Set a range you’ve already verified for your own setup. The example limits come from simulation.</p>
+<div class="formgrid"><label class="field">New recordings<select id="count"></select></label><label class="field">Plan<select id="method"><option value="fixed">Even spacing</option><option value="gap">Fill gaps</option></select></label></div>
+<p role="alert" id="err" class="error" hidden></p>
+<button type="submit" class="btn full" id="generate">Make a new plan</button>
+<details><summary>Which measurements work?</summary><p class="small">Use one task and one arm setup at a time. Include one number per recorded attempt, regardless of success. A simple CSV needs a column named <b>distance_cm</b>. Files use decimal points and commas between columns.</p><p class="small">You can start with an empty list. Fill gaps begins in the middle, then adds the least represented distances. An even plan spans the interval for two or more targets. A single target uses the midpoint. The test used eight starting attempts and four additions.</p><p class="small">Each suggestion gives a distance. Choose the angle yourself and stay within the workspace you have verified. This tool does not send commands to the robot or check reachability.</p></details>
+</form>
+<section class="card flow" id="output">
+<div class="small" id="origin"></div>
+<div class="row between"><h3 id="title">Your pickup list</h3><span class="chip" id="nrecord"></span></div>
+<div class="hero" aria-live="polite"><div class="row between"><div><div class="eyebrow" id="step"></div><div id="distance" class="distance"></div></div><p id="explain"></p></div><figure id="map"></figure><div class="legend"><span><i class="key"></i>Recorded</span><span><i class="key new"></i>Planned</span><span><i class="key act"></i>Next</span></div></div>
+<div id="pending" hidden class="caution">This list belongs to the previous plan. Apply your changes to update it.</div>
+<div id="modebuttons" class="row noprint" aria-label="Switch plan"><button class="lite" id="fixedbutton" aria-pressed="true">Even spacing</button><button class="lite" id="gapbutton" aria-pressed="false">Fill gaps</button></div>
+<p id="desc" class="small"></p>
+<div id="tasks"></div>
+<div id="logger" class="flow" hidden><h3 id="logtitle"></h3><div class="loggrid"><label class="field">Measured (cm)<input type="number" id="actual" step="any" min="0.1" inputmode="decimal"></label><button id="confirm" class="btn">Save distance</button><button class="action" id="cancel">Cancel</button></div><p role="alert" id="logerr" class="error" hidden></p></div>
+<div class="actions noprint"><button class="lite" id="export">Save checklist CSV</button><button class="lite" id="observations">Save recordings CSV</button><button class="action" id="print">Print field sheet</button></div>
+<p class="small">Log the actual distance after each attempt. Your batch stays fixed until you make another plan. Save your recordings before closing this page. For ranges up to 46 cm the printed sheet includes a cut-out ruler at actual size.</p>
+<p class="note" id="teaser"></p>
+</section>
+</div>
+<div class="card wide prose" style="max-width:none"><h3 style="margin-top:0">How to use a suggestion</h3><p>Keep the arm, cube and task the same. Put the cube at the requested distance, demonstrate a pickup and lift, then log the distance you actually used. A gap shows where you have few nearby recordings. It cannot tell you which attempt will succeed.</p><p>Start with even spacing. It performed about as well as filling gaps with newly recorded movements and better in the archive. When you switch plans, any logged recordings become part of the starting set for a new batch. The first example uses the eight starting distances from one simulation run. Change the list as much as you like. <button class="action" data-go="evidence">See the measured results</button> to compare plans across all 24 starting sets.</p></div>
+</section>
+<section id="evidence" hidden>
+<div class="intro"><div class="eyebrow">Matched experiment &nbsp; / &nbsp; SO-101 in MuJoCo</div><h1>Did four more recordings help?</h1><p>We started with eight attempts, then taught the arm from four more. Each plan faced the same 80 new cube positions per starting set. We repeated that comparison 24 times.</p></div>
+<div class="card flow">
+<div class="formgrid pickers">
+<label class="field">Which test?<select id="phase"><option value="exact">New attempts · exact position</option><option value="noise">New attempts · position error</option><option value="archive">Existing recordings · exact position</option></select></label>
+<label class="field">What counts as a lift?<select id="criterion"><option value="0">Grip and lift at any point</option><option value="1">Hold for at least 0.2 seconds</option><option value="2">Still holding at the finish</option><option value="3">Hold for the last 0.2 seconds</option></select></label></div>
+<p id="setting" class="note"></p>
+<div class="scorebody">
+<div class="flow"><h2>Successful lifts</h2><div id="bars" class="bars"></div><p class="small">Every bar spans 0–100%. A lift requires the fingers to pinch the cube while it is more than 5 cm above its starting height.</p></div>
+<div class="summary flow" aria-live="polite"><label class="field">Compare plans<select id="contrast"><option value="gap-random">Fill gaps vs. random</option><option value="gap-before">Fill gaps vs. starting eight</option><option value="gap-fixed">Fill gaps vs. even spacing</option><option value="fixed-random">Even spacing vs. random</option><option value="fixed-before">Even spacing vs. starting eight</option><option value="random-before">Random vs. starting eight</option></select></label><div id="delta"></div><p id="verdict" class="small"></p></div>
+</div>
+<p class="small" id="testnote"></p>
+</div>
+<div class="card flow wide"><h2>Did it work every time?</h2><p id="blocksummary"></p><p class="small">Each square shows how many extra lifts the first plan earned out of 80. Select a square to see its starting distances and outcomes.</p>
+<div id="blocks"></div>
+<div class="legend light"><span class="win">More lifts</span><span class="tie">Same</span><span class="loss">Fewer lifts</span></div>
+<div id="blockdetail" class="note"></div><details><summary>What was actually recorded in this set?</summary><div id="comparepoints"></div><p class="small">Each number is the measured starting distance in centimeters. The simulator or archive may not have an exact match for a target. An asterisk indicates that a new teaching attempt failed. Failed attempts stayed in the training sets.</p></details><div class="actions"><button type="button" class="lite" id="tryset">Open these eight distances in planner</button><small>Replaces the current checklist</small></div>
+</div>
+<div class="card flow wide">
+<h2>Where did the difference come from?</h2>
+<p>We sorted the 1,920 test positions by reach and split them into four equal groups. The numbers below count extra lifts for the first plan in the comparison, out of 480 per group.</p>
+<div id="byreach" class="bars"></div><p class="small">We added this breakdown to help explain the results. Groups are based on actual position, even when the arm received an inaccurate estimate.</p>
+</div>
+<div class="card flow wide">
+<h2>What the experiment can tell us</h2>
+<p id="interpret"></p>
+<p id="sensitive"></p>
+<details><summary>Did testing beyond the requested range skew the result?</summary><p>We also excluded the 60 positions outside the planned range in the exact-position test. On the remaining 1,860 scenes, filling gaps got 1,854 lifts, even spacing got 1,852 and random got 1,797. Both targeted plans still led random. We added this check after seeing the main result.</p></details>
+<details><summary>How the new demonstrations were collected</summary><p>We used <a href="https://github.com/johnsutor/so101-nexus">SO-101 Nexus</a> with the MuJoCo physics simulator. A teacher learned movements from <a href="https://huggingface.co/datasets/johnsutor/MuJoCoPickLift-Black-Arm/tree/cec436ea9b8d585769331aeb5d25ff062767164b">50 recorded simulated pickups</a>. It executed new attempts at the planned placements. For each attempt, we recorded the teacher’s commands, including failed attempts. All four students in a comparison started with the same eight examples.</p><p>Each set had 600 potential scenes. We kept starting distances from 16 to 39.5 cm. The first eight qualified scenes became the starter, the next four the random additions. For each suggestion we selected the closest unused position in that set. The planner saw only distances. No demonstrated outcome or test result went into choosing the next recordings.</p><p>The methods sometimes used the same scenes. We recorded 440 unique attempts. Nine failed. Among the additional 96 attempts per strategy, the gap plan had five failures, even spacing had eight, and random had one. The two targeted methods shared 37 of their 96 additional scenes. Average placement error was under one millimeter for each targeted method.</p></details>
+<details><summary>What the students learned and where this could fail</summary><p>A student learns how the six motor commands change as the distance to the cube changes. It gives more weight to examples near the requested distance and uses the direction to set the base angle. Once motion begins the plan is fixed. The arm cannot see or correct a slip. Position errors here affect the starting coordinates supplied to the model.</p><p>The teacher and students use the same kind of model. This can make imitation easier. Distance is also the very quantity the learner uses. A camera policy, a different gripper, a person recording by hand or a task that depends on orientation could behave differently. We did not test hardware.</p><p>The archive comparison trains directly on recordings from the original pool without a simulated teacher. Across 96 additions, even spacing reused just nine different recordings. Filling gaps used 28. A few particularly effective examples could explain part of the advantage for even spacing. It checks the selection idea within a familiar collection. It reuses the same source as the teacher, so it is not independent evidence from another task.</p></details>
+<details><summary>How to interpret the uncertainty</summary><p>We specified the main comparison before testing. It uses newly collected demonstrations with exact coordinates, counts any qualifying lift and compares filling gaps with random collection. We required a positive lower bound for the difference and no decrease in lifts held for 0.2 seconds. Everything else is a secondary check.</p><p>We drew 20,000 samples of 24 complete groups with replacement. Each group includes one starting set and its 80 paired test scenes. A 95% interval that includes zero leaves the winner unclear. These intervals describe variation within this experiment. They do not measure uncertainty about real hardware or other training methods.</p><p>The 23,040 student trials cover 3,840 distinct test scenes. The exact and noisy tests share 1,920 scenes, and the archive uses another 1,920. Each scene is compared across four plans. All test poses were separate from the training poses.</p></details>
+</div>
+</section>
+<section id="sources" hidden>
+<div class="intro"><div class="eyebrow">Research notes &nbsp; / &nbsp; December 2026</div><h1>Who else guides data collection?</h1><p>Several teams already recommend the next recording. Their methods differ in what you need to supply and the kind of advice you get.</p></div>
+<div class="research">
+<article class="card"><div class="eyebrow">Closest method · Stanford</div><h2>Mulligan</h2><p>Starts with cases a trained robot failed, then fills the remaining budget with placements far from past examples. Its Algorithm 2 includes the same farthest-point principle used here. It also covers multiple coordinates and orientation.</p><div class="linkrow"><a href="https://mulligan.page/">Project</a><a href="https://mulligan.page/assets/paper.pdf#page=5">Algorithm 2</a><a href="https://github.com/ankile/mulligan">Code</a></div></article>
+<article class="card"><div class="eyebrow">Closest operator workflow</div><h2>DreamCoach</h2><p>Uses a nine-cell workspace. After an operator labels baseline trials, it points to a cell with failures and no accepted demonstration. The source also describes an SO-101 recording workflow.</p><div class="linkrow"><a href="https://github.com/liamlangedev/Dreamcoach/blob/main/coach/src/teach_task_coach/coverage.py">Cell selection code</a><a href="https://github.com/liamlangedev/Dreamcoach/blob/main/coach/README.md">Setup</a></div></article>
+<article class="card"><div class="eyebrow">LeRobot data profiler</div><h2>ORBIT</h2><p>Profiles visual and motion coverage, ranks tasks and suggests how many demonstrations to collect. Its reporting code uses a task score to set that number. A tabletop placement plan can complement those task priorities.</p><div class="linkrow"><a href="https://github.com/Rahillasne/Orbit">Project</a><a href="https://github.com/Rahillasne/Orbit/blob/main/orbit/profile/report.py#L25-L62">Ranking code</a></div></article>
+<article class="card"><div class="eyebrow">Allocating a budget · UT Austin</div><h2>GUILD</h2><p>Uses a model that understands images and text to propose tasks, then estimates which demonstrations help the intended deployment. It adjusts the next round of collection using those estimates.</p><div><a href="https://robin-lab.cs.utexas.edu/guild2026/">Project and paper</a></div></article>
+</div>
+<article class="card wide flow"><h2>What happened on a physical arm?</h2><p>We recounted <a href="https://github.com/SIRLab-RobotArm/indy7-act-spatial-coverage/blob/69c0fd61b3e1885bb485efb532152c027a501429/experiment/evaluation/main_recollection_20260817/results/rollouts.csv">480 trial records from SIRLab</a>. The team trained an Indy7 arm to grasp a pipe. With 60 demonstrations in each condition, it succeeded 15 times in 120 tries after training at one spot, 74 times after training at three spots, and 96 times after training at nine spots. Another condition used 180 demonstrations at nine spots and reached 116 of 120.</p><p>Their <a href="https://huggingface.co/datasets/SIRLab-HGU/indy7-act-spatial-coverage">experiment</a> provides separate evidence that placement can matter. They used a camera and a different robot. We checked the published counts, and no one tested this planner on that arm as part of this study.</p></article>
+<article class="card wide flow"><h2>A physical SO-101 caution</h2><p>In a <a href="https://github.com/Angdupsilon/failure-driven-il#results">cylinder-to-bowl experiment</a>, 20 targeted examples left the overall result at 8 successes in 20 tries. The operator saw changes in gripper timing. The test used few trials, the starting positions varied and the equal-budget random comparison was never run. Motion quality and task design deserve a check alongside placement.</p></article>
+<article class="card wide flow"><h2>What Nightbench adds</h2><p>This experiment isolates a decision a hobbyist can make before training or scoring a single attempt. Should you measure what you already recorded and fill gaps, or would an evenly spaced checklist do just as well?</p><p>For an example of why this matters outside a simulator, <a href="https://furqi98.github.io/project-so101.html">one SO-101 builder</a> marked a sheet with starting positions and orientations by hand. That experience motivates the question. It does not validate this planner.</p><button class="lite" data-go="evidence">See the comparison</button></article>
+</section>
+<footer class="row between"><span>Nightbench &nbsp; / &nbsp; SO-101 cube lift &nbsp; · &nbsp; Prototype 0.1</span><span>Offline calculations &nbsp; · &nbsp; No robot connection</span></footer>
+</main>
+<script>
+'use strict'
+const data={"starters":24,"per_starter":80,"training":{"demos":440,"failed":9,"failed_by_method":{"before":0,"gap":5,"fixed":8,"random":1}},"placement":{"new":{"gap":{"median_mm":0.3596,"max_mm":7.353,"mean_mm":0.7613},"fixed":{"median_mm":0.2619,"max_mm":7.353,"mean_mm":0.7518}},"archive":{"gap":{"median_mm":0.6625,"max_mm":12.7007,"mean_mm":2.5027},"fixed":{"median_mm":0.5412,"max_mm":41.1327,"mean_mm":2.2689}}},"tests":["any","sustained","finish","last10"],"exact":{"hits":{"before":[1727,1712,1709,1709],"gap":[1888,1887,1887,1887],"fixed":[1886,1884,1884,1884],"random":[1813,1804,1799,1799]},"blocks":{"before":[[74,74,74,74],[76,76,76,76],[65,65,65,65],[74,73,73,73],[76,76,76,76],[79,79,79,79],[45,43,43,43],[75,75,75,75],[76,75,74,74],[75,74,74,74],[70,69,69,69],[77,77,76,76],[75,75,75,75],[69,68,68,68],[73,73,73,73],[70,66,66,66],[76,76,76,76],[76,76,76,76],[76,75,75,75],[71,69,69,69],[69,68,68,68],[75,75,75,75],[71,71,70,70],[64,64,64,64]],"gap":[[80,80,80,80],[79,79,79,79],[80,80,80,80],[77,77,77,77],[79,79,79,79],[79,79,79,79],[80,80,80,80],[78,78,78,78],[80,80,80,80],[80,80,80,80],[78,78,78,78],[79,79,79,79],[79,79,79,79],[76,76,76,76],[76,76,76,76],[80,80,80,80],[80,80,80,80],[78,78,78,78],[80,79,79,79],[76,76,76,76],[77,77,77,77],[79,79,79,79],[79,79,79,79],[79,79,79,79]],"fixed":[[80,80,80,80],[79,79,79,79],[79,79,79,79],[77,77,77,77],[79,79,79,79],[79,79,79,79],[80,80,80,80],[78,78,78,78],[80,80,80,80],[80,80,80,80],[77,77,77,77],[78,78,78,78],[78,78,78,78],[77,76,76,76],[79,79,79,79],[79,79,79,79],[80,80,80,80],[78,78,78,78],[79,79,79,79],[78,78,78,78],[77,76,76,76],[79,79,79,79],[77,77,77,77],[79,79,79,79]],"random":[[74,74,74,74],[76,76,76,76],[79,79,79,79],[75,75,75,75],[77,76,76,76],[79,79,79,79],[74,72,71,71],[75,75,75,75],[76,75,73,73],[80,80,80,80],[70,69,69,69],[77,77,76,76],[75,75,75,75],[74,74,74,74],[76,76,76,76],[75,75,75,75],[76,76,76,76],[76,76,76,76],[79,79,79,79],[77,77,76,76],[74,71,71,71],[75,75,75,75],[76,75,75,75],[68,68,68,68]]},"pairs":{"gap-random":{"delta":[3.90625,4.322917,4.583333,4.583333],"interval":[[2.65625,5.3125],[2.916667,5.885417],[3.125,6.145833],[3.125,6.145833]],"median":[3.75,3.75,3.75,3.75],"wins":[20,19,19,19],"ties":[3,4,5,5],"losses":[1,1,0,0],"gains":[79,87,92,92],"lost":[4,4,4,4]},"gap-before":{"delta":[8.385417,9.114583,9.270833,9.270833],"interval":[[5.520833,12.34375],[5.989583,13.28125],[6.145833,13.4375],[6.145833,13.4375]],"median":[5.0,5.625,6.25,6.25],"wins":[23,23,23,23],"ties":[1,1,1,1],"losses":[0,0,0,0],"gains":[162,176,179,179],"lost":[1,1,1,1]},"gap-fixed":{"delta":[0.104167,0.15625,0.15625,0.15625],"interval":[[-0.416667,0.572917],[-0.364583,0.625],[-0.364583,0.625],[-0.364583,0.625]],"median":[0.0,0.0,0.0,0.0],"wins":[7,7,7,7],"ties":[14,15,15,15],"losses":[3,2,2,2],"gains":[11,10,10,10],"lost":[9,7,7,7]},"fixed-random":{"delta":[3.802083,4.166667,4.427083,4.427083],"interval":[[2.604167,5.15625],[2.864583,5.625],[3.072917,5.9375],[3.072917,5.9375]],"median":[3.75,3.75,3.75,3.75],"wins":[20,20,20,20],"ties":[4,4,4,4],"losses":[0,0,0,0],"gains":[80,85,90,90],"lost":[7,5,5,5]},"fixed-before":{"delta":[8.28125,8.958333,9.114583,9.114583],"interval":[[5.416667,12.239583],[5.885417,13.072917],[6.09375,13.229167],[6.09375,13.229167]],"median":[5.625,6.875,7.5,7.5],"wins":[23,23,23,23],"ties":[1,1,1,1],"losses":[0,0,0,0],"gains":[165,176,179,179],"lost":[6,4,4,4]},"random-before":{"delta":[4.479167,4.791667,4.6875,4.6875],"interval":[[1.875,8.020833],[2.083333,8.385417],[2.03125,8.177083],[2.03125,8.177083]],"median":[1.25,1.25,1.25,1.25],"wins":[13,12,12,12],"ties":[11,12,11,11],"losses":[0,0,1,1],"gains":[91,97,95,95],"lost":[5,5,5,5]}},"quartiles":[{"low":15.3142,"high":23.9059,"hits":{"before":[429,414,411,411],"gap":[472,471,471,471],"fixed":[469,468,468,468],"random":[458,451,446,446]}},{"low":23.9156,"high":28.48,"hits":{"before":[480,480,480,480],"gap":[480,480,480,480],"fixed":[480,480,480,480],"random":[480,480,480,480]}},{"low":28.4871,"high":33.4433,"hits":{"before":[474,474,474,474],"gap":[480,480,480,480],"fixed":[480,480,480,480],"random":[480,480,480,480]}},{"low":33.4589,"high":40.9898,"hits":{"before":[344,344,344,344],"gap":[456,456,456,456],"fixed":[457,456,456,456],"random":[395,393,393,393]}}],"outside":60},"archive":{"hits":{"before":[1459,1450,1442,1442],"gap":[1702,1692,1689,1688],"fixed":[1788,1779,1774,1774],"random":[1630,1624,1620,1620]},"blocks":{"before":[[63,63,63,63],[69,67,65,65],[59,59,59,59],[65,64,64,64],[68,67,67,67],[67,67,66,66],[70,70,70,70],[62,62,61,61],[56,56,56,56],[60,59,59,59],[73,73,73,73],[53,53,53,53],[44,44,43,43],[58,57,57,57],[60,60,59,59],[53,53,52,52],[39,39,39,39],[41,40,40,40],[69,69,69,69],[63,62,62,62],[66,65,65,65],[59,59,59,59],[67,67,66,66],[75,75,75,75]],"gap":[[71,71,71,71],[75,75,75,75],[64,64,64,64],[76,76,76,76],[74,73,73,73],[78,77,76,76],[78,78,78,78],[78,75,75,75],[74,74,74,73],[63,63,63,63],[71,71,71,71],[69,68,68,68],[67,66,66,66],[65,65,65,65],[74,74,74,74],[67,67,66,66],[62,60,60,60],[49,48,48,48],[76,76,76,76],[74,74,74,74],[76,76,75,75],[71,71,71,71],[74,74,74,74],[76,76,76,76]],"fixed":[[73,73,73,73],[78,78,78,78],[70,70,70,70],[75,75,75,75],[78,77,77,77],[76,75,75,75],[75,74,74,74],[78,78,77,77],[76,76,75,75],[70,70,70,70],[77,77,77,77],[73,73,73,73],[73,72,72,72],[77,76,75,75],[77,76,76,76],[67,67,66,66],[68,67,67,67],[76,75,75,75],[75,75,75,75],[75,75,75,75],[77,77,77,77],[72,71,71,71],[75,75,74,74],[77,77,77,77]],"random":[[67,67,67,67],[73,73,73,73],[63,63,63,63],[72,72,72,72],[74,74,74,74],[74,74,74,74],[70,70,70,70],[74,74,72,72],[71,71,71,71],[75,75,75,75],[74,74,74,74],[67,67,67,67],[49,47,47,47],[67,66,66,66],[69,69,69,69],[64,64,64,64],[62,62,62,62],[54,52,52,52],[67,67,65,65],[62,62,62,62],[70,70,70,70],[68,68,68,68],[68,67,67,67],[76,76,76,76]]},"pairs":{"gap-random":{"delta":[3.75,3.541667,3.59375,3.541667],"interval":[[0.833333,6.614583],[0.625,6.510417],[0.625,6.614583],[0.625,6.5625]],"median":[3.75,3.75,3.125,2.5],"wins":[17,17,17,17],"ties":[3,1,1,1],"losses":[4,6,6,6],"gains":[164,161,163,162],"lost":[92,93,94,94]},"gap-before":{"delta":[12.65625,12.604167,12.864583,12.8125],"interval":[[9.6875,15.677083],[9.84375,15.364583],[10.052083,15.677083],[10.0,15.625]],"median":[11.25,11.25,12.5,12.5],"wins":[23,23,23,23],"ties":[0,0,0,0],"losses":[1,1,1,1],"gains":[280,278,285,284],"lost":[37,36,38,38]},"gap-fixed":{"delta":[-4.479167,-4.53125,-4.427083,-4.479167],"interval":[[-7.8125,-1.927083],[-7.8125,-1.979167],[-7.709635,-1.927083],[-7.760417,-1.979167]],"median":[-2.5,-2.5,-2.5,-2.5],"wins":[4,4,4,4],"ties":[2,2,3,3],"losses":[18,18,17,17],"gains":[30,33,36,35],"lost":[116,120,121,121]},"fixed-random":{"delta":[8.229167,8.072917,8.020833,8.020833],"interval":[[5.46875,11.40625],[5.15625,11.458333],[5.104167,11.40625],[5.104167,11.40625]],"median":[6.875,6.25,6.25,6.25],"wins":[23,23,23,23],"ties":[0,0,0,0],"losses":[1,1,1,1],"gains":[203,201,200,200],"lost":[45,46,46,46]},"fixed-before":{"delta":[17.135417,17.135417,17.291667,17.291667],"interval":[[13.333333,21.302083],[13.385417,21.197917],[13.541667,21.354167],[13.541667,21.354167]],"median":[13.75,14.375,15.0,15.0],"wins":[24,24,24,24],"ties":[0,0,0,0],"losses":[0,0,0,0],"gains":[339,339,342,342],"lost":[10,10,10,10]},"random-before":{"delta":[8.90625,9.0625,9.270833,9.270833],"interval":[[5.989583,11.980469],[6.09375,12.135417],[6.25,12.395833],[6.25,12.395833]],"median":[8.125,8.75,10.0,10.0],"wins":[21,20,21,21],"ties":[1,3,2,2],"losses":[2,1,1,1],"gains":[213,215,220,220],"lost":[42,41,42,42]}},"quartiles":[{"low":15.3091,"high":23.4101,"hits":{"before":[311,308,305,305],"gap":[433,425,424,423],"fixed":[449,442,437,437],"random":[359,355,353,353]}},{"low":23.4199,"high":27.6881,"hits":{"before":[425,424,422,422],"gap":[453,452,451,451],"fixed":[479,479,479,479],"random":[452,452,452,452]}},{"low":27.7057,"high":32.7993,"hits":{"before":[440,438,437,437],"gap":[464,464,464,464],"fixed":[480,480,480,480],"random":[458,457,457,457]}},{"low":32.8118,"high":40.9106,"hits":{"before":[283,280,278,278],"gap":[352,351,350,350],"fixed":[380,378,378,378],"random":[361,360,358,358]}}],"outside":56},"noise":{"hits":{"before":[1578,1558,1550,1550],"gap":[1718,1703,1694,1694],"fixed":[1712,1698,1690,1689],"random":[1650,1637,1626,1626]},"blocks":{"before":[[68,68,68,68],[69,67,66,66],[58,58,58,58],[68,68,67,67],[63,63,62,62],[68,67,66,66],[42,40,40,40],[65,64,64,64],[70,68,68,68],[71,68,68,68],[67,66,66,66],[67,67,67,67],[70,70,70,70],[64,63,62,62],[67,67,67,67],[68,66,65,65],[71,70,70,70],[69,69,69,69],[62,62,62,62],[67,66,65,65],[67,67,67,67],[67,66,66,66],[69,68,67,67],[61,60,60,60]],"gap":[[72,72,72,72],[70,69,68,68],[72,72,72,72],[71,69,69,69],[66,65,65,65],[69,67,66,66],[73,73,73,73],[70,69,68,68],[73,72,71,71],[75,75,74,74],[73,72,72,72],[65,64,64,64],[75,74,74,74],[71,71,71,71],[70,70,70,70],[71,71,71,71],[74,72,71,71],[74,74,74,74],[67,67,65,65],[73,72,72,72],[74,74,74,74],[70,70,69,69],[75,74,74,74],[75,75,75,75]],"fixed":[[72,72,72,72],[70,70,68,68],[73,73,73,73],[71,70,70,70],[65,64,64,64],[66,66,65,65],[74,74,74,74],[70,68,68,68],[72,72,72,71],[76,75,75,75],[70,69,69,69],[69,66,66,66],[73,73,73,73],[71,71,71,71],[67,67,66,66],[73,73,73,73],[75,73,73,73],[74,74,74,74],[67,66,65,65],[70,70,69,69],[73,73,73,73],[69,69,68,68],[77,75,74,74],[75,75,75,75]],"random":[[68,68,68,68],[69,69,67,67],[70,70,70,70],[70,70,70,70],[62,62,60,60],[68,66,65,65],[68,68,68,68],[68,66,65,65],[69,68,68,68],[75,75,75,75],[67,67,67,67],[66,66,66,66],[70,70,70,70],[69,69,69,69],[69,68,67,67],[71,70,70,70],[71,70,69,69],[70,70,70,70],[67,67,65,65],[72,71,71,71],[71,71,71,71],[65,64,64,64],[73,71,70,70],[62,61,61,61]]},"pairs":{"gap-random":{"delta":[3.541667,3.4375,3.541667,3.541667],"interval":[[2.239583,5.104167],[2.03125,5.15625],[2.135417,5.208333],[2.135417,5.208333]],"median":[2.5,3.125,3.75,3.75],"wins":[20,19,20,20],"ties":[3,3,1,1],"losses":[1,2,3,3],"gains":[86,87,92,92],"lost":[18,21,24,24]},"gap-before":{"delta":[7.291667,7.552083,7.5,7.5],"interval":[[4.635417,10.885417],[4.635417,11.40625],[4.583333,11.354167],[4.583333,11.354167]],"median":[5.625,6.25,5.0,5.0],"wins":[23,22,22,22],"ties":[0,1,1,1],"losses":[1,1,1,1],"gains":[162,169,168,168],"lost":[22,24,24,24]},"gap-fixed":{"delta":[0.3125,0.260417,0.208333,0.260417],"interval":[[-0.520833,1.145833],[-0.364583,0.9375],[-0.520833,0.989583],[-0.46875,1.041667]],"median":[0.0,0.0,0.0,0.0],"wins":[9,10,8,8],"ties":[8,6,8,9],"losses":[7,8,8,7],"gains":[22,23,22,23],"lost":[16,18,18,18]},"fixed-random":{"delta":[3.229167,3.177083,3.333333,3.28125],"interval":[[1.875,4.84375],[1.822917,4.895833],[1.927083,5.052083],[1.875,5.0]],"median":[3.75,2.5,3.75,3.75],"wins":[20,17,17,17],"ties":[1,4,5,5],"losses":[3,3,2,2],"gains":[89,90,91,91],"lost":[27,29,27,28]},"fixed-before":{"delta":[6.979167,7.291667,7.291667,7.239583],"interval":[[4.166667,10.729167],[4.322917,11.302083],[4.270833,11.302083],[4.21875,11.25]],"median":[5.0,5.0,5.0,4.375],"wins":[22,21,21,21],"ties":[1,1,0,0],"losses":[1,2,3,3],"gains":[162,167,168,168],"lost":[28,27,28,29]},"random-before":{"delta":[3.75,4.114583,3.958333,3.958333],"interval":[[1.40625,6.927083],[1.614583,7.5],[1.40625,7.447917],[1.40625,7.447917]],"median":[1.875,1.875,1.25,1.25],"wins":[14,16,15,15],"ties":[6,4,4,4],"losses":[4,4,5,5],"gains":[89,92,93,93],"lost":[17,13,17,17]}},"quartiles":[{"low":15.3142,"high":23.9059,"hits":{"before":[374,362,356,356],"gap":[411,404,401,401],"fixed":[405,396,396,395],"random":[397,389,386,386]}},{"low":23.9156,"high":28.48,"hits":{"before":[428,426,425,425],"gap":[429,425,423,423],"fixed":[427,424,422,422],"random":[429,428,425,425]}},{"low":28.4871,"high":33.4433,"hits":{"before":[445,440,439,439],"gap":[452,448,444,444],"fixed":[450,448,442,442],"random":[449,446,441,441]}},{"low":33.4589,"high":40.9898,"hits":{"before":[331,330,330,330],"gap":[426,426,426,426],"fixed":[430,430,430,430],"random":[375,374,374,374]}}],"outside":60},"examples":{"new":[[29.566,29.115,26.729,19.596,30.662,35.018,31.919,19.45],[22.809,33.408,27.82,19.132,35.289,28.616,28.719,33.688],[30.227,26.105,30.659,16.653,24.15,22.443,28.786,25.916],[29.991,25.538,36.789,21.235,38.745,28.483,38.166,35.938],[18.905,19.651,30.192,34.85,36.768,27.527,33.898,29.555],[28.885,28.019,39.042,34.166,21.127,21.715,27.686,34.341],[21.844,24.539,27.275,27.961,28.587,25.702,24.672,23.916],[30.912,35.569,28.001,22.682,30.54,24.861,18.641,22.382],[35.946,38.27,28.53,20.446,20.365,39.31,31.696,31.587],[23.275,26.347,33.54,28.567,31.148,31.433,38.792,27.323],[31.766,20.311,23.291,33.569,29.838,25.39,21.666,27.017],[39.157,24.617,35.395,26.111,26.574,36.281,21.076,34.224],[22.776,25.011,17.96,22.392,17.487,36.262,28.827,33.54],[22.765,22.49,29.057,24.695,28.899,30.965,34.83,27.339],[27.418,24.451,35.706,33.248,17.338,27.864,33.838,32.529],[33.733,36.167,35.136,22.771,24.428,31.044,30.748,27.736],[30.452,33.409,25.026,16.86,29.1,22.569,30.459,26.26],[23.42,30.399,31.093,29.094,24.378,30.278,34.566,19.754],[17.162,32.726,33.756,36.21,37.286,17.544,33.434,32.377],[35.063,30.845,33.766,32.233,29.86,27.811,36.404,21.813],[34.163,24.401,26.352,23.708,36.47,32.002,35.399,29.66],[25.922,31.809,18.07,35.543,33.096,22.711,25.74,34.901],[22.619,23.109,23.558,33.023,33.819,30.25,29.936,38.627],[24.876,23.983,23.791,33.142,26.377,18.56,22.978,24.882]],"archive":[[34.575,33.025,24.022,20.114,28.099,25.998,36.152,21.648],[31.368,24.597,24.237,39.564,23.07,25.998,27.331,26.978],[33.681,33.025,20.113,36.506,25.604,27.417,22.032,24.303],[20.113,26.978,37.266,33.025,31.23,21.648,22.869,36.506],[27.331,39.564,26.978,20.113,24.022,24.031,32.018,25.998],[24.227,22.869,31.368,23.795,37.649,36.031,20.203,34.575],[25.545,31.368,16.033,25.604,19.07,21.648,33.025,36.031],[36.144,35.318,31.646,20.114,30.74,31.23,26.749,28.099],[22.032,23.07,20.203,39.564,33.681,29.03,31.368,27.331],[26.978,36.031,25.998,29.057,26.512,24.597,25.545,16.033],[31.23,36.349,24.237,29.256,25.604,21.231,26.978,22.869],[27.331,23.07,30.74,24.227,29.057,36.349,32.018,36.152],[23.964,27.331,30.74,35.318,27.417,33.681,33.025,20.203],[24.303,29.057,19.07,26.978,23.964,30.74,24.031,39.564],[23.07,36.144,36.506,30.74,32.018,24.237,20.113,24.227],[21.231,27.829,32.558,19.07,33.681,36.031,36.349,24.227],[34.575,36.506,20.203,36.031,32.558,27.829,31.368,27.331],[24.303,24.031,31.23,20.203,30.74,26.978,36.152,27.331],[26.512,36.144,36.113,22.032,25.545,36.031,20.113,23.795],[31.23,26.512,23.795,23.07,36.152,36.349,27.417,24.237],[21.231,37.649,32.018,26.512,26.749,36.031,36.349,24.227],[33.681,23.07,26.749,25.545,22.032,36.031,25.998,24.022],[29.256,36.031,20.203,24.303,37.649,23.07,22.032,31.23],[27.829,37.266,16.033,26.512,24.031,23.07,36.031,30.74]]},"additions":{"new":[{"gap":[[39.2707,false],[23.2324,false],[16.0201,false],[37.2574,false]],"random":[[26.8221,false],[24.8209,false],[34.3036,false],[23.9539,false]],"fixed":[[16.0201,false],[23.8059,false],[31.7044,false],[39.2707,false]]},{"gap":[[39.3337,false],[16.1918,true],[25.2792,false],[31.106,false]],"random":[[19.3119,false],[29.8162,false],[31.4668,false],[26.8153,false]],"fixed":[[16.1918,true],[23.8348,false],[31.6944,false],[39.3337,false]]},{"gap":[[39.4931,false],[35.1442,false],[19.5142,false],[32.901,false]],"random":[[37.6513,false],[35.1442,false],[27.6957,false],[28.9002,false]],"fixed":[[16.2425,false],[23.8086,false],[31.687,false],[39.4931,false]]},{"gap":[[16.0345,false],[32.9637,false],[18.6036,false],[23.4088,false]],"random":[[27.6346,false],[18.5236,false],[30.5788,false],[34.0602,false]],"fixed":[[16.0345,false],[23.7736,false],[31.6898,false],[39.488,true]]},{"gap":[[23.6137,false],[16.3589,true],[39.363,false],[21.5644,false]],"random":[[20.9445,false],[35.9325,false],[28.6634,false],[32.3624,false]],"fixed":[[16.3589,true],[23.8014,false],[31.6835,false],[39.363,false]]},{"gap":[[16.1228,false],[24.6865,false],[31.4887,false],[18.5012,false]],"random":[[24.481,false],[28.0638,false],[30.3145,false],[35.0082,false]],"fixed":[[16.1228,false],[23.795,false],[31.6953,false],[39.4923,false]]},{"gap":[[39.4611,false],[16.1926,true],[34.0554,false],[18.9585,false]],"random":[[23.2907,false],[26.6511,false],[34.6492,false],[36.2207,false]],"fixed":[[16.1926,true],[23.8082,false],[31.6811,false],[39.4611,false]]},{"gap":[[39.3451,false],[16.7353,false],[33.2878,false],[37.502,false]],"random":[[23.8662,false],[36.6569,false],[21.9154,false],[21.7313,false]],"fixed":[[16.7353,false],[23.8662,false],[31.7362,false],[39.3451,false]]},{"gap":[[16.0825,true],[24.5846,false],[18.1443,false],[33.7493,false]],"random":[[36.8773,false],[32.0578,false],[37.0536,false],[35.9062,false]],"fixed":[[16.0825,true],[23.8049,false],[31.7189,false],[39.4456,false]]},{"gap":[[16.1641,false],[19.7019,false],[36.167,false],[17.8282,false]],"random":[[18.8306,false],[28.7314,false],[37.5576,true],[29.3909,false]],"fixed":[[16.1641,false],[23.7957,false],[31.7495,false],[39.4678,false]]},{"gap":[[39.4735,false],[16.0487,false],[36.5384,false],[18.1799,false]],"random":[[32.5107,false],[31.0498,false],[25.018,false],[25.9618,false]],"fixed":[[16.0487,false],[23.8286,false],[31.7175,false],[39.4735,false]]},{"gap":[[16.5239,false],[30.3807,false],[18.4989,false],[28.4893,false]],"random":[[24.1166,false],[26.4607,false],[27.1273,false],[24.9194,false]],"fixed":[[16.5239,false],[23.8043,false],[31.6825,false],[39.4836,false]]},{"gap":[[39.4316,false],[31.2236,false],[20.1867,false],[26.9081,false]],"random":[[31.4455,false],[16.9008,false],[18.6757,false],[33.8536,false]],"fixed":[[16.0807,false],[23.7812,false],[31.7155,false],[39.4316,false]]},{"gap":[[16.051,false],[39.3706,false],[19.2065,false],[37.1252,false]],"random":[[36.8415,false],[23.9616,false],[21.5041,false],[21.9919,false]],"fixed":[[16.051,false],[23.7868,false],[31.7042,false],[39.3706,false]]},{"gap":[[39.3029,false],[20.8604,false],[30.1585,false],[37.6438,false]],"random":[[28.4666,false],[31.9039,false],[33.1927,false],[26.0296,false]],"fixed":[[16.1504,true],[23.8127,false],[31.7166,false],[39.3029,false]]},{"gap":[[16.3146,true],[19.3731,false],[39.4143,false],[17.6456,false]],"random":[[17.3399,false],[20.7903,false],[25.3292,false],[35.2899,false]],"fixed":[[16.3146,true],[23.759,false],[31.7176,false],[39.4143,false]]},{"gap":[[39.372,false],[36.488,false],[19.6994,false],[34.9974,false]],"random":[[22.5298,false],[18.8462,false],[29.6257,false],[29.7837,false]],"fixed":[[16.1934,false],[23.8025,false],[31.726,false],[39.372,false]]},{"gap":[[39.4295,false],[16.0991,false],[36.9846,false],[26.6987,false]],"random":[[27.6799,false],[17.9784,false],[27.3279,false],[23.8277,false]],"fixed":[[16.0991,false],[23.8277,false],[31.711,false],[39.4295,false]]},{"gap":[[24.9765,false],[21.2956,false],[28.7151,false],[39.4842,false]],"random":[[37.4666,false],[32.3994,false],[22.4328,false],[23.9302,false]],"fixed":[[16.0415,true],[23.777,false],[31.6944,false],[39.4842,false]]},{"gap":[[16.4737,false],[39.479,false],[24.7977,false],[18.8909,false]],"random":[[34.7514,false],[19.6691,false],[39.3481,false],[20.354,false]],"fixed":[[16.4737,false],[23.7943,false],[31.7014,false],[39.479,false]]},{"gap":[[16.0856,false],[19.9294,false],[39.4941,false],[17.9112,false]],"random":[[22.0489,false],[23.3829,false],[28.2805,false],[32.915,false]],"fixed":[[16.0856,false],[23.7977,false],[31.7027,false],[39.4941,false]]},{"gap":[[39.4817,false],[28.901,false],[20.4153,false],[16.0061,false]],"random":[[33.1924,false],[34.3582,false],[18.2163,false],[21.7844,false]],"fixed":[[16.0061,false],[23.8016,false],[31.6695,false],[39.4817,false]]},{"gap":[[16.3208,false],[19.3749,false],[26.7055,false],[36.1265,false]],"random":[[21.4295,false],[27.7068,false],[20.756,false],[26.1155,false]],"fixed":[[16.3208,false],[23.8215,false],[31.7087,false],[39.4779,false]]},{"gap":[[39.3372,false],[29.8189,false],[36.2502,false],[16.0908,false]],"random":[[29.4364,false],[22.3009,false],[18.4014,false],[22.0134,false]],"fixed":[[16.0908,false],[23.8267,false],[31.6632,false],[39.3372,false]]}],"archive":[{"gap":[[16.033,false],[39.564,false],[30.7398,false],[19.0701,false]],"random":[[24.5974,false],[23.0704,false],[21.2308,false],[26.7491,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[35.3175,false],[19.0701,false],[33.681,false]],"random":[[24.3029,false],[24.2273,false],[20.1133,false],[23.9639,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[37.6493,false]]},{"gap":[[16.033,false],[39.564,false],[30.7398,false],[19.0701,false]],"random":[[39.564,false],[22.8686,false],[27.3313,false],[36.3493,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[39.564,false],[29.0575,false],[24.5974,false]],"random":[[26.5116,false],[20.1142,false],[24.2273,false],[23.9639,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[36.0308,false],[29.256,false],[19.0701,false]],"random":[[37.2662,false],[36.1515,false],[33.681,false],[28.0991,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[37.6493,false]]},{"gap":[[16.033,false],[27.829,false],[19.0701,false],[39.564,false]],"random":[[20.1133,false],[19.0701,false],[26.5116,false],[29.256,false]],"fixed":[[16.033,false],[23.9639,false],[31.6459,false],[39.564,false]]},{"gap":[[39.564,false],[28.0991,false],[23.7954,false],[37.6493,false]],"random":[[24.0222,false],[24.5974,false],[23.7954,false],[24.0308,false]],"fixed":[[20.1133,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[39.564,false],[23.0704,false],[19.0701,false]],"random":[[36.1515,false],[37.2662,false],[24.2366,false],[16.033,false]],"fixed":[[16.033,false],[23.7954,false],[32.0179,false],[39.564,false]]},{"gap":[[16.033,false],[36.5061,false],[25.5455,false],[19.0701,false]],"random":[[26.5116,false],[21.2308,false],[24.2273,false],[24.5974,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[37.6493,false]]},{"gap":[[20.2028,false],[39.564,false],[32.5576,false],[19.0701,false]],"random":[[36.1134,false],[20.1142,false],[23.0704,false],[19.0701,false]],"fixed":[[19.0701,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[39.564,false],[19.0701,false],[33.681,false]],"random":[[36.1134,false],[22.0319,false],[33.681,false],[20.1133,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[19.0701,false],[39.564,false],[33.681,false]],"random":[[20.1142,false],[37.2662,false],[20.2028,false],[23.9639,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[39.564,false],[19.0701,false],[37.2662,false]],"random":[[24.2273,false],[32.5576,false],[36.0308,false],[24.0308,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[35.3175,false],[16.033,false],[21.6481,false],[33.025,false]],"random":[[37.2662,false],[31.2298,false],[22.0319,false],[35.3175,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[37.6493,false]]},{"gap":[[16.033,false],[27.4173,false],[39.564,false],[33.681,false]],"random":[[23.9639,false],[21.2308,false],[27.3313,false],[28.0991,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[39.564,false],[16.033,false],[30.7398,false],[25.9982,false]],"random":[[26.9784,false],[16.033,false],[24.5974,false],[36.1438,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[23.7954,false],[39.564,false],[19.0701,false]],"random":[[35.3175,false],[31.2298,false],[24.0308,false],[37.6493,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[39.564,false],[33.681,false],[19.0701,false]],"random":[[36.1438,false],[19.0701,false],[16.033,false],[39.564,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[31.3685,false],[16.033,false],[39.564,false],[29.0304,false]],"random":[[20.2028,false],[25.9982,false],[27.3313,false],[27.829,false]],"fixed":[[16.033,false],[23.9639,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[19.0701,false],[39.564,false],[33.681,false]],"random":[[36.5061,false],[35.3175,false],[32.5576,false],[36.1134,false]],"fixed":[[16.033,false],[23.9639,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[29.256,false],[19.0701,false],[33.681,false]],"random":[[29.256,false],[20.1142,false],[22.8686,false],[34.5752,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[39.564,false],[30.7398,false],[19.0701,false]],"random":[[36.1515,false],[36.1438,false],[31.2298,false],[23.7954,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[16.033,false],[26.7491,false],[33.681,false],[19.0701,false]],"random":[[24.5974,false],[24.2273,false],[33.025,false],[27.4173,false]],"fixed":[[16.033,false],[23.7954,false],[31.6459,false],[39.564,false]]},{"gap":[[20.1133,false],[33.681,false],[39.564,false],[19.0701,false]],"random":[[31.6459,false],[39.564,false],[23.9639,false],[26.7491,false]],"fixed":[[19.0701,false],[23.7954,false],[31.6459,false],[39.564,false]]}]},"teaser":"Across 24 simulated starting sets, filling gaps produced 75 more lifts than four random additions. A simple evenly spaced plan came within two lifts of the gap plan.","interpret":"For this arm and task, cover the working range when time is limited. Of the 75 extra lifts over random placement, 61 came from the farthest quarter of test positions. This test found little added benefit from personalizing the four distances. Results are specific to a known-position pickup task and a simple movement model.","sensitive":"The archive check favored even spacing by 86 lifts over filling gaps. The even plan repeatedly selected the same recordings. Just nine distinct recordings filled its 96 slots across the 24 sets, so their specific quality could matter as much as their placement."}, $=s=>document.getElementById(s)
+const names={before:'Starting eight',gap:'Fill gaps',fixed:'Even spacing',random:'Random'}
+const fmt=x=>Number(x.toFixed(2)).toString()
+const signed=(x,d=1)=>(x>0?'+':x<0?'−':'')+Math.abs(x).toFixed(d)
+const pp=x=>signed(x,2)
+const pct=(x,n=1920)=>(x*100/n).toFixed(1)+'%'
+let state=null, dirty=false, editing=-1, currentBlock=0
+function panel(id) {
+ for (const b of document.querySelectorAll('[data-panel]')){
+  const active=b.dataset.panel===id
+  b.setAttribute('aria-pressed',active)
+  $(b.dataset.panel).hidden=!active
+ }
+ if(id==='planner'&&state)drawMap()
+ window.scrollTo(0,0)
+}
+document.querySelectorAll('[data-panel],[data-go]').forEach(b=>b.onclick=()=>panel(b.dataset.panel||b.dataset.go))
+for(let i=1;i<=12;i++)$('count').add(new Option(i,i))
+function nearest(a,x){let best=Infinity;for(let p of a)best=Math.min(best,Math.abs(p-x));return best}
+function suggest(v,lo,hi,n,mode){
+ const a=Math.ceil(lo*10-1e-9),b=Math.floor(hi*10+1e-9), copy=v.slice(),out=[]
+ if(!(lo>0&&hi>lo&&hi<=500)||b-a<Math.max(1,n-1))throw Error('Choose a positive working range with room for every target at 1 mm spacing.')
+ if(!Number.isInteger(n)||n<1||n>12)throw Error('Choose 1 to 12 recordings.')
+ // Keep a vector of minimum distances. This avoids a full rescan on each addition.
+ const len=b-a+1
+ let min=Array(len).fill(Infinity)
+ const add=x=>{for(let i=0;i<len;i++)min[i]=Math.min(min[i],Math.abs(x-(a+i)/10))}
+ if(mode==='gap')v.forEach(add)
+ for(let i=0;i<n;i++){
+  let t
+  if(mode==='fixed'||!copy.length){
+   const f=mode==='fixed'&&n>1?i/(n-1):.5
+   t=Math.floor(a+(b-a)*f+.5)/10
+  }else{
+   let best=-1
+   for(let j=0;j<len;j++){let key=Math.round(min[j]*1e8);if(key>best){best=key;t=(a+j)/10}}
+  }
+  const gap=nearest(copy,t)
+  if(mode==='gap'&&gap<1e-8)break
+  out.push({target:t,gap,actual:null})
+  copy.push(t);if(mode==='gap')add(t)
+ }
+ return out
+}
+function num(x){
+ if(!/^(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?$/i.test(x.trim())||!Number.isFinite(Number(x))||Number(x)>500)throw Error('Use distances from 0 to 500 cm, with a decimal point. Remove units or extra text.')
+ return Number(x)
+}
+function parse(text){
+ const list=text.trim()?text.trim().split(/[\s,;]+/).filter(Boolean).map(num):[]
+ if(text.trim()&&!list.length)throw Error('Enter numbers or clear the box.')
+ if(list.length>5000)throw Error('Import 5,000 or fewer distances at once.')
+ return list
+}
+function fromcsv(text){
+ const rows=text.replace(/^\uFEFF/,'').trim().split(/\r?\n/).filter(s=>s.trim())
+ const cols=s=>s.split(',').map(c=>c.trim().replace(/^"([^"]*)"$/,'$1').trim())
+ const header=cols(rows.shift()||'')
+ const i=header.indexOf('distance_cm')
+ if(i<0||!rows.length||header.lastIndexOf('distance_cm')!==i)throw Error('Include one distance_cm column and at least one data row.')
+ const v=rows.map((line,j)=>{const col=cols(line);if(col.length!==header.length||!col[i])throw Error('Please check CSV row '+(j+2)+'. Use a simple comma-separated file.');return num(col[i])})
+ if(v.length>5000)throw Error('Use at most 5,000 rows.')
+ return v
+}
+function error(msg,id='err'){$(id).hidden=!msg;$(id).textContent=msg}
+function edit(){
+ dirty=true;error('');$('measurements').textContent='Changes pending · edit plan';$('badge').textContent='Editing';$('fixedbutton').disabled=true;$('gapbutton').disabled=true;$('pending').hidden=false
+ $('logger').hidden=true;editing=-1;document.querySelectorAll('#tasks button,#export,#observations,#print').forEach(b=>b.disabled=true)
+}
+for(const x of ['points','min','max','count','method'])$(x).addEventListener('input',edit)
+$('csv').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return
+ try{if(f.size>2000000)throw Error('Use a CSV smaller than 2 MB.');const v=fromcsv(await f.text());$('points').value=v.join(', ');edit();$('badge').textContent='Imported'}
+ catch(e){error(e.message)}finally{$('csv').value=''}
+}
+$('clear').onclick=()=>{$('points').value='';edit();$('points').focus()}
+function generate(label){
+ try{
+ const v=parse($('points').value),lo=+$('min').value,hi=+$('max').value,n=+$('count').value,mode=$('method').value
+ const rows=suggest(v,lo,hi,n,mode)
+ state={v,lo,hi,n,mode,rows};dirty=false;editing=-1;error('');$('pending').hidden=true;$('logger').hidden=true
+ $('badge').textContent=label;render()
+ return true
+ }catch(e){error(e.message);return false}
+}
+$('measurements').onclick=()=>{$('measurements').setAttribute('aria-expanded',$('measurements').getAttribute('aria-expanded')!=='true')}
+$('setup').onsubmit=e=>{e.preventDefault();if(generate('Custom plan')&&window.innerWidth<=720){$('measurements').setAttribute('aria-expanded','false');$('measurements').scrollIntoView({block:'start'})}}
+function loadExample(i=0,archive=false,mode='fixed'){
+ const v=data.examples[archive?'archive':'new'][i]
+ $('points').value=v.join(', ');$('min').value=16;$('max').value=39.5;$('count').value=4;$('method').value=mode
+ generate((archive?'Archive ':'Example ')+String(i+1).padStart(2,'0'))
+}
+$('example').onclick=()=>loadExample()
+for(const m of ['gap','fixed'])$(m+'button').onclick=()=>{
+ if(dirty||m===state.mode)return
+ $('method').value=m
+ generate($('badge').textContent)
+}
+function current(){return state.rows.findIndex(o=>o.actual===null)}
+function recorded(){return [...state.v,...state.rows.filter(o=>o.actual!==null).map(o=>o.actual)]}
+function drawMap(){
+ const {lo,hi,rows}=state
+ const w=Math.max(264,$('map').clientWidth||500),h=135
+ const left=21,right=w-21,x=v=>left+(v-lo)*(right-left)/(hi-lo)
+ const points=recorded().filter(p=>p>=lo&&p<=hi)
+ let d='<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="Recorded and planned distances on a horizontal ruler from '+lo+' to '+hi+' centimeters."><g font-family="Arial, sans-serif" font-size="12" text-anchor="middle">'
+ const line=(x1,y1,x2,y2,c,width=1,dash='')=>'<line x1="'+x1+'" x2="'+x2+'" y1="'+y1+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+width+'" stroke-dasharray="'+dash+'"/>'
+ const text=(xx,yy,t,c,b=500)=>'<text x="'+xx+'" y="'+yy+'" font-weight="'+b+'" fill="'+c+'">'+t+'</text>'
+ d+=line(left,70,right,70,'#9eb4bb',1.5)
+ for(let i=0;i<=20;i++){
+ const v=lo+(hi-lo)*i/20,xx=x(v),major=i%5===0
+ d+=line(xx,70,xx,major?82:76,'#90adb6')
+ if(major&&(i%10===0||w>400))d+=text(xx,98,fmt(v),'#d6e7ec')
+ }
+ const bins=new Map()
+ for(const p of points){
+ const pixel=Math.round(x(p)),bin=Math.round(pixel/9),count=(bins.get(bin)||0)+1;bins.set(bin,count)
+ d+=line(pixel,64,pixel,64-5*Math.min(5,count),'#bdd5e6',2)
+ d+='<circle cx="'+pixel+'" cy="'+(64-5*Math.min(5,count))+'" r="3.4" fill="#bed7e7"/>'
+ }
+ rows.forEach((p,i)=>{if(p.actual!==null)return
+ const cx=x(p.target),col=i===current()?'#a4f1ce':'#ffa151'
+ d+=line(cx,36,cx,69,col,i===current()?2.4:1.4,'3 3')
+ d+='<path d="M'+(cx-5)+' 66h10l-5 7z" fill="'+col+'"/>'
+ if(i===current()||rows.every((q,j)=>j===i||q.actual!==null||Math.abs(x(q.target)-cx)>22)){
+ d+='<circle cx="'+cx+'" cy="24" r="11" fill="'+col+'"/>'+text(cx,28,i+1,'#102e38',700)
+ }
+ })
+ d+=text(w/2,123,'Distance from shoulder (cm)','#d1e5ea')
+ $('map').innerHTML=d+'</g></svg>'
+}
+function render(){
+ const {v,lo,hi,rows,mode}=state,i=current(),all=recorded(),outside=all.filter(p=>p<lo||p>hi).length
+ $('origin').textContent=$('badge').textContent==='Custom plan'?'Your plan · Verify each placement before use.':$('badge').textContent+' from simulation · Set your own limits before using a physical arm.'
+ $('measurements').textContent='Edit '+all.length+' distances · '+lo+'–'+hi+' cm'
+ for(const m of ['gap','fixed']){$(m+'button').setAttribute('aria-pressed',m===mode);$(m+'button').disabled=dirty}
+ $('title').textContent=names[mode]+' · '+rows.length+' target'+(rows.length===1?'':'s')
+ $('nrecord').textContent=all.length+' recorded'
+ $('step').textContent=i===-1?'Checklist complete':'Record next  /  '+(i+1)+' of '+rows.length
+ $('distance').innerHTML=i===-1?'Done':rows[i].target.toFixed(1)+' <span>cm</span>'
+ $('explain').textContent=i===-1?(rows.length?'Save the measurements or make a new plan.':'Every distance on this grid is already covered.'):
+ 'Place the cube’s center this far from the shoulder axis. Demonstrate a pickup and lift.'
+ drawMap()
+ $('desc').textContent=(mode==='gap'?'Each step fills the biggest remaining gap. The gap is measured to the closest recorded or earlier planned reach.':'Start here for four attempts. The targets span your range, even if you already covered a spot. Choose Fill gaps to account for earlier recordings.')+(outside?' '+outside+' past distances are outside the ruler. They still count in the calculation.':'')
+ $('tasks').innerHTML=rows.map((t,j)=>{
+ const done=t.actual!==null
+ return '<div class="task '+(done?'done':j===i?'current':'')+'"><span class="number">'+(done?'✓':j+1)+'</span><strong>'+t.target.toFixed(1)+' cm</strong><span class="small">'+(done?'Recorded at '+fmt(t.actual)+' cm':Number.isFinite(t.gap)?'Gap of '+fmt(t.gap)+' cm':'First point')+'</span><button class="lite" data-id="'+j+'" aria-label="'+(done?'Undo recording':'Log distance')+' for step '+(j+1)+'">'+(done?'Undo':'Log')+'</button></div>'
+ }).join('')
+ document.querySelectorAll('#tasks button').forEach(b=>b.onclick=()=>log(+b.dataset.id))
+ for(const a of ['export','observations','print'])$(a).disabled=dirty
+ $('observations').disabled=dirty||!all.length
+}
+function update(){
+ $('points').value=recorded().join(', ');$('logger').hidden=true;editing=-1;render()
+}
+function log(i){
+ if(dirty)return
+ if(state.rows[i].actual!==null){state.rows[i].actual=null;update();return}
+ editing=i;$('logtitle').textContent='Add recording '+(i+1)
+ $('logger').hidden=false;error('','logerr');$('actual').value=state.rows[i].target.toFixed(1);$('actual').focus();$('actual').select()
+}
+$('confirm').onclick=()=>{
+ if(editing<0||dirty)return
+ const x=+$('actual').value
+ if(!(x>=state.lo&&x<=state.hi)){error('Enter a distance inside your working range.','logerr');return}
+ state.rows[editing].actual=x;update()
+}
+$('cancel').onclick=()=>{editing=-1;$('logger').hidden=true}
+$('actual').onkeydown=e=>{if(e.key==='Enter')$('confirm').click();if(e.key==='Escape')$('cancel').click()}
+function save(filename,rows){
+ const link=document.createElement('a')
+ const u=URL.createObjectURL(new Blob([rows.map(r=>r.join(',')).join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}))
+ link.href=u;link.download=filename;document.body.appendChild(link);link.click();link.remove()
+ setTimeout(()=>URL.revokeObjectURL(u),5000)
+}
+$('export').onclick=()=>save('Nightbench-plan.csv',[['order','target_cm','nearest_cm','measured_cm','status','plan','min_cm','max_cm'],...state.rows.map((r,i)=>[i+1,r.target,Number.isFinite(r.gap)?r.gap.toFixed(4):'',r.actual??'',r.actual===null?'planned':'recorded',state.mode,state.lo,state.hi])])
+$('observations').onclick=()=>save('Nightbench-recordings.csv',[['distance_cm'],...recorded().map(p=>[p])])
+function sheet(){
+ const {rows,v,mode,lo,hi}=state
+ $('sheetAbout').textContent=names[mode]+'    /    '+v.length+' starting attempts    /    '+lo+'–'+hi+' cm    /    Date _________________'
+ $('sheetRows').innerHTML=rows.map((r,i)=>'<div><span>'+(r.actual===null?'□':'✓')+' &nbsp; '+(i+1)+'. &nbsp; <b>'+r.target.toFixed(1)+' cm</b></span><span>Actual &nbsp;'+(r.actual===null?'________':fmt(r.actual))+' cm</span></div>').join('')
+ $('ruler').hidden=hi>46
+ $('strips').innerHTML=[0,15,30].map((origin,idx)=>{
+  const x=i=>7+i
+  const start=idx===0?1:7,stop=idx===2?173:167
+  let d='<svg width="174mm" height="25mm" viewBox="0 0 174 25" xmlns="http://www.w3.org/2000/svg"><rect x="'+start+'" y="0.5" width="'+(stop-start)+'" height="24" fill="none" stroke="#35474a" stroke-width="0.16" stroke-dasharray="1 0.7"/>'
+  d+='<text x="26" y="21" font-size="3" font-weight="bold" fill="#263c44">NIGHTBENCH    /    '+['A','B','C'][idx]+'   ·   '+origin+'–'+(origin+16)+' cm</text>'
+  for(let j=0;j<=160;j++){
+   const xx=x(j),major=j%10===0
+   d+='<path d="M'+xx+' 1v'+(major?6:j%5===0?4:2)+'" stroke="#102e38" stroke-width="'+(major?.35:.17)+'"/>'
+   if(major)d+='<text x="'+xx+'" y="10.5" font-size="3.1" font-weight="bold" text-anchor="middle">'+(origin+j/10)+'</text>'
+  }
+  if(idx>0)d+='<path d="M17 1v23" stroke="#667f82" stroke-width="0.15" stroke-dasharray="0.65 0.7"/>'
+  if(idx<2)d+='<path d="M157 1v23" stroke="#667f82" stroke-width="0.15" stroke-dasharray="0.65 0.7"/>'
+  for(const {target:t} of rows){
+    if(t<origin||t>origin+16)continue
+    const pos=x(Math.round((t-origin)*10))
+    d+='<path d="M'+pos+' 6.5v7m0 -3.2l-1.3 3.2h2.6Z" stroke="#006858" stroke-width=".22" fill="#006858" transform="translate(0 4.3)"/>'
+  }
+  return d+'</svg>'
+ }).join('')
+}
+
+$('print').onclick=()=>{sheet();$('sheet').hidden=false;window.print();$('sheet').hidden=true}
+window.addEventListener('beforeprint',()=>{if(!$('planner').hidden&&state&&!dirty){sheet();$('sheet').hidden=false}})
+window.addEventListener('afterprint',()=>{$('sheet').hidden=true})
+window.addEventListener('resize',()=>{if(!$('planner').hidden&&state)drawMap()})
+if(window.ResizeObserver)new ResizeObserver(()=>{if(!$('planner').hidden&&state)drawMap()}).observe($('map'))
+function result(){
+ const phase=$('phase').value,q=+$('criterion').value,contrast=$('contrast').value
+ const [a,b]=contrast.split('-'),r=data[phase],p=r.pairs[contrast]
+ const primary=phase==='exact'&&q===0&&contrast==='gap-random'
+ const [lo,hi]=p.interval[q],n=p.gains[q]-p.lost[q]
+ $('setting').textContent=phase==='exact'?'A simulated teacher made new attempts at the requested distances. The student knew the cube’s starting coordinates and had to do the lift itself.':
+ phase==='noise'?'Same controllers, same scenes. Here the students received slightly inaccurate starting coordinates. We added random position error with a standard deviation of 5 mm on each horizontal axis.':
+ 'A separate check using 50 previously recorded demonstrations. We picked the nearest available recording for each target and tested the trained arms on fresh scenes. No new demonstrations were recorded in this check.'
+ $('bars').innerHTML=['before','random','fixed','gap'].map(m=>{
+ const hit=r.hits[m][q]
+ return '<div><div class="barlabel"><span>'+names[m]+' <small>· '+(m==='before'?8:12)+'</small></span><span><small>'+hit+' / 1920 &nbsp;</small> '+pct(hit)+'</span></div><div class="track"><div class="fill bg-'+m+'" style="width:'+pct(hit)+'"></div></div></div>'
+ }).join('')
+ $('delta').innerHTML='<div class="bigdelta">'+pp(p.delta[q])+'</div><b>percentage points</b><p style="margin-top:8px">'+Math.abs(n)+' '+(n<0?'fewer':n>0?'more':'net')+' lifts in 1,920 attempts</p>'
+ $('verdict').textContent='Estimated 95% interval from '+pp(lo)+' to '+pp(hi)+' points. '+(lo>0?'The first plan led on this test.':hi<0?'The second plan led on this test.':'The test leaves the winner uncertain.')
+ $('testnote').textContent=(primary?'Planned main comparison. ':'Exploratory comparison. ')+names[a]+' succeeded alone on '+p.gains[q]+' scenes. '+names[b]+' succeeded alone on '+p.lost[q]+'. Both had the same outcome on '+(1920-p.gains[q]-p.lost[q])+'.'
+ $('blocksummary').textContent='Across 24 starting sets, '+names[a]+' beat '+names[b]+' on '+p.wins[q]+', tied on '+p.ties[q]+' and lost on '+p.losses[q]+'.'
+ $('blocks').innerHTML=r.blocks[a].map((row,i)=>{
+ const d=row[q]-r.blocks[b][i][q]
+ return '<button class="box '+(d>0?'win':d<0?'loss':'tie')+'" aria-label="Set '+(i+1)+', difference '+d+' lifts" aria-pressed="'+(currentBlock===i)+'" data-block="'+i+'"><small>'+String(i+1).padStart(2,'0')+'</small>'+signed(d,0)+'</button>'
+ }).join('')
+ document.querySelectorAll('[data-block]').forEach(el=>el.onclick=()=>{currentBlock=+el.dataset.block;result();document.querySelector('[data-block="'+currentBlock+'"]').focus({preventScroll:true})})
+ const readings=data.examples[phase==='archive'?'archive':'new'][currentBlock].map(s=>(+s).toFixed(1))
+ $('blockdetail').innerHTML='<strong>Set '+(currentBlock+1)+' · '+names[a]+' '+r.blocks[a][currentBlock][q]+'/80 &nbsp; · &nbsp; '+names[b]+' '+r.blocks[b][currentBlock][q]+'/80</strong><p style="margin-top:5px">The eight starting distances were '+readings.join(', ')+' cm.</p>'
+ const cs=data.additions[phase==='archive'?'archive':'new'][currentBlock]
+ $('comparepoints').innerHTML=['gap','random','fixed'].map(k=>'<p><b>'+names[k]+'</b> &nbsp; '+cs[k].map(([cm,fail])=>cm.toFixed(2)+(fail?'*':'')).join(' · ')+'</p>').join('')
+ $('byreach').innerHTML=r.quartiles.map((bin,i)=>{
+ const diff=bin.hits[a][q]-bin.hits[b][q]
+ return '<div class="barlabel sep"><span>'+['Nearest','Near middle','Far middle','Farthest'][i]+' <small>· '+bin.low.toFixed(1)+'–'+bin.high.toFixed(1)+' cm</small></span><span>'+signed(diff,0)+' <small>('+bin.hits[a][q]+' vs. '+bin.hits[b][q]+')</small></span></div>'
+ }).join('')
+}
+for(let id of ['phase','criterion','contrast'])$(id).onchange=result
+$('tryset').onclick=()=>{panel('planner');loadExample(currentBlock,$('phase').value==='archive',$('contrast').value.startsWith('fixed')?'fixed':'gap')}
+$('teaser').textContent=data.teaser
+$('interpret').textContent=data.interpret
+$('sensitive').textContent=data.sensitive||''
+result();loadExample()
+</script>
+</body>
+</html>

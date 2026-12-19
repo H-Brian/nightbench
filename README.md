@@ -4,6 +4,22 @@
 
 [Explore the findings](evidence/README.md) · [Try the data checker](https://huggingface.co/spaces/H-Brian/nightbench) · [Learn how training works](#how-does-a-robot-learn-to-pick-up-a-cube) · [Run a check](#which-tool-should-i-use)
 
+## Where should you put the cube for the next four pickups?
+
+**New experiment · SO-101 in simulation.** Suppose you’ve already recorded eight pickups. With time for four more, should you place the cube at random, spread the four positions evenly or fill gaps in the distances you’ve tried?
+
+| Four extra recordings | Successful simulated lifts |
+| --- | ---: |
+| Random placements | 1,813 of 1,920 (94.4%) |
+| Evenly spaced distances | 1,886 of 1,920 (98.2%) |
+| Fill gaps in earlier recordings | 1,888 of 1,920 (98.3%) |
+
+**Try even spacing first.** The personalized plan beat random by 75 lifts, but its two-lift lead over even spacing was inconclusive. Even spacing won in a separate comparison using archived demonstrations. The simulated student was given the cube’s position. We haven’t tested this advice on a physical arm or with a camera model.
+
+[Try the planner in the Space](https://huggingface.co/spaces/H-Brian/nightbench) · [Download the offline planner](https://raw.githubusercontent.com/H-Brian/nightbench/main/experiments/so101-next/Nightbench-Next.html) · [Watch two matched trials](experiments/so101-next/Nightbench-Next.mp4) · [See the code and results](experiments/so101-next/)
+
+Enter the distances you’ve recorded and your preferred working range. The planner gives you a printable checklist with a ruler. It needs no model or success labels. [Browse the other experimental reports](experiments/).
+
 ## Would you train on all 640 attempts or keep the best 160?
 
 We trained a simulated robot arm to push a cube to a target by copying recorded attempts, called demonstrations. Then we tried each trained model on the same new starting positions. All groups got the same number of training steps.
@@ -26,7 +42,7 @@ These numbers cover ten training runs per group on the same 80 layouts, all in s
 - **The success rule.** The same controller scored differently in two simulators. [Change how close the cube must finish](evidence/README.md#try-it-in-a-minute) and see what happens.
 - **The way data is prepared.** [Four arm datasets](evidence/scaling/README.md) show why giving training a peek at test data can change a calculation while barely moving the average score.
 
-Each [finding](evidence/README.md) says what was measured, where it applies and how to check it. Some are new experiments. Others are checks of published numbers or model settings. [The next question](evidence/README.md#does-the-advice-travel) is whether the same lessons apply when an arm has to grasp and lift an object.
+Each [finding](evidence/README.md) says what was measured, where it applies and how to check it. Some are new experiments. Others are checks of published numbers or model settings. Our [exploratory SO-101 studies](experiments/) look at the related challenge of grasping and lifting an object.
 
 ## How does a robot learn to pick up a cube?
 
@@ -169,7 +185,7 @@ Two development examples illustrate the difference.
 
 On sorting, each method recovered all 50 groups in the publisher’s source map. The nine-frame threshold was chosen after inspecting this collection. The publisher kept a complete recording together for validation. The check illustrates a risk when creating a new split. On the mug data, the publisher's source map is essential because both methods missed those connections.
 
-To reproduce the sorting comparison, run the optional example below. It downloads four pinned public files (about 7 MB) into a temporary directory, verifies their digests and compares the inferred groups to the publisher's map. No recordings or third-party data are included in this repository.
+To reproduce the sorting comparison, run the optional example below. It downloads four pinned public files (about 7 MB) into a temporary directory, verifies their digests and compares the inferred groups to the publisher's map. The sorting example downloads the source files as needed.
 
 ```sh
 python examples/verify_sorting.py
