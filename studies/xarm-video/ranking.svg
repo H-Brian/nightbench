@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 484" width="960" height="484" role="img">
+<title>Accuracy of two video classifiers on the same xArm attempts</title>
+<desc>The final-frame model leads on familiar examples. The eight-frame model leads on unseen examples.</desc>
+<rect width="960" height="484" rx="16" fill="#f3f7f8"/>
+<g font-family="Arial, Liberation Sans, sans-serif" fill="#112e3d">
+<text x="38" y="52" font-weight="700" font-size="31">Which model judged more attempts correctly?</text>
+<text x="39" y="87" fill="#415e70" font-size="22">Accuracy on the same 798 xArm videos across three model initializations</text>
+<path d="M38 111H922" stroke="#b9ced5"/>
+<text x="285" y="153" text-anchor="middle" font-weight="700" font-size="24">Copy in training</text>
+<path d="M285 178V449" stroke="#bdd1d8" stroke-width="2"/>
+<text x="675" y="153" text-anchor="middle" font-weight="700" font-size="24">No copy in training</text>
+<path d="M675 178V449" stroke="#bdd1d8" stroke-width="2"/>
+<path d="M285 193L675 425" stroke="#006c61" stroke-width="6" fill="none"/>
+<circle cx="285" cy="193" r="10" fill="#006c61"/>
+<text x="261" y="202" text-anchor="end" fill="#006c61" font-size="28" font-weight="700">86.22%</text>
+<text x="144.0" y="200" text-anchor="end" fill="#006c61" font-size="20">Final frame</text>
+<circle cx="675" cy="425" r="10" fill="#006c61"/>
+<text x="699" y="434" text-anchor="start" fill="#006c61" font-size="28" font-weight="700">83.00%</text>
+<text x="816.0" y="432" text-anchor="start" fill="#006c61" font-size="20">Final frame</text>
+<path d="M285 257L675 299" stroke="#3b50a1" stroke-width="6" fill="none"/>
+<rect x="276" y="248" width="18" height="18" fill="#3b50a1"/>
+<text x="261" y="266" text-anchor="end" fill="#3b50a1" font-size="28" font-weight="700">85.34%</text>
+<text x="144.0" y="264" text-anchor="end" fill="#3b50a1" font-size="20">Eight frames</text>
+<rect x="666" y="290" width="18" height="18" fill="#3b50a1"/>
+<text x="699" y="308" text-anchor="start" fill="#3b50a1" font-size="28" font-weight="700">84.75%</text>
+<text x="816.0" y="306" text-anchor="start" fill="#3b50a1" font-size="20">Eight frames</text>
+</g>
+</svg>
