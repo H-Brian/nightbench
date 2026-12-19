@@ -1,0 +1,7 @@
+model,dataset,seed,n,archived_acc,retrained_acc,decision_changes,mean_abs_probability_difference,published_best_epoch,cpu_best_epoch
+logreg,combo,0,160,0.875,0.875,0,0.0008649549825349822,21,21
+logreg,combo,1,160,0.85625,0.85625,0,0.0007241669954964891,14,14
+logreg,combo,2,160,0.88125,0.88125,0,0.0008477222989313304,21,21
+logreg,push,0,80,0.8,0.8,0,0.0006990892172325403,10,10
+logreg,push,1,80,0.775,0.775,0,0.009925651489174925,27,24
+logreg,push,2,80,0.775,0.775,0,0.00067306769778952,16,16
