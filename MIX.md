@@ -6,7 +6,7 @@
 
 For example, a *reward* is a score attached to a step of a task. Two copies of the same movement can have different rewards. A model learning from those scores would receive different guidance depending on which copy you chose.
 
-Mix is experimental and leaves your files untouched. Use [nightbench check](README.md#check-a-split) for clips that overlap at their edges within a dataset.
+Mix is experimental and leaves your files untouched. Use [nightbench check](TOOLS.md#check-a-split) for clips that overlap at their edges within a dataset.
 
 ## Start with local files
 

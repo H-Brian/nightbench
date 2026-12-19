@@ -1,0 +1,33 @@
+{
+  "search_results": 400,
+  "excluded_before_scan": {
+    "missing_root_layout": 269,
+    "not_public_or_enabled": 3
+  },
+  "v3_layouts": 128,
+  "at_least_100_episodes": 85,
+  "video_over_budget": 36,
+  "mix_over_budget": 59,
+  "excluded_after_validation": {
+    "so101-065/video": "Mixed camera frame rates are unsupported."
+  },
+  "video": {
+    "datasets": 48,
+    "episodes": 92640
+  },
+  "video_overlap_pairs_by_dataset": {},
+  "mix": {
+    "datasets": 26,
+    "episodes": 26559,
+    "excluded_episodes": 1
+  },
+  "mix_possible_dataset_pairs": 325,
+  "mix_cross_namespace_pairs": 308,
+  "mix_cross_namespace_pairs_same_fps_and_widths": 259,
+  "mix_cross_namespace_pairs_with_matches": 0,
+  "mix_datasets_sharing_motion": 2,
+  "mix_distinct_shared_motions": 249,
+  "mix_pair_counts": {
+    "so101-070 + so101-097": 249
+  }
+}

@@ -6,7 +6,9 @@ These early studies test decisions you can make while recording or selecting rob
 
 [**Nightbench Next**](so101-next/) suggests where to place a cube for the next few SO-101 pickups. Start with **even spacing**. Use **Fill gaps** to tailor the next distances to the ones you have already covered. The planner works before training a model and uses no success labels.
 
-In our simulator, both plans beat four more randomly placed attempts. They were too close to pick a winner on fresh recordings. Even spacing performed better when we selected from the original archive. The planner only considers distance. The model knows the cube’s initial position and cannot correct a slip.
+In the main simulation, filling gaps produced 1,888 lifts in 1,920 attempts. Even spacing produced 1,886 and random placement 1,813. The estimated difference between the two structured plans was +0.10 percentage points, with a 95% interval from −0.42 to +0.57. That leaves the advantage of personalization unresolved. Even spacing did better when choosing from the archive.
+
+[Stanford’s Mulligan](https://mulligan.page/) already uses distant starting states to improve coverage. We tested a simplified, distance-only approach. The model was given the cube’s starting coordinates. We have not tested this on a camera-based policy or physical arm.
 
 - [Planner and code](so101-next/) · [Placement choices](so101-next/collection.csv) · [23,040 trial outcomes](so101-next/trials.csv)
 - [Two replays with opposite outcomes](so101-next/Nightbench-Next.mp4) · [Protocol](so101-next/plan.md)
