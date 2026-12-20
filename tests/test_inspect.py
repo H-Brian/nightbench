@@ -9,14 +9,14 @@ import tempfile
 import unittest
 
 from nightbench.cli import main
-from nightbench.preflight import preflight, describe
-from nightbench.preflight_demo import example
+from nightbench.inspector import inspect_dataset, describe
+from nightbench.inspect_demo import example
 
 
 def invoke(*args):
     out, err = io.StringIO(), io.StringIO()
     with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
-        code = main(["preflight", *map(str, args)])
+        code = main(["inspect", *map(str, args)])
     return code, out.getvalue(), err.getvalue()
 
 
@@ -32,7 +32,7 @@ def contents(path):
     }
 
 
-class Preflight(unittest.TestCase):
+class InspectCommand(unittest.TestCase):
     def setUp(self):
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
@@ -44,7 +44,7 @@ class Preflight(unittest.TestCase):
 
     def test_read_only_and_explanations(self):
         before = contents(self.root)
-        result = preflight(self.root, split=self.split)
+        result = inspect_dataset(self.root, split=self.split)
         self.assertEqual(contents(self.root), before)
         rows = checks(result)
         self.assertEqual(len(rows), 8)
@@ -65,7 +65,9 @@ class Preflight(unittest.TestCase):
         doc = json.loads(output)
         self.assertTrue(doc["synthetic"])
         self.assertEqual(doc["counts"]["review"], 4)
-        self.assertEqual(invoke(self.root)[0], 0)
+        status, text, err = invoke(self.root)
+        self.assertEqual((status, err), (0, ""))
+        self.assertIn("Nightbench Inspect", text)
 
     def test_malformed_split(self):
         self.split.write_text('{"train":[0],"evaluation":[44]}')
@@ -83,7 +85,7 @@ class Preflight(unittest.TestCase):
             FROM range(2) AS ep(i) CROSS JOIN range(40) AS frame(j)""").write_parquet(
                 str(data)
             )
-        r = checks(preflight(self.root, split=self.split))
+        r = checks(inspect_dataset(self.root, split=self.split))
         self.assertEqual(r["duplicates"]["status"], "clear")
         self.assertEqual(r["split"]["status"], "uncertain")
         self.assertTrue(r["split"]["details"]["short_spans"])
@@ -95,7 +97,7 @@ class Preflight(unittest.TestCase):
             "checks": [{"id": "repeated_frames", "status": "skipped"}],
             "counts": {"review": 0, "uncertain": 0, "skipped": 1, "error": 0},
         }
-        with patch("nightbench.preflight.preflight", return_value=sample):
+        with patch("nightbench.inspector.inspect_dataset", return_value=sample):
             self.assertEqual(
                 invoke(self.root, "--format", "json", "--fail-on-review")[0], 0
             )
@@ -119,20 +121,20 @@ class Preflight(unittest.TestCase):
 
     def test_missing_stats(self):
         (self.meta / "stats.json").unlink()
-        r = checks(preflight(self.root))
+        r = checks(inspect_dataset(self.root))
         self.assertEqual(r["constant_stats"]["status"], "skipped")
         self.assertEqual(r["timing"]["status"], "review")
 
     def test_metadata_only(self):
         (self.root / "data/demo.parquet").unlink()
-        r = checks(preflight(self.root, split=self.split))
+        r = checks(inspect_dataset(self.root, split=self.split))
         self.assertEqual(r["split"]["status"], "uncertain")
         self.assertEqual(r["duplicates"]["status"], "skipped")
         self.assertEqual(r["timing"]["status"], "review")
 
     def test_trajectory_only(self):
         (self.meta / "episodes/demo.parquet").unlink()
-        r = checks(preflight(self.root))
+        r = checks(inspect_dataset(self.root))
         self.assertEqual(r["overlap"]["status"], "skipped")
         self.assertEqual(r["timing"]["status"], "skipped")
         self.assertEqual(r["constant_stats"]["status"], "review")
@@ -173,12 +175,13 @@ class Preflight(unittest.TestCase):
         )
         prep = self.root / "policy_preprocessor.json"
         prep.write_text(json.dumps({"steps": [{"config": {"rename_map": {a: b}}}]}))
-        res = checks(preflight(self.root, model=self.root))["model"]
+        res = checks(inspect_dataset(self.root, model=self.root))["model"]
         self.assertEqual(res["status"], "review")
         self.assertEqual(res["details"]["unmatched_inputs"], [c])
         cfg.write_text(json.dumps({"input_features": {b: {"type": "VISUAL"}}}))
         self.assertEqual(
-            checks(preflight(self.root, model=self.root))["model"]["status"], "clear"
+            checks(inspect_dataset(self.root, model=self.root))["model"]["status"],
+            "clear",
         )
         prep.write_text('{"steps":[{"config":{"rename_map":[]}}]}')
         self.assertEqual(invoke(self.root, "--model", self.root)[0], 2)

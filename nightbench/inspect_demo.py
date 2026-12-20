@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 
 import duckdb
 
-from .preflight import preflight
+from .inspector import inspect_dataset
 
 
 def example(root):
@@ -52,4 +52,4 @@ def synthetic():
     with TemporaryDirectory() as folder:
         root = Path(folder)
         example(root)
-        return dict(synthetic=True, **preflight(root, split=root / "split.json"))
+        return dict(synthetic=True, **inspect_dataset(root, split=root / "split.json"))

@@ -1,4 +1,4 @@
-"""Exercise the local constant-channel preflight with synthetic Parquet files."""
+"""Exercise the local constant-channel check with synthetic Parquet files."""
 
 import json
 import unittest
@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 
 import duckdb
 
-from nightbench.preflight_stats import check_stats
+from nightbench.inspect_stats import check_stats
 
 
 class ConstantStatsTests(unittest.TestCase):

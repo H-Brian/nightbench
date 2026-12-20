@@ -200,8 +200,10 @@ def _model(model, info):
     )
 
 
-def preflight(root, *, split=None, model=None, decode=False, views=None, sample=3):
-    from .preflight_stats import check_stats
+def inspect_dataset(
+    root, *, split=None, model=None, decode=False, views=None, sample=3
+):
+    from .inspect_stats import check_stats
 
     if type(sample) is not int or not 1 <= sample <= 32:
         raise ValueError("Sample must be between 1 and 32")
@@ -335,7 +337,7 @@ def preflight(root, *, split=None, model=None, decode=False, views=None, sample=
         )
     )
     if decode and cameras and episodes:
-        from .preflight_video import check_videos
+        from .inspect_video import check_videos
 
         rows.extend(check_videos(root, info, episodes, views=views, sample=sample))
     else:
@@ -367,7 +369,7 @@ def preflight(root, *, split=None, model=None, decode=False, views=None, sample=
 
 
 def describe(report):
-    head = f"Nightbench preflight  |  {report['episodes']} episodes  ·  {report['frames']:,} rows"
+    head = f"Nightbench Inspect  |  {report['episodes']} episodes  ·  {report['frames']:,} rows"
     lines = [head + ("  ·  Synthetic demo" if report.get("synthetic") else "")]
     for row in report["checks"]:
         lines.append(

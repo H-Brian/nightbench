@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 import numpy as np
 
-from nightbench.preflight_video import check_videos
+from nightbench.inspect_video import check_videos
 
 WRIST = "observation.images.wrist"
 FRONT = "observation.images.front"

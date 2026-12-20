@@ -1,6 +1,6 @@
 # Nightbench tools
 
-**Before training on one dataset**, [run Preflight](PREFLIGHT.md) with `nightbench preflight ./my-dataset --video`. It checks recording times, saved sensor statistics and a sample of pictures. [Try a numbered recording](https://rumirobotics.com/preflight/) without installing anything.
+**Before training on one dataset**, [run Inspect](INSPECT.md) with `nightbench inspect ./my-dataset --video`. It checks recording times, saved sensor statistics and a sample of pictures. [Try a numbered recording](https://rumirobotics.com/inspect/) without installing anything.
 
 **Check a LeRobot split before publishing a benchmark, or audit a training mixture before merging datasets.** Nightbench shows which clips share frames, which movements you would sample twice and whether the same motion has different labels. It runs locally on a CPU and leaves the recordings untouched.
 
@@ -27,7 +27,7 @@ One recording can become several short demonstrations, or *episodes*. If you tra
 
 | Your question | Start here | What it checks |
 |---|---|---|
-| Which recordings should I inspect first? | [Preflight](PREFLIGHT.md) | Checks timing, constant readings, repeated movements and optional video, model and split inputs. |
+| Which recordings should I inspect first? | [Inspect](INSPECT.md) | Checks timing, constant readings, repeated movements and optional video, model and split inputs. |
 | Did I cut one recording into overlapping clips? | [Split checker](#check-a-split) | Looks for shared video intervals or an exact sequence of movements at clip edges. |
 | Could these clips be neighbors even without shared frames? | [Continuity experiment](examples/CONTINUITY.md) | Lists possible joins for manual review. It cannot create a split or trigger an overlap failure. |
 | What will another dataset add? | [Mix](MIX.md) | Compares the robot’s positions and commands from start to finish. Shows which whole episodes repeat and how often they would be sampled. |
@@ -157,7 +157,7 @@ Choose based on the evidence you have. The links point to the implementation or 
 
 ## Contributing
 
-For Preflight, [report what you saw](https://github.com/H-Brian/nightbench/issues/new?template=preflight.md). Include the check, the part of the recording it covered and what evidence helped you decide. [Preview the questions](.github/ISSUE_TEMPLATE/preflight.md). A physical trial is optional.
+For Inspect, [report what you saw](https://github.com/H-Brian/nightbench/issues/new?template=inspect.md). Include the check, the part of the recording it covered and what evidence helped you decide. [Preview the questions](.github/ISSUE_TEMPLATE/inspect.md). A physical trial is optional.
 
 If the checker misses a join or groups unrelated clips, please open an issue with the method, expected grouping and a small synthetic example or a public dataset revision. Please leave private demonstrations and identifying paths out of reports.
 

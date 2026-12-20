@@ -2,17 +2,17 @@
 
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
 
-## Check Preflight and the one-frame replay
+## Verify Nightbench Inspect and the one-frame replay
 
 ```sh
 python -m pip install '.[video]'
-nightbench preflight --demo
-python -m unittest discover -s tests -p 'test_preflight*.py'
-python experiments/preflight_comparison/test_comparison.py
+nightbench inspect --demo
+python -m unittest discover -s tests -p 'test_inspect*.py'
+python experiments/inspect_comparison/test_comparison.py
 (cd experiments/camera_slots && python -m unittest test_lag)
 ```
 
-These commands exercise the local checks and verify saved measurements. For fresh measurements follow the separate environment instructions for [eight numbered recordings and three tools](experiments/preflight_comparison/) and [20 predictions from a released model](experiments/camera_slots/LAG.md).
+These commands exercise the local checks and verify saved measurements. For fresh measurements follow the separate environment instructions for [eight numbered recordings and three tools](experiments/inspect_comparison/) and [20 predictions from a released model](experiments/camera_slots/LAG.md).
 
 ## Rerun the recording study from the pinned inputs
 

@@ -16,7 +16,7 @@ In a [simulated pickup study](experiments/so101-next/), four evenly spaced demon
 
 In a [follow-up on unused camera inputs](experiments/camera_slots/), supplying a black picture changed the first shoulder target by a median 25.4° across 12 starts. In 20 separate simulated starts, the arm held the cube up 7 times with two images and 0 times with black added. On a second release, the command change exceeded a fresh random draw in 9 of 10 recorded windows. We have no task outcomes for that model. We are keeping this as a reproducible comparison until we have evidence that builders need a separate tool.
 
-A smaller change gave a different result. When we [advanced one camera by one frame](experiments/camera_slots/LAG.md), arm prediction error increased in five of ten windows and decreased in five. We keep the [recording check](experiments/preflight_comparison/) separate from claims about model performance. The next practical test is whether a builder can use [Preflight](PREFLIGHT.md) to identify a specific recording problem and decide what to do about it.
+A smaller change gave a different result. When we [advanced one camera by one frame](experiments/camera_slots/LAG.md), arm prediction error increased in five of ten windows and decreased in five. We keep the [recording check](experiments/inspect_comparison/) separate from claims about model performance. The next practical test is whether a builder can use [Inspect](INSPECT.md) to identify a specific recording problem and decide what to do about it.
 
 ### Simulation and reality
 

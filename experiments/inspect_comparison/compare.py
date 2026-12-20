@@ -25,7 +25,7 @@ def compare(path):
     truth = observe(path)
     dx, d = cli("lerobot_doctor.cli", "check", path, "--json")
     lx, lint = cli("lerobot_lint.cli", path, "--json")
-    nx, n = cli("nightbench", "preflight", path, "--video", "--format", "json")
+    nx, n = cli("nightbench", "inspect", path, "--video", "--format", "json")
     assert d["total_episodes"] == lint["episodes_checked"] == n["episodes"] == 2
     assert d["total_frames"] == n["frames"] == 80 and n["counts"]["error"] == 0
     assert dx == int(d["summary"]["FAIL"] > 0) and lx == int(

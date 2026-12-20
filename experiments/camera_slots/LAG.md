@@ -9,7 +9,7 @@ Advancing the top view by one frame changed the predicted arm commands in all te
 | Gripper command shift from aligned plan | 0 | 0.0069 | 0.0251 |
 | Gripper error against recorded commands | 0.0406 | 0.0376 | 0.0329 |
 
-The small average improvement in arm error reverses if we leave out the largest difference, episode 37 at frame 216. Gripper error fell seven times and rose three times. **A lower error cannot verify camera timing.** Check timestamps and the recorder log before acting on [a warning about a missing picture](../preflight_comparison/).
+The small average improvement in arm error reverses if we leave out the largest difference, episode 37 at frame 216. Gripper error fell seven times and rose three times. **A lower error cannot verify camera timing.** Check timestamps and the recorder log before acting on [a warning about a missing picture](../inspect_comparison/).
 
 ## What changed?
 

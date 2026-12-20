@@ -1,7 +1,7 @@
 ---
-name: Nightbench Preflight field report
+name: Nightbench Inspect field report
 about: Share a useful warning, a false alarm or a missed problem in a recording
-title: "[Preflight] "
+title: "[Inspect] "
 ---
 
 <!-- Everything in this issue will be public. Share a short redacted summary.

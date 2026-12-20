@@ -58,5 +58,5 @@ cmp evidence.json "$work/results.json"
 ```sh
 lerobot-doctor check "$work/data/short" --json
 lerobot-lint "$work/data/short" --json
-nightbench preflight "$work/data/short" --video --format json
+nightbench inspect "$work/data/short" --video --format json
 ```

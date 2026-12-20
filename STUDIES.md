@@ -1,10 +1,10 @@
 # What we found in the recordings
 
-[Run Preflight](PREFLIGHT.md) · [Experiments](experiments/) · [Research agenda](RESEARCH.md) · [Back to the toolkit](README.md)
+[Run Inspect](INSPECT.md) · [Experiments](experiments/) · [Research agenda](RESEARCH.md) · [Back to the toolkit](README.md)
 
 ## When does a missing picture matter?
 
-In [eight controlled examples](experiments/preflight_comparison/), we put numbers in the pictures to see exactly what the training software returned. A loss at picture 6 shifted 34 of 40 pairs. Repeating a later picture hid the shortage while leaving 24 pairs wrong. A genuine pause raised the same repeat alert with no wrong pairs.
+In [eight controlled examples](experiments/inspect_comparison/), we put numbers in the pictures to see exactly what the training software returned. A loss at picture 6 shifted 34 of 40 pairs. Repeating a later picture hid the shortage while leaving 24 pairs wrong. A genuine pause raised the same repeat alert with no wrong pairs.
 
 A [separate SmolVLA replay](experiments/camera_slots/LAG.md) tested a hypothetical one-frame camera offset in a model that had already been trained. Arm prediction error rose five times and fell five times. That test cannot tell us what would happen if we trained on the damaged recording.
 

@@ -1,8 +1,8 @@
-# Nightbench Preflight
+# Nightbench Inspect
 
-**Which recordings should I inspect before training?** A robot learning by imitation sees examples of what to do in a particular scene. If a picture is missing, a perfectly valid command can come with the wrong scene. Preflight points to places worth opening in your video player.
+**Which recordings should I inspect before training?** A robot learning by imitation sees examples of what to do in a particular scene. If a picture is missing, a perfectly valid command can come with the wrong scene. Inspect points to places worth opening in your video player.
 
-[Try the numbered pictures](https://rumirobotics.com/preflight/) · [See the three-tool comparison](experiments/preflight_comparison/) · [More Nightbench tools](TOOLS.md)
+[Try the numbered pictures](https://rumirobotics.com/inspect/) · [See the three-tool comparison](experiments/inspect_comparison/) · [More Nightbench tools](TOOLS.md)
 
 ## Run the check
 
@@ -10,20 +10,20 @@ Use a Python 3.10+ environment with Git. From an existing checkout you can insta
 
 ```sh
 python -m pip install 'nightbench-split-check[video] @ git+https://github.com/H-Brian/nightbench.git@main'
-nightbench preflight --demo
+nightbench inspect --demo
 ```
 
 Choose **one** of these examples for a local LeRobot v3 folder. Use the directory containing `meta/info.json`. No uploads, model weights, graphics card or connected robot are needed. The checks leave the original files alone.
 
 ```sh
 # Read recording times, statistics and movements without opening the videos.
-nightbench preflight ./my-dataset
+nightbench inspect ./my-dataset
 
 # Also sample pictures. Use your own view names, wrist first.
-nightbench preflight ./my-dataset --video --views wrist front
+nightbench inspect ./my-dataset --video --views wrist front
 
 # Include model camera names and a proposed split. Save a detailed report.
-nightbench preflight ./my-dataset --video --sample 5 --model ./checkpoint --split split.json --format json > review.json
+nightbench inspect ./my-dataset --video --sample 5 --model ./checkpoint --split split.json --format json > review.json
 ```
 
 The optional split file lists episode numbers, for example `{"train":[0,2],"evaluation":[1]}`. An episode is one recorded demonstration. Unassigned episodes are counted separately.
@@ -65,14 +65,14 @@ The JSON report includes one row per check. For example, `repeated_frames.detail
 
 We numbered images in synthetic recordings and checked what LeRobot 0.7.1 actually put in a training batch. Only the known image numbers let us count incorrect pairs.
 
-| Recording | Commands with the wrong picture | What Preflight saw |
+| Recording | Commands with the wrong picture | What Inspect saw |
 |---|---:|---|
 | Original | 0 of 40 | No timing or repeat alert |
 | Drop picture 6 | 34 of 40 | A short video and a neighboring recording at risk |
 | Drop 6, repeat 30 | 24 of 40 | Normal length and a repeat at 30 |
 | Genuine pause | 0 of 40 | Normal length and a repeat at 30 |
 
-[Three tools on eight cases](experiments/preflight_comparison/) compares the different thresholds used by Nightbench, lerobot-doctor and lerobot-dataset-lint. The [earlier recorder test](experiments/video_boundary/) lost a picture later in the recording and produced 9 wrong pairs. Neither test measures how often this happens in the wild.
+[Three tools on eight cases](experiments/inspect_comparison/) compares the different thresholds used by Nightbench, lerobot-doctor and lerobot-dataset-lint. The [earlier recorder test](experiments/video_boundary/) lost a picture later in the recording and produced 9 wrong pairs. Neither test measures how often this happens in the wild.
 
 On three public datasets the packaged check reproduced [15 positive saved spreads across 51 constant channels](experiments/action_replay/#follow-up-on-current-source). The [wrist camera study](experiments/camera_sampling/) covers just three setups. Clips from a single setup are related.
 
