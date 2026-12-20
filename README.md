@@ -43,7 +43,9 @@ Nightbench is the open-source toolkit of [Rumi Robotics](https://rumirobotics.co
 
 [Study summaries](STUDIES.md) · [Research agenda](RESEARCH.md) · [Field Notes](FIELD_NOTES.md) · [Experiments](experiments/) · [Reproduce the results](REPRODUCING.md)
 
-## Have a result you can't reproduce?
+## Did a check change your decision?
+
+[Share a Preflight field report](https://github.com/H-Brian/nightbench/issues/new?template=preflight.md). A false alarm or a missed problem is useful too. You can report a recording check on its own or include existing simulator or physical trial counts separately.
 
 Contact Rumi Robotics at [hbriandev@proton.me](mailto:hbriandev@proton.me) or [share one public example](https://github.com/H-Brian/nightbench/issues/new). Include what you expected, what happened, the exact dataset or model revision and the decision it affects. Omit private recordings, credentials and personal file paths.
 

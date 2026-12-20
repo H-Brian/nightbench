@@ -157,6 +157,8 @@ Choose based on the evidence you have. The links point to the implementation or 
 
 ## Contributing
 
+For Preflight, [report what you saw](https://github.com/H-Brian/nightbench/issues/new?template=preflight.md). Include the check, the part of the recording it covered and what evidence helped you decide. [Preview the questions](.github/ISSUE_TEMPLATE/preflight.md). A physical trial is optional.
+
 If the checker misses a join or groups unrelated clips, please open an issue with the method, expected grouping and a small synthetic example or a public dataset revision. Please leave private demonstrations and identifying paths out of reports.
 
 Run the tests with `python -m unittest discover -s tests -v`. They use synthetic inputs and work offline.
