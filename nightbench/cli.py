@@ -1,4 +1,4 @@
-"""Audit LeRobot splits and training mixtures on a CPU."""
+"""Check LeRobot data, camera inputs, splits and training mixtures on a CPU."""
 
 import argparse
 import json
@@ -14,6 +14,43 @@ from .demo import demo
 def main(argv=None):
     cli = argparse.ArgumentParser(prog="nightbench", description=__doc__)
     subs = cli.add_subparsers(dest="command", required=True)
+    pre = subs.add_parser(
+        "preflight", help="Run a local LeRobot v3 review before training"
+    )
+    target = pre.add_mutually_exclusive_group(required=True)
+    target.add_argument("root", nargs="?", type=Path, help="One local dataset folder")
+    target.add_argument(
+        "--demo", action="store_true", help="Use synthetic data with known problems"
+    )
+    pre.add_argument(
+        "--split", type=Path, help="JSON with train and evaluation episode IDs"
+    )
+    pre.add_argument(
+        "--model",
+        type=Path,
+        help="Check camera names against local model configuration",
+    )
+    pre.add_argument(
+        "--video", action="store_true", help="Decode sample episodes with PyAV"
+    )
+    pre.add_argument(
+        "--views",
+        nargs=2,
+        metavar=("WRIST", "FIXED"),
+        help="Video keys in presumed wrist, fixed order",
+    )
+    pre.add_argument(
+        "--sample",
+        type=int,
+        metavar="N",
+        help="Sample up to N episodes for --video (1 to 32, default 3)",
+    )
+    pre.add_argument("--format", choices=["text", "json"], default="text")
+    pre.add_argument(
+        "--fail-on-review",
+        action="store_true",
+        help="Exit 1 on review, uncertainty or skipped requested video checks",
+    )
     subs.add_parser("demo", help="Run both checks on three synthetic clips")
     run = subs.add_parser("check", help="Inspect one local dataset and print JSON")
     run.add_argument("root", type=Path)
@@ -101,6 +138,47 @@ def main(argv=None):
     if args.command == "check" and args.fail_on_overlap and not args.split:
         cli.error("--fail-on-overlap requires --split")
     try:
+        if args.command == "preflight":
+            from .preflight import preflight, describe
+
+            if (args.views or args.sample is not None) and not args.video:
+                cli.error("--views and --sample require --video")
+            if args.demo:
+                if args.split or args.video or args.model:
+                    cli.error("--demo uses its own split and has no video or model")
+                from .preflight_demo import synthetic
+
+                report = synthetic()
+            else:
+                report = preflight(
+                    args.root,
+                    split=args.split,
+                    model=args.model,
+                    decode=args.video,
+                    views=args.views,
+                    sample=3 if args.sample is None else args.sample,
+                )
+            print(
+                describe(report)
+                if args.format == "text"
+                else json.dumps(report, indent=2, allow_nan=False)
+            )
+            counts = report["counts"]
+            if counts["error"]:
+                return 2
+            requested = {"repeated_frames"} if args.video else set()
+            if args.views:
+                requested.add("camera_order")
+            missing = any(
+                row["status"] == "skipped" and row["id"] in requested
+                for row in report["checks"]
+            )
+            return int(
+                bool(
+                    args.fail_on_review
+                    and (counts["review"] or counts["uncertain"] or missing)
+                )
+            )
         if args.command == "stress":
             from .stress import assess, describe
 

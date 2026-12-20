@@ -1,0 +1,398 @@
+{
+  "clean": {
+    "observed": {
+      "frames": 80,
+      "repeated_rgb_at": [],
+      "wrong": 0,
+      "first_wrong": null,
+      "last_wrong": null,
+      "last_picture": 39,
+      "constant": false,
+      "saved_std": 3.401315332560119
+    },
+    "doctor": {
+      "counts": {
+        "PASS": 10,
+        "WARN": 1,
+        "FAIL": 0
+      },
+      "flags": {
+        "Episode Health": "WARN"
+      }
+    },
+    "lint": {
+      "counts": {
+        "ERROR": 0,
+        "WARN": 0,
+        "INFO": 1
+      },
+      "rules": [
+        "INFO G001"
+      ]
+    },
+    "nightbench": {
+      "status": {
+        "timing": "clear",
+        "constant_stats": "clear",
+        "camera_order": "skipped",
+        "repeated_frames": "clear",
+        "duplicates": "clear",
+        "overlap": "clear",
+        "split": "skipped",
+        "model": "skipped"
+      },
+      "neighbor_risks": 0,
+      "compared_pairs": 78,
+      "repeats": 0,
+      "flagged_channels": 0
+    }
+  },
+  "short": {
+    "observed": {
+      "frames": 79,
+      "repeated_rgb_at": [],
+      "wrong": 34,
+      "first_wrong": 6,
+      "last_wrong": 39,
+      "last_picture": 100,
+      "constant": false,
+      "saved_std": 3.401315332560119
+    },
+    "doctor": {
+      "counts": {
+        "PASS": 10,
+        "WARN": 1,
+        "FAIL": 0
+      },
+      "flags": {
+        "Episode Health": "WARN"
+      }
+    },
+    "lint": {
+      "counts": {
+        "ERROR": 0,
+        "WARN": 0,
+        "INFO": 1
+      },
+      "rules": [
+        "INFO G001"
+      ]
+    },
+    "nightbench": {
+      "status": {
+        "timing": "review",
+        "constant_stats": "clear",
+        "camera_order": "skipped",
+        "repeated_frames": "uncertain",
+        "duplicates": "clear",
+        "overlap": "clear",
+        "split": "skipped",
+        "model": "skipped"
+      },
+      "neighbor_risks": 1,
+      "compared_pairs": 39,
+      "repeats": 0,
+      "flagged_channels": 0
+    }
+  },
+  "two": {
+    "observed": {
+      "frames": 78,
+      "repeated_rgb_at": [],
+      "wrong": 34,
+      "first_wrong": 6,
+      "last_wrong": 39,
+      "last_picture": 101,
+      "constant": false,
+      "saved_std": 3.401315332560119
+    },
+    "doctor": {
+      "counts": {
+        "PASS": 10,
+        "WARN": 1,
+        "FAIL": 0
+      },
+      "flags": {
+        "Episode Health": "WARN"
+      }
+    },
+    "lint": {
+      "counts": {
+        "ERROR": 1,
+        "WARN": 0,
+        "INFO": 1
+      },
+      "rules": [
+        "ERROR V002",
+        "INFO G001"
+      ]
+    },
+    "nightbench": {
+      "status": {
+        "timing": "review",
+        "constant_stats": "clear",
+        "camera_order": "skipped",
+        "repeated_frames": "uncertain",
+        "duplicates": "clear",
+        "overlap": "clear",
+        "split": "skipped",
+        "model": "skipped"
+      },
+      "neighbor_risks": 1,
+      "compared_pairs": 39,
+      "repeats": 0,
+      "flagged_channels": 0
+    }
+  },
+  "three": {
+    "observed": {
+      "frames": 77,
+      "repeated_rgb_at": [],
+      "wrong": 34,
+      "first_wrong": 6,
+      "last_wrong": 39,
+      "last_picture": 102,
+      "constant": false,
+      "saved_std": 3.401315332560119
+    },
+    "doctor": {
+      "counts": {
+        "PASS": 9,
+        "WARN": 2,
+        "FAIL": 0
+      },
+      "flags": {
+        "Video Integrity": "WARN",
+        "Episode Health": "WARN"
+      }
+    },
+    "lint": {
+      "counts": {
+        "ERROR": 1,
+        "WARN": 0,
+        "INFO": 1
+      },
+      "rules": [
+        "ERROR V002",
+        "INFO G001"
+      ]
+    },
+    "nightbench": {
+      "status": {
+        "timing": "review",
+        "constant_stats": "clear",
+        "camera_order": "skipped",
+        "repeated_frames": "uncertain",
+        "duplicates": "clear",
+        "overlap": "clear",
+        "split": "skipped",
+        "model": "skipped"
+      },
+      "neighbor_risks": 1,
+      "compared_pairs": 39,
+      "repeats": 0,
+      "flagged_channels": 0
+    }
+  },
+  "equal": {
+    "observed": {
+      "frames": 80,
+      "repeated_rgb_at": [
+        30
+      ],
+      "wrong": 24,
+      "first_wrong": 6,
+      "last_wrong": 29,
+      "last_picture": 39,
+      "constant": false,
+      "saved_std": 3.401315332560119
+    },
+    "doctor": {
+      "counts": {
+        "PASS": 10,
+        "WARN": 1,
+        "FAIL": 0
+      },
+      "flags": {
+        "Episode Health": "WARN"
+      }
+    },
+    "lint": {
+      "counts": {
+        "ERROR": 0,
+        "WARN": 0,
+        "INFO": 1
+      },
+      "rules": [
+        "INFO G001"
+      ]
+    },
+    "nightbench": {
+      "status": {
+        "timing": "clear",
+        "constant_stats": "clear",
+        "camera_order": "skipped",
+        "repeated_frames": "review",
+        "duplicates": "clear",
+        "overlap": "clear",
+        "split": "skipped",
+        "model": "skipped"
+      },
+      "neighbor_risks": 0,
+      "compared_pairs": 78,
+      "repeats": 1,
+      "flagged_channels": 0
+    }
+  },
+  "pause": {
+    "observed": {
+      "frames": 80,
+      "repeated_rgb_at": [
+        30
+      ],
+      "wrong": 0,
+      "first_wrong": null,
+      "last_wrong": null,
+      "last_picture": 39,
+      "constant": false,
+      "saved_std": 3.4021185364338424
+    },
+    "doctor": {
+      "counts": {
+        "PASS": 10,
+        "WARN": 1,
+        "FAIL": 0
+      },
+      "flags": {
+        "Episode Health": "WARN"
+      }
+    },
+    "lint": {
+      "counts": {
+        "ERROR": 0,
+        "WARN": 0,
+        "INFO": 1
+      },
+      "rules": [
+        "INFO G001"
+      ]
+    },
+    "nightbench": {
+      "status": {
+        "timing": "clear",
+        "constant_stats": "clear",
+        "camera_order": "skipped",
+        "repeated_frames": "review",
+        "duplicates": "clear",
+        "overlap": "clear",
+        "split": "skipped",
+        "model": "skipped"
+      },
+      "neighbor_risks": 0,
+      "compared_pairs": 78,
+      "repeats": 1,
+      "flagged_channels": 0
+    }
+  },
+  "parked": {
+    "observed": {
+      "frames": 80,
+      "repeated_rgb_at": [],
+      "wrong": 0,
+      "first_wrong": null,
+      "last_wrong": null,
+      "last_picture": 39,
+      "constant": true,
+      "saved_std": 0.0
+    },
+    "doctor": {
+      "counts": {
+        "PASS": 8,
+        "WARN": 3,
+        "FAIL": 0
+      },
+      "flags": {
+        "Data Distribution": "WARN",
+        "Episode Health": "WARN",
+        "Anomaly Detection": "WARN"
+      }
+    },
+    "lint": {
+      "counts": {
+        "ERROR": 0,
+        "WARN": 1,
+        "INFO": 1
+      },
+      "rules": [
+        "WARN M005",
+        "INFO G001"
+      ]
+    },
+    "nightbench": {
+      "status": {
+        "timing": "clear",
+        "constant_stats": "clear",
+        "camera_order": "skipped",
+        "repeated_frames": "clear",
+        "duplicates": "clear",
+        "overlap": "clear",
+        "split": "skipped",
+        "model": "skipped"
+      },
+      "neighbor_risks": 0,
+      "compared_pairs": 78,
+      "repeats": 0,
+      "flagged_channels": 0
+    }
+  },
+  "spread": {
+    "observed": {
+      "frames": 80,
+      "repeated_rgb_at": [],
+      "wrong": 0,
+      "first_wrong": null,
+      "last_wrong": null,
+      "last_picture": 39,
+      "constant": true,
+      "saved_std": 1.9073486328125e-06
+    },
+    "doctor": {
+      "counts": {
+        "PASS": 8,
+        "WARN": 3,
+        "FAIL": 0
+      },
+      "flags": {
+        "Data Distribution": "WARN",
+        "Episode Health": "WARN",
+        "Anomaly Detection": "WARN"
+      }
+    },
+    "lint": {
+      "counts": {
+        "ERROR": 0,
+        "WARN": 0,
+        "INFO": 1
+      },
+      "rules": [
+        "INFO G001"
+      ]
+    },
+    "nightbench": {
+      "status": {
+        "timing": "clear",
+        "constant_stats": "review",
+        "camera_order": "skipped",
+        "repeated_frames": "clear",
+        "duplicates": "clear",
+        "overlap": "clear",
+        "split": "skipped",
+        "model": "skipped"
+      },
+      "neighbor_risks": 0,
+      "compared_pairs": 78,
+      "repeats": 0,
+      "flagged_channels": 1
+    }
+  }
+}

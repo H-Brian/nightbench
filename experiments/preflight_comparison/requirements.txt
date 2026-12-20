@@ -1,0 +1,5 @@
+-r ../video_boundary/requirements.txt
+duckdb==2.0.1
+rich==14.2.0
+lerobot-doctor==0.2.0
+lerobot-dataset-lint @ git+https://github.com/easyrider11/lerobot-dataset-lint.git@e9027fa838b8c3d22b29da7cbdc04b020dac06b8

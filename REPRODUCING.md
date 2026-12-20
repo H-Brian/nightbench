@@ -2,6 +2,18 @@
 
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
 
+## Check Preflight and the one-frame replay
+
+```sh
+python -m pip install '.[video]'
+nightbench preflight --demo
+python -m unittest discover -s tests -p 'test_preflight*.py'
+python experiments/preflight_comparison/test_comparison.py
+(cd experiments/camera_slots && python -m unittest test_lag)
+```
+
+These commands exercise the local checks and verify saved measurements. For fresh measurements follow the separate environment instructions for [eight numbered recordings and three tools](experiments/preflight_comparison/) and [20 predictions from a released model](experiments/camera_slots/LAG.md).
+
 ## Rerun the recording study from the pinned inputs
 
 These commands fetch the original numeric data or metadata and check each input against a recorded digest. The mug experiment fits the predictors again. The survey reuses a fixed list of search results, so it cannot describe the current Hugging Face rankings. Allow about 750 MB of downloads in total.

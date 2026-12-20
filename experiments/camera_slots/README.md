@@ -6,6 +6,8 @@ On 20 separate simulated starts, the arm picked up the cube **7 times with two v
 
 [Compare the starts interactively](https://rumirobotics.com/camera-views/#third-camera) · [Protocol and additions](protocol.md) · [Reproduction steps](#repeat-the-test)
 
+**What about a smaller change?** [Moving only the top view ahead by one frame](LAG.md) changed the arm plans less than a single fresh random draw in all ten recorded windows. Arm error rose in five windows and fell in five.
+
 ## What changed in the commands?
 
 Both images were correct throughout. We held the joint readings, words “pick up the cube” and random draw fixed within each start. We compared each intervention against supplying just the two images. The table shows median absolute changes in degrees after applying the simulator’s joint limits. For each start we took the largest difference across the five arm joints, then the median across starts. The gripper hinge is separate.

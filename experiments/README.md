@@ -6,11 +6,12 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 ## Where to start
 
+- **Before training**, [try Preflight](../PREFLIGHT.md), [compare three tools on eight recordings](preflight_comparison/) or [see how a one-frame shift changed commands](camera_slots/LAG.md).
 - **Dropped an image?** [Inspect the training batch](video_boundary/#follow-up-on-current-source) and see why a proposed check accepted a recording with nine mismatched commands.
 - **A still sensor appears to move?** [Compare the statistics](action_replay/#follow-up-on-current-source) on three public datasets before investigating the model’s response to a hypothetical offset.
 - **Camera labels look wrong?** [Check two clips](camera_sampling/#try-two-clips) and review uncertain results by eye.
 
-[Why we paused the standalone leakage detector](../README.md#we-found-little-overlap-in-a-filtered-sample-of-robot-recordings) · [Current priorities](../README.md#current-priorities) · [Evidence registry](../evidence/)
+[Why we paused the standalone leakage detector](../STUDIES.md#we-found-little-overlap-in-a-filtered-sample-of-robot-recordings) · [Current priorities](../STUDIES.md#current-priorities) · [Evidence registry](../evidence/)
 
 ## From words and images to commands
 
