@@ -76,12 +76,43 @@ def main(argv=None):
         action="store_true",
         help="Exit 1 if any eligible evaluation motion occurs in training",
     )
+    stress = subs.add_parser(
+        "stress", help="Estimate changes to normalized state inputs (experimental)"
+    )
+    stress.add_argument(
+        "source", type=Path, help="Dataset, stats.json or policy_preprocessor.json"
+    )
+    mode = stress.add_mutually_exclusive_group(required=True)
+    mode.add_argument(
+        "--delta", type=float, help="Hypothetical shift in each channel's native units"
+    )
+    mode.add_argument(
+        "--trace",
+        type=Path,
+        help="Recorded raw readings in CSV with state indices as headers",
+    )
+    stress.add_argument("--format", choices=["text", "json"], default="text")
+    stress.add_argument(
+        "--limit", type=float, help="Exit 1 above a user-selected normalized magnitude"
+    )
     args = cli.parse_args(argv)
     if args.command == "mix" and args.fail_on_overlap and not args.evaluation:
         cli.error("--fail-on-overlap requires --evaluation for mix")
     if args.command == "check" and args.fail_on_overlap and not args.split:
         cli.error("--fail-on-overlap requires --split")
     try:
+        if args.command == "stress":
+            from .stress import assess, describe
+
+            result = assess(
+                args.source, delta=args.delta, trace=args.trace, limit=args.limit
+            )
+            print(
+                describe(result)
+                if args.format == "text"
+                else json.dumps(result, indent=2, allow_nan=False)
+            )
+            return int(bool(result["above_limit"]))
         if args.command == "mix":
             from .mix import describe, mix
 

@@ -2,6 +2,10 @@
 
 These early studies test decisions you can make while recording or selecting robot demonstrations. They sit outside the main findings registry while we check how well the results carry over to other tasks.
 
+## Can a parked joint change arm predictions?
+
+[**Nightbench Input Lab**](input_stress/) checks how much a model's input settings amplify a small change in a sensor reading. Try it offline with your own statistics or explore how two models responded to the same hypothetical change on real cup recordings.
+
 ## What should I collect next?
 
 [**Nightbench Next**](so101-next/) suggests where to place a cube for the next few SO-101 pickups. Start with **even spacing**. Use **Fill gaps** to tailor the next distances to the ones you have already covered. The planner works before training a model and uses no success labels.

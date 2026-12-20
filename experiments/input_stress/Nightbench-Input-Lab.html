@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Input lab · Nightbench</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1114;--paper:#141c20;--line:#314047;--soft:#a4b8c0;--white:#f2f8f6;--lime:#c8fa85;--aqua:#8bdad7;--orange:#ffb480;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.5}
+main,header,footer{max-width:1216px;margin:auto;padding:0 40px}
+header,footer,.between,.brand,.status{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{height:78px;border-bottom:1px solid #273239}
+.brand{font-size:20px;letter-spacing:-.6px;font-weight:700}
+.brand svg{width:31px;color:var(--lime)}
+.status,.kicker,.cap,.tag,.num,code,output,.track,.val,.ticks{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.status,.kicker,.cap,.tag{font-size:11px;letter-spacing:1.1px;font-weight:500;text-transform:uppercase}
+.status{color:var(--soft)}
+.status i{width:7px;height:7px;background:var(--lime);border-radius:100%;box-shadow:0 0 0 4px #c8fa8510}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:38px 0 31px;gap:12px}
+.hero svg{flex:none;width:24%;max-height:166px}
+.kicker{color:var(--lime);margin-bottom:10px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(36px,4.25vw,56px);line-height:1.07;letter-spacing:-.049em;font-weight:580}
+p,.cap{color:var(--soft)}
+.hero p{margin-top:14px;max-width:685px;font-size:17px;line-height:1.55}
+h2{font-size:18px;font-weight:600;letter-spacing:-.4px}
+.layout{display:grid;grid-template-columns:minmax(272px,29%) minmax(0,1fr);gap:18px;align-items:start}
+.panel{border:1px solid var(--line);border-radius:16px;background:var(--paper);overflow:hidden}
+.padded{padding:22px 24px}
+.phase{border-bottom:1px solid var(--line)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+button:focus-visible,input:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+.link{color:var(--lime);font-size:13px;padding:6px 0}
+.link:hover{text-decoration:underline}
+.source{font-weight:500;font-size:16px;overflow-wrap:anywhere;line-height:1.3;margin:9px 0 4px}
+#summary{font-size:13px}
+.upload{margin:16px 0 8px;border:1px solid #779393;width:100%;background:#233035;padding:11px;border-radius:7px;font-size:14px}
+.upload:hover,.preset:hover{border-color:var(--lime);background:#c8fa8510}
+.note{font-size:13px;line-height:1.5}
+#error{color:var(--orange);overflow-wrap:anywhere}
+#error:empty{display:none}
+#error:not(:empty){margin-top:9px}
+.settings label{display:block;font-weight:550;font-size:15px;margin:12px 0 6px}
+input[type=number]{background:#0a1114;border:1px solid #405159;color:var(--white);border-radius:7px;width:100%;padding:9px 12px;font:21px var(--mono)}
+input:invalid{border-color:var(--orange)}
+.presets{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:9px 0 12px}
+.preset{font:13px var(--mono);border-radius:6px;border:1px solid var(--line);padding:8px 3px}
+.preset[aria-pressed=true]{background:var(--lime);color:#102010;border-color:var(--lime)}
+details{margin-top:15px;font-size:13px;color:var(--soft)}
+summary{cursor:pointer}
+summary:hover{color:var(--white)}
+#epsilon{font-size:15px;margin-bottom:8px}
+.result{padding:23px 25px 17px;border-bottom:1px solid var(--line);background:linear-gradient(120deg,#1e2d2c 0%,#182527 75%);min-height:144px}
+.tag{font-size:10px;padding:4px 8px;background:#8bdad711;color:var(--aqua);border:1px solid #8bdad741;border-radius:5px;white-space:nowrap}
+output{font-size:clamp(30px,3.55vw,48px);letter-spacing:-.065em;line-height:1.28;display:inline-block;color:var(--lime);overflow-wrap:anywhere}
+#explain{font-size:14px;line-height:1.45;max-width:70ch;color:#c5d4d7}
+.plot{padding:20px 25px 17px}
+.plot p{margin-top:5px}
+.table{margin:19px 0 12px;font-size:13px}
+.row{display:grid;align-items:center;grid-template-columns:minmax(90px,1.3fr) minmax(67px,.9fr) minmax(80px,3.2fr) minmax(86px,1fr);column-gap:12px}
+.heading{text-transform:uppercase;font:11px var(--mono);color:var(--soft);padding-bottom:9px;letter-spacing:.25px;align-items:end}
+.heading>:last-child,.val{text-align:right}
+.ch{width:100%;border-top:1px solid #28363c;min-height:42px;position:relative;text-align:left}
+.ch:hover{background:#243136}
+.ch[aria-pressed=true]{background:#c8fa8509;box-shadow:-3px 0 var(--lime)}
+.ch[aria-pressed=true] .val{color:var(--lime)}
+.id{display:flex;gap:7px;align-items:center;padding-left:6px;overflow-wrap:anywhere}
+.id .num{color:var(--soft);font-size:12px}
+.fixed,.fixed .num{color:var(--orange)}
+.spread{font:12px var(--mono);color:#bacad0}
+.val{font-size:13px}
+.track{height:100%;position:relative;display:flex;align-items:center}
+.track b{height:8px;border-radius:0 2px 2px 0;background:var(--aqua);z-index:1;min-width:2px}
+.track b.flat{background:var(--orange)}
+.ch[aria-pressed=true] b{background:var(--lime)}
+.track i{height:100%;position:absolute;border-left:1px dashed #394950;top:0}
+.ticks{position:relative;height:20px;font-size:10px;color:var(--soft)}
+.ticks span{position:absolute;transform:translateX(-50%);bottom:0}
+.ticks span:first-child{transform:none}
+.ticks span:last-child{transform:translateX(-100%)}
+#math{color:var(--white);font:13px/1.5 var(--mono);padding:11px 12px;background:var(--bg);border:1px solid #2a383c;border-radius:6px;overflow-wrap:anywhere}
+#equal{color:var(--orange);margin-top:10px}
+.guide{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:35px 0;padding-top:25px;border-top:1px solid var(--line)}
+.guide h2{font-size:16px;margin-bottom:7px}
+.guide p{font-size:14px;line-height:1.6}
+footer{margin-bottom:26px;font:11px var(--mono);color:var(--soft)}
+[hidden]{display:none!important}
+@media(max-width:980px){
+ main,header,footer{padding:0 21px}.layout{gap:12px}.row{column-gap:6px}.plot,.result,.padded{padding:17px}.hero svg{width:19%}.table{font-size:12px}.id{gap:4px}
+}
+@media(max-width:820px){
+ .layout{grid-template-columns:1fr}.tools{display:grid;grid-template-columns:1fr 1fr}.phase{border-right:1px solid var(--line);border-bottom:none}.hero{padding:27px 0}.hero svg{display:none}.hero p{font-size:16px}.guide{gap:18px}.plot,.result{padding:21px}.guide p{font-size:13px}
+}
+@media(max-width:570px){
+ main,header,footer{padding:0 14px}header{height:61px}.brand{font-size:18px}.status,.kicker,.cap{font-size:10px}.hero{padding:23px 0 19px}.hero p{font-size:15px;margin-top:10px}.tools,.guide{display:block}.phase{border:0;border-bottom:1px solid var(--line)}.guide article{margin-bottom:19px}.guide p{font-size:14px}.padded,.result,.plot{padding:15px}.guide{margin:20px 0}.table{font-size:11px;margin-top:14px}.heading,.ticks{font-size:9px}.row{grid-template-columns:minmax(60px,1.15fr) minmax(52px,.9fr) minmax(48px,1.55fr) minmax(66px,1fr);column-gap:4px}.id{padding:4px 0 4px 4px;flex-wrap:wrap;gap:2px 4px}.id .num,.val,.spread{font-size:10px}.val,.spread{overflow-wrap:anywhere}.results .between{flex-wrap:wrap}.result .tag{display:none}.ch{min-height:44px}output{font-size:35px}.source{margin-top:4px}.upload{margin-top:10px}.settings label{margin-top:6px}details{margin-top:10px}.settings>.cap{display:none}.note{font-size:12px}.ticks span.middletick{display:none}footer{flex-wrap:wrap}
+}
+
+.study{padding:26px;margin-bottom:30px}
+.study h2{font-size:clamp(21px,3vw,31px);line-height:1.2;margin:0 0 12px}
+.study p{max-width:840px;font-size:15px;line-height:1.55}
+.study-grid{display:flex;gap:20px;align-items:end;flex-wrap:wrap;margin:20px 0 12px}
+.study-grid label{font-weight:500;font-size:13px;flex:1;min-width:180px;margin:0}
+.study select{cursor:pointer;background:var(--bg);color:var(--white);width:100%;border:1px solid var(--line);padding:12px 8px;border-radius:9px;font-size:15px;display:block;margin-top:7px}
+.study-grid select:focus-visible {outline:2px solid var(--aqua);outline-offset:2px}
+#trialBox{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.bars{padding:18px;background:var(--bg);border:1px solid var(--line);border-radius:12px}
+.bars h3{font-weight:550;font-size:16px;margin:0 0 16px}
+.bars span{font:13px var(--mono);color:var(--soft)}
+.bars b{font:14px var(--mono)}
+.back{background:#253237;height:9px;overflow:hidden;border-radius:2px;margin:5px 0 12px}
+.back i{display:block;height:100%;background:var(--aqua)}
+.back.after i{background:var(--lime)}
+#snote{font-size:13px}.study strong{color:var(--white);font-weight:550}
+@media(max-width:700px){#trialBox{grid-template-columns:1fr}.study{padding:17px}.study-grid{gap:9px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 34 30" aria-hidden="true"><path d="M2 27 10 3h5l5 23h5L32 3M4 20h10M18 9h12" fill="none" stroke="currentColor" stroke-width="3.4"/></svg>Nightbench</div>
+  <div class="status"><i></i> Offline lab</div>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <div class="kicker">Robot learning &nbsp;/&nbsp; Input stress test</div>
+      <h1>Small shift, big signal?</h1>
+      <p>If a joint hardly moved during training, the software can magnify a tiny sensor shift. See how much each reading would change after the software rescales it for the model.</p>
+    </div>
+    <svg viewBox="0 0 264 142" fill="none" aria-hidden="true">
+      <defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".9" fill="#37484b"/></pattern></defs>
+      <rect width="264" height="142" fill="url(#dots)"/>
+      <g stroke="#739996" stroke-width="1.5"><path d="M21 125h93m-79-3v-13h59v13M53 109V84M77 109V86M48 73a17 17 0 0 0 34 0l.5-29L140 68l14-26-64-28a27 27 0 0 0-36 19Z" fill="#152126"/><circle cx="65" cy="74" r="9.5"/><circle cx="77" cy="34" r="14"/><circle cx="77" cy="34" r="6"/><path d="M56 112h17M83 113h5M100 29l33 15M100 36l30 13"/></g>
+      <g stroke="#c8fa85" stroke-width="1.6"><circle cx="149" cy="55" r="17" fill="#172728"/><circle cx="149" cy="55" r="8"/><path d="m158 70 29 28 16-16-37-28m17 47 23-23m-15 20 7 14h14m-9-27 14 8v13"/><path d="M174 17a84 84 0 0 1 65 81m-7-5 7 5 4-8" stroke-width="1" stroke-dasharray="3 3"/></g>
+      <g stroke="#759496" stroke-dasharray="3 3"><path d="m165 49 42-14 7 20-40 12m35-37 11 28m-7-22 12-1 7 10m-13 9 11-1 4-6M149 26v59m-32-30h62"/></g>
+    </svg>
+  </section>
+  <div class="layout">
+    <section class="panel tools" aria-label="Experiment controls">
+      <div class="phase padded">
+        <div class="between"><div class="cap">01 / Training data</div><button class="link" id="reset">Reset demo</button></div>
+        <div id="source" class="source"></div>
+        <p id="summary"></p>
+        <input type="file" id="pick" hidden accept=".json,.safetensors">
+        <button type="button" id="upload" class="upload">＋ &nbsp; Open local statistics</button>
+        <p class="note">Choose <code>meta/stats.json</code> or an F32 normalizer <code>.safetensors</code> file. Your data stays in this tab.</p>
+        <p class="note" role="alert" id="error"></p>
+      </div>
+      <div class="padded settings">
+        <div class="cap">02 / Hypothesis</div>
+        <label for="delta">Size of the reading shift</label>
+        <input type="number" id="delta" min="0" step="any" required value="0.2" aria-describedby="units">
+        <div class="presets" id="presets">
+          <button class="preset">0</button><button class="preset">0.001</button><button class="preset">0.01</button><button class="preset">0.2</button>
+        </div>
+        <p class="note" id="units">Use the original units for each channel. Check one at a time if their units differ. This is a hypothetical shift.</p>
+        <details>
+          <summary>Normalizer settings</summary>
+          <label for="epsilon">Epsilon</label>
+          <input type="number" required step="any" value="1e-8" id="epsilon">
+          <p class="note">A small value added to the spread to prevent division by zero. Confirm the value and MEAN_STD mode in the policy configuration.</p>
+        </details>
+      </div>
+    </section>
+    <section class="panel results" aria-label="Results">
+      <div class="result" aria-live="polite">
+        <div class="between"><div class="cap" id="lead"></div><span class="tag">MEAN_STD assumed</span></div>
+        <output id="answer" for="delta epsilon"></output>
+        <p id="explain"></p>
+      </div>
+      <div class="plot">
+        <div class="between"><h2>Compare channels</h2><button class="link" id="largest">Show largest</button></div>
+        <p class="note">Select a row for the calculation. The scale adjusts to the data. On this scale, 1e3 means 1,000 and 1e-3 means 0.001.</p>
+        <div class="table">
+          <div class="row heading"><span>Channel</span><span>Spread</span><span>Log scale</span><span>Change</span></div>
+          <div id="rows"></div>
+          <div class="row"><span></span><span></span><div class="ticks" id="ticks"></div></div>
+        </div>
+        <div id="math"></div>
+        <p id="equal" class="note"></p>
+      </div>
+    </section>
+  </div>
+  <section class="guide">
+    <article><h2>What changed?</h2><p>In MEAN_STD mode, software subtracts the training average, then divides by the training spread (standard deviation) plus epsilon. The average cancels when comparing two readings. The result is a change in the model’s input.</p></article>
+    <article><h2>What deserves a closer look?</h2><p>A very small spread can matter even when it is above zero. Equal recorded bounds may point to a stationary joint or an unused field filled with a fixed value. Check whether a real sensor can actually vary there.</p></article>
+    <article><h2>What happens next?</h2><p>Confirm the saved policy’s settings and channel order. Compare against readings from a stationary robot if you have logs. This calculation cannot predict commands, task success or safe operation.</p></article>
+  </section>
+
+  <section class="study panel">
+    <div class="kicker">Independent experiment &nbsp; / &nbsp; Recorded data</div>
+    <h2>Did the arm predictions change?</h2>
+    <p>We trained two small models to predict arm commands from XLeRobot cup demonstrations. Then we changed one reading in the held-out recordings and compared their predictions with the original commands. Explore the saved results below. These controls are separate from the calculator above.</p>
+    <div class="study-grid">
+      <label>Collection<select id="which"><option value="right">Right arm · 51 episodes</option><option value="left">Left arm · 29 episodes</option></select></label>
+      <label>Reading changed<select id="feature"><option value="0">Head motor 1 · fixed</option><option value="1">Head motor 2 · fixed</option><option value="2">Shoulder pan · moving</option></select></label>
+      <label>Added offset in raw units<select id="offset"><option value="0">+0.0001</option><option value="1" selected>+0.001</option><option value="2">+0.01</option><option value="3">+0.2</option></select></label>
+    </div>
+    <div aria-live="polite">
+      <p id="trialRead"></p>
+      <div id="trialBox"></div>
+      <p id="trialNotes"></p>
+    </div>
+    <p id="snote">Lower error means a closer match. The score averages the absolute difference across six arm commands, each scaled by its usual variation during training. Both charts share a scale that adjusts with your selection. Very small bars can disappear. No robot moved. These hypothetical offsets do not measure sensor noise or pickup success.</p>
+  </section>
+</main>
+<footer><span>NIGHTBENCH &nbsp; / &nbsp; EXPERIMENTAL</span><span>MEAN_STD &nbsp; · &nbsp; observation.state</span></footer>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const fail = message => {throw new Error(message)};
+const maxChannels = 1024;
+const demo = {
+  label:'Synthetic arm', kind:'Example', std:[16, 4, 5.8, 2, 1.48e-6, 0.65],
+  names:['Base','Shoulder','Elbow','Pitch','Roll','Gripper']
+};
+let data = demo, selected = null, loadId = 0, shown = [];
+function readTensors(buffer) {
+  const view = new DataView(buffer);
+  if(view.byteLength < 10 || view.getUint32(4,true)) fail('Invalid tensor header.');
+  const n = view.getUint32(0,true), start = 8 + n;
+  if(n > 1024*1024 || start > view.byteLength) fail('Invalid or oversized tensor header.');
+  const header = JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(new Uint8Array(buffer,8,n)));
+  const result = {};
+  for(const field of ['std','min','max']){
+    const tensor = header['observation.state.'+field];
+    if(tensor===undefined) continue;
+    const {dtype,shape,data_offsets:offsets} = tensor;
+    if(dtype!=='F32'||!Array.isArray(shape)||shape.length!==1||!Number.isInteger(shape[0])||shape[0]<1||shape[0]>maxChannels) fail('Expected one-dimensional F32 state statistics.');
+    if(!Array.isArray(offsets)||offsets.length!==2||!offsets.every(Number.isSafeInteger)||offsets[0]<0||offsets[1]-offsets[0]!==4*shape[0]||start+offsets[1]>view.byteLength) fail('Invalid tensor size or offset.');
+    result[field]=Array.from({length:shape[0]},(_,i)=>view.getFloat32(start+offsets[0]+4*i,true));
+  }
+  return result;
+}
+function validate(s){
+  if(!Array.isArray(s?.std)||s.std.length<1||s.std.length>maxChannels) fail('Expected observation.state.std with 1 to 1,024 channels.');
+  if(!s.std.every(x=>Number.isFinite(x)&&x>=0)) fail('Spreads must be finite, nonnegative numbers.');
+  if(s.min!==undefined||s.max!==undefined){
+    for(const a of [s.min,s.max]) if(!Array.isArray(a)||a.length!==s.std.length||!a.every(Number.isFinite)) fail('Provide matching minimum and maximum arrays, or neither.');
+    if(s.min.some((v,i)=>v>s.max[i])) fail('A minimum exceeds its maximum.');
+  }
+  return {std:s.std,min:s.min,max:s.max};
+}
+el('upload').onclick=()=>el('pick').click();
+el('pick').onchange=async e=>{
+  const file=e.target.files[0];
+  if(!file)return;
+  e.target.value='';
+  const id=++loadId;
+  el('error').textContent='';
+  try {
+    if(file.size>8*1024*1024) fail('Choose a statistics file smaller than 8 MiB.');
+    const tensor=/\.safetensors$/i.test(file.name);
+    const raw=tensor?readTensors(await file.arrayBuffer()):JSON.parse(await file.text())['observation.state'];
+    const state=validate(raw);
+    if(id!==loadId)return;
+    data={...state,label:file.name,kind:tensor?'Processor file':'Dataset file'};
+    selected=null;
+    render();
+  } catch(error){
+    if(id===loadId) el('error').textContent='File rejected. Still showing the previous data. '+(error instanceof SyntaxError || error instanceof TypeError ? 'Check the file format.':error.message);
+  }
+};
+el('reset').onclick=()=>{
+  loadId++; data=demo;selected=null;el('delta').value='0.2';el('epsilon').value='1e-8';el('error').textContent='';render();
+};
+el('largest').onclick=()=>{selected=null;describe()};
+for(const b of document.querySelectorAll('.preset')) b.onclick=()=>{el('delta').value=b.textContent;render()};
+for(const id of ['delta','epsilon']) el(id).oninput=render;
+const fmt=(n,s=4)=>{
+  if(n===0)return '0';
+  if(n>=1e8||n<1e-3)return n.toExponential(s-1).replace(/\.?0+e/, 'e').replace('e+','e');
+  return Number(n.toPrecision(s)).toLocaleString('en-US',{maximumSignificantDigits:s,useGrouping:n>=1000});
+};
+const key=i=>String(i).padStart(2,'0');
+const equal=i=>data.min!==undefined&&data.min[i]===data.max[i];
+function part(parent,tag,cls,value){
+  const node=document.createElement(tag);
+  node.className=cls;node.textContent=value;parent.append(node);return node;
+}
+function describe(){
+  if(!shown.length)return;
+  const peak=shown.indexOf(Math.max(...shown)), i=selected??peak;
+  el('lead').textContent=(selected===null?'Largest':'Selected')+' input change · '+(data.names?.[i]??('State ['+i+']'));
+  el('answer').textContent=fmt(shown[i],7);
+  el('explain').textContent=shown[i]===0?'With no shift, the rescaled reading stays the same.':
+    'A shift of '+fmt(el('delta').valueAsNumber,6)+' original units would move this input by about '+fmt(shown[i],7)+' normalized units.';
+  el('math').textContent=fmt(el('delta').valueAsNumber,7)+' ÷ ('+fmt(data.std[i],7)+' + '+fmt(el('epsilon').valueAsNumber,7)+') ≈ '+fmt(shown[i],7);
+  el('equal').textContent=equal(i)?'The saved minimum and maximum are equal.'+(data.std[i]>0?' The stored spread is still positive. Check for rounding.':''):data.std[i]===0?'The saved spread is zero. Only epsilon limits the change.':'';
+  el('equal').hidden=!el('equal').textContent;
+  Array.from(el('rows').children).forEach((btn,j)=>btn.setAttribute('aria-pressed',String(i===j)));
+}
+function render(){
+  const d=el('delta').valueAsNumber,e=el('epsilon').valueAsNumber;
+  el('source').textContent=data.label;
+  const same=data.std.filter((s,i)=>equal(i)).length;
+  el('summary').textContent=data.kind+' · '+data.std.length+' channel'+(data.std.length===1?'':'s')+(same?' · '+same+' with equal bounds':'');
+  for(const b of document.querySelectorAll('.preset')) b.setAttribute('aria-pressed',String(Number(b.textContent)===d));
+  shown=data.std.map(x=>d/(x+e));
+  const valid=Number.isFinite(d)&&d>=0&&Number.isFinite(e)&&e>0&&shown.every(v=>Number.isFinite(v)&&(d===0||v>0));
+  el('rows').replaceChildren();el('ticks').replaceChildren();
+  document.querySelector('.plot').hidden=!valid;
+  if(!valid){
+    shown=[];el('lead').textContent='Check the controls';el('answer').textContent='—';
+    el('explain').textContent='Enter a finite shift of zero or more and a positive epsilon in Normalizer settings. Avoid values outside numerical range.';return;
+  }
+  const low=d===0?-1:Math.floor(Math.log10(Math.min(...shown)))-1;
+  const high=d===0?1:Math.ceil(Math.log10(Math.max(...shown)));
+  const step=Math.max(1,Math.ceil((high-low)/4)), end=low+step*Math.ceil((high-low)/step);
+  const position=x=>100*(x-low)/(end-low)+'%';
+  for(let x=low;x<=end;x+=step){
+    const t=part(el('ticks'),'span',x!==low&&x!==end?'middletick':'',x===0?'1':'1e'+x);
+    t.style.left=position(x);
+  }
+  shown.forEach((v,i)=>{
+    const b=part(el('rows'),'button','row ch','');
+    b.onclick=()=>{selected=i;describe()};
+    const fixed=equal(i)||data.std[i]===0;
+    const id=part(b,'span',fixed?'id fixed':'id','');
+    part(id,'span','num',key(i));
+    part(id,'span','',data.names?.[i]??(fixed?'Check':'State'));
+    part(b,'span','spread',fmt(data.std[i]));
+    const track=part(b,'span','track','');
+    for(let x=low;x<=end;x+=step) part(track,'i','','').style.left=position(x);
+    if(v>0)part(track,'b',fixed?'flat':'','').style.width=position(Math.log10(v));
+    part(b,'span','val',fmt(v,7));
+    b.setAttribute('aria-label','State channel '+i+', spread '+data.std[i]+', change '+v+(equal(i)?', equal bounds':''));
+  });
+  describe();
+}
+render();
+
+// [raw offset, normalized change, ridge error, median neural error, min, max]
+// Derived from the saved runs in results.json. No calculations depend on an uploaded file.
+const trials={"left":[[0,0.0,0.546556595,0.579553242,0.570290736,0.641668789],[0.0001,0.019252092,0.546556595,0.579436575,0.570461371,0.64199384],[0.001,0.192520924,0.546556595,0.584253972,0.578741635,0.656825575],[0.01,1.925209243,0.546556595,0.915500004,0.759468965,0.975806408],[0.2,38.504184859,0.546556595,7.759834132,4.573287414,10.122740595],[0.0001,0.017994832,0.546556595,0.57924601,0.571034946,0.64187153],[0.001,0.179948321,0.546556595,0.591227838,0.57146839,0.648875945],[0.01,1.79948321,0.546556595,0.878847162,0.685532776,0.930623203],[0.2,35.989664202,0.546556595,6.561483326,1.800456836,10.695016543],[0.0001,7.162e-06,0.546556675,0.579553532,0.570291225,0.641668776],[0.001,7.1623e-05,0.546557402,0.579556141,0.570295626,0.641668662],[0.01,0.000716233,0.546565167,0.579582329,0.570339868,0.641667083],[0.2,0.014324654,0.547025958,0.58022314,0.571412419,0.641734109]],"right":[[0,0.0,0.086657614,0.098608909,0.09565661,0.101476931],[0.0001,0.779859598,0.086657614,0.194371039,0.17012332,0.252036546],[0.001,7.798595985,0.086657614,1.080990508,0.947424894,1.535203605],[0.01,77.985959849,0.086657614,10.379470565,8.371197874,14.887217266],[0.2,1559.719196982,0.086657614,208.181614413,165.964501447,298.018912018],[0.0001,0.003690117,0.086657614,0.098492037,0.095580818,0.101590697],[0.001,0.03690117,0.086657614,0.098434926,0.095042861,0.103022937],[0.01,0.369011696,0.086657614,0.13345963,0.106716578,0.139067644],[0.2,7.380233928,0.086657614,1.403284406,0.478902182,1.846243373],[0.0001,6.497e-06,0.086657329,0.098608513,0.095656611,0.101476887],[0.001,6.4975e-05,0.086654772,0.098604969,0.095656627,0.10147649],[0.01,0.000649746,0.086629675,0.098571379,0.095656852,0.101473208],[0.2,0.012994925,0.086344634,0.098105907,0.095730147,0.101559693]]};
+function showTrial(){
+  const key=el('which').value;
+  const records=trials[key],clean=records[0];
+  const row=records[1+4*Number(el('feature').value)+Number(el('offset').value)];
+  el('trialRead').textContent='After scaling, the input changed by '+fmt(row[1],5)+' on '+(key==='right'?'11':'6')+' held-out episodes.';
+  const top=Math.max(clean[2],row[2],clean[3],row[3]);
+  el('trialBox').replaceChildren();
+  for(const i of [3,2]){
+    const card=part(el('trialBox'),'article','bars','');
+    part(card,'h3','',i===3?'Neural network · median of 5 runs':'Linear model · ridge regression');
+    for(const [label,score] of [['Original',clean[i]],['With offset',row[i]]]){
+      const line=part(card,'div','between','');
+      part(line,'span','',label);part(line,'b','',fmt(score,6));
+      const track=part(card,'div',label==='Original'?'back':'back after','');
+      part(track,'i','','').style.width=(100*score/top)+'%';
+    }
+  }
+  el('trialNotes').textContent='With this offset, the five neural network scores ranged from '+fmt(row[4],4)+' to '+fmt(row[5],4)+'. The linear model learned zero weight on the fixed readings. The neural network retained its initial connections to those inputs.';
+}
+for(const id of ['which','feature','offset'])el(id).onchange=showTrial;
+showTrial();
+</script>
+</body>
+</html>

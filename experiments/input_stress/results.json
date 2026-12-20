@@ -1,0 +1,1419 @@
+{
+  "survey": {
+    "layouts": 128,
+    "missing_state": [
+      "so101-115"
+    ],
+    "dimensions": 808,
+    "zero_std": [],
+    "equal_bounds": []
+  },
+  "collections": {
+    "left": {
+      "frames": 6507,
+      "episodes": 29,
+      "fixed": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "zero_std": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16
+      ]
+    },
+    "right": {
+      "frames": 13307,
+      "episodes": 51,
+      "fixed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "zero_std": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        14,
+        15,
+        16
+      ]
+    },
+    "merged": {
+      "frames": 60464,
+      "episodes": 202,
+      "fixed": [],
+      "zero_std": []
+    }
+  },
+  "processors": {
+    "act": {
+      "dimensions": 17,
+      "equal_bounds": [
+        13
+      ],
+      "zero_std": [],
+      "peak_index": 15,
+      "magnitudes": [
+        1.160573755,
+        0.283087041,
+        1.233412763,
+        1.223329178,
+        34.74866355,
+        115.07995103,
+        0.011685514,
+        0.009040111,
+        0.0072585,
+        0.013836207,
+        0.024553865,
+        0.007021152,
+        55.912565232,
+        1.654233924,
+        203.634891349,
+        278.48423775,
+        0.714557203
+      ]
+    },
+    "smol": {
+      "dimensions": 17,
+      "equal_bounds": [
+        5,
+        12,
+        13
+      ],
+      "zero_std": [],
+      "peak_index": 13,
+      "magnitudes": [
+        8.871803596,
+        8.318624086,
+        4.531967178,
+        1.336705653,
+        4.552603234,
+        54756.645616429,
+        0.025887104,
+        0.00809008,
+        0.010954753,
+        0.007446881,
+        0.015339155,
+        0.010484341,
+        91170.501431069,
+        125063.473958698,
+        120.391667664,
+        142.458792174,
+        0.370981219
+      ]
+    },
+    "control": {
+      "dimensions": 12,
+      "equal_bounds": [],
+      "zero_std": [],
+      "peak_index": 4,
+      "magnitudes": [
+        0.040356237,
+        0.003576678,
+        0.005228025,
+        0.004992904,
+        0.053667582,
+        0.008759819,
+        0.017343415,
+        0.004543785,
+        0.007362414,
+        0.006197803,
+        0.025409976,
+        0.008542758
+      ]
+    }
+  },
+  "models": {
+    "left": {
+      "train_episodes": 23,
+      "test_episodes": 6,
+      "train_frames": 5091,
+      "test_frames": 1416,
+      "runs": [
+        {
+          "model": "ridge",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.546556595,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.019252092,
+          "error": 0.546556595,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 0.192520924,
+          "error": 0.546556595,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 1.925209243,
+          "error": 0.546556595,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 38.504184859,
+          "error": 0.546556595,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.017994832,
+          "error": 0.546556595,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.179948321,
+          "error": 0.546556595,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 1.79948321,
+          "error": 0.546556595,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 35.989664202,
+          "error": 0.546556595,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 0,
+          "delta": 0.0001,
+          "shift": 7.162e-06,
+          "error": 0.546556675,
+          "change": 1.397e-06
+        },
+        {
+          "model": "ridge",
+          "index": 0,
+          "delta": 0.001,
+          "shift": 7.1623e-05,
+          "error": 0.546557402,
+          "change": 1.397e-05
+        },
+        {
+          "model": "ridge",
+          "index": 0,
+          "delta": 0.01,
+          "shift": 0.000716233,
+          "error": 0.546565167,
+          "change": 0.000139702
+        },
+        {
+          "model": "ridge",
+          "index": 0,
+          "delta": 0.2,
+          "shift": 0.014324654,
+          "error": 0.547025958,
+          "change": 0.00279405
+        },
+        {
+          "model": "relu_0",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.579553242,
+          "change": 0.0
+        },
+        {
+          "model": "relu_0",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.019252092,
+          "error": 0.579436575,
+          "change": 0.003223342
+        },
+        {
+          "model": "relu_0",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 0.192520924,
+          "error": 0.584253972,
+          "change": 0.032206353
+        },
+        {
+          "model": "relu_0",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 1.925209243,
+          "error": 0.759468965,
+          "change": 0.327623769
+        },
+        {
+          "model": "relu_0",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 38.504184859,
+          "error": 4.573287414,
+          "change": 4.491383413
+        },
+        {
+          "model": "relu_0",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.017994832,
+          "error": 0.57924601,
+          "change": 0.004951356
+        },
+        {
+          "model": "relu_0",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.179948321,
+          "error": 0.591227838,
+          "change": 0.049424129
+        },
+        {
+          "model": "relu_0",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 1.79948321,
+          "error": 0.878847162,
+          "change": 0.421868168
+        },
+        {
+          "model": "relu_0",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 35.989664202,
+          "error": 6.561483326,
+          "change": 6.199945011
+        },
+        {
+          "model": "relu_0",
+          "index": 0,
+          "delta": 0.0001,
+          "shift": 7.162e-06,
+          "error": 0.579553532,
+          "change": 1.968e-06
+        },
+        {
+          "model": "relu_0",
+          "index": 0,
+          "delta": 0.001,
+          "shift": 7.1623e-05,
+          "error": 0.579556141,
+          "change": 1.968e-05
+        },
+        {
+          "model": "relu_0",
+          "index": 0,
+          "delta": 0.01,
+          "shift": 0.000716233,
+          "error": 0.579582329,
+          "change": 0.000196759
+        },
+        {
+          "model": "relu_0",
+          "index": 0,
+          "delta": 0.2,
+          "shift": 0.014324654,
+          "error": 0.58022314,
+          "change": 0.003936087
+        },
+        {
+          "model": "relu_1",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.641668789,
+          "change": 0.0
+        },
+        {
+          "model": "relu_1",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.019252092,
+          "error": 0.64199384,
+          "change": 0.00529153
+        },
+        {
+          "model": "relu_1",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 0.192520924,
+          "error": 0.656825575,
+          "change": 0.052232238
+        },
+        {
+          "model": "relu_1",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 1.925209243,
+          "error": 0.954832453,
+          "change": 0.427729516
+        },
+        {
+          "model": "relu_1",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 38.504184859,
+          "error": 8.465844506,
+          "change": 8.057508583
+        },
+        {
+          "model": "relu_1",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.017994832,
+          "error": 0.64187153,
+          "change": 0.004006201
+        },
+        {
+          "model": "relu_1",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.179948321,
+          "error": 0.648875945,
+          "change": 0.04064747
+        },
+        {
+          "model": "relu_1",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 1.79948321,
+          "error": 0.91811324,
+          "change": 0.429628183
+        },
+        {
+          "model": "relu_1",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 35.989664202,
+          "error": 10.421186463,
+          "change": 10.067965637
+        },
+        {
+          "model": "relu_1",
+          "index": 0,
+          "delta": 0.0001,
+          "shift": 7.162e-06,
+          "error": 0.641668776,
+          "change": 1.961e-06
+        },
+        {
+          "model": "relu_1",
+          "index": 0,
+          "delta": 0.001,
+          "shift": 7.1623e-05,
+          "error": 0.641668662,
+          "change": 1.9606e-05
+        },
+        {
+          "model": "relu_1",
+          "index": 0,
+          "delta": 0.01,
+          "shift": 0.000716233,
+          "error": 0.641667083,
+          "change": 0.000196636
+        },
+        {
+          "model": "relu_1",
+          "index": 0,
+          "delta": 0.2,
+          "shift": 0.014324654,
+          "error": 0.641734109,
+          "change": 0.003936704
+        },
+        {
+          "model": "relu_2",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.570290736,
+          "change": 0.0
+        },
+        {
+          "model": "relu_2",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.019252092,
+          "error": 0.570461371,
+          "change": 0.004990515
+        },
+        {
+          "model": "relu_2",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 0.192520924,
+          "error": 0.581268795,
+          "change": 0.049488119
+        },
+        {
+          "model": "relu_2",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 1.925209243,
+          "error": 0.915500004,
+          "change": 0.464383116
+        },
+        {
+          "model": "relu_2",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 38.504184859,
+          "error": 7.759834132,
+          "change": 7.42551398
+        },
+        {
+          "model": "relu_2",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.017994832,
+          "error": 0.571034946,
+          "change": 0.004846343
+        },
+        {
+          "model": "relu_2",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.179948321,
+          "error": 0.586916534,
+          "change": 0.048824863
+        },
+        {
+          "model": "relu_2",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 1.79948321,
+          "error": 0.930623203,
+          "change": 0.50413605
+        },
+        {
+          "model": "relu_2",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 35.989664202,
+          "error": 10.695016543,
+          "change": 10.367714683
+        },
+        {
+          "model": "relu_2",
+          "index": 0,
+          "delta": 0.0001,
+          "shift": 7.162e-06,
+          "error": 0.570291225,
+          "change": 2.173e-06
+        },
+        {
+          "model": "relu_2",
+          "index": 0,
+          "delta": 0.001,
+          "shift": 7.1623e-05,
+          "error": 0.570295626,
+          "change": 2.1725e-05
+        },
+        {
+          "model": "relu_2",
+          "index": 0,
+          "delta": 0.01,
+          "shift": 0.000716233,
+          "error": 0.570339868,
+          "change": 0.000217277
+        },
+        {
+          "model": "relu_2",
+          "index": 0,
+          "delta": 0.2,
+          "shift": 0.014324654,
+          "error": 0.571412419,
+          "change": 0.004329267
+        },
+        {
+          "model": "relu_3",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.573817249,
+          "change": 0.0
+        },
+        {
+          "model": "relu_3",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.019252092,
+          "error": 0.573904605,
+          "change": 0.003448098
+        },
+        {
+          "model": "relu_3",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 0.192520924,
+          "error": 0.578741635,
+          "change": 0.034851919
+        },
+        {
+          "model": "relu_3",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 1.925209243,
+          "error": 0.79204809,
+          "change": 0.323063684
+        },
+        {
+          "model": "relu_3",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 38.504184859,
+          "error": 6.503296855,
+          "change": 6.164982279
+        },
+        {
+          "model": "relu_3",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.017994832,
+          "error": 0.573204081,
+          "change": 0.003600067
+        },
+        {
+          "model": "relu_3",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.179948321,
+          "error": 0.57146839,
+          "change": 0.035449345
+        },
+        {
+          "model": "relu_3",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 1.79948321,
+          "error": 0.685532776,
+          "change": 0.300714487
+        },
+        {
+          "model": "relu_3",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 35.989664202,
+          "error": 1.800456836,
+          "change": 1.685133801
+        },
+        {
+          "model": "relu_3",
+          "index": 0,
+          "delta": 0.0001,
+          "shift": 7.162e-06,
+          "error": 0.57381768,
+          "change": 2.367e-06
+        },
+        {
+          "model": "relu_3",
+          "index": 0,
+          "delta": 0.001,
+          "shift": 7.1623e-05,
+          "error": 0.573821563,
+          "change": 2.3672e-05
+        },
+        {
+          "model": "relu_3",
+          "index": 0,
+          "delta": 0.01,
+          "shift": 0.000716233,
+          "error": 0.573861517,
+          "change": 0.000236715
+        },
+        {
+          "model": "relu_3",
+          "index": 0,
+          "delta": 0.2,
+          "shift": 0.014324654,
+          "error": 0.574965621,
+          "change": 0.004734934
+        },
+        {
+          "model": "relu_4",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.610189153,
+          "change": 0.0
+        },
+        {
+          "model": "relu_4",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.019252092,
+          "error": 0.60991235,
+          "change": 0.005713493
+        },
+        {
+          "model": "relu_4",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 0.192520924,
+          "error": 0.61844918,
+          "change": 0.055199598
+        },
+        {
+          "model": "relu_4",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 1.925209243,
+          "error": 0.975806408,
+          "change": 0.539709886
+        },
+        {
+          "model": "relu_4",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 38.504184859,
+          "error": 10.122740595,
+          "change": 9.798576503
+        },
+        {
+          "model": "relu_4",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.017994832,
+          "error": 0.609778686,
+          "change": 0.004759378
+        },
+        {
+          "model": "relu_4",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.179948321,
+          "error": 0.61475766,
+          "change": 0.045842387
+        },
+        {
+          "model": "relu_4",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 1.79948321,
+          "error": 0.839511793,
+          "change": 0.390747659
+        },
+        {
+          "model": "relu_4",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 35.989664202,
+          "error": 5.750940038,
+          "change": 5.556862289
+        },
+        {
+          "model": "relu_4",
+          "index": 0,
+          "delta": 0.0001,
+          "shift": 7.162e-06,
+          "error": 0.610189254,
+          "change": 1.829e-06
+        },
+        {
+          "model": "relu_4",
+          "index": 0,
+          "delta": 0.001,
+          "shift": 7.1623e-05,
+          "error": 0.610190169,
+          "change": 1.8287e-05
+        },
+        {
+          "model": "relu_4",
+          "index": 0,
+          "delta": 0.01,
+          "shift": 0.000716233,
+          "error": 0.61019946,
+          "change": 0.000182842
+        },
+        {
+          "model": "relu_4",
+          "index": 0,
+          "delta": 0.2,
+          "shift": 0.014324654,
+          "error": 0.610451968,
+          "change": 0.003655025
+        }
+      ]
+    },
+    "right": {
+      "train_episodes": 40,
+      "test_episodes": 11,
+      "train_frames": 10279,
+      "test_frames": 3028,
+      "runs": [
+        {
+          "model": "ridge",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.086657614,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.779859598,
+          "error": 0.086657614,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 7.798595985,
+          "error": 0.086657614,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 77.985959849,
+          "error": 0.086657614,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 1559.719196982,
+          "error": 0.086657614,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.003690117,
+          "error": 0.086657614,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.03690117,
+          "error": 0.086657614,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 0.369011696,
+          "error": 0.086657614,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 7.380233928,
+          "error": 0.086657614,
+          "change": 0.0
+        },
+        {
+          "model": "ridge",
+          "index": 6,
+          "delta": 0.0001,
+          "shift": 6.497e-06,
+          "error": 0.086657329,
+          "change": 1.099e-06
+        },
+        {
+          "model": "ridge",
+          "index": 6,
+          "delta": 0.001,
+          "shift": 6.4975e-05,
+          "error": 0.086654772,
+          "change": 1.0994e-05
+        },
+        {
+          "model": "ridge",
+          "index": 6,
+          "delta": 0.01,
+          "shift": 0.000649746,
+          "error": 0.086629675,
+          "change": 0.000109935
+        },
+        {
+          "model": "ridge",
+          "index": 6,
+          "delta": 0.2,
+          "shift": 0.012994925,
+          "error": 0.086344634,
+          "change": 0.002198708
+        },
+        {
+          "model": "relu_0",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.098608909,
+          "change": 0.0
+        },
+        {
+          "model": "relu_0",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.779859598,
+          "error": 0.17012332,
+          "change": 0.131325563
+        },
+        {
+          "model": "relu_0",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 7.798595985,
+          "error": 1.080990508,
+          "change": 1.112422161
+        },
+        {
+          "model": "relu_0",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 77.985959849,
+          "error": 10.006937092,
+          "change": 10.048414082
+        },
+        {
+          "model": "relu_0",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 1559.719196982,
+          "error": 199.739619698,
+          "change": 199.781096687
+        },
+        {
+          "model": "relu_0",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.003690117,
+          "error": 0.098492037,
+          "change": 0.000723298
+        },
+        {
+          "model": "relu_0",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.03690117,
+          "error": 0.097768907,
+          "change": 0.007206029
+        },
+        {
+          "model": "relu_0",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 0.369011696,
+          "error": 0.121642355,
+          "change": 0.072742261
+        },
+        {
+          "model": "relu_0",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 7.380233928,
+          "error": 1.066034274,
+          "change": 1.060096205
+        },
+        {
+          "model": "relu_0",
+          "index": 6,
+          "delta": 0.0001,
+          "shift": 6.497e-06,
+          "error": 0.098608513,
+          "change": 1.352e-06
+        },
+        {
+          "model": "relu_0",
+          "index": 6,
+          "delta": 0.001,
+          "shift": 6.4975e-05,
+          "error": 0.098604969,
+          "change": 1.352e-05
+        },
+        {
+          "model": "relu_0",
+          "index": 6,
+          "delta": 0.01,
+          "shift": 0.000649746,
+          "error": 0.098571379,
+          "change": 0.000135208
+        },
+        {
+          "model": "relu_0",
+          "index": 6,
+          "delta": 0.2,
+          "shift": 0.012994925,
+          "error": 0.098105907,
+          "change": 0.002704492
+        },
+        {
+          "model": "relu_1",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.097487133,
+          "change": 0.0
+        },
+        {
+          "model": "relu_1",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.779859598,
+          "error": 0.252036546,
+          "change": 0.220500916
+        },
+        {
+          "model": "relu_1",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 7.798595985,
+          "error": 1.535203605,
+          "change": 1.536100388
+        },
+        {
+          "model": "relu_1",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 77.985959849,
+          "error": 14.887217266,
+          "change": 14.910211744
+        },
+        {
+          "model": "relu_1",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 1559.719196982,
+          "error": 298.018912018,
+          "change": 298.041906496
+        },
+        {
+          "model": "relu_1",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.003690117,
+          "error": 0.097559502,
+          "change": 0.000750306
+        },
+        {
+          "model": "relu_1",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.03690117,
+          "error": 0.098434926,
+          "change": 0.007516799
+        },
+        {
+          "model": "relu_1",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 0.369011696,
+          "error": 0.134164858,
+          "change": 0.076758619
+        },
+        {
+          "model": "relu_1",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 7.380233928,
+          "error": 1.846243373,
+          "change": 1.82103426
+        },
+        {
+          "model": "relu_1",
+          "index": 6,
+          "delta": 0.0001,
+          "shift": 6.497e-06,
+          "error": 0.097486993,
+          "change": 1.441e-06
+        },
+        {
+          "model": "relu_1",
+          "index": 6,
+          "delta": 0.001,
+          "shift": 6.4975e-05,
+          "error": 0.097485736,
+          "change": 1.4409e-05
+        },
+        {
+          "model": "relu_1",
+          "index": 6,
+          "delta": 0.01,
+          "shift": 0.000649746,
+          "error": 0.097473286,
+          "change": 0.000144045
+        },
+        {
+          "model": "relu_1",
+          "index": 6,
+          "delta": 0.2,
+          "shift": 0.012994925,
+          "error": 0.097377243,
+          "change": 0.002872915
+        },
+        {
+          "model": "relu_2",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.101476931,
+          "change": 0.0
+        },
+        {
+          "model": "relu_2",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.779859598,
+          "error": 0.199574739,
+          "change": 0.168829356
+        },
+        {
+          "model": "relu_2",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 7.798595985,
+          "error": 1.225719406,
+          "change": 1.234590932
+        },
+        {
+          "model": "relu_2",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 77.985959849,
+          "error": 12.739850381,
+          "change": 12.747204635
+        },
+        {
+          "model": "relu_2",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 1559.719196982,
+          "error": 255.639718783,
+          "change": 255.647073037
+        },
+        {
+          "model": "relu_2",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.003690117,
+          "error": 0.101590697,
+          "change": 0.000767346
+        },
+        {
+          "model": "relu_2",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.03690117,
+          "error": 0.103022937,
+          "change": 0.007697355
+        },
+        {
+          "model": "relu_2",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 0.369011696,
+          "error": 0.139067644,
+          "change": 0.078064807
+        },
+        {
+          "model": "relu_2",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 7.380233928,
+          "error": 1.6022143,
+          "change": 1.589923418
+        },
+        {
+          "model": "relu_2",
+          "index": 6,
+          "delta": 0.0001,
+          "shift": 6.497e-06,
+          "error": 0.101476887,
+          "change": 1.366e-06
+        },
+        {
+          "model": "relu_2",
+          "index": 6,
+          "delta": 0.001,
+          "shift": 6.4975e-05,
+          "error": 0.10147649,
+          "change": 1.3662e-05
+        },
+        {
+          "model": "relu_2",
+          "index": 6,
+          "delta": 0.01,
+          "shift": 0.000649746,
+          "error": 0.101473208,
+          "change": 0.000136227
+        },
+        {
+          "model": "relu_2",
+          "index": 6,
+          "delta": 0.2,
+          "shift": 0.012994925,
+          "error": 0.101559693,
+          "change": 0.002716584
+        },
+        {
+          "model": "relu_3",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.09565661,
+          "change": 0.0
+        },
+        {
+          "model": "relu_3",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.779859598,
+          "error": 0.187426584,
+          "change": 0.153825037
+        },
+        {
+          "model": "relu_3",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 7.798595985,
+          "error": 1.067014098,
+          "change": 1.046028338
+        },
+        {
+          "model": "relu_3",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 77.985959849,
+          "error": 10.379470565,
+          "change": 10.355133085
+        },
+        {
+          "model": "relu_3",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 1559.719196982,
+          "error": 208.181614413,
+          "change": 208.157276933
+        },
+        {
+          "model": "relu_3",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.003690117,
+          "error": 0.095580818,
+          "change": 0.000581011
+        },
+        {
+          "model": "relu_3",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.03690117,
+          "error": 0.095042861,
+          "change": 0.005801469
+        },
+        {
+          "model": "relu_3",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 0.369011696,
+          "error": 0.106716578,
+          "change": 0.055658938
+        },
+        {
+          "model": "relu_3",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 7.380233928,
+          "error": 0.478902182,
+          "change": 0.484677601
+        },
+        {
+          "model": "relu_3",
+          "index": 6,
+          "delta": 0.0001,
+          "shift": 6.497e-06,
+          "error": 0.095656611,
+          "change": 1.405e-06
+        },
+        {
+          "model": "relu_3",
+          "index": 6,
+          "delta": 0.001,
+          "shift": 6.4975e-05,
+          "error": 0.095656627,
+          "change": 1.4052e-05
+        },
+        {
+          "model": "relu_3",
+          "index": 6,
+          "delta": 0.01,
+          "shift": 0.000649746,
+          "error": 0.095656852,
+          "change": 0.000140531
+        },
+        {
+          "model": "relu_3",
+          "index": 6,
+          "delta": 0.2,
+          "shift": 0.012994925,
+          "error": 0.095730147,
+          "change": 0.002811246
+        },
+        {
+          "model": "relu_4",
+          "index": null,
+          "delta": 0,
+          "shift": 0.0,
+          "error": 0.101317351,
+          "change": 0.0
+        },
+        {
+          "model": "relu_4",
+          "index": 12,
+          "delta": 0.0001,
+          "shift": 0.779859598,
+          "error": 0.194371039,
+          "change": 0.170821127
+        },
+        {
+          "model": "relu_4",
+          "index": 12,
+          "delta": 0.001,
+          "shift": 7.798595985,
+          "error": 0.947424894,
+          "change": 0.939050886
+        },
+        {
+          "model": "relu_4",
+          "index": 12,
+          "delta": 0.01,
+          "shift": 77.985959849,
+          "error": 8.371197874,
+          "change": 8.380509046
+        },
+        {
+          "model": "relu_4",
+          "index": 12,
+          "delta": 0.2,
+          "shift": 1559.719196982,
+          "error": 165.964501447,
+          "change": 165.978026523
+        },
+        {
+          "model": "relu_4",
+          "index": 13,
+          "delta": 0.0001,
+          "shift": 0.003690117,
+          "error": 0.101439691,
+          "change": 0.000649031
+        },
+        {
+          "model": "relu_4",
+          "index": 13,
+          "delta": 0.001,
+          "shift": 0.03690117,
+          "error": 0.102755365,
+          "change": 0.006547145
+        },
+        {
+          "model": "relu_4",
+          "index": 13,
+          "delta": 0.01,
+          "shift": 0.369011696,
+          "error": 0.13345963,
+          "change": 0.066980177
+        },
+        {
+          "model": "relu_4",
+          "index": 13,
+          "delta": 0.2,
+          "shift": 7.380233928,
+          "error": 1.403284406,
+          "change": 1.370035975
+        },
+        {
+          "model": "relu_4",
+          "index": 6,
+          "delta": 0.0001,
+          "shift": 6.497e-06,
+          "error": 0.101317195,
+          "change": 1.496e-06
+        },
+        {
+          "model": "relu_4",
+          "index": 6,
+          "delta": 0.001,
+          "shift": 6.4975e-05,
+          "error": 0.101315796,
+          "change": 1.4959e-05
+        },
+        {
+          "model": "relu_4",
+          "index": 6,
+          "delta": 0.01,
+          "shift": 0.000649746,
+          "error": 0.101302082,
+          "change": 0.000149569
+        },
+        {
+          "model": "relu_4",
+          "index": 6,
+          "delta": 0.2,
+          "shift": 0.012994925,
+          "error": 0.101186112,
+          "change": 0.002984276
+        }
+      ]
+    }
+  }
+}

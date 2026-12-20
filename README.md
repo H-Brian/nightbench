@@ -2,7 +2,7 @@
 
 **Independent checks of robot-learning results for people building datasets and publishing benchmarks.** We test whether a reported score holds up when you change the training examples, the test split or the simulator. Each report explains what we ran and what remains uncertain.
 
-[Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [How robots learn from examples](TRAINING.md)
+[Try Input Lab](https://nightbench.netlify.app/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [How robots learn from examples](TRAINING.md)
 
 ## We found little overlap in a filtered sample of robot recordings
 
@@ -37,6 +37,7 @@ The [ten research records](evidence/) distinguish checks of published artifacts 
 
 - [Check a split](TOOLS.md#check-a-split) for shared video intervals or exact motion at clip edges.
 - [Compare datasets with Mix](MIX.md) to see which movements repeat and how often they would be sampled.
+- [Inspect sensor sensitivity](experiments/input_stress/) when one part of a robot stayed still during training. This experimental check estimates how a change in a reading reaches the model.
 - [Review possible neighbors](examples/CONTINUITY.md#review-possible-neighbors) when recording IDs are missing. The experimental command never decides the split for you.
 
 [Installation and three-clip demo](TOOLS.md#try-it-with-three-synthetic-clips) · [Experiments, including the SO‑101 pickup planner](experiments/)
