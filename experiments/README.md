@@ -1,6 +1,8 @@
 # Nightbench experiments
 
-These early studies test decisions you can make while recording or selecting robot demonstrations. They sit outside the main findings registry while we check how well the results carry over to other tasks.
+These studies trace software and model behavior from camera images and sensor readings to predicted commands and simulated outcomes. If a recording looks wrong, start with the camera check. If a model responds unexpectedly to a sensor, start with Replay or Input Lab.
+
+The pickup planner and earlier training studies explore narrower questions about choosing demonstrations. None of these studies measures success on a physical arm. See [Nightbench’s current goals](../README.md#current-priorities) and the [evidence registry](../evidence/) for the scope of our checks.
 
 ## What does a training batch contain after a picture is dropped?
 

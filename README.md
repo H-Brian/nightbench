@@ -1,8 +1,24 @@
 # Nightbench
 
-**Independent tests of robot-learning software, datasets and models for builders using affordable robot arms.** We reproduce specific failures, measure their impact and check proposed fixes. Each report explains what we ran and what remains uncertain. Our work so far uses software, simulation and public recordings.
+**Nightbench is an open-source toolkit from [Rumi Robotics](https://rumirobotics.com/) for builders and maintainers working with affordable robot arms.** We test what a model sees, which commands it predicts and how a simulator scores the result. The aim is to help you decide what to inspect or change before you collect more data, retrain a model or switch software versions.
 
-[Rumi Robotics](https://rumirobotics.com/) · [Open Replay](https://rumirobotics.com/replay/) · [Try Input Lab](https://rumirobotics.com/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [Plain-English robot learning primer](https://rumirobotics.com/primer/) · [Training guide](TRAINING.md)
+[Try the camera check](https://rumirobotics.com/video-boundary/) · [Open Replay](https://rumirobotics.com/replay/) · [Try Input Lab](https://rumirobotics.com/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [Plain-English robot learning primer](https://rumirobotics.com/primer/) · [Training guide](TRAINING.md)
+
+## Current priorities
+
+- **Software reliability.** Reproduce a specific failure, compare it with a working example and check whether a proposed fix changes the outcome.
+- **Model behavior.** Use the same recorded scenes to see which predicted commands change when a sensor reading or software setting changes.
+- **Independent verification.** Revisit published claims and test how much the result depends on the simulator, software version or definition of success.
+
+We choose projects around a decision someone faces. Can we reproduce the problem with public examples? Is there a simple comparison? Can someone rerun the check after the next release? We publish methods, limits and negative results.
+
+One question we want to tackle next is whether a pretrained model gives different commands on the same scene when a builder changes the camera setup. The [lab’s longer-term questions](https://rumirobotics.com/#plans) include testing on affordable hardware and using AI agents to reproduce results.
+
+## What we leave out for now
+
+We use public recordings, software tests and simulation. We haven’t run our own physical trials. A change in a predicted command alone cannot tell us whether a real arm will pick up the object. We distinguish our own trials from [recounts of other teams’ results](evidence/).
+
+We aren’t building a general-purpose robot model, ranking robots or certifying hardware safety. Our dataset tools and [training experiments](experiments/) remain available. We’ve paused the standalone leakage detector and will revisit data collection methods when they address a specific problem builders encounter.
 
 ## What does a training batch contain after a camera image is dropped?
 
@@ -14,7 +30,7 @@ If the recorder warns about a dropped image, review the whole demonstration. Ski
 
 ## Can an exactly constant sensor have a positive saved spread?
 
-On three pinned public robot datasets, 51 sensor and command channels stayed exactly constant. The published statistics assigned positive spread (how much readings vary) to 15 of those channels. Current LeRobot source gave one of the 51 a positive spread when we recomputed the statistics; the proposed fix in PR 4704 gave all 51 zero spread. Correcting a statistic does not establish a safe input scale or improve a trained policy. [Upstream PR](https://github.com/huggingface/lerobot/pull/4704) · [Our source check](experiments/action_replay/#follow-up-on-current-source).
+On three pinned public robot datasets, 51 sensor and command channels stayed exactly constant. The published statistics assigned positive spread (how much readings vary) to 15 of those channels. The LeRobot source revision we tested gave one of the 51 a positive spread when we recomputed the statistics. The proposed fix in PR 4704 gave all 51 zero spread. Correcting a statistic does not establish a safe input scale or improve a trained policy. [Upstream PR](https://github.com/huggingface/lerobot/pull/4704) · [Our source check](experiments/action_replay/#follow-up-on-current-source).
 
 The Replay experiment also measures how a model responds to hypothetical sensor shifts. The larger shift was borrowed from a different sensor. Its real-world frequency and task impact remain unknown.
 
@@ -51,6 +67,7 @@ The [ten research records](evidence/) distinguish checks of published artifacts 
 
 ## Which tool should I use?
 
+- [Check camera timing](experiments/video_boundary/#what-to-check-before-training) after a dropped-image warning to find recordings that need a closer look.
 - [Check a split](TOOLS.md#check-a-split) for shared video intervals or exact motion at clip edges.
 - [Compare datasets with Mix](MIX.md) to see which movements repeat and how often they would be sampled.
 - [Inspect sensor sensitivity](experiments/input_stress/) when one part of a robot stayed still during training. This experimental check estimates how a change in a reading reaches the model.
