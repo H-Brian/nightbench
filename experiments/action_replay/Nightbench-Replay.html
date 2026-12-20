@@ -133,8 +133,9 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;flex-
 <main>
 <section class="hero">
 <div><div class="kicker">Input Lab &nbsp; / &nbsp; Cross-arm experiment</div>
-<h1>Can one wrist change the other arm’s plan?</h1>
-<p>We showed a trained model the same three camera views of a robot putting a can in a cup holder. A tiny change in the parked wrist reading made little difference. A larger, hypothetical offset pushed the moving arm’s commands farther from the demonstration in every recording we tested.</p>
+<h1>When a perfectly still sensor appears to vary</h1>
+<p>Exactly constant values sometimes acquire a small positive saved spread through rounding. We checked three pinned public robot datasets. Among 51 exactly constant sensor and command channels, 15 had positive saved spreads. Current LeRobot still gave one channel a positive spread; the proposed <a href="https://github.com/huggingface/lerobot/pull/4704">precision fix</a> gave all 51 zero. A correct statistic alone does not establish a safe normalization scale.</p>
+<p>The interactive replay below explores a separate question: how a trained model responds to hypothetical changes in the parked wrist. A real hardware offset and better physical performance have not been established.</p>
 <p id="sample" class="note"></p></div>
 <svg viewBox="0 0 300 184" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-linecap="round">
 <defs>

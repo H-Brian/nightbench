@@ -1,0 +1,110 @@
+{
+  "can": {
+    "observation.state": {
+      "frames": 102778,
+      "constant": 2,
+      "stored_positive": 2,
+      "main": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 1,
+        "max_constant_std": 5.248092442913056e-06,
+        "max_abs_std_error": 5.248092442913056e-06
+      },
+      "pr4704": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 3.794298208958935e-12
+      }
+    },
+    "action": {
+      "frames": 102778,
+      "constant": 5,
+      "stored_positive": 5,
+      "main": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 3.154809746774845e-12
+      },
+      "pr4704": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 3.240074875066057e-12
+      }
+    }
+  },
+  "left": {
+    "observation.state": {
+      "frames": 6507,
+      "constant": 11,
+      "stored_positive": 2,
+      "main": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 3.375077994860476e-13
+      },
+      "pr4704": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 3.765876499528531e-13
+      }
+    },
+    "action": {
+      "frames": 6507,
+      "constant": 11,
+      "stored_positive": 2,
+      "main": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 5.684341886080801e-13
+      },
+      "pr4704": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 5.186961971048731e-13
+      }
+    }
+  },
+  "right": {
+    "observation.state": {
+      "frames": 13307,
+      "constant": 11,
+      "stored_positive": 2,
+      "main": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 3.836930773104541e-13
+      },
+      "pr4704": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 4.263256414560601e-13
+      }
+    },
+    "action": {
+      "frames": 13307,
+      "constant": 11,
+      "stored_positive": 2,
+      "main": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 4.618527782440651e-13
+      },
+      "pr4704": {
+        "reproduces_saved_float32_mean_and_std": false,
+        "nonzero_constant_std": 0,
+        "max_constant_std": 0.0,
+        "max_abs_std_error": 5.258016244624741e-13
+      }
+    }
+  }
+}

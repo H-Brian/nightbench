@@ -73,3 +73,24 @@ cmp audit.json fresh.json
 ```
 
 The interactive example is a static replay of measured IDs. Rebuild it with python render.py. Optional check_ui.py uses Playwright and Chromium. The public sample is reported as aggregates, separately from the runnable synthetic test.
+
+
+## Follow-up on current source
+
+December 20, 2026. Dropped-frame desynchronization was already recognized in [PR 4462](https://github.com/huggingface/lerobot/pull/4462), which supports blocking the producer in offline conversion. [PR 4699](https://github.com/huggingface/lerobot/pull/4699) proposed filling gaps with the previous picture on a feature branch. [PR 4533](https://github.com/huggingface/lerobot/pull/4533) addresses the PNG staging path. The reader consistency report [#4976](https://github.com/huggingface/lerobot/issues/4976) and [PR 4989](https://github.com/huggingface/lerobot/pull/4989) are particularly related.
+
+We reran five cases using [current main at 7b8becc](https://github.com/huggingface/lerobot/tree/7b8becc3678ce997f3ed942d2f46db538642b266) and the previously tested CPU dependencies. Both video readers matched the saved outcomes. The 30-slot loss case returned B’s picture 100 for A’s final command, with nine incorrect pairs. The clean case returned A’s picture 39 with no incorrect pairs. No episode metadata was edited.
+
+We also ran the exact proposed reader validation method from [PR 4989 at e1535ae](https://github.com/huggingface/lerobot/pull/4989) against the loaded readers. It accepted all five cases, including the corrupted ones. A 40-row episode at 30 Hz occupies the recorded interval [0, 39/30) after losing one image. Its final nominal timestamp equals 39/30, the next recording’s start. The candidate tests a strict greater-than comparison with tolerance, so equality passes. A neighboring interval in the same video file disambiguates the exclusive endpoint. Merely rejecting the boundary lookup would still leave the earlier shifted pairs. A duration-only rule needs caution for standalone files with inclusive timestamps.
+
+This executes the proposed validation method in isolation on real datasets created by main, without installing all changes from the PR. It is a regression case for the current proposal and does not imply the proposal causes the original corruption.
+
+After setting up the reproduction environment above, check out the pinned main source separately and run from this folder:
+
+```sh
+PYTHONPATH=/path/to/pinned-lerobot/src HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 OMP_NUM_THREADS=1 \
+  python review_reader_pr.py fresh-reader-results.json
+cmp reader_pr_results.json fresh-reader-results.json
+```
+
+The script verifies the current file hashes and retrieves the pinned proposed method (or accepts a verified local copy via --reader-pr). [Measured results](reader_pr_results.json) · [Source review](review_reader_pr.py).

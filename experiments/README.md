@@ -2,7 +2,7 @@
 
 These early studies test decisions you can make while recording or selecting robot demonstrations. They sit outside the main findings registry while we check how well the results carry over to other tasks.
 
-## Can one missing picture change what a robot learns from?
+## What does a training batch contain after a picture is dropped?
 
 We forced LeRobot 0.7.1 to lose one camera image while keeping every command. With the usual 30 slots in the video queue, **9 of 40 commands got the wrong picture**. The last command got the first picture of the next recording. All 40 matched in the control.
 

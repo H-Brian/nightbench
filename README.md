@@ -1,16 +1,24 @@
 # Nightbench
 
-**Independent checks of robot-learning results for people building datasets and publishing benchmarks.** We test whether a reported score holds up when you change the training examples, the test split or the simulator. Each report explains what we ran and what remains uncertain.
+**Independent tests of robot-learning software, datasets and models for builders using affordable robot arms.** We reproduce specific failures, measure their impact and check proposed fixes. Each report explains what we ran and what remains uncertain. Our work so far uses software, simulation and public recordings.
 
 [Rumi Robotics](https://rumirobotics.netlify.app/) · [Open Replay](https://rumirobotics.netlify.app/replay/) · [Try Input Lab](https://rumirobotics.netlify.app/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [How robots learn from examples](TRAINING.md)
 
-## Can one missing picture change what a robot learns from?
+## What does a training batch contain after a camera image is dropped?
 
 We forced LeRobot 0.7.1 to lose one camera image while keeping every command. With the usual 30 slots in the video queue, **9 of 40 commands got the wrong picture**. The last command got the first picture of the next recording. All 40 matched in the control.
 
 If the recorder warns about a dropped image, review the whole demonstration. Skipping just the final command can leave earlier mismatches. We found no matching timing pattern in 6,681 public recording boundaries. That check used metadata alone and could miss other errors.
 
-[Run the local check and inspect the controlled test](experiments/video_boundary/)
+[Run the local check and inspect the controlled test](experiments/video_boundary/) · [Current-source check and review of upstream validation](experiments/video_boundary/#follow-up-on-current-source)
+
+## Can an exactly constant sensor have a positive saved spread?
+
+On three pinned public robot datasets, 51 sensor and command channels stayed exactly constant. The published statistics assigned positive spread (how much readings vary) to 15 of those channels. Current LeRobot source gave one of the 51 a positive spread when we recomputed the statistics; the proposed fix in PR 4704 gave all 51 zero spread. Correcting a statistic does not establish a safe input scale or improve a trained policy. [Upstream PR](https://github.com/huggingface/lerobot/pull/4704) · [Our source check](experiments/action_replay/#follow-up-on-current-source).
+
+The Replay experiment also measures how a model responds to hypothetical sensor shifts. The larger shift was borrowed from a different sensor. Its real-world frequency and task impact remain unknown.
+
+[Explore 48 scenes](https://rumirobotics.netlify.app/replay/) · [Run the experiment](experiments/action_replay/) · [Which recordings set a model’s scale?](experiments/action_replay/scope/)
 
 ## We found little overlap in a filtered sample of robot recordings
 
@@ -28,14 +36,6 @@ When a robot practices on a recording that also appears in its test, its score c
 Of 400 search results, 269 lacked the required file layout. Size limits narrowed the sample further. The motion comparison covered 26 datasets. Overlap alone cannot show what went into training, and the predictors used joint readings only. These tests cannot tell us how often accidental leakage happens in robotics or how it affects a camera-controlled arm.
 
 [Sample and exclusions](examples/SURVEY.md) · [Recording reconstruction](examples/CONTINUITY.md) · [Prediction experiment](examples/MUG_ERROR.md)
-
-## Can a parked wrist change the other arm’s plan?
-
-In [Nightbench Replay](experiments/action_replay/), we showed a trained model the same three camera views of a robot placing a can in a cup holder. We changed one reading on the parked wrist and compared the right arm’s next command with the one the operator recorded.
-
-The smaller change barely affected the typical error. A larger, hypothetical change increased error in all 16 recordings. We borrowed that larger step from a different sensor. We don’t know how often a parked wrist would shift that much or whether the robot would drop the can.
-
-[Explore 48 scenes](https://rumirobotics.netlify.app/replay/) · [Run the experiment](experiments/action_replay/) · [Which recordings set a model’s scale?](experiments/action_replay/scope/)
 
 ## What did we actually verify?
 
