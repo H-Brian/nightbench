@@ -1,0 +1,191 @@
+{
+  "clean": {
+    "input_change": 0.0,
+    "first_change": 0.0,
+    "plan_change": 0.0,
+    "first_error": 0.04214335326105356,
+    "plan_error": 0.04441219257811705,
+    "joint_6_change": 0.0,
+    "joint_7_change": 0.0,
+    "joint_8_change": 0.0,
+    "joint_9_change": 0.0,
+    "joint_10_change": 0.0,
+    "joint_11_change": 0.0,
+    "first_error_paired_delta": 0.0,
+    "first_error_higher_episodes": 0,
+    "plan_error_paired_delta": 0.0,
+    "plan_error_higher_episodes": 0,
+    "first_change_range": [
+      0.0,
+      0.0
+    ]
+  },
+  "repeat": {
+    "input_change": 0.0,
+    "first_change": 0.0,
+    "plan_change": 0.0,
+    "first_error": 0.04214335326105356,
+    "plan_error": 0.04441219257811705,
+    "joint_6_change": 0.0,
+    "joint_7_change": 0.0,
+    "joint_8_change": 0.0,
+    "joint_9_change": 0.0,
+    "joint_10_change": 0.0,
+    "joint_11_change": 0.0,
+    "first_error_paired_delta": 0.0,
+    "first_error_higher_episodes": 0,
+    "plan_error_paired_delta": 0.0,
+    "plan_error_higher_episodes": 0,
+    "first_change_range": [
+      0.0,
+      0.0
+    ]
+  },
+  "observed": {
+    "input_change": 0.4443499445915222,
+    "first_change": 0.002147199923153191,
+    "plan_change": 0.0014166968370166917,
+    "first_error": 0.04265824984759092,
+    "plan_error": 0.04425960561881463,
+    "joint_6_change": 0.002897768591841062,
+    "joint_7_change": 0.0016262071828047435,
+    "joint_8_change": 0.0030660654107729597,
+    "joint_9_change": 0.003513634204864502,
+    "joint_10_change": 0.00104174359391133,
+    "joint_11_change": 0.0005676150321960449,
+    "first_error_paired_delta": 1.445102194939235e-07,
+    "first_error_higher_episodes": 8,
+    "plan_error_paired_delta": -4.7128647565841675e-05,
+    "plan_error_higher_episodes": 6,
+    "first_change_range": [
+      0.001680808966436113,
+      0.0041880397087273495
+    ]
+  },
+  "small_2": {
+    "input_change": 0.29502010345458984,
+    "first_change": 0.0034953239034318053,
+    "plan_change": 0.0018280851169644543,
+    "first_error": 0.04213687001417081,
+    "plan_error": 0.04440680254871647,
+    "joint_6_change": 0.001120143880446752,
+    "joint_7_change": 0.008368500818808874,
+    "joint_8_change": 0.007148100684086482,
+    "joint_9_change": 0.0031200945377349854,
+    "joint_10_change": 0.0010363763819138208,
+    "joint_11_change": 0.0008108069499333699,
+    "first_error_paired_delta": 9.862512039641655e-05,
+    "first_error_higher_episodes": 13,
+    "plan_error_paired_delta": 5.272248138984276e-05,
+    "plan_error_higher_episodes": 15,
+    "first_change_range": [
+      0.002067616422815869,
+      0.005509787394354741
+    ]
+  },
+  "step_2": {
+    "input_change": 25.95051097869873,
+    "first_change": 0.11664437518144646,
+    "plan_change": 0.059249170279751226,
+    "first_error": 0.11951076860229175,
+    "plan_error": 0.07537443982437253,
+    "joint_6_change": 0.0704808309674263,
+    "joint_7_change": 0.09936477243900299,
+    "joint_8_change": 0.17465092055499554,
+    "joint_9_change": 0.2697415625055631,
+    "joint_10_change": 0.028212300191322964,
+    "joint_11_change": 0.03651879417399565,
+    "first_error_paired_delta": 0.0714013890052835,
+    "first_error_higher_episodes": 16,
+    "plan_error_paired_delta": 0.02657711661110321,
+    "plan_error_higher_episodes": 16,
+    "first_change_range": [
+      0.06409203136960666,
+      0.18805240156749883
+    ]
+  },
+  "small_4": {
+    "input_change": 0.9078439474105835,
+    "first_change": 0.004963063634932041,
+    "plan_change": 0.0033144376163060465,
+    "first_error": 0.04224414347360532,
+    "plan_error": 0.04434628660480182,
+    "joint_6_change": 0.0022501739828536906,
+    "joint_7_change": 0.00924743836124738,
+    "joint_8_change": 0.006917126476764679,
+    "joint_9_change": 0.008108774820963543,
+    "joint_10_change": 0.0016082717726627986,
+    "joint_11_change": 0.0019185642401377359,
+    "first_error_paired_delta": 0.0004826391426225457,
+    "first_error_higher_episodes": 12,
+    "plan_error_paired_delta": 0.0001349376204113177,
+    "plan_error_higher_episodes": 13,
+    "first_change_range": [
+      0.003420202857038627,
+      0.007503168424591422
+    ]
+  },
+  "step_4": {
+    "input_change": 79.81277847290039,
+    "first_change": 0.49481536261737347,
+    "plan_change": 0.39803156877557433,
+    "first_error": 0.48743477153281367,
+    "plan_error": 0.3889263868331909,
+    "joint_6_change": 0.4578418654079238,
+    "joint_7_change": 0.3358751963824034,
+    "joint_8_change": 0.467209001382192,
+    "joint_9_change": 0.4899573201934497,
+    "joint_10_change": 0.2838291386142373,
+    "joint_11_change": 0.8278337170680363,
+    "first_error_paired_delta": 0.4467185721732676,
+    "first_error_higher_episodes": 16,
+    "plan_error_paired_delta": 0.33889167103916407,
+    "plan_error_higher_episodes": 16,
+    "first_change_range": [
+      0.3127879773577054,
+      0.5800079504648844
+    ]
+  },
+  "small_10": {
+    "input_change": 1.6362716754277546e-05,
+    "first_change": 5.967190717844536e-07,
+    "plan_change": 3.557230557523402e-07,
+    "first_error": 0.0421433459656934,
+    "plan_error": 0.044412193819880486,
+    "joint_6_change": 6.92903995513916e-07,
+    "joint_7_change": 5.525847276051838e-07,
+    "joint_8_change": 7.37607479095459e-07,
+    "joint_9_change": 6.357828776041666e-07,
+    "joint_10_change": 7.214645544687908e-07,
+    "joint_11_change": 2.1358331044514972e-07,
+    "first_error_paired_delta": 3.2596290115011195e-08,
+    "first_error_higher_episodes": 12,
+    "plan_error_paired_delta": 4.656612838382923e-10,
+    "plan_error_higher_episodes": 9,
+    "first_change_range": [
+      2.6811742515064907e-07,
+      1.0650190963209145e-06
+    ]
+  },
+  "step_10": {
+    "input_change": 0.0014354890833298366,
+    "first_change": 4.7247701180216e-05,
+    "plan_change": 2.6479378486025475e-05,
+    "first_error": 0.042143310575435564,
+    "plan_error": 0.04441219288855791,
+    "joint_6_change": 5.5380165576934814e-05,
+    "joint_7_change": 4.706780115763347e-05,
+    "joint_8_change": 6.0702363650004074e-05,
+    "joint_9_change": 5.0902366638183594e-05,
+    "joint_10_change": 6.200186908245087e-05,
+    "joint_11_change": 1.4026959737141928e-05,
+    "first_error_paired_delta": 2.2041300933722807e-08,
+    "first_error_higher_episodes": 11,
+    "plan_error_paired_delta": 3.1044085843645597e-09,
+    "plan_error_higher_episodes": 10,
+    "first_change_range": [
+      1.8830307567441196e-05,
+      9.385951822575105e-05
+    ]
+  }
+}

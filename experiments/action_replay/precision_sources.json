@@ -1,0 +1,93 @@
+{
+  "can": {
+    "repo": "notstrober/can-drink-to-cupholder-right-arm-bimanual2",
+    "revision": "6a2d48ac2854a95cc02ea2043fe3a7688c83bbde",
+    "license": "apache-2.0",
+    "files": {
+      "data/chunk-000/file-000.parquet": [
+        5236876,
+        "9ac87b677bb9524e6f9cc4a4a948c87acc6a27aadf2ce9ee206e70f824a6f63e"
+      ],
+      "meta/info.json": [
+        4428,
+        "707f6c5b15e47731de4a5af2d5519a85807cb6d5862bcab2655ece7316fe1286"
+      ],
+      "meta/stats.json": [
+        19600,
+        "f92fe067fa42257eecd94978e36402f8b2250420350fd65a8004fd3e7132370c"
+      ]
+    }
+  },
+  "toaster": {
+    "repo": "sameer-s1/bread-in-toaster-dataset-v1",
+    "revision": "7e447c3d7996640d8ba499b5bf694a7934b5be02",
+    "files": {
+      "meta/info.json": [
+        3786,
+        "33075b8e7c5ec97722071add6fc7e14101ebc1f7246045807ac9cea3a956f4f8"
+      ],
+      "meta/stats.json": [
+        7418,
+        "2befb3f1895f7045b9291e8a915b237c95f1637fb54842f9a3a6b7b93528e2b5"
+      ],
+      "data/chunk-000/file-000.parquet": [
+        802892,
+        "25520df72260c914b81f55c1e7550b6a39cc7850a6926f62307a9dee5dc682d7"
+      ]
+    }
+  },
+  "left": {
+    "repo": "xlerobot-team/xlerobot-left-pick-cup-sep3-20260903-2015",
+    "revision": "11f3ba38356a496c9c75a568079acc26734b21e0",
+    "files": {
+      "meta/info.json": [
+        5488,
+        "54af7650594341659a8d00d49e24aa7f1a2b2b182db59146c85b96c24557f490"
+      ],
+      "meta/stats.json": [
+        21693,
+        "d340c54a50067d1b6b0b1eec99c67695982db3920ff4f2010d45170eab24ea9c"
+      ],
+      "data/chunk-000/file-000.parquet": [
+        325566,
+        "0afc13406063faedd56e7a8ea725647ef59a0e0e5ab592183c8da3e14136ea2f"
+      ]
+    }
+  },
+  "right": {
+    "repo": "xlerobot-team/xlerobot-right-pick-cup-sep2-trim-20260906",
+    "revision": "a1b30028e5ffb5a666acbbdac752fa3fee5c576d",
+    "files": {
+      "meta/info.json": [
+        5489,
+        "f7bf9cf14dc3818cb3d7ab82077273b73cc1932b99be8b4eeb186954bf12dbbb"
+      ],
+      "meta/stats.json": [
+        21698,
+        "6637bbcf51fc1c92222fcb215d34f13825674a180b4589da65ba4415d955169f"
+      ],
+      "data/chunk-000/file-000.parquet": [
+        565217,
+        "10743cbe0569253dffeb995a310b82793ce29243e352a706ff9ddc935d825603"
+      ]
+    }
+  },
+  "merged": {
+    "repo": "xlerobot-team/xlerobot-pick-cup-lr-merge-20260904",
+    "revision": "c3f58d5aa35ee69becc0c15fecc2dcbb180ea2e1",
+    "files": {
+      "meta/info.json": [
+        5491,
+        "f21157399afdea7619a9cd9cd8d1fa66ed84921a3cd4b1077d347f94105df57a"
+      ],
+      "meta/stats.json": [
+        22354,
+        "6ae130f3839dd31e80fce81b0d8b6bfa6fb1c9706580e12e7a342800f390326d"
+      ],
+      "data/chunk-000/file-000.parquet": [
+        2781136,
+        "3a41647156d19ece77fae823b74576b3df6dc6bd630214f1225a39103813de6f"
+      ]
+    }
+  }
+}

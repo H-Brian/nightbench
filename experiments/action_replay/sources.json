@@ -1,0 +1,72 @@
+{
+  "can-act": {
+    "repo": "notstrober/can-drink-to-cupholder-right-arm-bimanual2-act-r34-240k",
+    "revision": "1295e1fad17cff7e8c8188019d569f5060500cc6",
+    "license": "apache-2.0",
+    "files": {
+      "config.json": [
+        2003,
+        "053f57ded97b2301e891350fac4e2a83f77e1019f3b1cd7dcca405ec3767151a"
+      ],
+      "model.safetensors": [
+        247219704,
+        "1147df5d080d2879e1e516d3576bb282eaa96b1da8dc80242a9562468cfa27ad"
+      ],
+      "policy_postprocessor.json": [
+        692,
+        "370684e59c473a4dccbfcf4dc5173b4059e5c73193293c4be8c9b4d9d9c1f25c"
+      ],
+      "policy_postprocessor_step_0_unnormalizer_processor.safetensors": [
+        9200,
+        "aada65316be3616727d82fabeeaf887f8ed2d6d9a23bb1e04538404ac020feee"
+      ],
+      "policy_preprocessor.json": [
+        1590,
+        "eee569eb4289ab17813eeec178173608ecd7445e2cdfa6c11792e15a37ea9eef"
+      ],
+      "policy_preprocessor_step_3_normalizer_processor.safetensors": [
+        9200,
+        "aada65316be3616727d82fabeeaf887f8ed2d6d9a23bb1e04538404ac020feee"
+      ],
+      "train_config.json": [
+        5383,
+        "ac6c7302851f5da455d7a60e272c6de29019927a212ca82b066f7a09b3d5ae12"
+      ]
+    }
+  },
+  "can-input": {
+    "repo": "notstrober/can-drink-to-cupholder-right-arm-bimanual2",
+    "revision": "6a2d48ac2854a95cc02ea2043fe3a7688c83bbde",
+    "license": "apache-2.0",
+    "files": {
+      "data/chunk-000/file-000.parquet": [
+        5236876,
+        "9ac87b677bb9524e6f9cc4a4a948c87acc6a27aadf2ce9ee206e70f824a6f63e"
+      ],
+      "meta/episodes/chunk-000/file-000.parquet": [
+        1035296,
+        "7c8eec4b8ad3d03df22238541b337a1c3c35c4ce7efc3b5d6a69d4cf35ab1021"
+      ],
+      "meta/info.json": [
+        4428,
+        "707f6c5b15e47731de4a5af2d5519a85807cb6d5862bcab2655ece7316fe1286"
+      ],
+      "meta/stats.json": [
+        19600,
+        "f92fe067fa42257eecd94978e36402f8b2250420350fd65a8004fd3e7132370c"
+      ],
+      "videos/observation.images.left_front/chunk-000/file-000.mp4": [
+        208545253,
+        "f990a36b1ac4fcefa1722d6adfa708303642bf48d6ee9050aebf142f2ce976ac"
+      ],
+      "videos/observation.images.right_front/chunk-000/file-000.mp4": [
+        208050827,
+        "74de2e4d63a30a68d2841ebb60834d5b91d794cf3b1bb7e7187ae9cef82dcf0a"
+      ],
+      "videos/observation.images.right_top/chunk-000/file-000.mp4": [
+        209212597,
+        "63b749ebcc515da0d5c23cf3b09c890245eeca4f85961a62844c20c1218ff6e6"
+      ]
+    }
+  }
+}

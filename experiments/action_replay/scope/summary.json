@@ -1,0 +1,274 @@
+[
+  {
+    "episodes": 64,
+    "frames": 32670,
+    "selected_episodes": 2,
+    "selected_frames": 1788,
+    "observation.state": {
+      "channels": 12,
+      "saved_count": 32670,
+      "matches_published_float32": true,
+      "outside_selected_range": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "constant_in_selection": [
+        7,
+        9,
+        11
+      ],
+      "full": {
+        "count_matches": true,
+        "bounds_match": true,
+        "max_abs_mean_diff": 5.687e-05,
+        "max_abs_std_diff": 0.00026863
+      },
+      "selected": {
+        "count_matches": false,
+        "bounds_match": false,
+        "max_abs_mean_diff": 16.86214558,
+        "max_abs_std_diff": 11.94787143
+      }
+    },
+    "action": {
+      "channels": 12,
+      "saved_count": 32670,
+      "matches_published_float32": true,
+      "outside_selected_range": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "constant_in_selection": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full": {
+        "count_matches": true,
+        "bounds_match": true,
+        "max_abs_mean_diff": 0.00018716,
+        "max_abs_std_diff": 0.00042282
+      },
+      "selected": {
+        "count_matches": false,
+        "bounds_match": false,
+        "max_abs_mean_diff": 15.97355026,
+        "max_abs_std_diff": 12.272028
+      }
+    }
+  },
+  {
+    "episodes": 64,
+    "frames": 32670,
+    "selected_episodes": 8,
+    "selected_frames": 7153,
+    "observation.state": {
+      "channels": 12,
+      "saved_count": 32670,
+      "matches_published_float32": true,
+      "outside_selected_range": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "constant_in_selection": [
+        11
+      ],
+      "full": {
+        "count_matches": true,
+        "bounds_match": true,
+        "max_abs_mean_diff": 5.687e-05,
+        "max_abs_std_diff": 0.00026863
+      },
+      "selected": {
+        "count_matches": false,
+        "bounds_match": false,
+        "max_abs_mean_diff": 20.08928398,
+        "max_abs_std_diff": 17.9489811
+      }
+    },
+    "action": {
+      "channels": 12,
+      "saved_count": 32670,
+      "matches_published_float32": true,
+      "outside_selected_range": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "constant_in_selection": [
+        8,
+        10,
+        11
+      ],
+      "full": {
+        "count_matches": true,
+        "bounds_match": true,
+        "max_abs_mean_diff": 0.00018716,
+        "max_abs_std_diff": 0.00042282
+      },
+      "selected": {
+        "count_matches": false,
+        "bounds_match": false,
+        "max_abs_mean_diff": 19.44658767,
+        "max_abs_std_diff": 18.27219721
+      }
+    }
+  },
+  {
+    "episodes": 64,
+    "frames": 32670,
+    "selected_episodes": 29,
+    "selected_frames": 17001,
+    "observation.state": {
+      "channels": 12,
+      "saved_count": 32670,
+      "matches_published_float32": true,
+      "outside_selected_range": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "constant_in_selection": [
+        11
+      ],
+      "full": {
+        "count_matches": true,
+        "bounds_match": true,
+        "max_abs_mean_diff": 5.687e-05,
+        "max_abs_std_diff": 0.00026863
+      },
+      "selected": {
+        "count_matches": false,
+        "bounds_match": false,
+        "max_abs_mean_diff": 12.36732815,
+        "max_abs_std_diff": 14.86789434
+      }
+    },
+    "action": {
+      "channels": 12,
+      "saved_count": 32670,
+      "matches_published_float32": true,
+      "outside_selected_range": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "constant_in_selection": [
+        8,
+        11
+      ],
+      "full": {
+        "count_matches": true,
+        "bounds_match": true,
+        "max_abs_mean_diff": 0.00018716,
+        "max_abs_std_diff": 0.00042282
+      },
+      "selected": {
+        "count_matches": false,
+        "bounds_match": false,
+        "max_abs_mean_diff": 12.31147672,
+        "max_abs_std_diff": 15.13631694
+      }
+    }
+  },
+  {
+    "episodes": 64,
+    "frames": 32670,
+    "selected_episodes": 58,
+    "selected_frames": 29985,
+    "observation.state": {
+      "channels": 12,
+      "saved_count": 32670,
+      "matches_published_float32": true,
+      "outside_selected_range": [
+        2
+      ],
+      "constant_in_selection": [],
+      "full": {
+        "count_matches": true,
+        "bounds_match": true,
+        "max_abs_mean_diff": 5.687e-05,
+        "max_abs_std_diff": 0.00026863
+      },
+      "selected": {
+        "count_matches": false,
+        "bounds_match": false,
+        "max_abs_mean_diff": 1.64149421,
+        "max_abs_std_diff": 1.20333394
+      }
+    },
+    "action": {
+      "channels": 12,
+      "saved_count": 32670,
+      "matches_published_float32": true,
+      "outside_selected_range": [
+        2
+      ],
+      "constant_in_selection": [],
+      "full": {
+        "count_matches": true,
+        "bounds_match": true,
+        "max_abs_mean_diff": 0.00018716,
+        "max_abs_std_diff": 0.00042282
+      },
+      "selected": {
+        "count_matches": false,
+        "bounds_match": false,
+        "max_abs_mean_diff": 1.63632359,
+        "max_abs_std_diff": 1.24915007
+      }
+    }
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "can": {
+    "episodes": 200,
+    "frames": 102778,
+    "observation.state": {
+      "channels": 12,
+      "constant_indices": [
+        2,
+        4
+      ],
+      "constant_positive_spread": [
+        2,
+        4
+      ],
+      "reproduced_mean_and_std": true
+    },
+    "action": {
+      "channels": 12,
+      "constant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "constant_positive_spread": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "reproduced_mean_and_std": true
+    }
+  },
+  "toaster": {
+    "episodes": 64,
+    "frames": 32670,
+    "observation.state": {
+      "channels": 12,
+      "constant_indices": [],
+      "constant_positive_spread": [],
+      "reproduced_mean_and_std": false
+    },
+    "action": {
+      "channels": 12,
+      "constant_indices": [],
+      "constant_positive_spread": [],
+      "reproduced_mean_and_std": false
+    }
+  },
+  "left": {
+    "episodes": 29,
+    "frames": 6507,
+    "observation.state": {
+      "channels": 17,
+      "constant_indices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "constant_positive_spread": [
+        12,
+        13
+      ],
+      "reproduced_mean_and_std": true
+    },
+    "action": {
+      "channels": 17,
+      "constant_indices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "constant_positive_spread": [
+        12,
+        13
+      ],
+      "reproduced_mean_and_std": true
+    }
+  },
+  "right": {
+    "episodes": 51,
+    "frames": 13307,
+    "observation.state": {
+      "channels": 17,
+      "constant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "constant_positive_spread": [
+        12,
+        13
+      ],
+      "reproduced_mean_and_std": true
+    },
+    "action": {
+      "channels": 17,
+      "constant_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "constant_positive_spread": [
+        12,
+        13
+      ],
+      "reproduced_mean_and_std": true
+    }
+  },
+  "merged": {
+    "episodes": 202,
+    "frames": 60464,
+    "observation.state": {
+      "channels": 17,
+      "constant_indices": [],
+      "constant_positive_spread": [],
+      "reproduced_mean_and_std": true
+    },
+    "action": {
+      "channels": 17,
+      "constant_indices": [
+        14,
+        15,
+        16
+      ],
+      "constant_positive_spread": [],
+      "reproduced_mean_and_std": true
+    }
+  }
+}

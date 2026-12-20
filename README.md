@@ -2,7 +2,7 @@
 
 **Independent checks of robot-learning results for people building datasets and publishing benchmarks.** We test whether a reported score holds up when you change the training examples, the test split or the simulator. Each report explains what we ran and what remains uncertain.
 
-[Rumi Robotics](https://rumirobotics.netlify.app/) · [Try Input Lab](https://rumirobotics.netlify.app/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [How robots learn from examples](TRAINING.md)
+[Rumi Robotics](https://rumirobotics.netlify.app/) · [Open Replay](https://rumirobotics.netlify.app/replay/) · [Try Input Lab](https://rumirobotics.netlify.app/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [How robots learn from examples](TRAINING.md)
 
 ## We found little overlap in a filtered sample of robot recordings
 
@@ -21,6 +21,14 @@ Of 400 search results, 269 lacked the required file layout. Size limits narrowed
 
 [Sample and exclusions](examples/SURVEY.md) · [Recording reconstruction](examples/CONTINUITY.md) · [Prediction experiment](examples/MUG_ERROR.md)
 
+## Can a parked wrist change the other arm’s plan?
+
+In [Nightbench Replay](experiments/action_replay/), we showed a trained model the same three camera views of a robot placing a can in a cup holder. We changed one reading on the parked wrist and compared the right arm’s next command with the one the operator recorded.
+
+The smaller change barely affected the typical error. A larger, hypothetical change increased error in all 16 recordings. We borrowed that larger step from a different sensor. We don’t know how often a parked wrist would shift that much or whether the robot would drop the can.
+
+[Explore 48 scenes](https://rumirobotics.netlify.app/replay/) · [Run the experiment](experiments/action_replay/) · [Which recordings set a model’s scale?](experiments/action_replay/scope/)
+
 ## What did we actually verify?
 
 The [ten research records](evidence/) distinguish checks of published artifacts from experiments we ran. Here are three examples.
@@ -38,6 +46,7 @@ The [ten research records](evidence/) distinguish checks of published artifacts 
 - [Check a split](TOOLS.md#check-a-split) for shared video intervals or exact motion at clip edges.
 - [Compare datasets with Mix](MIX.md) to see which movements repeat and how often they would be sampled.
 - [Inspect sensor sensitivity](experiments/input_stress/) when one part of a robot stayed still during training. This experimental check estimates how a change in a reading reaches the model.
+- [Trace a sensor change through a trained model](experiments/action_replay/) to see which commands respond. The interactive report uses saved predictions from one published two-arm model.
 - [Review possible neighbors](examples/CONTINUITY.md#review-possible-neighbors) when recording IDs are missing. The experimental command never decides the split for you.
 
 [Installation and three-clip demo](TOOLS.md#try-it-with-three-synthetic-clips) · [Experiments, including the SO‑101 pickup planner](experiments/)

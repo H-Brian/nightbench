@@ -1,0 +1,68 @@
+{
+  "model": "sameer-s1/physical-ai-observability-policies",
+  "data": "sameer-s1/bread-in-toaster-dataset-v1",
+  "data_sha": "7e447c3d7996640d8ba499b5bf694a7934b5be02",
+  "model_sha": "cd12513e5eb967ca1146b3d53fe848b7d60084a4",
+  "files": {
+    "data/meta/info.json": [
+      3786,
+      "33075b8e7c5ec97722071add6fc7e14101ebc1f7246045807ac9cea3a956f4f8"
+    ],
+    "data/meta/stats.json": [
+      7418,
+      "2befb3f1895f7045b9291e8a915b237c95f1637fb54842f9a3a6b7b93528e2b5"
+    ],
+    "data/data/chunk-000/file-000.parquet": [
+      802892,
+      "25520df72260c914b81f55c1e7550b6a39cc7850a6926f62307a9dee5dc682d7"
+    ],
+    "model/toaster-02-demos-020000/policy_preprocessor.json": [
+      1400,
+      "e5304b81b03ab24f62516c253bb0598ecc504db7c40f2109e29b76846ddd888d"
+    ],
+    "model/toaster-02-demos-020000/train_config.json": [
+      5431,
+      "ad50136b143805d5d22726759b5df8226c7f49fe82befb8d65a078d87f5d7353"
+    ],
+    "model/toaster-02-demos-020000/policy_preprocessor_step_3_normalizer_processor.safetensors": [
+      3996,
+      "fe8315298913d8cb530ecbc39ced918f4b8ba052bd3fbb1ae5b939574d73f877"
+    ],
+    "model/toaster-08-demos-020000/policy_preprocessor.json": [
+      1400,
+      "e5304b81b03ab24f62516c253bb0598ecc504db7c40f2109e29b76846ddd888d"
+    ],
+    "model/toaster-08-demos-020000/train_config.json": [
+      5521,
+      "4a6ff07db720f42877939015223847bbe326b04097d5c0ae563000107c32c4ff"
+    ],
+    "model/toaster-08-demos-020000/policy_preprocessor_step_3_normalizer_processor.safetensors": [
+      3996,
+      "fe8315298913d8cb530ecbc39ced918f4b8ba052bd3fbb1ae5b939574d73f877"
+    ],
+    "model/toaster-29-demos-020000/policy_preprocessor.json": [
+      1400,
+      "e5304b81b03ab24f62516c253bb0598ecc504db7c40f2109e29b76846ddd888d"
+    ],
+    "model/toaster-29-demos-020000/train_config.json": [
+      5855,
+      "1b2fcd2c308d4f14b033d6f2101a1af5e16a91f454f644c281fedb75161363b6"
+    ],
+    "model/toaster-29-demos-020000/policy_preprocessor_step_3_normalizer_processor.safetensors": [
+      3996,
+      "fe8315298913d8cb530ecbc39ced918f4b8ba052bd3fbb1ae5b939574d73f877"
+    ],
+    "model/toaster-58-demos-020000/policy_preprocessor.json": [
+      1400,
+      "e5304b81b03ab24f62516c253bb0598ecc504db7c40f2109e29b76846ddd888d"
+    ],
+    "model/toaster-58-demos-020000/train_config.json": [
+      6319,
+      "65299ccc03c058a4c5acfb3a684ff3eab4b51786206e2c180bd705ae8bbb546a"
+    ],
+    "model/toaster-58-demos-020000/policy_preprocessor_step_3_normalizer_processor.safetensors": [
+      3996,
+      "fe8315298913d8cb530ecbc39ced918f4b8ba052bd3fbb1ae5b939574d73f877"
+    ]
+  }
+}

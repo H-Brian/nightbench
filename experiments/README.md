@@ -2,7 +2,11 @@
 
 These early studies test decisions you can make while recording or selecting robot demonstrations. They sit outside the main findings registry while we check how well the results carry over to other tasks.
 
-## Can a parked joint change arm predictions?
+## Does changing a parked joint reading affect the moving arm?
+
+[**Nightbench Replay**](action_replay/) holds three camera views fixed and changes a single reading in a published two-arm model. Compare 48 recorded scenes and inspect the commands for the other arm. The experiment also includes [a check of which demonstrations supplied a model’s scaling settings](action_replay/scope/). These are offline checks. We have no physical success measurement.
+
+## How much does a model magnify a sensor change?
 
 [**Nightbench Input Lab**](input_stress/) checks how much a model's input settings amplify a small change in a sensor reading. Try it offline with your own statistics or explore how two models responded to the same hypothetical change on real cup recordings.
 
