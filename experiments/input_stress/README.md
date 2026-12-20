@@ -2,7 +2,7 @@
 
 Imagine teaching a two-arm robot to pick up a cup with its right hand. The other hand stays parked. Later, a sensor on the parked arm sends a slightly different number. The software may magnify that tiny change before the model even sees the cup.
 
-[**Open Nightbench Input Lab**](https://nightbench.netlify.app/input-lab/) to inspect that effect on your own files. The [offline calculator](Nightbench-Input-Lab.html) opens in a browser after download. It includes a synthetic example and an interactive comparison of two experiments on public recordings. No account, uploads, robot or GPU required.
+[**Open Nightbench Input Lab**](https://rumirobotics.netlify.app/input-lab/) to inspect that effect on your own files. The [offline calculator](Nightbench-Input-Lab.html) opens in a browser after download. It includes a synthetic example and an interactive comparison of two experiments on public recordings. No account, uploads, robot or GPU required.
 
 **First check whether the input is real.** A constant slot can be padding. A value that always stays zero creates no change. Only a signal that can shift in your setup warrants a closer look.
 

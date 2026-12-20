@@ -2,7 +2,7 @@
 
 **Independent checks of robot-learning results for people building datasets and publishing benchmarks.** We test whether a reported score holds up when you change the training examples, the test split or the simulator. Each report explains what we ran and what remains uncertain.
 
-[Try Input Lab](https://nightbench.netlify.app/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [How robots learn from examples](TRAINING.md)
+[Rumi Robotics](https://rumirobotics.netlify.app/) · [Try Input Lab](https://rumirobotics.netlify.app/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [How robots learn from examples](TRAINING.md)
 
 ## We found little overlap in a filtered sample of robot recordings
 
