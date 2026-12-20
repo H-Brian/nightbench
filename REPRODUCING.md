@@ -53,6 +53,10 @@ diff -u "$src/can_pairs.json" "$scratch/can/can_pairs.json"
 
 See the [original reports, pinned sources and limits](evidence/sources/README.md). The first two checks credit their original reporters. The third illustrates why grouping by exact equality can miss related scenes.
 
+## Check camera inputs
+
+The [third-camera study](experiments/camera_slots/) includes CPU inference and simulator instructions. To check saved outputs without downloading the model, run `(cd experiments/camera_slots && python -m unittest -v test_slots && python recount.py)`.
+
 ## Check the saved outputs offline
 
 With the dependencies above installed, these commands run the tests and check the saved evidence. The last two checks recalculate metrics from recorded outcomes. They do not refit the robot controllers or run the physics engines.

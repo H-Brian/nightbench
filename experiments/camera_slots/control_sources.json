@@ -1,0 +1,26 @@
+{
+  "smolvla": {
+    "repo": "makermods/smolvla_makermods_eraser_place_unblurry_real_2026-07-31_17-35-54",
+    "revision": "53dfc9404e2133f1b9673fa4d011ddf4b3d82ad8",
+    "files": {
+      "config.json": [
+        2482,
+        "c97081c7c49a77b66fcd2cc6f7aa75f94336cecc06b4cb816131041d610ba24d"
+      ],
+      "policy_preprocessor.json": [
+        1717,
+        "91481d25d7d466d2fcd454a0a7a3adf1c8fc36f4e062f2e062fa7bc42e61de46"
+      ]
+    }
+  },
+  "data": {
+    "repo": "makermods/eraser_place_unblurry_real",
+    "revision": "325b5699c85050a970aac4756da7689b098299a2",
+    "files": {
+      "meta/info.json": [
+        3679,
+        "1da0513e72573a844df0866207f6df8e9464fd2901bcaf167cdd5fab88cc12d6"
+      ]
+    }
+  }
+}

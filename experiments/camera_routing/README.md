@@ -30,6 +30,8 @@ We ran a different SO-101 SmolVLA with the fixed instruction “pick up the cube
 
 The two lifts happened on different starts. The reversed lift began at step 595, with only six samples available to observe a hold. A scripted control could lift and hold on all five starts. We used LeRobot 0.6.1, MuJoCo 3.9.0 and SO-101 Nexus 0.3.12. The model publisher used a different software stack and an 800-step evaluation. These small paired trials address camera order. They cannot establish real-world success, prompt sensitivity or model rankings. No hardware was operated.
 
+**Related check.** [What goes in an unused third input?](../camera_slots/) Both real images stay in the right order in this follow-up.
+
 ## Check the numbers
 
 From this directory, run `python recount.py` and `python -m unittest -v test_routing` with Python 3.12. Both work offline. They check saved measurements only. Repeating model inference or physics requires the original assets and a separate runner.

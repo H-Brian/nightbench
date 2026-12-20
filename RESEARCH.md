@@ -14,6 +14,8 @@ In a [simulated pickup study](experiments/so101-next/), four evenly spaced demon
 
 [Changing the camera order](experiments/camera_routing/) also showed why we separate command predictions from completed tasks. A model’s prediction error rose sharply on recorded eraser movements. In a different model and task, each camera order produced one simulated cube lift in five starts. Those five starts leave the effect on pickup success unresolved.
 
+In a [follow-up on unused camera inputs](experiments/camera_slots/), supplying a black picture changed the first shoulder target by a median 25.4° across 12 starts. We kept both views in the right order. The practical question is which images the original program supplied. The camera list alone can be misleading.
+
 ### Simulation and reality
 
 **Which results survive a change in simulator or scoring rule?**
@@ -37,7 +39,7 @@ These are ideas for future tests. The links give background on what prompted eac
 
 ## How we evaluate a result
 
-1. Pick a decision someone building a robot faces. State what would change that decision.
+1. Pick a decision someone building a robot faces. Check existing tools, open fixes and published tests first. State which unanswered question could change the decision.
 2. Identify a simple comparison. Match the inputs, starting positions, time limits and scoring rule where the setup permits it.
 3. Say which part of the system we tested. A changed command, a simulated pickup and a real pickup are different measurements.
 4. Link the exact versions and explain which calculations can be repeated from saved outputs. Give credit for earlier reports.
