@@ -1,4 +1,20 @@
-# How does a robot learn to pick up a cube?
+# From an instruction to a robot command
+
+“Pick up the cube.” If you move the cube to the other side of the table, the words stay the same. The arm has to move differently.
+
+A **large language model (LLM)** can propose a plan. For example, [SayCan](https://say-can.github.io/) combines language with estimates of which skills the robot can perform. A **vision-language model** can connect the word “cube” to a particular object in an image. A **vision-language-action model (VLA)** such as [SmolVLA](https://huggingface.co/docs/lerobot/en/smolvla) also learns to predict robot movements. It can use the instruction, camera images and joint positions together. A separate chat assistant is optional.
+
+A **policy** is the rule that maps what the robot observes to what it should do. A controller uses its commands to drive the joints. The next observation can show that the gripper is empty even if the plan looked perfect.
+
+## What if I already have a pretrained model?
+
+Start with a known recording. Check the expected arm, joint units, camera order and instruction format. Compare two predictions on the same scene after changing one input. Then check actual behavior in a compatible simulator. Further training on your own examples is called **fine-tuning**. A wiring or software mismatch can be worth fixing first.
+
+In our [camera tests](experiments/camera_routing/), the instruction stayed fixed. Changing which picture went to which input changed one model’s predictions. A separate five-start simulation showed why we also score the object’s movement. The tests leave open how much the words themselves matter.
+
+[Explore the illustrated AI primer](https://rumirobotics.com/primer/) · [Try the camera study](https://rumirobotics.com/camera-views/)
+
+## Where does movement training come from?
 
 Imagine a robot arm reaching for a cube. Its gripper is still a few inches above the table. Should it close now or move lower?
 

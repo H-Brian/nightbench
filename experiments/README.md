@@ -1,8 +1,20 @@
 # Nightbench experiments
 
-These studies trace software and model behavior from camera images and sensor readings to predicted commands and simulated outcomes. If a recording looks wrong, start with the camera check. If a model responds unexpectedly to a sensor, start with Replay or Input Lab.
+These studies trace software and model behavior from camera images and sensor readings to predicted commands and simulated outcomes. If you suspect a recording dropped a frame, start with the video boundary check. If a model responds unexpectedly to a sensor, start with Replay or Input Lab.
 
 The pickup planner and earlier training studies explore narrower questions about choosing demonstrations. None of these studies measures success on a physical arm. See [Nightbench’s current goals](../README.md#current-priorities) and the [evidence registry](../evidence/) for the scope of our checks.
+
+## From words and images to commands
+
+A robot can get the right instruction and the wrong camera views. We fixed the instruction within each task and changed which picture reached each input. These tests measure the effect of camera assignment. Language understanding remains a separate question.
+
+| Builder’s question | Method | Evidence |
+| --- | --- | --- |
+| Which view is on the wrist? | [Compare changes across a handful of frames](camera_sampling/) | Read-only local check, pinned public videos and 102 pairs across three setups |
+| Did swapping views change predictions or pickups? | [Compare SmolVLA and ACT, then inspect a different SmolVLA in simulation](camera_routing/) | Saved results from real model inference and five paired simulated starts, with code to recount the measurements |
+| Would a later picture help? | [Try different observation times](visual_timing/) | Rerunnable MuJoCo experiment with 736 simulated attempts and a rule-based gripper |
+
+[Illustrated AI primer](https://rumirobotics.com/primer/) · [Interactive results](https://rumirobotics.com/camera-views/)
 
 ## What does a training batch contain after a picture is dropped?
 

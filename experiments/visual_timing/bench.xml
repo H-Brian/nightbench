@@ -1,0 +1,43 @@
+<mujoco model="two camera pickup bench">
+  <compiler angle="radian" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" iterations="50" cone="elliptic" impratio="10"/>
+  <visual>
+    <global offwidth="160" offheight="160"/>
+    <quality shadowsize="128" offsamples="0"/>
+    <headlight ambient=".7 .7 .7" diffuse=".35 .35 .35" specular="0 0 0"/>
+  </visual>
+  <default>
+    <joint type="slide" damping=".25"/>
+    <geom friction="1 .001 .0001" condim="3" solref=".006 1" solimp=".95 .99 .001" rgba=".5 .55 .63 1"/>
+  </default>
+  <worldbody>
+    <camera name="front" pos="0 -.64 .090" xyaxes="1 0 0 0 0 1" fovy="28"/>
+    <camera name="side" pos=".64 0 .090" xyaxes="0 1 0 0 0 1" fovy="28"/>
+    <geom name="table" type="box" pos="0 0 -.02" size=".32 .32 .02" rgba=".25 .33 .42 1"/>
+    <body name="carriage" pos="0 0 .15" gravcomp="1">
+      <joint name="x" axis="1 0 0" range="-.18 .18"/>
+      <joint name="y" axis="0 1 0" range="-.18 .18"/>
+      <joint name="z" axis="0 0 1" range="-.136 .025"/>
+      <geom type="box" size=".063 .02 .01" pos="0 0 .053" mass=".3"/>
+      <body name="left" pos="-.045 0 0" gravcomp="1">
+        <joint name="close_l" axis="1 0 0" range="0 .033"/>
+        <geom name="pad_l" type="box" pos="0 0 .015" size=".006 .012 .028" mass=".045"/>
+      </body>
+      <body name="right" pos=".045 0 0" gravcomp="1">
+        <joint name="close_r" axis="-1 0 0" range="0 .033"/>
+        <geom name="pad_r" type="box" pos="0 0 .015" size=".006 .012 .028" mass=".045"/>
+      </body>
+    </body>
+    <body name="cube" pos="0 0 .015">
+      <freejoint name="cube_free"/>
+      <geom name="red" type="box" size=".015 .015 .015" mass=".03" rgba=".99 .04 .035 1"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <position joint="x" kp="2400" kv="56" forcerange="-8 8"/>
+    <position joint="y" kp="2400" kv="56" forcerange="-8 8"/>
+    <position joint="z" kp="2400" kv="56" forcerange="-8 8"/>
+    <position joint="close_l" kp="700" kv="8" forcerange="-5 5"/>
+    <position joint="close_r" kp="700" kv="8" forcerange="-5 5"/>
+  </actuator>
+</mujoco>

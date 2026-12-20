@@ -1,0 +1,247 @@
+[
+  {
+    "seed": 0,
+    "xy": [
+      0.25,
+      0
+    ],
+    "same_initial_views_and_state": true,
+    "first_change": 0.07323954254388809,
+    "plan_change": 0.10903457552194595,
+    "original": {
+      "success": false,
+      "steps": 600,
+      "grasped": true,
+      "max_height": 0.0010474609713053938,
+      "min_tcp": 0.0200975715037142,
+      "n_clipped": 44,
+      "max_height_while_grasped": 0.0010474609713053938,
+      "first_lift_step": null,
+      "longest_hold_steps": 0,
+      "held_200ms": false,
+      "final_grasped_above_3cm": false
+    },
+    "swap": {
+      "success": true,
+      "steps": 600,
+      "grasped": true,
+      "max_height": 0.05009123558583349,
+      "min_tcp": 0.019480568310376613,
+      "n_clipped": 5,
+      "max_height_while_grasped": 0.05009123558583349,
+      "first_lift_step": 595,
+      "longest_hold_steps": 6,
+      "held_200ms": false,
+      "final_grasped_above_3cm": true
+    },
+    "expert_comparison": {
+      "1": {
+        "original": 0.0653667002916336,
+        "swap": 0.13326476514339447,
+        "decision": "original"
+      },
+      "50": {
+        "original": 0.09909247606992722,
+        "swap": 0.1758851259946823,
+        "decision": "original"
+      }
+    },
+    "control_hold_steps": 81
+  },
+  {
+    "seed": 1,
+    "xy": [
+      0.23,
+      0.06
+    ],
+    "same_initial_views_and_state": true,
+    "first_change": 0.09921718388795853,
+    "plan_change": 0.21056212484836578,
+    "original": {
+      "success": false,
+      "steps": 600,
+      "grasped": true,
+      "max_height": 0.004939730188091455,
+      "min_tcp": 0.017301272234284817,
+      "n_clipped": 1,
+      "max_height_while_grasped": 0.004939730188091455,
+      "first_lift_step": null,
+      "longest_hold_steps": 0,
+      "held_200ms": false,
+      "final_grasped_above_3cm": false
+    },
+    "swap": {
+      "success": false,
+      "steps": 600,
+      "grasped": false,
+      "max_height": 0.0,
+      "min_tcp": 0.07319913819598457,
+      "n_clipped": 0,
+      "max_height_while_grasped": 0.0,
+      "first_lift_step": null,
+      "longest_hold_steps": 0,
+      "held_200ms": false,
+      "final_grasped_above_3cm": false
+    },
+    "expert_comparison": {
+      "1": {
+        "original": 0.04849184677004814,
+        "swap": 0.1423918902873993,
+        "decision": "original"
+      },
+      "50": {
+        "original": 0.06929007172584534,
+        "swap": 0.22615382075309753,
+        "decision": "original"
+      }
+    },
+    "control_hold_steps": 81
+  },
+  {
+    "seed": 2,
+    "xy": [
+      0.23,
+      -0.06
+    ],
+    "same_initial_views_and_state": true,
+    "first_change": 0.08035308122634888,
+    "plan_change": 0.11885879188776016,
+    "original": {
+      "success": false,
+      "steps": 600,
+      "grasped": true,
+      "max_height": 0.001495763390641957,
+      "min_tcp": 0.022354829271319536,
+      "n_clipped": 20,
+      "max_height_while_grasped": 0.0,
+      "first_lift_step": null,
+      "longest_hold_steps": 0,
+      "held_200ms": false,
+      "final_grasped_above_3cm": false
+    },
+    "swap": {
+      "success": false,
+      "steps": 600,
+      "grasped": false,
+      "max_height": 0.0,
+      "min_tcp": 0.05665681710536623,
+      "n_clipped": 0,
+      "max_height_while_grasped": 0.0,
+      "first_lift_step": null,
+      "longest_hold_steps": 0,
+      "held_200ms": false,
+      "final_grasped_above_3cm": false
+    },
+    "expert_comparison": {
+      "1": {
+        "original": 0.06660167127847672,
+        "swap": 0.1389196366071701,
+        "decision": "original"
+      },
+      "50": {
+        "original": 0.15128834545612335,
+        "swap": 0.1719382256269455,
+        "decision": "original"
+      }
+    },
+    "control_hold_steps": 81
+  },
+  {
+    "seed": 3,
+    "xy": [
+      0.27,
+      0.05
+    ],
+    "same_initial_views_and_state": true,
+    "first_change": 0.08032329380512238,
+    "plan_change": 0.16034378111362457,
+    "original": {
+      "success": true,
+      "steps": 600,
+      "grasped": true,
+      "max_height": 0.1220219327023795,
+      "min_tcp": 0.01999924236186414,
+      "n_clipped": 102,
+      "max_height_while_grasped": 0.1220219327023795,
+      "first_lift_step": 402,
+      "longest_hold_steps": 199,
+      "held_200ms": true,
+      "final_grasped_above_3cm": true
+    },
+    "swap": {
+      "success": false,
+      "steps": 600,
+      "grasped": false,
+      "max_height": 0.0,
+      "min_tcp": 0.0845090074520475,
+      "n_clipped": 0,
+      "max_height_while_grasped": 0.0,
+      "first_lift_step": null,
+      "longest_hold_steps": 0,
+      "held_200ms": false,
+      "final_grasped_above_3cm": false
+    },
+    "expert_comparison": {
+      "1": {
+        "original": 0.06575071066617966,
+        "swap": 0.14208023250102997,
+        "decision": "original"
+      },
+      "50": {
+        "original": 0.10618775337934494,
+        "swap": 0.22685572504997253,
+        "decision": "original"
+      }
+    },
+    "control_hold_steps": 81
+  },
+  {
+    "seed": 4,
+    "xy": [
+      0.27,
+      -0.05
+    ],
+    "same_initial_views_and_state": true,
+    "first_change": 0.08654860407114029,
+    "plan_change": 0.1514817327260971,
+    "original": {
+      "success": false,
+      "steps": 600,
+      "grasped": true,
+      "max_height": 0.006206369901943808,
+      "min_tcp": 0.017763797937453123,
+      "n_clipped": 52,
+      "max_height_while_grasped": 0.006206369901943808,
+      "first_lift_step": null,
+      "longest_hold_steps": 0,
+      "held_200ms": false,
+      "final_grasped_above_3cm": false
+    },
+    "swap": {
+      "success": false,
+      "steps": 600,
+      "grasped": false,
+      "max_height": 0.0,
+      "min_tcp": 0.07477170598802077,
+      "n_clipped": 0,
+      "max_height_while_grasped": 0.0,
+      "first_lift_step": null,
+      "longest_hold_steps": 0,
+      "held_200ms": false,
+      "final_grasped_above_3cm": false
+    },
+    "expert_comparison": {
+      "1": {
+        "original": 0.06662829220294952,
+        "swap": 0.14331986010074615,
+        "decision": "original"
+      },
+      "50": {
+        "original": 0.18917223811149597,
+        "swap": 0.26124775409698486,
+        "decision": "original"
+      }
+    },
+    "control_hold_steps": 80
+  }
+]
