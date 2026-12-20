@@ -22,6 +22,8 @@ If a robot practices on recordings that appear in its test, its score can be mis
 
 **We paused the standalone leakage detector.** The file layout requirement alone excluded 269 of 400 search results. The study cannot tell us how common accidental overlap is. Keep each original recording together when splitting training and test data. Zero matches cannot establish that recordings are independent.
 
+**When do copies matter?** In two earlier xArm studies, [doubling the entire training set](studies/xarm-push/) changed the total by one successful push in 800 attempts. [Putting test videos into training](studies/xarm-video/) changed which classifier scored higher overall. The ranking varied across training runs.
+
 ## Current priorities
 
 - **Robot learning and evaluation.** Which demonstrations help an arm learn? Does a closer match to recorded commands translate into more successful pickups?

@@ -75,6 +75,18 @@ The Hub client requests public files anonymously and caches the needed Parquet a
 
 In these three PushT releases, all 618 entries reduce to 206 recorded motion sequences. The reward sequence differs in every group and the success flag differs in one. To see which source differs, omit `--format text` and inspect `matches[].variants`. For example, `"next.reward": [1, 2, 1]` means the first and third occurrences have the same rewards, while the second differs. The numbers are group-local labels in occurrence order. A null means unavailable. They say nothing about which annotation is correct.
 
+## When does a duplicate matter?
+
+- [Simulated xArm pushes](studies/xarm-push/) · When we copied every demonstration equally, the arm reached its target in 338 of 800 trials, compared with 337 using one copy. We kept the training budget fixed. Repeating only some examples changes how often the model sees them.
+- [Recognizing successful attempts on video](studies/xarm-video/) · We scored the same 798 recordings with and without a copy in training. The final-frame classifier led on familiar recordings and the eight-frame classifier led on unseen recordings when we pooled the results. The ranking switched in two of three runs. The [PushT follow-up](evidence/leakage/) kept the same winner.
+
+Both checks use saved outcomes. You can recount them without retraining a model.
+
+```sh
+python studies/xarm-push/check_results.py
+(cd studies/xarm-video && python compare.py && python check.py)
+```
+
 ## How matching works
 
 Mix reads `meta/info.json` and the complete `data/` Parquet tree for LeRobot datasets. It orders rows by episode and frame, checks zero-based consecutive frame indices and validates total episode and frame counts. It hashes the dimensions and little-endian float32 bytes of the entire `observation.state` and `action` arrays in order. Episode numbers can change. The reader needs sufficient memory or temporary disk for DuckDB to sort the selected columns.

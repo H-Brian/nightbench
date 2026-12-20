@@ -1,0 +1,7 @@
+model,dataset,seed,n,archived_acc,retrained_acc,decision_changes,mean_abs_probability_difference,published_best_epoch,cpu_best_epoch
+avgpool,combo,0,160,0.8625,0.8625,0,0.0003613679262343794,14,14
+avgpool,combo,1,160,0.84375,0.84375,0,0.0003250916488468647,9,9
+avgpool,combo,2,160,0.875,0.875,0,0.0003735821519512683,26,26
+avgpool,push,0,80,0.85,0.85,0,0.003918723110109568,23,20
+avgpool,push,1,80,0.8375,0.8375,0,0.0002762897405773401,14,14
+avgpool,push,2,80,0.825,0.825,0,0.00025290348567068576,16,16
