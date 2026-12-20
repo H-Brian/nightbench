@@ -1,5 +1,7 @@
 # Nightbench experiments
 
+[Research programs](../RESEARCH.md) · [Field Notes](../FIELD_NOTES.md) · [Search the research library](https://rumirobotics.com/library/)
+
 These studies trace software and model behavior from camera images and sensor readings to predicted commands and simulated outcomes. If you suspect a recording dropped a frame, start with the video boundary check. If a model responds unexpectedly to a sensor, start with Replay or Input Lab.
 
 The pickup planner and earlier training studies explore narrower questions about choosing demonstrations. None of these studies measures success on a physical arm. See [Nightbench’s current goals](../README.md#current-priorities) and the [evidence registry](../evidence/) for the scope of our checks.

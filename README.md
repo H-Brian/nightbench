@@ -1,8 +1,14 @@
 # Nightbench
 
-**Nightbench is an open-source toolkit from [Rumi Robotics](https://rumirobotics.com/) for people building and testing affordable robot arms.** We study what happens between an instruction like “pick up the cube” and the movement an AI model chooses. We check the camera views it received, the commands it predicted and what happened when a simulator ran them.
+**Nightbench is the open-source toolkit of [Rumi Robotics](https://rumirobotics.com/), an independent lab for people building and testing affordable robots.** Use it to inspect a recording, compare what a model predicts or repeat a simulation. Our tools grow out of longer research programs and one-off investigations into surprising software behavior.
 
-[How language models fit into robotics](https://rumirobotics.com/primer/) · [Explore the camera study](https://rumirobotics.com/camera-views/) · [Try Nightbench on Hugging Face](https://huggingface.co/spaces/H-Brian/nightbench) · [Browse the evidence](evidence/) · [Training guide](TRAINING.md)
+[Try the browser tools](https://huggingface.co/spaces/H-Brian/nightbench) · [Install and run the demo](TOOLS.md#try-it-with-three-synthetic-clips) · [AI primer](https://rumirobotics.com/primer/) · [Training guide](TRAINING.md)
+
+## Explore the lab
+
+- [Research programs](RESEARCH.md) cover small local models, robot learning, embodied intelligence, simulation and reality, autonomous improvement and alternative architectures. Each has its own question and comparison.
+- [Field Notes](FIELD_NOTES.md) follow a bug, a surprising number or an unexpected result wherever it leads. Try the dropped-frame and still-sensor checks.
+- [Research library](https://rumirobotics.com/library/) lets you search by topic, method and model. [Experiments](experiments/) and [saved evidence](evidence/) include the methods and limits behind the findings.
 
 ## Before retraining, check which picture goes where
 
@@ -16,14 +22,9 @@ A [separate timing experiment](experiments/visual_timing/) used a simple simulat
 
 ## Current priorities
 
-- **Language and action.** Separate the job of a large language model (LLM) that helps choose a goal from the job of a robot policy that turns observations into movements. Test one input at a time.
-- **Software reliability.** Reproduce a specific failure, compare it with a working example and check whether a proposed fix changes the outcome.
-- **Model behavior.** Use the same recorded scenes to see which predicted commands change when a sensor reading or software setting changes.
-- **Independent verification.** Revisit published claims and test how much the result depends on the simulator, software version or definition of success.
+We ask what a builder can check or change. One program investigates how far small models can go on a local computer. Others ask whether a different training example, a fresh camera view or a simpler controller changes a task’s outcome. We also investigate software defects independently of those questions.
 
-We choose projects around a decision someone faces. Can we reproduce the problem with public examples? Is there a simple comparison? Can someone rerun the check after the next release? We publish methods, limits and negative results.
-
-Our next question is about instructions. With two objects in the same scene, does changing only the words change which one a model reaches for? The camera tests did not measure language understanding. The [lab’s longer-term questions](https://rumirobotics.com/#plans) include testing on affordable hardware and using AI agents to reproduce results.
+We compare alternatives on the same task when possible. We report negative results, distinguish predictions from completed tasks and credit the original work when we check someone else’s claim. See [our proposed tests](RESEARCH.md) and [how to repeat existing checks](REPRODUCING.md).
 
 ## What we leave out for now
 
