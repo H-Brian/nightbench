@@ -1,0 +1,71 @@
+{
+  "cohorts": {
+    "downloads": {
+      "status": {
+        "checked": 14,
+        "HTTP 404": 13,
+        "other format": 28,
+        "incomplete": 3
+      },
+      "publishers": 6,
+      "largest_publisher": 5,
+      "episodes": 16657,
+      "spans": 48767,
+      "adjacent": {
+        "adjacent_episodes": 4753,
+        "adjacent_views": 12421,
+        "adjacent_datasets": 12
+      },
+      "flags": {
+        "check_end_convention": 10990,
+        "short_span": 0,
+        "neighbor_at_risk": 0
+      }
+    },
+    "recent": {
+      "status": {
+        "HTTP 404": 1,
+        "checked": 46,
+        "incomplete": 11,
+        "no video": 1
+      },
+      "publishers": 8,
+      "largest_publisher": 20,
+      "episodes": 2164,
+      "spans": 4528,
+      "adjacent": {
+        "adjacent_episodes": 1928,
+        "adjacent_views": 4006,
+        "adjacent_datasets": 45
+      },
+      "flags": {
+        "check_end_convention": 0,
+        "short_span": 0,
+        "neighbor_at_risk": 0
+      }
+    }
+  },
+  "spot_check": {
+    "videos/observation.images.front/chunk-000/file-000.mp4": {
+      "sha256": "ec1265f23c39a4f47e7d8d2f57c67e232d39dd6e1b72abdf5e9a5e7f8da7cee6",
+      "frames": 301,
+      "first": 0.0,
+      "last": 10.0,
+      "max_grid_error": 2.842170943040401e-14
+    },
+    "videos/observation.images.wrist/chunk-000/file-000.mp4": {
+      "sha256": "6a1b33724af977f039510df402c386846d2793aee5001cdc1d094e0c2f8b66db",
+      "frames": 301,
+      "first": 0.0,
+      "last": 10.0,
+      "max_grid_error": 2.842170943040401e-14
+    },
+    "videos/observation.images.overhead/chunk-000/file-000.mp4": {
+      "sha256": "e7117d596c9b7ecf82da53c2031345a247fae2963140dc3234faec076f576f52",
+      "frames": 301,
+      "first": 0.0,
+      "last": 10.0,
+      "max_grid_error": 2.842170943040401e-14
+    }
+  }
+}

@@ -4,6 +4,14 @@
 
 [Rumi Robotics](https://rumirobotics.netlify.app/) · [Open Replay](https://rumirobotics.netlify.app/replay/) · [Try Input Lab](https://rumirobotics.netlify.app/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [How robots learn from examples](TRAINING.md)
 
+## Can one missing picture change what a robot learns from?
+
+We forced LeRobot 0.7.1 to lose one camera image while keeping every command. With the usual 30 slots in the video queue, **9 of 40 commands got the wrong picture**. The last command got the first picture of the next recording. All 40 matched in the control.
+
+If the recorder warns about a dropped image, review the whole demonstration. Skipping just the final command can leave earlier mismatches. We found no matching timing pattern in 6,681 public recording boundaries. That check used metadata alone and could miss other errors.
+
+[Run the local check and inspect the controlled test](experiments/video_boundary/)
+
 ## We found little overlap in a filtered sample of robot recordings
 
 When a robot practices on a recording that also appears in its test, its score can be misleading. We looked for two signs of that risk in public SO‑100 and SO‑101 search results. We also tested whether we could recover missing recording IDs and whether related clips made prediction easier.

@@ -1,0 +1,140 @@
+{
+  "clean5": {
+    "original": {
+      "correct": 80,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 0
+    },
+    "tail_only": {
+      "correct": 80,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 0
+    },
+    "hold_episode": {
+      "correct": 80,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 0
+    }
+  },
+  "early": {
+    "original": {
+      "correct": 46,
+      "wrong": 34,
+      "foreign": 1,
+      "errors": 0,
+      "withheld": 0
+    },
+    "tail_only": {
+      "correct": 46,
+      "wrong": 33,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 1
+    },
+    "hold_episode": {
+      "correct": 40,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 40
+    }
+  },
+  "tail": {
+    "original": {
+      "correct": 79,
+      "wrong": 1,
+      "foreign": 1,
+      "errors": 0,
+      "withheld": 0
+    },
+    "tail_only": {
+      "correct": 79,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 1
+    },
+    "hold_episode": {
+      "correct": 40,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 40
+    }
+  },
+  "last_file": {
+    "original": {
+      "correct": 46,
+      "wrong": 33,
+      "foreign": 0,
+      "errors": 1,
+      "withheld": 0
+    },
+    "tail_only": {
+      "correct": 46,
+      "wrong": 33,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 1
+    },
+    "hold_episode": {
+      "correct": 40,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 40
+    }
+  },
+  "clean30": {
+    "original": {
+      "correct": 80,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 0
+    },
+    "tail_only": {
+      "correct": 80,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 0
+    },
+    "hold_episode": {
+      "correct": 80,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 0
+    }
+  },
+  "buffer30": {
+    "original": {
+      "correct": 71,
+      "wrong": 9,
+      "foreign": 1,
+      "errors": 0,
+      "withheld": 0
+    },
+    "tail_only": {
+      "correct": 71,
+      "wrong": 8,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 1
+    },
+    "hold_episode": {
+      "correct": 40,
+      "wrong": 0,
+      "foreign": 0,
+      "errors": 0,
+      "withheld": 40
+    }
+  }
+}

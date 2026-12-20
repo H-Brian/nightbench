@@ -1,0 +1,12 @@
+{
+  "package": "https://pypi.org/project/lerobot/0.7.1/",
+  "wheel": "lerobot-0.7.1-py3-none-any.whl",
+  "sha256": "5ec1db641efd4bb7e10e8aac64ce40ff16bb0c42e0322c82c68a9b116823f550",
+  "files": {
+    "datasets/compute_stats.py": "0ca3602ac88e8a3ed97111665ffe02547f7a709841ccb5aea131810b7c2f2ede",
+    "datasets/dataset_reader.py": "5e611f5eb699054c90926789f19b9750ced4fe4c65d6517633476cd7662d3ccb",
+    "datasets/dataset_writer.py": "9151b19d3bd30b343b6917563b3c728d50cd629c9dbd4caf87c1becdc5824f8d",
+    "datasets/video_utils.py": "295b2eb2d71fbb6529cb7a90930e5a9bbafdd35564199f964b392c0b7a202062",
+    "datasets/lerobot_dataset.py": "4561c9d24d997fd7752f8a777993e802766f1d841740e995011778a24ba03b52"
+  }
+}

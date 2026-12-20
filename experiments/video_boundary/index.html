@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nightbench · One missing picture</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0f1d24;color:#ecf6f7;font:16px/1.55 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:clamp(16px,4vw,42px)}header,small{font:600 12px/1.45 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#87decb}h1{font-size:clamp(32px,5vw,52px);letter-spacing:-.045em;line-height:1.05;margin:.55em 0 .35em}p,footer{color:#c1cfd5}section{border-top:1px solid #344852;margin-top:22px;padding-top:20px}select{width:100%;font:inherit;font-size:15px;padding:9px;background:#1c303b;color:#f6fafb;border:1px solid #45606b;border-radius:6px;display:block;margin:4px 0 12px}.pair,.counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.counts{grid-template-columns:repeat(3,1fr);margin-bottom:16px}.counts div,.cards div{background:#1b313c;padding:12px;border-radius:8px}.cards{margin:18px 0}b{display:block;font-size:28px;line-height:1.3}#grid{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:12px}button{background:#224b48;color:#acfae4;font:600 14px ui-monospace,monospace;border:none;padding:10px 0;border-radius:5px;cursor:pointer}button[aria-pressed=true]{outline:2px solid white;outline-offset:1px}.wrong{background:#683925;color:#ffc79d}.skip{background:#35434e;color:#d7dfe8}.err{background:#5a3d62;color:#fff}#message{color:#ffcead;min-height:3em}a{color:#98ead8}footer{font-size:14px} @media(max-width:580px){.controls{display:block}.counts div,.cards div{font-size:13px;padding:8px}#grid{grid-template-columns:repeat(5,1fr)}button{padding:8px 0}}
+</style>
+<main><header>Rumi Robotics &nbsp; / &nbsp; Nightbench</header>
+<h1>One missing picture</h1>
+<p>Robots can learn by pairing each command with what the camera saw. What happens when the recorder loses one picture but keeps the command?</p>
+<p>We numbered every picture to match its command. Recording A has IDs 0–39. Recording B has IDs 100–139. Both share one video file. We asked the training data loader for one recording at a time.</p>
+<p>Start with image 31 missing. Select a command to see the picture it received. Then choose “No loss · 30 slots” to compare. Each slot in the recording queue holds one picture while it waits to be saved.</p>
+<section>
+<label>Recorded test<select id="scenario"><option value="early">A · Lost 6 · 5 slots</option><option value="clean5">A · No loss · 5 slots</option><option value="buffer30" selected>A · Lost 31 · 30 slots</option><option value="clean30">A · No loss · 30 slots</option><option value="tail">A · Lost 39 · 38 slots</option><option value="last_file">B · Lost 106 · 5 slots</option></select></label>
+<div class="pair controls"><label>Video reader<select id="reader"><option value="pyav">PyAV</option><option value="torchcodec">TorchCodec</option></select></label><label>Review rule<select id="rule"><option value="0">All measured lookups</option><option value="1">Skip beyond the video span</option><option value="2">Hold out the short recording</option></select></label></div>
+<div class="counts"><div>Matched<b id="good"></b></div><div>Wrong image<b id="wrong"></b></div><div>Skipped<b id="held"></b></div></div>
+<div id="errors"></div><small>Choose a command</small><div id="grid"></div>
+<div class="pair cards"><div>Command ID<b id="target"></b></div><div>Image ID<b id="photo"></b></div></div>
+<div aria-live="polite" id="message"></div>
+</section><section><small>What to check</small>
+<p>Compare each camera’s video duration with the command count at the recorded frame rate. Inspect short recordings before training. Some datasets report the time of the last picture as the end, so a one-frame difference can be harmless.</p>
+<footer>CPU experiment with <a href="https://pypi.org/project/lerobot/0.7.1/">LeRobot 0.7.1</a> and artificial images. We forced a recording delay. The lookup results are measured. The two review rules filter those results offline. For B, the final lookup failed, so we retried the first 39 commands separately. We did not train a robot or measure task success.</footer></section></main>
+<script>
+const readings={"clean5":{"torchcodec":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39],"pyav":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]},"early":{"torchcodec":[0,1,2,3,4,5,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,100],"pyav":[0,1,2,3,4,5,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,100]},"tail":{"torchcodec":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,100],"pyav":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,100]},"last_file":{"torchcodec":[100,101,102,103,104,105,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,"IndexError"],"pyav":[100,101,102,103,104,105,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,"FrameTimestampError"]},"clean30":{"torchcodec":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39],"pyav":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]},"buffer30":{"torchcodec":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,32,33,34,35,36,37,38,39,100],"pyav":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,32,33,34,35,36,37,38,39,100]}};
+const $=id=>document.getElementById(id);let selected=39;
+function draw(){
+ const s=$('scenario').value,base=s==='last_file'?100:0,results=readings[s][$('reader').value],rule=+$('rule').value;
+ let good=0,wrong=0,held=0;
+ results.forEach((v,i)=>{
+  const hide=!s.startsWith('clean')&&(rule===2||(rule===1&&i===39)),err=typeof v==='string',ok=v===base+i;
+  const el=$('grid').children[i];
+  el.textContent=i+base;el.className=hide?'skip':err?'err':ok?'':'wrong';
+  el.setAttribute('aria-pressed',String(i===selected));el.setAttribute('aria-label','Command '+(base+i)+' '+(hide?'skipped':err?'read error':ok?'matched':'wrong image'));
+  if(hide)held++;else if(!err){if(ok)good++;else wrong++}
+  if(i===selected){
+   $('target').textContent=base+i;$('photo').textContent=hide?'—':err?'Error':v;
+   $('message').textContent=hide?'This rule sets the command aside. It cannot restore a missing picture.':err?'Reader error: '+v+'. There is no following recording in this file.':ok?'The image and command match.':base===0&&v===100?'The last command of A got the first picture from B.':'The picture belongs to the next command.';
+  }
+ });
+ $("errors").textContent=40-good-wrong-held?"1 read error":""; $("good").textContent=good;$('wrong').textContent=wrong;$('held').textContent=held;
+}
+for(let i=0;i<40;i++){let b=document.createElement('button');b.onclick=()=>{selected=i;draw()};$('grid').append(b)}
+$('scenario').onchange=()=>{selected=39;draw()};$('rule').onchange=$('reader').onchange=draw;draw();
+</script></html>

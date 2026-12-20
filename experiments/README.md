@@ -2,6 +2,14 @@
 
 These early studies test decisions you can make while recording or selecting robot demonstrations. They sit outside the main findings registry while we check how well the results carry over to other tasks.
 
+## Can one missing picture change what a robot learns from?
+
+We forced LeRobot 0.7.1 to lose one camera image while keeping every command. With the usual 30 slots in the video queue, **9 of 40 commands got the wrong picture**. The last command got the first picture of the next recording. All 40 matched in the control.
+
+If the recorder warns about a dropped image, review the whole demonstration. Skipping just the final command can leave earlier mismatches. We found no matching timing pattern in 6,681 public recording boundaries. That check used metadata alone and could miss other errors.
+
+[Run the local check and inspect the controlled test](video_boundary/)
+
 ## Does changing a parked joint reading affect the moving arm?
 
 [**Nightbench Replay**](action_replay/) holds three camera views fixed and changes a single reading in a published two-arm model. Compare 48 recorded scenes and inspect the commands for the other arm. The experiment also includes [a check of which demonstrations supplied a model’s scaling settings](action_replay/scope/). These are offline checks. We have no physical success measurement.
