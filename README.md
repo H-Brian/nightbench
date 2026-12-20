@@ -2,7 +2,7 @@
 
 **Independent tests of robot-learning software, datasets and models for builders using affordable robot arms.** We reproduce specific failures, measure their impact and check proposed fixes. Each report explains what we ran and what remains uncertain. Our work so far uses software, simulation and public recordings.
 
-[Rumi Robotics](https://rumirobotics.netlify.app/) · [Open Replay](https://rumirobotics.netlify.app/replay/) · [Try Input Lab](https://rumirobotics.netlify.app/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [How robots learn from examples](TRAINING.md)
+[Rumi Robotics](https://rumirobotics.com/) · [Open Replay](https://rumirobotics.com/replay/) · [Try Input Lab](https://rumirobotics.com/input-lab/) · [Browse the evidence](evidence/) · [Explore the results on Hugging Face](https://h-brian-nightbench.static.hf.space/#findings) · [Plain-English robot learning primer](https://rumirobotics.com/primer/) · [Training guide](TRAINING.md)
 
 ## What does a training batch contain after a camera image is dropped?
 
@@ -18,7 +18,7 @@ On three pinned public robot datasets, 51 sensor and command channels stayed exa
 
 The Replay experiment also measures how a model responds to hypothetical sensor shifts. The larger shift was borrowed from a different sensor. Its real-world frequency and task impact remain unknown.
 
-[Explore 48 scenes](https://rumirobotics.netlify.app/replay/) · [Run the experiment](experiments/action_replay/) · [Which recordings set a model’s scale?](experiments/action_replay/scope/)
+[Explore 48 scenes](https://rumirobotics.com/replay/) · [Run the experiment](experiments/action_replay/) · [Which recordings set a model’s scale?](experiments/action_replay/scope/)
 
 ## We found little overlap in a filtered sample of robot recordings
 
@@ -60,6 +60,8 @@ The [ten research records](evidence/) distinguish checks of published artifacts 
 [Installation and three-clip demo](TOOLS.md#try-it-with-three-synthetic-clips) · [Experiments, including the SO‑101 pickup planner](experiments/)
 
 ## Have a result you can't reproduce?
+
+Contact Rumi Robotics at [hbriandev@proton.me](mailto:hbriandev@proton.me) for questions, feedback or reproducible research ideas.
 
 [Share one public example](https://github.com/H-Brian/nightbench/issues/new) with the result you expected, what happened, the exact dataset or model revision, and the decision it affects. Omit private recordings, credentials and personal file paths.
 
