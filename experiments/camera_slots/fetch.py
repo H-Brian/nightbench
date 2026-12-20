@@ -41,8 +41,8 @@ def _fetch(path, url, size, digest, offline):
             pending.unlink(missing_ok=True)
 
 
-def stage(weights, base, download=False):
-    sources = json.loads((Path(__file__).with_name("sources.json")).read_bytes())
+def stage(weights, base, download=False, *, manifest=MANIFEST):
+    sources = json.loads(manifest.read_bytes())
     assert set(sources) == {"model", "dataset", "base"}
     for group, s in sources.items():
         repo = ("datasets/" if group == "dataset" else "") + s["repo"]
@@ -66,6 +66,18 @@ if __name__ == "__main__":
     p.add_argument("weights", type=Path)
     p.add_argument("base", type=Path)
     p.add_argument("--download", action="store_true")
+    p.add_argument(
+        "--recorded",
+        action="store_true",
+        help="Pin the second model and recorded evaluation files instead",
+    )
     a = p.parse_args()
-    stage(a.weights, a.base, a.download)
+    stage(
+        a.weights,
+        a.base,
+        a.download,
+        manifest=MANIFEST.with_name("recorded_sources.json")
+        if a.recorded
+        else MANIFEST,
+    )
     print("All pinned inputs verified")

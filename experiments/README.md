@@ -20,7 +20,7 @@ A robot can get the right instruction and the wrong camera views. We fixed the i
 | --- | --- | --- |
 | Which view is on the wrist? | [Compare changes across a handful of frames](camera_sampling/) | Read-only local check, pinned public videos and 102 pairs across three setups |
 | Did swapping views change predictions or pickups? | [Compare SmolVLA and ACT, then inspect a different SmolVLA in simulation](camera_routing/) | Saved results from real model inference and five paired simulated starts, with code to recount the measurements |
-| The model lists three cameras. Should I supply a black picture? | [Compare omission, masking and visible fillers](camera_slots/) | A 25.4° median shift in the first shoulder target, plus a separate pickup pilot |
+| The model lists three cameras. Should I supply a black picture? | [Compare omission, masking and visible fillers](camera_slots/) | 7/20 simulated pickups with two images, 0/20 with black added. A second model changed its commands on recorded examples. |
 | Would a later picture help? | [Try different observation times](visual_timing/) | Rerunnable MuJoCo experiment with 736 simulated attempts and a rule-based gripper |
 
 [Illustrated AI primer](https://rumirobotics.com/primer/) · [Interactive results](https://rumirobotics.com/camera-views/)

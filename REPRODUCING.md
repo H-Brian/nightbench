@@ -55,7 +55,7 @@ See the [original reports, pinned sources and limits](evidence/sources/README.md
 
 ## Check camera inputs
 
-The [third-camera study](experiments/camera_slots/) includes CPU inference and simulator instructions. To check saved outputs without downloading the model, run `(cd experiments/camera_slots && python -m unittest -v test_slots && python recount.py)`.
+The [third-camera study](experiments/camera_slots/) covers matched simulation runs and replay on five recordings for a separate model. To verify the saved results without downloading either model, run `(cd experiments/camera_slots && python -m unittest discover -v && python recount.py)`.
 
 ## Check the saved outputs offline
 

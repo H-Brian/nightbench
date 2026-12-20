@@ -124,6 +124,9 @@ def check_pairs(rows):
         for k in ("reference", "black"):
             check_run(row[k])
     return dict(
+        pilot=paired_counts(rows[:4], "held_200ms"),
+        additional=paired_counts(rows[4:], "held_200ms"),
+        up_at_end=paired_counts(rows, "final_grasped_above_3cm"),
         pairs=len(rows),
         planned=len(TRIAL),
         held_200ms=paired_counts(rows, "held_200ms"),
@@ -152,6 +155,10 @@ def recount(directory):
     )
     if (directory / "paired.jsonl").exists():
         report["simulation"] = check_pairs(read(directory / "paired.jsonl"))
+    if (directory / "recorded.jsonl").exists():
+        from recorded_summary import check_recorded
+
+        report["recorded"] = check_recorded(read(directory / "recorded.jsonl"))
     return report
 
 

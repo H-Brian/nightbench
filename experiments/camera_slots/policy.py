@@ -1,4 +1,4 @@
-"""CPU adapter for a single two-view simulation checkpoint. Never connects to hardware."""
+"""CPU adapter for two pinned two-view checkpoints. Never connects to hardware."""
 
 import inspect
 import json
@@ -15,7 +15,8 @@ KEYS = ["observation.images.camera1", "observation.images.camera2"]
 
 
 class Policy:
-    def __init__(self, root, base):
+    def __init__(self, root, base, *, recorded=False):
+        self.recorded = recorded
         if not __debug__:
             raise RuntimeError("Run with assertions enabled.")
         cfg = json.loads((root / "config.json").read_bytes())
@@ -47,6 +48,9 @@ class Policy:
         assert cfg["normalization_mapping"] == nm
         cfg["normalization_mapping"] = {k: NormalizationMode(v) for k, v in nm.items()}
         for k in set(cfg) - set(inspect.signature(SmolVLAConfig).parameters):
+            if k == "pretrained_revision" and cfg[k] is None:
+                del cfg[k]
+                continue
             if k != "action_smoothness_weight" or cfg[k] != 0:
                 raise ValueError(k)
             del cfg[k]
@@ -60,10 +64,22 @@ class Policy:
         self.model.eval()
         assert list(self.model.config.image_features)[:2] == KEYS
         spec = json.loads((root / "policy_preprocessor.json").read_bytes())["steps"]
-        assert spec[0]["config"]["rename_map"] == {
-            "observation.images.overhead_camera": KEYS[0],
-            "observation.images.wrist_camera": KEYS[1],
-        }
+        if recorded:
+            from recorded import TASK, VIEWS
+
+            label = TASK
+            expected = dict(zip(VIEWS, KEYS, strict=True))
+            assert spec[2]["registry_name"] == "smolvla_new_line_processor"
+            assert list(self.model.config.image_features) == KEYS + [
+                "observation.images.camera3"
+            ]
+        else:
+            label = LABEL
+            expected = {
+                "observation.images.overhead_camera": KEYS[0],
+                "observation.images.wrist_camera": KEYS[1],
+            }
+        assert spec[0]["config"]["rename_map"] == expected
         assert (
             spec[-1]["config"]["norm_map"] == nm
             and spec[3]["config"]["max_length"] == 48
@@ -85,7 +101,7 @@ class Policy:
                 torch.testing.assert_close(post[k + "." + n], self.stats[k + "." + n])
         tokenizer = self.model.model.vlm_with_expert.processor.tokenizer
         self.lang = tokenizer(
-            [LABEL + "\n"],
+            [label + "\n"],
             padding_side="right",
             padding="max_length",
             max_length=48,
@@ -109,7 +125,8 @@ class Policy:
         }
         for j, key in enumerate(KEYS):
             images = np.stack([o[1 + j] for o in scenes])
-            assert images.dtype == np.uint8 and images.shape[1:] == (224, 224, 3), (
+            expected_shape = (480, 640, 3) if self.recorded else (224, 224, 3)
+            assert images.dtype == np.uint8 and images.shape[1:] == expected_shape, (
                 images.shape
             )
             b[key] = torch.from_numpy(images).permute(0, 3, 1, 2).float() / 255
@@ -118,8 +135,13 @@ class Policy:
         features = self.model.config.input_features
         assert list(self.model.config.image_features) == KEYS + [third]
         if mode in ("black", "masked", "zero", "masked_white"):
+            # Use a square placeholder. Letterboxing a rectangular gray
+            # image would add black borders, so it would no longer scale to zero.
+            template = b[KEYS[0]]
+            if self.recorded:
+                template = template.new_empty(n, 3, 256, 256)
             b[third] = torch.full_like(
-                b[KEYS[0]], {"zero": 0.5, "masked_white": 1.0}.get(mode, 0.0)
+                template, {"zero": 0.5, "masked_white": 1.0}.get(mode, 0.0)
             )
             if mode in ("masked", "masked_white"):
                 b[third + "_padding_mask"] = torch.zeros(n, dtype=torch.bool)

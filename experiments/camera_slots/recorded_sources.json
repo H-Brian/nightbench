@@ -1,0 +1,132 @@
+{
+  "model": {
+    "repo": "aakashv100/smolvla_so101_pick_place_random",
+    "revision": "544904b6dcea2dde3fc1a091237c1fd786f30e78",
+    "files": {
+      "README.md": [
+        1344,
+        "6b969497e1956dd47cd7a5f7d1fe4bc9005901a2eab1849070ffd94a1d1ffb30"
+      ],
+      "config.json": [
+        2604,
+        "8af0d9fe8d34a32db795349408e4e71b69a20be50cf4b46b8c304ff826134e49"
+      ],
+      "model.safetensors": [
+        906712520,
+        "b4035345ee556bb80c9724878a7f96a4294e7556fbf42b9406bfae58d2d57e6b"
+      ],
+      "policy_postprocessor.json": [
+        691,
+        "f9dddc832597a49fef22a83d94f188776d1b8c8313f75d4f1c7344455fc7e4a3"
+      ],
+      "policy_postprocessor_step_0_unnormalizer_processor.safetensors": [
+        7632,
+        "68c0c9dd10538a2b4211ecd1a5b8923fab6b062f34c2f1e697ad02e8062e0571"
+      ],
+      "policy_preprocessor.json": [
+        2138,
+        "bb821d9850e0ebd30e1c33017e3b1d90b9cfb78817d624b13971111e15080897"
+      ],
+      "policy_preprocessor_step_5_normalizer_processor.safetensors": [
+        7632,
+        "68c0c9dd10538a2b4211ecd1a5b8923fab6b062f34c2f1e697ad02e8062e0571"
+      ],
+      "train_config.json": [
+        7915,
+        "8e9d7a4937ed3ab7ffe79f5c1586a14b7008dc5e992f8aa89613e39ca50141b3"
+      ]
+    }
+  },
+  "dataset": {
+    "repo": "aakashv100/so101-pick-place-random-trimmed",
+    "revision": "2163b8ff6999d41556dcfcad28c3954e9f421bf6",
+    "files": {
+      "data/chunk-000/file-000.parquet": [
+        2489469,
+        "96ff3f87a63dfda28b43a3af1755c6433c9980aed38c398fbeecfc4637822b58"
+      ],
+      "meta/episodes/chunk-000/file-000.parquet": [
+        234484,
+        "8c066581151cad2ff8d7bcd7aea74e9345bccf10046cbc504bbbd18e752e49b2"
+      ],
+      "meta/info.json": [
+        3819,
+        "c3e4280c06083f5629d086f8c48ff7e900e2e6b73aab47cf14e25b21f98773e2"
+      ],
+      "meta/stats.json": [
+        13643,
+        "46d61fb8f76a2e5c501c3b511340b07047a92821d0b23be331e451f196a86003"
+      ],
+      "meta/tasks.parquet": [
+        2190,
+        "7a809fe200260a418cc0d4986932ad3273b554fb8c70e330e42f7d0e451ac928"
+      ],
+      "videos/observation.images.gripper_cam/chunk-000/file-000.mp4": [
+        209230703,
+        "ff3c4aba30de359eea0fbc08aaf64a0119d9add7b93cf6ed486e3427eae08b10"
+      ],
+      "videos/observation.images.gripper_cam/chunk-000/file-001.mp4": [
+        18918580,
+        "3a6e28d08f073a749b4261f9ba1536be5ec0fcf314612ecc34b0da078c9a41e0"
+      ],
+      "videos/observation.images.top_cam/chunk-000/file-002.mp4": [
+        208224545,
+        "967d880fee74d4e66fc1e44d2e886f6767b1daed6ba6e8bd3a9763a14048c4e1"
+      ],
+      "videos/observation.images.top_cam/chunk-000/file-003.mp4": [
+        145869261,
+        "22666fa111be53e917508e697d440c0a4a9429e2d9623003c7c04297a8c21579"
+      ]
+    }
+  },
+  "base": {
+    "repo": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+    "files": {
+      "added_tokens.json": [
+        4739,
+        "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a"
+      ],
+      "chat_template.json": [
+        517,
+        "9bc4f36b8d064f824368648472a4a09268c4bbf9bf930f04fae47f1f596dae92"
+      ],
+      "config.json": [
+        3767,
+        "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17"
+      ],
+      "generation_config.json": [
+        136,
+        "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840"
+      ],
+      "merges.txt": [
+        466391,
+        "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510"
+      ],
+      "preprocessor_config.json": [
+        599,
+        "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374"
+      ],
+      "processor_config.json": [
+        67,
+        "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c"
+      ],
+      "special_tokens_map.json": [
+        868,
+        "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60"
+      ],
+      "tokenizer.json": [
+        3548256,
+        "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a"
+      ],
+      "tokenizer_config.json": [
+        28713,
+        "8b262ec2acb7773caac7b1e59edf921671cdb4c7c815a9c714242540d3fcb531"
+      ],
+      "vocab.json": [
+        800662,
+        "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+      ]
+    }
+  }
+}

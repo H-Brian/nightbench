@@ -14,7 +14,7 @@ In a [simulated pickup study](experiments/so101-next/), four evenly spaced demon
 
 [Changing the camera order](experiments/camera_routing/) also showed why we separate command predictions from completed tasks. A model’s prediction error rose sharply on recorded eraser movements. In a different model and task, each camera order produced one simulated cube lift in five starts. Those five starts leave the effect on pickup success unresolved.
 
-In a [follow-up on unused camera inputs](experiments/camera_slots/), supplying a black picture changed the first shoulder target by a median 25.4° across 12 starts. We kept both views in the right order. The practical question is which images the original program supplied. The camera list alone can be misleading.
+In a [follow-up on unused camera inputs](experiments/camera_slots/), supplying a black picture changed the first shoulder target by a median 25.4° across 12 starts. In 20 separate simulated starts, the arm held the cube up 7 times with two images and 0 times with black added. On a second release, the command change exceeded a fresh random draw in 9 of 10 recorded windows. We have no task outcomes for that model. We are keeping this as a reproducible comparison until we have evidence that builders need a separate tool.
 
 ### Simulation and reality
 
