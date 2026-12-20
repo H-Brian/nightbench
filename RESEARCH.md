@@ -1,56 +1,39 @@
-# Rumi Robotics research programs
+# Rumi Robotics research agenda
 
-Rumi Robotics studies how affordable robots learn and act. Nightbench is the open-source toolkit we build along the way. Each line of research can lead to a different conclusion. The questions below describe proposed comparisons. Links point to what we have actually tried or explained.
+[Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](README.md) to make our checks repeatable. Two topics have active studies. We also investigate software bugs as they arise and keep a short list of questions for future experiments.
 
-[Research on the web](https://rumirobotics.com/research/) · [Search results and evidence](https://rumirobotics.com/library/) · [Independent Field Notes](FIELD_NOTES.md)
+[Research on the web](https://rumirobotics.com/research/) · [Search the research library](https://rumirobotics.com/library/) · [Browse the experiments](experiments/)
 
-## The limits of small models
+## Active research
 
-**How far can a robot get with a model running on an ordinary computer?**
+### Robot learning and evaluation
 
-Run the same pickup on one computer with no cloud inference. Give a compact model a fresh camera image more often, then compare it with a larger model working from older images. Include a run where nothing moves. Count completed pickups and missed changes. Record the computer, peak memory and the delay from seeing the cube to changing course. Report training costs separately.
+**Which examples help an arm learn, and how can a builder tell whether it improved?**
 
-[SmolVLA camera tests](https://rumirobotics.com/camera-views/#models) — Our CPU runs tested camera order. They leave the speed and size question open.
+In a [simulated pickup study](experiments/so101-next/), four evenly spaced demonstrations came within 0.1 percentage point of four chosen by a planner. The controller already knew the cube’s coordinates. We would repeat the comparison with a camera model that has to locate the cube, using equal training budgets and the same unseen starting positions.
 
-## Robot learning
+[Changing the camera order](experiments/camera_routing/) also showed why we separate command predictions from completed tasks. A model’s prediction error rose sharply on recorded eraser movements. In a different model and task, each camera order produced one simulated cube lift in five starts. Those five starts leave the effect on pickup success unresolved.
 
-**Which examples help an arm learn a skill with less practice?**
+### Simulation and reality
 
-Give two copies of the same model the same eight examples. Add four demonstrations selected by a planner to one copy and four evenly spaced examples to the other. Try new cube positions. Keep training time and the number of examples equal. Count pickups on the same unseen starts. Repeat with a camera model that has to locate the cube.
+**Which results survive a change in simulator or scoring rule?**
 
-[Compare the pickup plans](https://rumirobotics.com/#pickup) — In our simulator, even spacing came within 0.1 percentage point of the planner. The controller already knew where the cube was.
+MuJoCo and Bullet disagreed on [35 of 256 simulated pushes](https://rumirobotics.com/#sim) when a hit meant finishing within 20 mm of the target. Changing the cutoff changes which pushes count. Neither simulator tells us on its own what a physical arm will do.
 
-## Embodied intelligence
+We haven’t run our own hardware trials. A future comparison could test a selection of cases where the simulators disagree alongside matched cases where they agree. We would report the final distances as well as the hit rates.
 
-**When you change the instruction, does the arm reach for a different object?**
+## Ongoing Field Notes
 
-Keep the scene and starting position fixed. Change only the requested color. Then swap the objects’ positions and try the same words again. Compare with always reaching for the nearest object. Score which object the arm approaches, which it grasps and which it places. A changed command alone cannot establish that the robot chose the requested object.
+[Field Notes](FIELD_NOTES.md) cover specific software problems wherever we find them. Our first two trace a dropped picture through a training batch and check how rounding makes a still sensor appear to move. Each links to the earlier work, our test and our report on the LeRobot repository.
 
-[See what camera order changed](https://rumirobotics.com/primer/#views) — In our camera study the words stayed fixed. Changing the requested object is a separate test.
+## Exploratory questions
 
-## Simulation and reality
+These are ideas for future tests. The links give background on what prompted each question.
 
-**Which results survive a change in the simulator or the scoring rule?**
-
-Run the same starting positions and movements in two physics engines. Pick a target size before scoring. Inspect every disagreement, then vary the target size. Keep both the final distances and the pass rates. A future hardware check would replay a small set of disputed cases and matched cases where both engines agree.
-
-[Move the scoring threshold](https://rumirobotics.com/#sim) — MuJoCo and Bullet disagreed on 35 of 256 simulated pushes at a 20 mm threshold. We have yet to run physical trials.
-
-## Autonomous improvement
-
-**Can a robot notice a miss, recover and use the experience on its next attempt?**
-
-Move a cube during a reach. Compare a fixed plan, a fresh camera check and a retry after a failed grasp. Then try a new scene with and without a record of the last miss. Give every strategy the same time budget. Count recoveries, time lost on unnecessary retries and cases where the correction spoils a successful attempt.
-
-[Explore the timing experiment](https://rumirobotics.com/camera-views/#timing) — A simple gripper recovered after some pushes if it looked again late enough. It followed a fixed rule. It did not learn from the miss.
-
-## Alternative architectures
-
-**When can several simple tools do the job of one larger AI model?**
-
-Compare a single model that sees the scene and predicts movements with a small local language model that selects from a fixed set of movement skills. Add a simple keyword rule using those same skills. Give each system the same camera views, starting positions and time limit. Count completed tasks, track delays and include the effort needed to write or train the skills.
-
-[See how planning and movement fit together](https://rumirobotics.com/primer/#pretrained) — The primer explains the two approaches. A direct comparison under a shared computing budget is still open.
+- **Small local models.** On one computer, can a compact model that receives [fresh images more often](https://rumirobotics.com/primer/#local) beat a larger model using older images? Compare pickups, response time and memory use.
+- **Embodied intelligence.** If we [change the words](https://rumirobotics.com/primer/#views) and hold the scene fixed, will the arm pick the requested object? Swap the objects’ positions to test whether the arm simply favors one spot.
+- **Autonomous improvement.** Can an arm use a previous miss to do better on a new attempt? Our [timing experiment](experiments/visual_timing/) used a fixed rule and tested no learning from mistakes.
+- **Alternative architectures.** When can a small language model [selecting from a set of movement skills](https://rumirobotics.com/primer/#pretrained) match a model that predicts commands directly? Include a simple keyword rule for comparison.
 
 ## How we evaluate a result
 

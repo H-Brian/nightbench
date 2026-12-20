@@ -1,10 +1,16 @@
 # Nightbench experiments
 
-[Research programs](../RESEARCH.md) · [Field Notes](../FIELD_NOTES.md) · [Search the research library](https://rumirobotics.com/library/)
+[Research agenda](../RESEARCH.md) · [Field Notes](../FIELD_NOTES.md) · [Search the research library](https://rumirobotics.com/library/)
 
-These studies trace software and model behavior from camera images and sensor readings to predicted commands and simulated outcomes. If you suspect a recording dropped a frame, start with the video boundary check. If a model responds unexpectedly to a sensor, start with Replay or Input Lab.
+We study robot learning and evaluation, and test how simulation results depend on the setup. Our [ongoing Field Notes](../FIELD_NOTES.md) cover software issues that builders can investigate independently. We use recordings, software tests and simulation. We haven’t run physical arm trials.
 
-The pickup planner and earlier training studies explore narrower questions about choosing demonstrations. None of these studies measures success on a physical arm. See [Nightbench’s current goals](../README.md#current-priorities) and the [evidence registry](../evidence/) for the scope of our checks.
+## Where to start
+
+- **Dropped an image?** [Inspect the training batch](video_boundary/#follow-up-on-current-source) and see why a proposed check accepted a recording with nine mismatched commands.
+- **A still sensor appears to move?** [Compare the statistics](action_replay/#follow-up-on-current-source) on three public datasets before investigating the model’s response to a hypothetical offset.
+- **Camera labels look wrong?** [Check two clips](camera_sampling/#try-two-clips) and review uncertain results by eye.
+
+[Why we paused the standalone leakage detector](../README.md#we-found-little-overlap-in-a-filtered-sample-of-robot-recordings) · [Current priorities](../README.md#current-priorities) · [Evidence registry](../evidence/)
 
 ## From words and images to commands
 
@@ -20,7 +26,7 @@ A robot can get the right instruction and the wrong camera views. We fixed the i
 
 ## What does a training batch contain after a picture is dropped?
 
-We forced LeRobot 0.7.1 to lose one camera image while keeping every command. With the usual 30 slots in the video queue, **9 of 40 commands got the wrong picture**. The last command got the first picture of the next recording. All 40 matched in the control.
+We forced LeRobot 0.7.1 to lose one camera image while keeping every command. With streaming enabled and the usual 30 slots in the video queue, **9 of 40 commands got the wrong picture**. The last command got the first picture of the next recording. All 40 matched in the control.
 
 If the recorder warns about a dropped image, review the whole demonstration. Skipping just the final command can leave earlier mismatches. We found no matching timing pattern in 6,681 public recording boundaries. That check used metadata alone and could miss other errors.
 
@@ -28,7 +34,7 @@ If the recorder warns about a dropped image, review the whole demonstration. Ski
 
 ## Does changing a parked joint reading affect the moving arm?
 
-[**Nightbench Replay**](action_replay/) holds three camera views fixed and changes a single reading in a published two-arm model. Compare 48 recorded scenes and inspect the commands for the other arm. The experiment also includes [a check of which demonstrations supplied a model’s scaling settings](action_replay/scope/). These are offline checks. We have no physical success measurement.
+[**Nightbench Replay**](action_replay/) holds three camera views fixed and changes a single reading in a published two-arm model. Compare 48 recorded scenes and inspect the commands for the other arm. The larger shift was hypothetical and came from a different sensor. The experiment also includes [a check of which demonstrations supplied a model’s scaling settings](action_replay/scope/). These are offline checks. We have no physical success measurement.
 
 ## How much does a model magnify a sensor change?
 

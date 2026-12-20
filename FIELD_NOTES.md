@@ -1,21 +1,33 @@
 # Field Notes
 
-Independent investigations from [Rumi Robotics](https://rumirobotics.com/field-notes/). A small software bug can be worth tracing even when it falls outside the [research programs](RESEARCH.md).
+[Ongoing investigations](https://rumirobotics.com/field-notes/) from Rumi Robotics. Each starts with a problem a builder can check. The links to LeRobot discussions lead to our own reports under H-Brian.
 
 ## One dropped picture put nine commands out of sync
 
-We forced LeRobot 0.7.1 to lose one image while recording streamed video. The recorder warned us. With a 30-slot queue, 9 of 40 commands loaded with the wrong picture and the last got the next recording’s first image. All 40 matched in the clean comparison. No training was run.
+**After a drop warning, inspect the whole recording.** The LeRobot team had already [documented the risk of losing synchronization](https://github.com/huggingface/lerobot/pull/4462). We tested whether a [proposed check of recording times](https://github.com/huggingface/lerobot/pull/4989) would catch one way this can happen.
 
-**What to check.** Review the whole recording after a drop warning. Removing only the last command can leave earlier errors in place. We found no matching timing pattern at 6,681 public recording boundaries. Metadata alone cannot establish the frequency of this failure.
+We deliberately stalled a streaming video recorder with a 30-slot queue. It dropped one image and warned us. Two video readers paired **9 of 40 commands** with the wrong image. The final command got the next recording’s first picture. All 40 matched in the clean comparison.
 
-[Interactive example](https://rumirobotics.com/video-boundary/) · [Reproducer and earlier reports](experiments/video_boundary/) · [Compare two readers](experiments/video_boundary/#follow-up-on-current-source)
+The proposed check accepted both the faulty case and the clean comparison. The last requested time landed exactly at the next recording’s start, and the check allowed equality. Even skipping the last command would leave eight earlier mismatches. We tested the proposed method in isolation. We didn’t train a model.
+
+A separate screen of 6,681 public recording boundaries found no matching timing pattern. It used metadata alone, so we don’t know how often this happens.
+
+[H-Brian’s report on PR #4989](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7886715152) · [Reproduce the test](experiments/video_boundary/#follow-up-on-current-source) · [Inspect the pairs](https://rumirobotics.com/video-boundary/)
 
 ## A still sensor appeared to vary
 
-Rounding can give identical readings a positive standard deviation. Across three public collections, 15 of 51 constant sensor and command channels had positive saved spreads. The LeRobot source revision we tested produced one such result. The proposed calculation in [PR 4704](https://github.com/huggingface/lerobot/pull/4704) produced none.
+**If the recorded minimum and maximum match, check the arithmetic before interpreting the result as movement.** Rounding can give identical readings a positive standard deviation, a measure of how much the values vary.
 
-**What to check.** If the recorded minimum and maximum match, recalculate the spread at higher precision before interpreting it as movement. This helps explain [an existing report](https://github.com/huggingface/lerobot/issues/5289). The study leaves the impact on physical performance open.
+[LeRobot PR #4704](https://github.com/huggingface/lerobot/pull/4704) already included tests of constant values. We compared the calculations on the same 51 constant sensor and command channels from three public datasets.
 
-[Statistics check](experiments/action_replay/#follow-up-on-current-source) · [Try Input Lab](https://rumirobotics.com/input-lab/) · [Explore the separate hypothetical offset test](https://rumirobotics.com/replay/)
+| Source | Constant channels showing apparent variation |
+| --- | ---: |
+| Statistics saved by the publishers | 15 of 51 |
+| LeRobot calculations at `7b8becc` | 1 of 51 |
+| Proposed calculations at `8b9f135` | 0 of 51 |
+
+The bottom two rows compare the code directly. We ran the statistics functions in isolation. These results leave open how a model should scale a new reading if the joint eventually moves. We measured no physical task performance.
+
+[H-Brian’s report on issue #5289](https://github.com/huggingface/lerobot/issues/5289#issuecomment-7886723844) · [Repeat the calculation](experiments/action_replay/#follow-up-on-current-source) · [Explore the separate hypothetical offset test](https://rumirobotics.com/replay/)
 
 [Search the research library](https://rumirobotics.com/library/) · [Share a reproducible issue](https://github.com/H-Brian/nightbench/issues/new)
