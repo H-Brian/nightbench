@@ -24,6 +24,8 @@ nightbench inspect ./my-dataset --video
 
 **Read the coverage lines.** By default, `--video` samples up to three episodes. A skipped check tells you nothing about that input. A clear report cannot establish that every picture matches its command. [Full guide, limits and automation](INSPECT.md)
 
+**Edited or merged recordings?** See the [video merge diagnostic study](experiments/merge_intervals/). Read-only prototype reports which recorded command indices have missing or conflicting camera times. Keep source recordings, compare returned images against the inputs, and try keeping video files separate when joining mixed clocks.
+
 ## Which tool should I use?
 
 | Job | Command |
@@ -39,6 +41,7 @@ nightbench inspect ./my-dataset --video
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent lab for builders of affordable robots. We run software checks, replay published models on recordings and test ideas in simulation. We haven’t run our own physical arm trials.
 
+- [Can a merged recording return the wrong pictures?](experiments/merge_intervals/) In a deliberately mixed-clock merge of 2,668 recorded commands, 2,426 raised read errors and one returned both earlier pictures. Keeping files separate preserved every command and both views. Two proposed fixes also passed forward joins.
 - [Can three tools spot a missing picture?](experiments/inspect_comparison/) One missing picture shifted 34 of 40 training pairs in a controlled test. A second example shows why automatic deletion could discard good data.
 - [Did the model do worse?](experiments/camera_slots/LAG.md) We moved one camera ahead by a frame in ten recorded examples. Arm prediction error rose five times and fell five times.
 - [Why we paused the standalone leakage detector](STUDIES.md#we-found-little-overlap-in-a-filtered-sample-of-robot-recordings). We found little overlap in a filtered sample. Most search results were excluded.

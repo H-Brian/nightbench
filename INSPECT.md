@@ -28,6 +28,16 @@ nightbench inspect ./my-dataset --video --sample 5 --model ./checkpoint --split 
 
 The optional split file lists episode numbers, for example `{"train":[0,2],"evaluation":[1]}`. An episode is one recorded demonstration. Unassigned episodes are counted separately.
 
+## After trimming or merging recordings
+
+The [experimental camera timing review](experiments/merge_intervals/) checks the actual presentation times in conventional local LeRobot v3 MP4s against each command’s stored time. From a checkout with Python 3.12, PyAV 15.1.0 and PyArrow 22.0.0:
+
+```sh
+python experiments/merge_intervals/review.py ./my-dataset
+```
+
+A timestamp match does not prove that the picture is right. Replay flagged rows with your training decoder and compare against the original recordings. On LeRobot 0.7.1, keeping videos separate (`concatenate_videos=False`) preserved both views and all commands in our deliberately mixed-clock joins. The [study](experiments/merge_intervals/) also shows why a failed trim or extra footage need not invalidate the commands. This prototype is separate from the installed Inspect command.
+
 ## Read the result
 
 | Status | What to do |

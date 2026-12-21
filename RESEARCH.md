@@ -28,7 +28,7 @@ We haven’t run our own hardware trials. A future comparison could test a selec
 
 ## Ongoing Field Notes
 
-[Field Notes](FIELD_NOTES.md) cover specific software problems wherever we find them. Our first two trace a dropped picture through a training batch and check how rounding makes a still sensor appear to move. Each links to the earlier work, our test and our report on the LeRobot repository.
+[Field Notes](FIELD_NOTES.md) cover specific software problems wherever we find them. Our first two trace a dropped picture through a training batch and check how rounding makes a still sensor appear to move. Each links to earlier work and reproducible tests. Our [video merge study](experiments/merge_intervals/) distinguishes read errors, wrong returned pictures and edits that fail even when commands load. We are investigating offline comparisons with original recordings as an optional Inspect feature. We also have an [external replication of the dropped-picture case](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929).
 
 ## Exploratory questions
 

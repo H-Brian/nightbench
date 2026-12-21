@@ -1,0 +1,12 @@
+{
+  "DataDoctor": {
+    "repo": "ForgeAI-Robotics/DataDoctor",
+    "commit": "7e3e610f20f93f56c5815aaec1868574b266a280",
+    "sha256_tar_gz": "04c9536d001b6f45248fd3ff03479bd89349ea184306421f6776c1e4b2a0e218"
+  },
+  "embodied-sync": {
+    "repo": "anicut-ai/embodied-sync",
+    "commit": "c5ade42a61ab595e55e175f8d80272582f4d8df0",
+    "sha256_tar_gz": "dde3fb2c3cb74435c7c0b92dcecf642ecca365f19af4dcb1c271437563f52817"
+  }
+}

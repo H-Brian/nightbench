@@ -1,0 +1,55 @@
+{
+  "lerobot": "0.7.1",
+  "torch": "2.8.0+cpu",
+  "torchvision": "0.23.0+cpu",
+  "torchcodec": "0.7.0",
+  "av": "15.1.0",
+  "datasets": "4.8.4",
+  "pyarrow": "22.0.0",
+  "numpy": "2.5.5",
+  "PyYAML": "6.0.3",
+  "duckdb": "2.0.1",
+  "pandas": "3.1.2",
+  "pillow": "13.0.0",
+  "rich": "14.2.0",
+  "python": "3.12.16",
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "av_libraries": {
+    "libavutil": [
+      59,
+      39,
+      100
+    ],
+    "libavcodec": [
+      61,
+      19,
+      101
+    ],
+    "libavformat": [
+      61,
+      7,
+      100
+    ],
+    "libavdevice": [
+      61,
+      3,
+      100
+    ],
+    "libavfilter": [
+      10,
+      4,
+      100
+    ],
+    "libswscale": [
+      8,
+      3,
+      100
+    ],
+    "libswresample": [
+      5,
+      3,
+      100
+    ]
+  },
+  "nightbench": "6631f15eed13013cf7146ba4ce32e1ac1a5271ac"
+}

@@ -1,0 +1,35 @@
+{
+  "repo": "makermods/eraser_place_unblurry_real",
+  "revision": "325b5699c85050a970aac4756da7689b098299a2",
+  "license": "apache-2.0",
+  "files": {
+    "videos/observation.images.wrist/chunk-000/file-000.mp4": [
+      122197192,
+      "b95fd0086ecc3246f1ce8a2841c7bfeb3457004f1f1e9992b42bf93ccba76b00"
+    ],
+    "videos/observation.images.front/chunk-000/file-000.mp4": [
+      121528519,
+      "7d8c9ebdf6c26f190f8d96b95986b9949a787527580653b121b2005d5736ff1d"
+    ],
+    "data/chunk-000/file-000.parquet": [
+      464384,
+      "cde16a33872f977726577ed2d9968d82ea72dfd64457d8869c94a2e1217ea3d6"
+    ],
+    "meta/episodes/chunk-000/file-000.parquet": [
+      126733,
+      "e973067d0909b6e618d7b2de92573f5ee5a2cf84148257a1fa1fa6c25daa5030"
+    ],
+    "meta/stats.json": [
+      13029,
+      "37f470af8bd873cb5f963fbd1b0cfeb1644cad446c11fac111bfd20a5735ad2c"
+    ],
+    "meta/info.json": [
+      3679,
+      "1da0513e72573a844df0866207f6df8e9464fd2901bcaf167cdd5fab88cc12d6"
+    ],
+    "meta/tasks.parquet": [
+      2158,
+      "b779dde98f51febee187f2bd58990eb99bf02c5b5d6e134127b4b21a924c06c8"
+    ]
+  }
+}

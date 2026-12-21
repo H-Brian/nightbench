@@ -7,6 +7,7 @@ We study robot learning and evaluation, and test how simulation results depend o
 ## Where to start
 
 - **Before training**, [try Inspect](../INSPECT.md), [compare three tools on eight recordings](inspect_comparison/) or [see how a one-frame shift changed commands](camera_slots/LAG.md).
+- **Edited or merged recordings?** [Compare actual command and camera pairs, editing failures and possible remedies](merge_intervals/). Includes a read-only local timing prototype and counterexamples.
 - **Dropped an image?** [Inspect the training batch](video_boundary/#follow-up-on-current-source) and see why a proposed check accepted a recording with nine mismatched commands.
 - **A still sensor appears to move?** [Compare the statistics](action_replay/#follow-up-on-current-source) on three public datasets before investigating the model’s response to a hypothetical offset.
 - **Camera labels look wrong?** [Check two clips](camera_sampling/#try-two-clips) and review uncertain results by eye.

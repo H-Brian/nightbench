@@ -1,0 +1,38 @@
+{
+  "files": {
+    "README.md": [
+      4514,
+      "3093ac54c2d3d48ca7d4913cbf4a63ecf585b9683707df1977a90c3a05b6428e"
+    ],
+    "meta/episodes/chunk-000/file-000.parquet": [
+      238404,
+      "5301247a7ecbd4f1f9019711ba78b0a9726fbc7f06c9cb80309906654e9e7f7c"
+    ],
+    "videos/observation.images.top/chunk-000/file-000.mp4": [
+      52792622,
+      "f553059e7932aeb5c6ffe947aad0069d490ac14832bcb6108b5cfb3a77c8f9aa"
+    ],
+    "videos/observation.images.wrist/chunk-000/file-000.mp4": [
+      60974573,
+      "74ff3707bac30b0d6b4f26df031fe1db09c4c14c53b06fe16d18ea8e5f328d8a"
+    ],
+    "data/chunk-000/file-000.parquet": [
+      749786,
+      "0f4919b8491a9ceb3b22600c3c632e5e129b6abf9cae61a9bd970aea10f6fc9e"
+    ],
+    "meta/info.json": [
+      3304,
+      "0d12b1a1ca424f035c70a26360f4fd5a442e22f69544e153a69f66e4b37fa4b5"
+    ],
+    "meta/stats.json": [
+      13577,
+      "b900d8b08e9c97317461491f29724d2d74b780f50f5cf5c5e856e536ca6944a3"
+    ],
+    "meta/tasks.parquet": [
+      2317,
+      "093488a5bd14c2e2aba401fbcb62c555668bab2610a55e63f1eb90f99083c9d4"
+    ]
+  },
+  "repo": "manavgoel4/molmo_act2_boxcutter_tray",
+  "revision": "0b2c9bf13f243039c013e60a8dd4b5e3a9e22836"
+}
