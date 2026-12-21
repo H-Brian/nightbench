@@ -1,6 +1,6 @@
 # Rumi Robotics research agenda
 
-[Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](README.md) to make our checks repeatable. Two topics have active studies. We also investigate software bugs as they arise and keep a short list of questions for future experiments.
+[Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](README.md) to make our checks repeatable. Three topics have active studies. We also investigate software bugs as they arise and keep a short list of questions for future experiments.
 
 [Research on the web](https://rumirobotics.com/research/) · [Search the research library](https://rumirobotics.com/library/) · [Browse the experiments](experiments/)
 
@@ -25,6 +25,14 @@ A smaller change gave a different result. When we [advanced one camera by one fr
 MuJoCo and Bullet disagreed on [35 of 256 simulated pushes](https://rumirobotics.com/#sim) when a hit meant finishing within 20 mm of the target. Changing the cutoff changes which pushes count. Neither simulator tells us on its own what a physical arm will do.
 
 We haven’t run our own hardware trials. A future comparison could test a selection of cases where the simulators disagree alongside matched cases where they agree. We would report the final distances as well as the hit rates.
+
+### Robot agent verification
+
+**When can independently checked evidence support a robot agent's claim that it finished a task?**
+
+Our [eight connected investigations](experiments/robot_agent_verification/) include a new analysis of published EmbodiedBench simulated traces: 1,217 of 1,578 all-positive command sequences ended in task failure. In 680 separately staged MuJoCo renders, an explicit fixed-target and freshness check cut false confirmations from 85 to 43 but raised unknowns from 46 to 246. These are artificial stress cases, not physical tests or field error rates. We also found that simple checks sometimes match complex ones and that re-timestamped images or jointly moving references can defeat deterministic checks.
+
+**Next:** examine observation provenance in existing camera adapters before adding a new gate. Use supported / contradicted / unknown outcomes with a declared scope. No LLM-judge comparison or hardware safety certification. Keep other programs and Field Notes active.
 
 ## Ongoing Field Notes
 

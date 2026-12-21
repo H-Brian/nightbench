@@ -1,0 +1,128 @@
+{
+  "fixed_planar": {
+    "static": {
+      "True_positive": 169,
+      "True_negative": 91,
+      "True_unknown": 20,
+      "False_positive": 85,
+      "False_negative": 289,
+      "False_unknown": 26
+    },
+    "target_relative": {
+      "True_positive": 169,
+      "True_negative": 63,
+      "True_unknown": 48,
+      "False_positive": 123,
+      "False_negative": 204,
+      "False_unknown": 73
+    },
+    "fixed_world": {
+      "True_positive": 99,
+      "True_negative": 83,
+      "True_unknown": 98,
+      "False_positive": 63,
+      "False_negative": 225,
+      "False_unknown": 112
+    },
+    "guarded_fixed": {
+      "True_positive": 99,
+      "True_negative": 67,
+      "True_unknown": 114,
+      "False_positive": 43,
+      "False_negative": 225,
+      "False_unknown": 132
+    },
+    "guarded_relative": {
+      "True_positive": 169,
+      "True_negative": 47,
+      "True_unknown": 64,
+      "False_positive": 103,
+      "False_negative": 204,
+      "False_unknown": 93
+    }
+  },
+  "relative_planar": {
+    "static": {
+      "True_positive": 169,
+      "True_negative": 151,
+      "True_unknown": 20,
+      "False_positive": 85,
+      "False_negative": 229,
+      "False_unknown": 26
+    },
+    "target_relative": {
+      "True_positive": 229,
+      "True_negative": 63,
+      "True_unknown": 48,
+      "False_positive": 63,
+      "False_negative": 204,
+      "False_unknown": 73
+    },
+    "fixed_world": {
+      "True_positive": 119,
+      "True_negative": 123,
+      "True_unknown": 98,
+      "False_positive": 43,
+      "False_negative": 185,
+      "False_unknown": 112
+    },
+    "guarded_fixed": {
+      "True_positive": 119,
+      "True_negative": 107,
+      "True_unknown": 114,
+      "False_positive": 23,
+      "False_negative": 185,
+      "False_unknown": 132
+    },
+    "guarded_relative": {
+      "True_positive": 229,
+      "True_negative": 47,
+      "True_unknown": 64,
+      "False_positive": 43,
+      "False_negative": 204,
+      "False_unknown": 93
+    }
+  },
+  "fixed_resting_height_proxy": {
+    "static": {
+      "True_positive": 150,
+      "True_negative": 90,
+      "True_unknown": 20,
+      "False_positive": 104,
+      "False_negative": 290,
+      "False_unknown": 26
+    },
+    "target_relative": {
+      "True_positive": 150,
+      "True_negative": 62,
+      "True_unknown": 48,
+      "False_positive": 142,
+      "False_negative": 205,
+      "False_unknown": 73
+    },
+    "fixed_world": {
+      "True_positive": 80,
+      "True_negative": 82,
+      "True_unknown": 98,
+      "False_positive": 82,
+      "False_negative": 226,
+      "False_unknown": 112
+    },
+    "guarded_fixed": {
+      "True_positive": 80,
+      "True_negative": 66,
+      "True_unknown": 114,
+      "False_positive": 62,
+      "False_negative": 226,
+      "False_unknown": 132
+    },
+    "guarded_relative": {
+      "True_positive": 150,
+      "True_negative": 46,
+      "True_unknown": 64,
+      "False_positive": 122,
+      "False_negative": 205,
+      "False_unknown": 93
+    }
+  }
+}

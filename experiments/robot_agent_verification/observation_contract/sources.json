@@ -1,0 +1,48 @@
+{
+  "simulation": {
+    "mujoco": "3.3.0",
+    "opencv": "4.11.0.86",
+    "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "scene": "generated in scene.py; no external assets",
+    "source_code_hashes": "frozen.sha256"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/opencv/opencv/blob/5.x/doc/tutorials/objdetect/aruco_board_detection/aruco_board_detection.markdown",
+      "role": "known multi-marker pose and reference methods"
+    },
+    {
+      "url": "https://april.eecs.umich.edu/software/apriltag",
+      "role": "existing fiducial system; not tested"
+    },
+    {
+      "url": "https://github.com/AprilRobotics/apriltag_ros/issues/160",
+      "role": "reported fixed tag pose varies by viewing angle; not reproduced"
+    },
+    {
+      "url": "https://github.com/ros2/geometry2/issues/769",
+      "role": "closed static cache report, not reproduced"
+    },
+    {
+      "url": "https://autonomy-and-verification.github.io/tools/ros-mon",
+      "role": "existing runtime verification"
+    },
+    {
+      "url": "https://space-ros.github.io/docs/rolling/Related-Projects/Ogma.html",
+      "role": "existing runtime monitor generation"
+    },
+    {
+      "url": "https://github.com/huggingface/lerobot/blob/main/docs/source/cameras.mdx",
+      "role": "camera access modes and existing read_latest age check; public main docs not pinned for next experiment"
+    },
+    {
+      "url": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/cameras/opencv/camera_opencv.py",
+      "role": "camera adapter next investigation; main source inspected via public search only"
+    },
+    {
+      "url": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/cameras/realsense/camera_realsense.py",
+      "role": "alternate camera adapter; not tested"
+    }
+  ],
+  "no_third_party_data": true
+}

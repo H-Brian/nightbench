@@ -6,6 +6,8 @@ An open-source toolkit for inspecting robot training data, testing AI models and
 
 [Try the interactive example](https://rumirobotics.com/inspect/) · [Browser tools](https://huggingface.co/spaces/H-Brian/nightbench) · [New to robot training?](https://rumirobotics.com/primer/)
 
+**New research — [Robot agent verification](experiments/robot_agent_verification/).** In published simulated robot-agent logs, 1,217 of 1,578 episodes with positive status on every command still failed the task. We are testing ways to judge the evidence of an outcome, not building a generic safety gate. [Explore the evidence and limitations](experiments/robot_agent_verification/).
+
 ## Run Nightbench Inspect
 
 Use Python 3.10 or newer and Git. The demo creates a temporary example with known problems. Replace `./my-dataset` with the local LeRobot v3 folder that contains `meta/info.json`.

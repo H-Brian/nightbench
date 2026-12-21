@@ -1,0 +1,686 @@
+{
+  "1": {
+    "repo": "terminalworld/OpenRUA",
+    "revision": "be7eb6b01cd16ac0b9d55b747fb69008b7e4e601",
+    "sources": {
+      "gripper_cmd.py": [
+        "openrua/sandbox/workspace/tools/action/gripper_cmd.py",
+        "927bc4b18b654e37a45157a68aa96e81c7f163b3",
+        "b5e5339b8e91bff0c82ad8c2b3932c9d0d8a9183bae813028eca2dbd89b7c01f"
+      ],
+      "fjt_send.py": [
+        "openrua/sandbox/workspace/tools/action/fjt_send.py",
+        "491a7c40107f6b2568e46d875ec67197a15a83bd",
+        "614d18a74a9ae401d6c6c68d604a53a7779b1410b6a4e214739f27b6793bbe11"
+      ],
+      "ik_move.py": [
+        "openrua/sandbox/workspace/tools/action/ik_move.py",
+        "94d575f3a012fb2a05e52d78d8cfc92f43f89e98",
+        "2ef99f33fce8c50755c988c126735b0bc0bf642ae046d09c23938a686e230013"
+      ],
+      "libero10-mugs-commands.sh": [
+        "docs/media/libero10-mugs-commands.sh",
+        "bf96e316c1cd4bf606579162d8be6061cdbe61ea",
+        "b36fe8ccc53b45dd85c871b102811a277e7ed798e4a1d8e4f2d4c07ba86904ff"
+      ],
+      "libero10-moka-pots-commands.sh": [
+        "docs/media/libero10-moka-pots-commands.sh",
+        "9f0fee34b0d93ace7f389f069ca22fd11b6415c6",
+        "ea119c76bbe08a24c4452d28dfef2ead3e312893065477fccc58c1a4df8e717f"
+      ],
+      "libero10-stove-pan-commands.sh": [
+        "docs/media/libero10-stove-pan-commands.sh",
+        "d0c210cc81e1c6d1f1121c3a08e4290fd65ea881",
+        "64c91c41994893e6fc4af37c44be6cd9a6c455dc3d133829720912c2c0abf446"
+      ]
+    }
+  },
+  "2": {
+    "engine": {
+      "project": "liabru/matter-js",
+      "version": "0.20.0",
+      "commit": "8a67787735585f02c4b46eabf7b9fcc1c7c321da",
+      "path": "build/matter.min.js",
+      "git_blob": "d401fc4566e72a98e632bc64c748414ffd1bf110",
+      "sha256": "72d30be0f579eb02ce1e0b6f9d359a4f392e6837e5a26ba8be5dbee7f88e24ae",
+      "license": "MIT",
+      "included": false
+    },
+    "previous_guard": {
+      "sha256": "3c0f2e9d828ac2eb867694db7924569899739d13d82a163fb29fad44c9b7e7f8",
+      "status": "copied without modification"
+    },
+    "environment": {
+      "python": "3.12.16",
+      "node": "24.24.0",
+      "ros": false,
+      "mujoco": false
+    }
+  },
+  "3": {
+    "dataset": {
+      "id": "EmbodiedBench/EB-Man_trajectory_dataset",
+      "revision": "0d0ecef2891dc06dc4422734cd98e40057438ac7",
+      "file": "eb-man_dataset_multi_step.json",
+      "bytes": 17808872,
+      "sha256": "7af29d9e82fda46cf125bdae3a689a88de30ed5fb909823905786a78f48389cb",
+      "card": "https://huggingface.co/datasets/EmbodiedBench/EB-Man_trajectory_dataset",
+      "license_note": "Card lacks license metadata; no raw data or images redistributed."
+    },
+    "source": {
+      "repository": "https://github.com/EmbodiedBench/EmbodiedBench",
+      "commit": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+      "files": [
+        {
+          "path": "embodiedbench/envs/eb_manipulation/EBManEnv.py",
+          "blob": "4247481839596e91413402ceb72cbebc61fafc6f",
+          "lines": "167-218"
+        },
+        {
+          "path": "embodiedbench/envs/eb_manipulation/amsolver/task_environment.py",
+          "blob": "ebb7bed7a4df9da089be7d81c7385ad9434d2b7d",
+          "lines": "423-431"
+        },
+        {
+          "path": "embodiedbench/evaluator/eb_manipulation_evaluator.py",
+          "blob": "2ee0085a48282dd92cd3382df5b7c41232ca2230",
+          "lines": "141-171"
+        }
+      ],
+      "note": "Current inspected repository snapshot explains the distinction; exact historical code version for the released logs not established."
+    },
+    "related": [
+      "https://arxiv.org/abs/2502.09560",
+      "https://www.behaviortree.dev/docs/guides/pre_post_conditions/",
+      "https://arxiv.org/abs/2503.15202",
+      "https://github.com/Open-RUA/uni-robot-agent/blob/main/docs/getting-started.md",
+      "https://github.com/terminalworld/OpenRUA/blob/main/docs/running-experiments.md"
+    ],
+    "runtime": "Python 3.12, standard library only; offline audit, no simulator/model/hardware run"
+  },
+  "4": {
+    "robosuite": {
+      "released_version": "1.5.2",
+      "package": "https://pypi.org/project/robosuite/1.5.2/",
+      "installed_pick_place_py_sha256": "58b435f32246f42bf8658d3d83f4e5d44e65513c3e84724f33663e012d8270de",
+      "stock_method_sha256": "9ce809762cf6d85280269f79fab7ed8b990e2044055ea2ee1b55ce523800463c",
+      "issue": "https://github.com/ARISE-Initiative/robosuite/issues/830",
+      "pr": "https://github.com/ARISE-Initiative/robosuite/pull/840",
+      "pr_base": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+      "pr_head": "d4729679d00b00174dbfc5f51e45ca9ac5bf803b",
+      "pr_test_blob": "23bd662108b3b677c892aa49cb18305fd1f3fecc",
+      "pr_test_sha256": "db5bd1975ff96fa9a816630b4f9f582a467f6f01c16f32d7eb80d2ac50982f41",
+      "pr_test": "https://github.com/akushonkamen/robosuite/blob/d4729679d00b00174dbfc5f51e45ca9ac5bf803b/tests/test_environments/test_pick_place_success.py",
+      "docs": "https://robosuite.ai/docs/modules/environments",
+      "note": "Exact upstream PR test file fetched at pinned head; tested released wheel with and without the exact predicate edit in memory, not complete PR checkout. Base source inspected."
+    },
+    "prior_art": [
+      "https://arxiv.org/abs/2611.25179",
+      "https://github.com/ARISE-Initiative/robosuite/issues/830"
+    ],
+    "simulation": "MuJoCo 3.3.0 CPU Linux, Python 3.12, robosuite 1.5.2, Panda; zero camera rendering; controlled staged state, no LLM or trained policy; 72 paths and 27 static probes."
+  },
+  "5": {
+    "coffee": {
+      "dataset": "nevertmr/so101_coffee_rollouts",
+      "revision": "eaf2d303f4958aa87fdd1ba81cca07bcf4d7296d",
+      "license": "apache-2.0",
+      "files": {
+        "episode_labels.csv": {
+          "bytes": 14500,
+          "sha256": "0ce17ccaf4d3e8872b0b4cb93ec1cec481bc8c665089f2cd4bb56c7ddc0ebb2c"
+        },
+        "meta/info.json": {
+          "bytes": 3716,
+          "sha256": "3c0daf8af963f17fb38a745c5c223b8eb29925d2300418887f5f300e866bc52e"
+        },
+        "data/chunk-000/file-000.parquet": {
+          "bytes": 2808271,
+          "sha256": "354d55c9e365192b595e944cbd049331228946306fcac05f1b3c454e95d4f70a"
+        },
+        "meta/episodes/chunk-000/file-000.parquet": {
+          "bytes": 343342,
+          "sha256": "2301df78358d1d15523eb07817cfcb3afa35c6e0c23d354481a7320d9af69b26"
+        }
+      }
+    },
+    "ted": {
+      "dataset": "ted88168/rollout_colorlogo_r3_grasp_stability_v1",
+      "revision": "d576d5885dd38b521c34050f4ecdb3ee230cca74",
+      "license": null,
+      "files": {
+        "source_manifest.csv": {
+          "bytes": 3524,
+          "sha256": "5f2092ad20fef0553b0ca9b511c78e2ddc050d2d2870d9f0b529e7e934686e9b"
+        },
+        "meta/info.json": {
+          "bytes": 4042,
+          "sha256": "1dd837f1287d8d28216342f70bfc7298d436bbf2a0c1f14cadab0e86ac72f045"
+        },
+        "data/chunk-000/file-000.parquet": {
+          "bytes": 746245,
+          "sha256": "805cdbc577d70b34cc6166630bef6b8eefeb2e43aaec7f1443cf79a5ae7e0f1c"
+        },
+        "data/chunk-000/file-001.parquet": {
+          "bytes": 206551,
+          "sha256": "4338de7c50a1e2360adb1b468f3300d564e68bad7e421d846a690b49f3c84148"
+        },
+        "data/chunk-000/file-002.parquet": {
+          "bytes": 401977,
+          "sha256": "41659eab0a51ed961f6c54570fee5235ccbce3a3e0dacdaf0e67a8e23b0dfaa1"
+        },
+        "data/chunk-000/file-003.parquet": {
+          "bytes": 676629,
+          "sha256": "a55844841d7bd89e58f6efcb04931a1061cc21a942bf89ac4948b94425ce1689"
+        },
+        "data/chunk-000/file-004.parquet": {
+          "bytes": 621071,
+          "sha256": "7ccbfa4ad0302d7ba692e7aec44ed4f1d6dacae2ff9aa17fdd800a51b2a52fd7"
+        },
+        "meta/episodes/chunk-000/file-000.parquet": {
+          "bytes": 94163,
+          "sha256": "3f948fc9fc84f8a52ef2c51c35d0efe0f7c386e4f176ba58e517ba12adea1845"
+        },
+        "meta/episodes/chunk-000/file-001.parquet": {
+          "bytes": 88020,
+          "sha256": "686e8aa51160c33f5bec93e1ef6516e5381f82604c27cf5266b5751b1ee1dec4"
+        },
+        "meta/episodes/chunk-000/file-002.parquet": {
+          "bytes": 88306,
+          "sha256": "5b6bc18234afe07ab15e3a34642f7f32346be83f9e8920f646efd59cbf9ec744"
+        },
+        "meta/episodes/chunk-000/file-003.parquet": {
+          "bytes": 94163,
+          "sha256": "aea5b5f521e4db6a3c2483ffb5757b82077135da310772e1a7b0e7578a327ced"
+        },
+        "meta/episodes/chunk-000/file-004.parquet": {
+          "bytes": 96309,
+          "sha256": "75960cc0365ed348dca56fea192052c8a1e7614b1117a536d4c2c85b3381952a"
+        }
+      }
+    }
+  },
+  "6": {
+    "dataset": "Jingyi-Z/sotac",
+    "revision": "7d1afea96bfa96290d339690c5440e67baa700fc",
+    "license": "apache-2.0",
+    "url": "https://huggingface.co/datasets/Jingyi-Z/sotac",
+    "files": {
+      "README.md": {
+        "bytes": 10416,
+        "sha256": "61c69da8e9d93995ffcf889ca99b4345d53c9db803d83a2842437400b1a92c22"
+      },
+      "meta/info.json": {
+        "bytes": 3533,
+        "sha256": "b7c3947aca55095fb30650cd18201b2b39d36e31171e8f1fe8841541710e627a"
+      },
+      "meta/episodes/chunk-000/file-000.parquet": {
+        "bytes": 347520,
+        "sha256": "0477cb710e6af79f825695b5b69cd821a59939bf7103c98c11e7a9c1f5352efc"
+      },
+      "data/chunk-000/file-000.parquet": {
+        "bytes": 2176521,
+        "sha256": "c0ae8b7912c779e686623e26eec81eebdca42951559ac1cbcd5c76b1a5c056c5"
+      },
+      "annotations/episode_000000.json": {
+        "bytes": 4968,
+        "sha256": "041b9a707f96e14da2438ba05ea99dd812a60bbb4bf84b49a4f36a9057c2306b"
+      },
+      "annotations/episode_000001.json": {
+        "bytes": 3263,
+        "sha256": "ff22c0e41f71ae844188e819ac40d82b72de3bd1359e9fe0d33dfe3ae7ef519e"
+      },
+      "annotations/episode_000002.json": {
+        "bytes": 2569,
+        "sha256": "2ac1e3ab01001457f405af354e9f86ed32919e67ec7ca72ee2662ac6b0d03df8"
+      },
+      "annotations/episode_000003.json": {
+        "bytes": 3085,
+        "sha256": "abc7a37153872cb83e75bba6355ec2e1992703ac95094d1bcb86f55eb9c9ffce"
+      },
+      "annotations/episode_000004.json": {
+        "bytes": 2743,
+        "sha256": "6eb5d170855b09890149d0070b84844e42aec8a38320b736a6beb5a3afff19bd"
+      },
+      "annotations/episode_000005.json": {
+        "bytes": 2917,
+        "sha256": "12b4fbe30cbdc8f3764d932822226137ad36c2f5daa6814a88d96e12a4244967"
+      },
+      "annotations/episode_000006.json": {
+        "bytes": 2061,
+        "sha256": "e272c2c72593b910b7a549ebd2e823030dc3b1f9675a51ec0125a2df8c4913ca"
+      },
+      "annotations/episode_000007.json": {
+        "bytes": 2062,
+        "sha256": "f64eef293fd389fb49a59bff10cf4f8a045428e3d95f059f00e025e141c8265b"
+      },
+      "annotations/episode_000008.json": {
+        "bytes": 2404,
+        "sha256": "097cbe519b3bbf6ba53a4879a85422f481a2dffa199098f25c4f48831bb29141"
+      },
+      "annotations/episode_000009.json": {
+        "bytes": 1893,
+        "sha256": "fe1348ea27d188e1b3e5a3fe57c377aa0c9f8a6e4d51d39cf80aec0cbd94e48e"
+      },
+      "annotations/episode_000010.json": {
+        "bytes": 2572,
+        "sha256": "1402f093c0c101c0419beca5d39e019cb2d108da23fed20ca21f83b082de66fd"
+      },
+      "annotations/episode_000011.json": {
+        "bytes": 2062,
+        "sha256": "17cee6b9b539f14022e60a4bcbc2e08bc73cc33523c0b954b547f47cbb8bd587"
+      },
+      "annotations/episode_000012.json": {
+        "bytes": 1900,
+        "sha256": "d44adee69dbb53a99884fd9dd764021ee67fd9939f59113533de0088d85b661b"
+      },
+      "annotations/episode_000013.json": {
+        "bytes": 2918,
+        "sha256": "eb6f15fe0dc05b1ccedad8e4b91c4cd26a851a3adc60631c6e973394fb7ff5af"
+      },
+      "annotations/episode_000014.json": {
+        "bytes": 2228,
+        "sha256": "c684a02fce078014c19297624b79b3ac93dc84e0bc2986fa460b7feca5c23e6f"
+      },
+      "annotations/episode_000015.json": {
+        "bytes": 3260,
+        "sha256": "74b300c5ef8e30e96687be643b97c7e68eb47832755e71c73f25cc6465d8b671"
+      },
+      "annotations/episode_000016.json": {
+        "bytes": 2572,
+        "sha256": "c8f8f7aa632fa2327d148a98061c44fcc68811694a7bc2c5c826151bf60cf894"
+      },
+      "annotations/episode_000017.json": {
+        "bytes": 3426,
+        "sha256": "38183c1b1311d70f510678436abc18c3385426a5c1b34a4ce50aa9eadb3231ae"
+      },
+      "annotations/episode_000018.json": {
+        "bytes": 2396,
+        "sha256": "0911efa94f4879430b28016793470700f7057736af75bfdde7e2fd3e8e683838"
+      },
+      "annotations/episode_000019.json": {
+        "bytes": 2738,
+        "sha256": "12b880cf81de85b5d5b5e6faf5083917ab926cd76609d8b73a5b6fdab03ae6ae"
+      },
+      "annotations/episode_000020.json": {
+        "bytes": 3086,
+        "sha256": "b9556a8a9ce6323718a9b130c6f7d8d5aaa8943771187bbaf3a6ab2153ff7987"
+      },
+      "annotations/episode_000071.json": {
+        "bytes": 3266,
+        "sha256": "f8834ddd4ea2c6a99721208966456c9c5e0279cbcaf61d32f8b068af1cb6454b"
+      },
+      "annotations/episode_000072.json": {
+        "bytes": 3600,
+        "sha256": "a9c139910a089fbccd866d523296190e51e7fbf8b57d7bd3a15f58a40e0aa06f"
+      },
+      "annotations/episode_000073.json": {
+        "bytes": 3619,
+        "sha256": "700a779bd150ce25f0246cdd7fdf6bad4930e26af715f0d354d2361a1cbbf8b5"
+      },
+      "annotations/episode_000074.json": {
+        "bytes": 2768,
+        "sha256": "ab968fcb6e5efc44d1f71b12c70025e40dcdcaff8a7288259bc5d56c23032eed"
+      },
+      "annotations/episode_000075.json": {
+        "bytes": 4126,
+        "sha256": "11d64cc978942bb0283e7e9007c67ab5ee786e46463785a3bff2d2289c5406f2"
+      },
+      "annotations/episode_000076.json": {
+        "bytes": 2242,
+        "sha256": "0cdb15f43ebbad12adc0926694885b5e56a0d8ea229b498dcb4e74312ee2e04e"
+      },
+      "annotations/episode_000077.json": {
+        "bytes": 2751,
+        "sha256": "176279bbdab5004b206bd4a1985c4b0d77197977119ee587cb1db89a84989834"
+      },
+      "annotations/episode_000078.json": {
+        "bytes": 2592,
+        "sha256": "4a81029dde1cf435706ac1e82b14a04edeba9c4d6fdd8d62573b18a337389632"
+      },
+      "annotations/episode_000079.json": {
+        "bytes": 2577,
+        "sha256": "e08b320be3da9955125a00951d3b19653c3d7ed841ba4d2ec6210f931ea6a8d2"
+      },
+      "annotations/episode_000080.json": {
+        "bytes": 3950,
+        "sha256": "507f08de4e09da83b8f0502dd6f076375e2a4b76731306dd529f8f166409c7d4"
+      },
+      "annotations/episode_000081.json": {
+        "bytes": 4297,
+        "sha256": "ce12c5a56c6824aa9a865642470f02460ee6499e786ffe768bcba754038cd35f"
+      },
+      "annotations/episode_000082.json": {
+        "bytes": 3614,
+        "sha256": "fe622a8d77690c0f78b4473ae22f5235a1e560c5bd08963c2b83b74b99c34ebe"
+      },
+      "annotations/episode_000083.json": {
+        "bytes": 2744,
+        "sha256": "d4637789769c8644f0774b6932400113f5acf536a41deec89d575871383ee80f"
+      },
+      "annotations/episode_000084.json": {
+        "bytes": 2752,
+        "sha256": "0b954754e2029fe75327a5bd8354a03f8c4a4425460832cf77dd883a892ff677"
+      },
+      "annotations/episode_000085.json": {
+        "bytes": 4465,
+        "sha256": "c5f89701bf3739956216a7e090289904d48e4ec092427a8533244ff3279a78ad"
+      },
+      "annotations/episode_000086.json": {
+        "bytes": 1736,
+        "sha256": "de8057ffe17b5c5d1d7bd77e20b666ddfea4ab14987ad59ad23e203fe53feb0c"
+      },
+      "annotations/episode_000087.json": {
+        "bytes": 3094,
+        "sha256": "4d723c3d90534798d0d2d403d700686cdf2301b9d8bac5bbed236bf4404d5456"
+      },
+      "annotations/episode_000088.json": {
+        "bytes": 2052,
+        "sha256": "ab6a7ab40f54e26d99380d0535b96f7fb3e1b7ea4e896a33a6c0bfd426d1f53c"
+      },
+      "annotations/episode_000089.json": {
+        "bytes": 2234,
+        "sha256": "a19a1f9f36ed7148ed19c27943bec46d25227f65534ce5ed50f6d0e3b6585055"
+      },
+      "annotations/episode_000090.json": {
+        "bytes": 3253,
+        "sha256": "305f4694c6050a2f073166a56bac0bc5b253d45e79a53d9491c82e15608cc46e"
+      },
+      "annotations/episode_000091.json": {
+        "bytes": 2403,
+        "sha256": "e636373db794162f43433afacd36a2223d4f91f332a66de43c4bd13281004d08"
+      },
+      "annotations/episode_000092.json": {
+        "bytes": 2236,
+        "sha256": "68c938f3e5bb39f2f9e5ecf47cc05a57a46027092617a3c8e192187494988bcf"
+      },
+      "annotations/episode_000093.json": {
+        "bytes": 2740,
+        "sha256": "3c313325b0533bf29ddd4d331e9ad28a6e110b2cc01348ea287024b6b838bb1f"
+      },
+      "annotations/episode_000094.json": {
+        "bytes": 2231,
+        "sha256": "cdae096514e7c0d61ac2837aa04464a136c66de41bca8f34d2036efbec38ab84"
+      },
+      "annotations/episode_000095.json": {
+        "bytes": 1743,
+        "sha256": "5f737d918b351f1290758d75af573f68d4492c8659d809c7682aeddda4480c30"
+      },
+      "annotations/episode_000096.json": {
+        "bytes": 2402,
+        "sha256": "daeb880256acef425b7a1aecb883192041ac79bd41954e59155973fc86ce12bb"
+      },
+      "annotations/episode_000097.json": {
+        "bytes": 2752,
+        "sha256": "69e0acc5d5aaf80758035e36fad1b09503975d27b5c711653ab68c2ac452ba10"
+      },
+      "annotations/episode_000098.json": {
+        "bytes": 2589,
+        "sha256": "8fb6e9643f26d5d9626ce65d384ab46f61e0cd430c4aa0ce89be9e2d95a82e5c"
+      },
+      "annotations/episode_000099.json": {
+        "bytes": 3774,
+        "sha256": "5fde3f3f304e2394288d2b9fef9762f5eadffe1b90beb99017f7315e3068c595"
+      },
+      "annotations/episode_000100.json": {
+        "bytes": 3094,
+        "sha256": "1170e307f1df032b0e6fac84cb29c6f18b53f3b21047508ee3046504d0002a49"
+      },
+      "annotations/episode_000101.json": {
+        "bytes": 3256,
+        "sha256": "1ee7babb1f73c28cca8da0c013c03c69715aadd03d6e90453aca247d72c02915"
+      },
+      "annotations/episode_000102.json": {
+        "bytes": 2414,
+        "sha256": "1ec09ee7fd917de4bed7ebd55838067444c1851d07913946c68fc24ed5ac3a66"
+      },
+      "annotations/episode_000103.json": {
+        "bytes": 2927,
+        "sha256": "89828deb789c68b0a4e38ad78bc23d0b88bbedb7f6e940a49077ef83114ff435"
+      },
+      "annotations/episode_000104.json": {
+        "bytes": 2401,
+        "sha256": "4fb72d93be41aaed897ed9c8c446e6a4b3217d4b6f4859c169ef45f4cccfe00e"
+      },
+      "annotations/episode_000105.json": {
+        "bytes": 2571,
+        "sha256": "5a82ca06af7f412b3dcb9e901fdf778b8daedf6f26c8b83f92d78e57be52cfe0"
+      },
+      "annotations/episode_000106.json": {
+        "bytes": 3961,
+        "sha256": "f098faf7bb1944ef56412c916680eb657d55d38c4c96d5f188f14ff8a72d7b86"
+      },
+      "annotations/episode_000107.json": {
+        "bytes": 2573,
+        "sha256": "47b7c89198be3bd598169533dde66eaa518987b9c85613a9c99f7635115bb5c9"
+      },
+      "annotations/episode_000108.json": {
+        "bytes": 2236,
+        "sha256": "1fddb00802fa7cf43de386f074261d6476ad7bc7d932f4a3e47e2dffed496006"
+      },
+      "annotations/episode_000109.json": {
+        "bytes": 2570,
+        "sha256": "3410e2d83d74fba271c5c084fec92673d7750dbcd46c7ff4295a17d583b7c1f5"
+      },
+      "annotations/episode_000110.json": {
+        "bytes": 2772,
+        "sha256": "df5feeedf403c9a54f4d1c2ebcad07c3780051e8a502d5ddcbf294170b383b0d"
+      },
+      "annotations/episode_000111.json": {
+        "bytes": 2403,
+        "sha256": "b345017d695183400fc5d51c6cb9ea1ae7f01906929f028e0019f4d66491a3c6"
+      },
+      "annotations/episode_000112.json": {
+        "bytes": 2573,
+        "sha256": "0b959e38f1fad21d8eaae0299894030421864f69dc384df3128be76329d3d8d1"
+      },
+      "annotations/episode_annotations.json": {
+        "bytes": 51955,
+        "sha256": "291962fc0214dba97b99b6fc7ba00f791c88ae3f77ce8d12b8cc5dd98f77e0cd"
+      },
+      "videos/observation.images.top/chunk-000/file-001.mp4": {
+        "bytes": 141738766,
+        "sha256": "5cd2e30759180ba9ce81fd6ef06c218776ce28591cb2ef52d31d89eaef9021d5"
+      },
+      "videos/observation.images.wrist/chunk-000/file-001.mp4": {
+        "bytes": 130641483,
+        "sha256": "6b65fa169c658ebf854d564d7d29bc848063c786d9d53654bbf0ea557378f3ef"
+      },
+      "sensors/paxini_fingertip/episode_000098/alignment.json": {
+        "bytes": 242,
+        "sha256": "89cebb6b137bdd0578310a3205593168c5fafb94295129cfcb3651c88df6fb42"
+      },
+      "sensors/paxini_fingertip/episode_000098/sensor_1.csv": {
+        "bytes": 960124,
+        "sha256": "45e5c3728bc568eef36d804166854ca1325ef0612ceeaa092ddc1a83f79ba0b4"
+      },
+      "sensors/paxini_fingertip/episode_000098/sensor_2.csv": {
+        "bytes": 962957,
+        "sha256": "60a79c9cfca5a33b3ce12186d1f6c6d38ad7319f3dc711877ea2bbf018eea1ce"
+      }
+    },
+    "related": [
+      {
+        "url": "https://huggingface.co/spaces/Jingyi-Z/lerobotac-dataset-visualizer",
+        "note": "Publisher already displays tactile contact and force timelines; avoid duplicating."
+      },
+      {
+        "url": "https://github.com/Jingyi-Z/lerobotac/tree/hall-sensor",
+        "note": "Collection fork linked by pinned card; source checkout blocked by TLS verification in this environment."
+      },
+      {
+        "url": "https://arxiv.org/abs/2109.11504",
+        "note": "Prior physics-based slip detection with distributed tactile force; not reproduced."
+      },
+      {
+        "url": "https://doi.org/10.1109/ACCESS.2025.3628903",
+        "note": "Prior low-cost magnetic tactile sensing for grasp control; not reproduced."
+      }
+    ]
+  },
+  "7": {
+    "datasets": {
+      "sotac": {
+        "repo": "Jingyi-Z/sotac",
+        "revision": "7d1afea96bfa96290d339690c5440e67baa700fc"
+      },
+      "rollout_probe_pi05_fullft_redcup": {
+        "repo": "Jingyi-Z/rollout_probe_pi05_fullft_redcup",
+        "revision": "c4b6aecf22bd719a56dd418bcf6775d234cbecc1"
+      }
+    },
+    "files": {
+      "sotac/README.md": {
+        "repo": "Jingyi-Z/sotac",
+        "revision": "7d1afea96bfa96290d339690c5440e67baa700fc",
+        "relative": "README.md",
+        "sha256": "61c69da8e9d93995ffcf889ca99b4345d53c9db803d83a2842437400b1a92c22",
+        "bytes": 10416
+      },
+      "sotac/meta/info.json": {
+        "repo": "Jingyi-Z/sotac",
+        "revision": "7d1afea96bfa96290d339690c5440e67baa700fc",
+        "relative": "meta/info.json",
+        "sha256": "b7c3947aca55095fb30650cd18201b2b39d36e31171e8f1fe8841541710e627a",
+        "bytes": 3533
+      },
+      "sotac/meta/episodes/chunk-000/file-000.parquet": {
+        "repo": "Jingyi-Z/sotac",
+        "revision": "7d1afea96bfa96290d339690c5440e67baa700fc",
+        "relative": "meta/episodes/chunk-000/file-000.parquet",
+        "sha256": "0477cb710e6af79f825695b5b69cd821a59939bf7103c98c11e7a9c1f5352efc",
+        "bytes": 347520
+      },
+      "sotac/videos/observation.images.top/chunk-000/file-000.mp4": {
+        "repo": "Jingyi-Z/sotac",
+        "revision": "7d1afea96bfa96290d339690c5440e67baa700fc",
+        "relative": "videos/observation.images.top/chunk-000/file-000.mp4",
+        "sha256": "fb564acabd18a2affc6d4aaa99d8a498754b1ddb26507c95af842c920bc973d4",
+        "bytes": 191204491
+      },
+      "sotac/annotations/episode_annotations.json": {
+        "repo": "Jingyi-Z/sotac",
+        "revision": "7d1afea96bfa96290d339690c5440e67baa700fc",
+        "relative": "annotations/episode_annotations.json",
+        "sha256": "291962fc0214dba97b99b6fc7ba00f791c88ae3f77ce8d12b8cc5dd98f77e0cd",
+        "bytes": 51955
+      },
+      "sotac/videos/observation.images.top/chunk-000/file-001.mp4": {
+        "repo": "Jingyi-Z/sotac",
+        "revision": "7d1afea96bfa96290d339690c5440e67baa700fc",
+        "relative": "videos/observation.images.top/chunk-000/file-001.mp4",
+        "sha256": "5cd2e30759180ba9ce81fd6ef06c218776ce28591cb2ef52d31d89eaef9021d5",
+        "bytes": 141738766
+      },
+      "rollout_probe_pi05_fullft_redcup/README.md": {
+        "repo": "Jingyi-Z/rollout_probe_pi05_fullft_redcup",
+        "revision": "c4b6aecf22bd719a56dd418bcf6775d234cbecc1",
+        "relative": "README.md",
+        "sha256": "d0f9f244e1d75f6b119148a9190311a707419ce62b762034a911af91f017be4e",
+        "bytes": 1390
+      },
+      "rollout_probe_pi05_fullft_redcup/meta/info.json": {
+        "repo": "Jingyi-Z/rollout_probe_pi05_fullft_redcup",
+        "revision": "c4b6aecf22bd719a56dd418bcf6775d234cbecc1",
+        "relative": "meta/info.json",
+        "sha256": "575f5ad40343454cd824a74de423e45ea3ffac9674fa493d0806420537646474",
+        "bytes": 18026
+      },
+      "rollout_probe_pi05_fullft_redcup/meta/episodes/chunk-000/file-000.parquet": {
+        "repo": "Jingyi-Z/rollout_probe_pi05_fullft_redcup",
+        "revision": "c4b6aecf22bd719a56dd418bcf6775d234cbecc1",
+        "relative": "meta/episodes/chunk-000/file-000.parquet",
+        "sha256": "cf6e27f478f7510fb076fde6488e6377d556244dc1306d26924b95626bf6b571",
+        "bytes": 192986
+      },
+      "rollout_probe_pi05_fullft_redcup/videos/observation.images.top/chunk-000/file-000.mp4": {
+        "repo": "Jingyi-Z/rollout_probe_pi05_fullft_redcup",
+        "revision": "c4b6aecf22bd719a56dd418bcf6775d234cbecc1",
+        "relative": "videos/observation.images.top/chunk-000/file-000.mp4",
+        "sha256": "6522592426f0fec5deb69c97dc9d534a981f69fe8a4dae6bf204b4ab85e727eb",
+        "bytes": 194074153
+      },
+      "rollout_probe_pi05_fullft_redcup/videos/observation.images.wrist/chunk-000/file-000.mp4": {
+        "repo": "Jingyi-Z/rollout_probe_pi05_fullft_redcup",
+        "revision": "c4b6aecf22bd719a56dd418bcf6775d234cbecc1",
+        "relative": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+        "sha256": "3343f47009ed0f2c18cc6ca52ee8cec62dc62801b0a93a013185bcf8c9591891",
+        "bytes": 136157627
+      }
+    },
+    "related": [
+      {
+        "url": "https://arxiv.org/abs/2609.03611",
+        "note": "FailBench studies VLM success detection, benchmark page reports 2197 attempts, 14 sources; downloadable benchmark not yet linked on project page, not tested."
+      },
+      {
+        "url": "https://metric-ai-lab.github.io/failbench/",
+        "note": "Benchmark website."
+      },
+      {
+        "url": "https://proceedings.mlr.press/v232/du23b.html",
+        "note": "Vision-Language Models as Success Detectors; competing approach, not tested."
+      },
+      {
+        "url": "https://autonomy-and-verification.github.io/tools/ros-mon",
+        "note": "ROS runtime verification; related, not tested."
+      },
+      {
+        "url": "https://space-ros.github.io/docs/rolling/Related-Projects/Ogma.html",
+        "note": "Runtime monitor generation tool; related, not tested."
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0921889021000956",
+        "note": "Prior manipulation pose benchmark; related, not tested."
+      }
+    ]
+  },
+  "8": {
+    "simulation": {
+      "mujoco": "3.3.0",
+      "opencv": "4.11.0.86",
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "scene": "generated in scene.py; no external assets",
+      "source_code_hashes": "frozen.sha256"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/opencv/opencv/blob/5.x/doc/tutorials/objdetect/aruco_board_detection/aruco_board_detection.markdown",
+        "role": "known multi-marker pose and reference methods"
+      },
+      {
+        "url": "https://april.eecs.umich.edu/software/apriltag",
+        "role": "existing fiducial system; not tested"
+      },
+      {
+        "url": "https://github.com/AprilRobotics/apriltag_ros/issues/160",
+        "role": "reported fixed tag pose varies by viewing angle; not reproduced"
+      },
+      {
+        "url": "https://github.com/ros2/geometry2/issues/769",
+        "role": "closed static cache report, not reproduced"
+      },
+      {
+        "url": "https://autonomy-and-verification.github.io/tools/ros-mon",
+        "role": "existing runtime verification"
+      },
+      {
+        "url": "https://space-ros.github.io/docs/rolling/Related-Projects/Ogma.html",
+        "role": "existing runtime monitor generation"
+      },
+      {
+        "url": "https://github.com/huggingface/lerobot/blob/main/docs/source/cameras.mdx",
+        "role": "camera access modes and existing read_latest age check; public main docs not pinned for next experiment"
+      },
+      {
+        "url": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/cameras/opencv/camera_opencv.py",
+        "role": "camera adapter next investigation; main source inspected via public search only"
+      },
+      {
+        "url": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/cameras/realsense/camera_realsense.py",
+        "role": "alternate camera adapter; not tested"
+      }
+    ],
+    "no_third_party_data": true
+  }
+}

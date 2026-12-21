@@ -1,0 +1,41 @@
+{
+  "dataset": {
+    "id": "EmbodiedBench/EB-Man_trajectory_dataset",
+    "revision": "0d0ecef2891dc06dc4422734cd98e40057438ac7",
+    "file": "eb-man_dataset_multi_step.json",
+    "bytes": 17808872,
+    "sha256": "7af29d9e82fda46cf125bdae3a689a88de30ed5fb909823905786a78f48389cb",
+    "card": "https://huggingface.co/datasets/EmbodiedBench/EB-Man_trajectory_dataset",
+    "license_note": "Card lacks license metadata; no raw data or images redistributed."
+  },
+  "source": {
+    "repository": "https://github.com/EmbodiedBench/EmbodiedBench",
+    "commit": "9be4e980e9cd6bcb38373cd4aab7c32724bdd401",
+    "files": [
+      {
+        "path": "embodiedbench/envs/eb_manipulation/EBManEnv.py",
+        "blob": "4247481839596e91413402ceb72cbebc61fafc6f",
+        "lines": "167-218"
+      },
+      {
+        "path": "embodiedbench/envs/eb_manipulation/amsolver/task_environment.py",
+        "blob": "ebb7bed7a4df9da089be7d81c7385ad9434d2b7d",
+        "lines": "423-431"
+      },
+      {
+        "path": "embodiedbench/evaluator/eb_manipulation_evaluator.py",
+        "blob": "2ee0085a48282dd92cd3382df5b7c41232ca2230",
+        "lines": "141-171"
+      }
+    ],
+    "note": "Current inspected repository snapshot explains the distinction; exact historical code version for the released logs not established."
+  },
+  "related": [
+    "https://arxiv.org/abs/2502.09560",
+    "https://www.behaviortree.dev/docs/guides/pre_post_conditions/",
+    "https://arxiv.org/abs/2503.15202",
+    "https://github.com/Open-RUA/uni-robot-agent/blob/main/docs/getting-started.md",
+    "https://github.com/terminalworld/OpenRUA/blob/main/docs/running-experiments.md"
+  ],
+  "runtime": "Python 3.12, standard library only; offline audit, no simulator/model/hardware run"
+}

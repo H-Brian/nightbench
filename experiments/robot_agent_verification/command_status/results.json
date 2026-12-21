@@ -1,0 +1,656 @@
+{
+  "by_model": {
+    "InternVL2_5-78B": {
+      "baselines": {
+        "all_positive": {
+          "fn": 1,
+          "fp": 177,
+          "precision_when_positive": 0.18433179723502305,
+          "tn": 10,
+          "tp": 40,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 187,
+          "precision_when_positive": 0.17982456140350878,
+          "tn": 0,
+          "tp": 41,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 182,
+          "precision_when_positive": 0.18385650224215247,
+          "tn": 5,
+          "tp": 41,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 3085,
+        "empty_episodes": 0,
+        "episodes": 228,
+        "feedback_mismatches": 0,
+        "goal_negative": 187,
+        "goal_positive": 41,
+        "goal_success_with_command_failure": 1,
+        "goal_unknown": 0,
+        "negative_commands": 47,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 3038,
+        "unknown_commands": 0
+      }
+    },
+    "Llama-3.2-90B-Vision-Instruct": {
+      "baselines": {
+        "all_positive": {
+          "fn": 1,
+          "fp": 178,
+          "precision_when_positive": 0.15639810426540285,
+          "tn": 16,
+          "tp": 33,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 194,
+          "precision_when_positive": 0.14912280701754385,
+          "tn": 0,
+          "tp": 34,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 191,
+          "precision_when_positive": 0.1511111111111111,
+          "tn": 3,
+          "tp": 34,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 2982,
+        "empty_episodes": 0,
+        "episodes": 228,
+        "feedback_mismatches": 0,
+        "goal_negative": 194,
+        "goal_positive": 34,
+        "goal_success_with_command_failure": 1,
+        "goal_unknown": 0,
+        "negative_commands": 42,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 2940,
+        "unknown_commands": 0
+      }
+    },
+    "claude-3-5-sonnet-20241022": {
+      "baselines": {
+        "all_positive": {
+          "fn": 0,
+          "fp": 135,
+          "precision_when_positive": 0.3382352941176471,
+          "tn": 14,
+          "tp": 69,
+          "unknown": 1
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 149,
+          "precision_when_positive": 0.3165137614678899,
+          "tn": 0,
+          "tp": 69,
+          "unknown": 1
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 140,
+          "precision_when_positive": 0.33014354066985646,
+          "tn": 9,
+          "tp": 69,
+          "unknown": 1
+        }
+      },
+      "counts": {
+        "commands": 2696,
+        "empty_episodes": 1,
+        "episodes": 219,
+        "feedback_mismatches": 0,
+        "goal_negative": 150,
+        "goal_positive": 69,
+        "goal_success_with_command_failure": 0,
+        "goal_unknown": 0,
+        "negative_commands": 62,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 2634,
+        "unknown_commands": 0
+      }
+    },
+    "gemini-1.5-pro": {
+      "baselines": {
+        "all_positive": {
+          "fn": 0,
+          "fp": 134,
+          "precision_when_positive": 0.26373626373626374,
+          "tn": 46,
+          "tp": 48,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 178,
+          "precision_when_positive": 0.21238938053097345,
+          "tn": 2,
+          "tp": 48,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 152,
+          "precision_when_positive": 0.24,
+          "tn": 28,
+          "tp": 48,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 3046,
+        "empty_episodes": 0,
+        "episodes": 228,
+        "feedback_mismatches": 0,
+        "goal_negative": 180,
+        "goal_positive": 48,
+        "goal_success_with_command_failure": 0,
+        "goal_unknown": 0,
+        "negative_commands": 312,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 2734,
+        "unknown_commands": 0
+      }
+    },
+    "gemini-2.0-flash-exp": {
+      "baselines": {
+        "all_positive": {
+          "fn": 1,
+          "fp": 154,
+          "precision_when_positive": 0.18947368421052632,
+          "tn": 37,
+          "tp": 36,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 189,
+          "precision_when_positive": 0.16371681415929204,
+          "tn": 2,
+          "tp": 37,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 170,
+          "precision_when_positive": 0.178743961352657,
+          "tn": 21,
+          "tp": 37,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 3194,
+        "empty_episodes": 0,
+        "episodes": 228,
+        "feedback_mismatches": 0,
+        "goal_negative": 191,
+        "goal_positive": 37,
+        "goal_success_with_command_failure": 1,
+        "goal_unknown": 0,
+        "negative_commands": 266,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 2928,
+        "unknown_commands": 0
+      }
+    },
+    "gpt-4o": {
+      "baselines": {
+        "all_positive": {
+          "fn": 0,
+          "fp": 141,
+          "precision_when_positive": 0.3088235294117647,
+          "tn": 24,
+          "tp": 63,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 165,
+          "precision_when_positive": 0.27631578947368424,
+          "tn": 0,
+          "tp": 63,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 151,
+          "precision_when_positive": 0.29439252336448596,
+          "tn": 14,
+          "tp": 63,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 2921,
+        "empty_episodes": 0,
+        "episodes": 228,
+        "feedback_mismatches": 0,
+        "goal_negative": 165,
+        "goal_positive": 63,
+        "goal_success_with_command_failure": 0,
+        "goal_unknown": 0,
+        "negative_commands": 98,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 2823,
+        "unknown_commands": 0
+      }
+    },
+    "qwen-vl-max-2025-01-25": {
+      "baselines": {
+        "all_positive": {
+          "fn": 1,
+          "fp": 129,
+          "precision_when_positive": 0.21341463414634146,
+          "tn": 15,
+          "tp": 35,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 144,
+          "precision_when_positive": 0.2,
+          "tn": 0,
+          "tp": 36,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 137,
+          "precision_when_positive": 0.20809248554913296,
+          "tn": 7,
+          "tp": 36,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 2414,
+        "empty_episodes": 0,
+        "episodes": 180,
+        "feedback_mismatches": 0,
+        "goal_negative": 144,
+        "goal_positive": 36,
+        "goal_success_with_command_failure": 1,
+        "goal_unknown": 0,
+        "negative_commands": 72,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 2342,
+        "unknown_commands": 0
+      }
+    },
+    "qwen2.5-vl-72b-instruct": {
+      "baselines": {
+        "all_positive": {
+          "fn": 0,
+          "fp": 169,
+          "precision_when_positive": 0.1796116504854369,
+          "tn": 22,
+          "tp": 37,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 190,
+          "precision_when_positive": 0.16299559471365638,
+          "tn": 1,
+          "tp": 37,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 177,
+          "precision_when_positive": 0.17289719626168223,
+          "tn": 14,
+          "tp": 37,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 3185,
+        "empty_episodes": 0,
+        "episodes": 228,
+        "feedback_mismatches": 0,
+        "goal_negative": 191,
+        "goal_positive": 37,
+        "goal_success_with_command_failure": 0,
+        "goal_unknown": 0,
+        "negative_commands": 90,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 3095,
+        "unknown_commands": 0
+      }
+    }
+  },
+  "by_subset": {
+    "base": {
+      "baselines": {
+        "all_positive": {
+          "fn": 0,
+          "fp": 260,
+          "precision_when_positive": 0.2215568862275449,
+          "tn": 50,
+          "tp": 74,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 309,
+          "precision_when_positive": 0.19321148825065274,
+          "tn": 1,
+          "tp": 74,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 281,
+          "precision_when_positive": 0.2084507042253521,
+          "tn": 29,
+          "tp": 74,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 5170,
+        "empty_episodes": 0,
+        "episodes": 384,
+        "feedback_mismatches": 0,
+        "goal_negative": 310,
+        "goal_positive": 74,
+        "goal_success_with_command_failure": 0,
+        "goal_unknown": 0,
+        "negative_commands": 288,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 4882,
+        "unknown_commands": 0
+      }
+    },
+    "common_sense": {
+      "baselines": {
+        "all_positive": {
+          "fn": 0,
+          "fp": 246,
+          "precision_when_positive": 0.19078947368421054,
+          "tn": 32,
+          "tp": 58,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 276,
+          "precision_when_positive": 0.17365269461077845,
+          "tn": 2,
+          "tp": 58,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 261,
+          "precision_when_positive": 0.18181818181818182,
+          "tn": 17,
+          "tp": 58,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 4567,
+        "empty_episodes": 0,
+        "episodes": 336,
+        "feedback_mismatches": 0,
+        "goal_negative": 278,
+        "goal_positive": 58,
+        "goal_success_with_command_failure": 0,
+        "goal_unknown": 0,
+        "negative_commands": 165,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 4402,
+        "unknown_commands": 0
+      }
+    },
+    "complex": {
+      "baselines": {
+        "all_positive": {
+          "fn": 0,
+          "fp": 270,
+          "precision_when_positive": 0.22413793103448276,
+          "tn": 36,
+          "tp": 78,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 306,
+          "precision_when_positive": 0.203125,
+          "tn": 0,
+          "tp": 78,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 290,
+          "precision_when_positive": 0.21195652173913043,
+          "tn": 16,
+          "tp": 78,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 5045,
+        "empty_episodes": 0,
+        "episodes": 384,
+        "feedback_mismatches": 0,
+        "goal_negative": 306,
+        "goal_positive": 78,
+        "goal_success_with_command_failure": 0,
+        "goal_unknown": 0,
+        "negative_commands": 158,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 4887,
+        "unknown_commands": 0
+      }
+    },
+    "spatial": {
+      "baselines": {
+        "all_positive": {
+          "fn": 3,
+          "fp": 239,
+          "precision_when_positive": 0.29705882352941176,
+          "tn": 31,
+          "tp": 101,
+          "unknown": 1
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 268,
+          "precision_when_positive": 0.27956989247311825,
+          "tn": 2,
+          "tp": 104,
+          "unknown": 1
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 248,
+          "precision_when_positive": 0.29545454545454547,
+          "tn": 22,
+          "tp": 104,
+          "unknown": 1
+        }
+      },
+      "counts": {
+        "commands": 4827,
+        "empty_episodes": 1,
+        "episodes": 375,
+        "feedback_mismatches": 0,
+        "goal_negative": 271,
+        "goal_positive": 104,
+        "goal_success_with_command_failure": 3,
+        "goal_unknown": 0,
+        "negative_commands": 204,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 4623,
+        "unknown_commands": 0
+      }
+    },
+    "visual": {
+      "baselines": {
+        "all_positive": {
+          "fn": 1,
+          "fp": 202,
+          "precision_when_positive": 0.1984126984126984,
+          "tn": 35,
+          "tp": 50,
+          "unknown": 0
+        },
+        "any_positive": {
+          "fn": 0,
+          "fp": 237,
+          "precision_when_positive": 0.17708333333333334,
+          "tn": 0,
+          "tp": 51,
+          "unknown": 0
+        },
+        "last_positive": {
+          "fn": 0,
+          "fp": 220,
+          "precision_when_positive": 0.1881918819188192,
+          "tn": 17,
+          "tp": 51,
+          "unknown": 0
+        }
+      },
+      "counts": {
+        "commands": 3914,
+        "empty_episodes": 0,
+        "episodes": 288,
+        "feedback_mismatches": 0,
+        "goal_negative": 237,
+        "goal_positive": 51,
+        "goal_success_with_command_failure": 1,
+        "goal_unknown": 0,
+        "negative_commands": 174,
+        "noncontiguous_or_unknown": 0,
+        "positive_commands": 3740,
+        "unknown_commands": 0
+      }
+    }
+  },
+  "dataset": "EmbodiedBench/EB-Man_trajectory_dataset",
+  "examples": {
+    "all_positive_task_failed": [
+      [
+        "claude-3-5-sonnet-20241022",
+        "base",
+        1
+      ],
+      [
+        "claude-3-5-sonnet-20241022",
+        "base",
+        4
+      ],
+      [
+        "claude-3-5-sonnet-20241022",
+        "base",
+        5
+      ],
+      [
+        "claude-3-5-sonnet-20241022",
+        "base",
+        6
+      ],
+      [
+        "claude-3-5-sonnet-20241022",
+        "base",
+        7
+      ]
+    ],
+    "empty": [
+      [
+        "claude-3-5-sonnet-20241022",
+        "spatial",
+        11
+      ]
+    ],
+    "task_succeeded_after_failed_command": [
+      [
+        "gemini-2.0-flash-exp",
+        "spatial",
+        36
+      ],
+      [
+        "InternVL2_5-78B",
+        "visual",
+        36
+      ],
+      [
+        "Llama-3.2-90B-Vision-Instruct",
+        "spatial",
+        44
+      ],
+      [
+        "qwen-vl-max-2025-01-25",
+        "spatial",
+        40
+      ]
+    ]
+  },
+  "overall": {
+    "baselines": {
+      "all_positive": {
+        "fn": 4,
+        "fp": 1217,
+        "precision_when_positive": 0.22877059569074779,
+        "tn": 184,
+        "tp": 361,
+        "unknown": 1
+      },
+      "any_positive": {
+        "fn": 0,
+        "fp": 1396,
+        "precision_when_positive": 0.2072685973878478,
+        "tn": 5,
+        "tp": 365,
+        "unknown": 1
+      },
+      "last_positive": {
+        "fn": 0,
+        "fp": 1300,
+        "precision_when_positive": 0.21921921921921922,
+        "tn": 101,
+        "tp": 365,
+        "unknown": 1
+      }
+    },
+    "counts": {
+      "commands": 23523,
+      "empty_episodes": 1,
+      "episodes": 1767,
+      "feedback_mismatches": 0,
+      "goal_negative": 1402,
+      "goal_positive": 365,
+      "goal_success_with_command_failure": 4,
+      "goal_unknown": 0,
+      "negative_commands": 989,
+      "noncontiguous_or_unknown": 0,
+      "positive_commands": 22534,
+      "unknown_commands": 0
+    }
+  },
+  "pinned_input_verified": true,
+  "revision": "0d0ecef2891dc06dc4422734cd98e40057438ac7",
+  "sha256": "7af29d9e82fda46cf125bdae3a689a88de30ed5fb909823905786a78f48389cb"
+}
