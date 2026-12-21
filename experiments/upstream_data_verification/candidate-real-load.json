@@ -1,0 +1,10 @@
+{
+  "public-box": {
+    "n": 10249,
+    "episodes": 50
+  },
+  "public-eraser": {
+    "n": 10534,
+    "episodes": 25
+  }
+}

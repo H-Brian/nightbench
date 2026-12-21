@@ -1,10 +1,25 @@
 # Rumi Robotics research agenda
 
-[Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](README.md) to make our checks repeatable. Three topics have active studies. We also investigate software bugs as they arise and keep a short list of questions for future experiments.
+[Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](README.md) to make our checks repeatable. The lab maintains several connected investigations, with data and observation verification as its near-term focus. We also investigate software bugs as they arise and keep a short list of questions for future experiments.
 
 [Research on the web](https://rumirobotics.com/research/) · [Search the research library](https://rumirobotics.com/library/) · [Browse the experiments](experiments/)
 
 ## Active research
+
+### Data and observation verification across frameworks — near-term priority
+
+**Can we establish which picture, command and recording belong together before training or accepting an agent's claim of success?** This is a narrow, practical direction for the lab, connecting our recording checks and robot-agent verification. It does not replace models, training or physical safety systems.
+
+[Latest reproducible study](experiments/upstream_data_verification/): a proposed LeRobot reader guard rejected all 28 deliberately ambiguous or crossing configurations and accepted all 44 controls (264 sampled control reads matched). Native reader tests passed 37/37. This is a candidate contribution to [PR #4989](https://github.com/huggingface/lerobot/pull/4989), building on the [independent reproduction](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929), not a merged fix. A verified export also retained 575 recorded commands and both decoded images exactly across three previously unexportable public episodes after one lossless retry. In the unrelated Robo-JEPA loader, an interior dropped image yielded 275/300 wrong sampled wrist-image/command pairs and swapping two images yielded 22/300; a tail-drop control yielded zero in sampled windows. These are deliberately generated synthetic cases, not prevalence or task-success estimates.
+
+**Next steps, in order:**
+
+1. Bring the smallest regression and candidate change to the existing upstream discussion; respond to maintainer feedback before expanding. Test other tolerance policies and reader backends if requested.
+2. Investigate opt-in verified export with real datasets and existing editing tools. Preserve source files; separate decoded readback from actual physical synchronization. Do not silently repair or relabel.
+3. Check Robo-JEPA and other converted formats on pinned compatible real examples. Document legitimate T versus T+1 state/action lengths, compare existing linters and synchronization tools, and use counterexamples such as image swaps and safe tail truncation. Report exclusions and false alerts; only build an adapter if it changes a builder's decision.
+4. Connect observation provenance (which camera, recording and timestamp) to deterministic outcome checks for robot agents. Compare simple baselines and return unknown when evidence is missing; no claim of a universal safety gate. Investigate OpenRUA and other existing robot-agent frameworks after checking what they already provide.
+
+Small local AI models, simulator reliability and independent bug investigations remain open research directions. Prioritize reproducible software evidence and useful upstream contributions over new standalone products. Stop or pivot if existing checks suffice or realistic failures are not established.
 
 ### Robot learning and evaluation
 
@@ -122,7 +137,7 @@ Look for documented, consequential reports, reproduce the smallest useful case, 
 | Virtual robot model validation | High | High |
 | Independent bug investigations | High | High |
 
-These are working judgments, not market validation. The next exploratory sprint combines command compatibility with deterministic task controls; then inspect executable OpenRUA examples and available benchmark artifacts. The common research theme is verifying whether intentions become correct actions and outcomes as robotics software changes, while leaving room for data integrity, low-cost models, simulation and unrelated field investigations. Prioritize results that change a builder's decision. Stop or pivot if existing tests suffice, realistic failures cannot be reproduced, or the proposed improvement cannot beat a simple control. Record null results too.
+These are working judgments, not market validation. The next exploratory sprint prioritizes observation provenance, verified export, and small upstream regression contributions; command compatibility and deterministic task controls remain connected directions. The common research theme is verifying whether intentions become correct actions and outcomes as robotics software changes, while leaving room for data integrity, low-cost models, simulation and unrelated field investigations. Prioritize results that change a builder's decision. Stop or pivot if existing tests suffice, realistic failures cannot be reproduced, or the proposed improvement cannot beat a simple control. Record null results too.
 
 ## How we evaluate a result
 

@@ -1,0 +1,153 @@
+--- a/src/lerobot/datasets/dataset_reader.py
++++ b/src/lerobot/datasets/dataset_reader.py
+@@ -260,10 +260,13 @@
+             return
+ 
+         # Keep this check column-pruned: images and other potentially large features are not read.
+-        frame_metadata = self.hf_dataset.data.table.select(["episode_index", "index"])
+-        grouped = frame_metadata.group_by("episode_index").aggregate(
+-            [("index", "min"), ("index", "max"), ("index", "count"), ("index", "count_distinct")]
+-        )
++        frame_columns = ["episode_index", "index"]
++        aggregations = [("index", "min"), ("index", "max"), ("index", "count"), ("index", "count_distinct")]
++        if self._meta.video_keys:
++            frame_columns.append("timestamp")
++            aggregations.append(("timestamp", "max"))
++        frame_metadata = self.hf_dataset.data.table.select(frame_columns)
++        grouped = frame_metadata.group_by("episode_index").aggregate(aggregations)
+ 
+         errors = []
+         rows_by_episode = {}
+@@ -284,7 +287,12 @@
+         episode_columns.extend(
+             column
+             for video_key in self._meta.video_keys
+-            for column in (f"videos/{video_key}/from_timestamp", f"videos/{video_key}/to_timestamp")
++            for column in (
++                f"videos/{video_key}/from_timestamp",
++                f"videos/{video_key}/to_timestamp",
++                f"videos/{video_key}/chunk_index",
++                f"videos/{video_key}/file_index",
++            )
+         )
+         episode_columns = [column for column in episode_columns if column in self._meta.episodes.column_names]
+         episode_rows = self._meta.episodes.data.table.select(episode_columns).to_pylist()
+@@ -294,6 +302,32 @@
+             if episode["episode_index"] is not None
+         }
+ 
++        # A subsequent episode sharing the video file is an exclusive boundary.
++        # Include unselected episodes: filtering rows must not allow decoding their pictures.
++        next_video_start = {}
++        for video_key in self._meta.video_keys:
++            starts_by_file = {}
++            for episode_index, episode in episode_metadata_by_index.items():
++                try:
++                    file_key = (
++                        int(episode[f"videos/{video_key}/chunk_index"]),
++                        int(episode[f"videos/{video_key}/file_index"]),
++                    )
++                    start = float(episode[f"videos/{video_key}/from_timestamp"])
++                except (KeyError, TypeError, ValueError):
++                    continue
++                if math.isfinite(start):
++                    starts_by_file.setdefault(file_key, []).append((start, episode_index))
++            for entries in starts_by_file.values():
++                entries.sort()
++                for i, (start, episode_index) in enumerate(entries):
++                    # Equal starts are ambiguous for BOTH episodes, not just
++                    # the one sorted first.
++                    if i > 0 and entries[i - 1][0] == start:
++                        next_video_start[video_key, episode_index] = entries[i - 1]
++                    elif i + 1 < len(entries):
++                        next_video_start[video_key, episode_index] = entries[i + 1]
++
+         for episode_index in sorted(set(rows_by_episode) - requested_episodes):
+             errors.append(f"loaded data contains unexpected episode_index {episode_index}")
+ 
+@@ -341,6 +375,24 @@
+                     )
+                     continue
+ 
++                # Compare the timestamps that will actually be decoded, rather than
++                # interpreting every to_timestamp as exclusive (some standalone
++                # clips declare their last presentation timestamp as the end).
++                boundary = next_video_start.get((video_key, episode_index))
++                last_timestamp = row["timestamp_max"]
++                if boundary is not None and last_timestamp is not None:
++                    next_start, next_index = boundary
++                    last_query = from_timestamp + float(last_timestamp)
++                    # The decoder may match a frame within tolerance. Cap the
++                    # guard at half a nominal frame to preserve clean adjacency
++                    # when a caller supplies an unusually broad tolerance.
++                    guard = min(self._tolerance_s, 0.5 / self._meta.fps)
++                    if math.isfinite(last_query) and last_query >= next_start - guard:
++                        errors.append(
++                            f"episode {episode_index}: last query for {video_key} at {last_query} "
++                            f"can reach episode {next_index}'s start at {next_start} in the same video file"
++                        )
++
+                 if (
+                     not math.isfinite(from_timestamp)
+                     or not math.isfinite(to_timestamp)
+--- a/tests/datasets/test_dataset_reader.py
++++ b/tests/datasets/test_dataset_reader.py
+@@ -186,6 +186,58 @@
+         dataset.reader.load_and_activate()
+ 
+ 
++@pytest.mark.parametrize("selected_episode", [0, 1])
++def test_load_rejects_shared_video_boundary(tmp_path, lerobot_dataset_factory, selected_episode):
++    """A one-frame-short segment can otherwise query the following episode."""
++    import pyarrow as pa
++    import pyarrow.parquet as pq
++
++    root = tmp_path / "ds"
++    original = lerobot_dataset_factory(root=root, total_episodes=2, total_frames=60, use_videos=True)
++    video_key = original.meta.video_keys[0]
++    path = next((root / "meta" / "episodes").glob("*/*.parquet"))
++    table = pq.read_table(path)
++    start_key = f"videos/{video_key}/from_timestamp"
++    end_key = f"videos/{video_key}/to_timestamp"
++    boundary = table[start_key][1].as_py() - 1 / original.fps
++    for key, episode in [(end_key, 0), (start_key, 1)]:
++        values = table[key].to_pylist()
++        values[episode] = boundary
++        column = table.schema.get_field_index(key)
++        table = table.set_column(column, key, pa.array(values, type=table.schema.field(column).type))
++    pq.write_table(table, path)
++
++    kwargs = {"repo_id": DUMMY_REPO_ID, "root": root, "episodes": [selected_episode]}
++    if selected_episode == 0:
++        with pytest.raises(ValueError, match=r"episode 0: last query.*episode 1"):
++            LeRobotDataset(**kwargs)
++    else:
++        # Loading a later episode must not require dropping the whole dataset.
++        assert len(LeRobotDataset(**kwargs)) == table["length"][1].as_py()
++
++
++@pytest.mark.parametrize("selected_episode", [0, 1])
++def test_load_rejects_duplicate_shared_video_starts(tmp_path, lerobot_dataset_factory, selected_episode):
++    """Equal starts cannot establish which of two episodes owns the images."""
++    import pyarrow as pa
++    import pyarrow.parquet as pq
++
++    root = tmp_path / "ds"
++    original = lerobot_dataset_factory(root=root, total_episodes=2, total_frames=60, use_videos=True)
++    video_key = original.meta.video_keys[0]
++    path = next((root / "meta" / "episodes").glob("*/*.parquet"))
++    table = pq.read_table(path)
++    key = f"videos/{video_key}/from_timestamp"
++    column = table.schema.get_field_index(key)
++    values = table[key].to_pylist()
++    values[1] = values[0]
++    pq.write_table(
++        table.set_column(column, key, pa.array(values, type=table.schema.field(column).type)), path
++    )
++    with pytest.raises(ValueError, match=rf"episode {selected_episode}: last query"):
++        LeRobotDataset(repo_id=DUMMY_REPO_ID, root=root, episodes=[selected_episode])
++
++
+ # ── Counts ───────────────────────────────────────────────────────────
+ 
+ 

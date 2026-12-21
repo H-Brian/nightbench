@@ -1,0 +1,126 @@
+{
+  "fps": 10,
+  "total_episodes": 50,
+  "tests": {
+    "17": {
+      "proof": {
+        "observation.images.wrist": {
+          "verified": true,
+          "range": [
+            3709,
+            3897
+          ],
+          "surplus": 27
+        },
+        "observation.images.top": {
+          "verified": true,
+          "range": [
+            3709,
+            3897
+          ],
+          "surplus": 27
+        }
+      },
+      "stock": {
+        "error": "AssertionError",
+        "message": "Episode length mismatch: 188 vs 215"
+      },
+      "prototype": {
+        "rows": 188,
+        "exact": {
+          "action": 188,
+          "observation.images.wrist": 188,
+          "observation.images.top": 188
+        },
+        "mean_abs_pixel_diff_0_1": {
+          "observation.images.wrist": 0.0,
+          "observation.images.top": 0.0
+        },
+        "max_frame_mae": {
+          "observation.images.wrist": 0.0,
+          "observation.images.top": 0.0
+        }
+      }
+    },
+    "35": {
+      "proof": {
+        "observation.images.wrist": {
+          "verified": true,
+          "range": [
+            7494,
+            7702
+          ],
+          "surplus": 20
+        },
+        "observation.images.top": {
+          "verified": true,
+          "range": [
+            7494,
+            7702
+          ],
+          "surplus": 20
+        }
+      },
+      "stock": {
+        "error": "AssertionError",
+        "message": "Episode length mismatch: 208 vs 228"
+      },
+      "prototype": {
+        "rows": 208,
+        "exact": {
+          "action": 208,
+          "observation.images.wrist": 208,
+          "observation.images.top": 208
+        },
+        "mean_abs_pixel_diff_0_1": {
+          "observation.images.wrist": 0.0,
+          "observation.images.top": 0.0
+        },
+        "max_frame_mae": {
+          "observation.images.wrist": 0.0,
+          "observation.images.top": 0.0
+        }
+      }
+    },
+    "41": {
+      "proof": {
+        "observation.images.wrist": {
+          "verified": true,
+          "range": [
+            8686,
+            8865
+          ],
+          "surplus": 23
+        },
+        "observation.images.top": {
+          "verified": true,
+          "range": [
+            8686,
+            8865
+          ],
+          "surplus": 23
+        }
+      },
+      "stock": {
+        "error": "AssertionError",
+        "message": "Episode length mismatch: 179 vs 202"
+      },
+      "prototype": {
+        "rows": 179,
+        "exact": {
+          "action": 179,
+          "observation.images.wrist": 0,
+          "observation.images.top": 179
+        },
+        "mean_abs_pixel_diff_0_1": {
+          "observation.images.wrist": 0.002324344535025263,
+          "observation.images.top": 0.0
+        },
+        "max_frame_mae": {
+          "observation.images.wrist": 0.003347013844177127,
+          "observation.images.top": 0.0
+        }
+      }
+    }
+  }
+}

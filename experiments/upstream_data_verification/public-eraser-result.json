@@ -1,0 +1,45 @@
+{
+  "fps": 30,
+  "total_episodes": 25,
+  "tests": {
+    "0": {
+      "proof": {
+        "observation.images.wrist": {
+          "verified": true,
+          "range": [
+            0,
+            432
+          ],
+          "surplus": 0
+        },
+        "observation.images.front": {
+          "verified": true,
+          "range": [
+            0,
+            432
+          ],
+          "surplus": 0
+        }
+      },
+      "stock": {
+        "rows": 432
+      },
+      "prototype": {
+        "rows": 432,
+        "exact": {
+          "action": 432,
+          "observation.images.wrist": 432,
+          "observation.images.front": 432
+        },
+        "mean_abs_pixel_diff_0_1": {
+          "observation.images.wrist": 0.0,
+          "observation.images.front": 0.0
+        },
+        "max_frame_mae": {
+          "observation.images.wrist": 0.0,
+          "observation.images.front": 0.0
+        }
+      }
+    }
+  }
+}

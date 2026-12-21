@@ -1,0 +1,80 @@
+--- a/src/lerobot/datasets/dataset_reader.py
++++ b/src/lerobot/datasets/dataset_reader.py
+@@ -260,9 +260,10 @@
+             return
+ 
+         # Keep this check column-pruned: images and other potentially large features are not read.
+-        frame_metadata = self.hf_dataset.data.table.select(["episode_index", "index"])
++        frame_metadata = self.hf_dataset.data.table.select(["episode_index", "index", "timestamp"])
+         grouped = frame_metadata.group_by("episode_index").aggregate(
+-            [("index", "min"), ("index", "max"), ("index", "count"), ("index", "count_distinct")]
++            [("index", "min"), ("index", "max"), ("index", "count"), ("index", "count_distinct"),
++             ("timestamp", "max")]
+         )
+ 
+         errors = []
+@@ -284,7 +285,10 @@
+         episode_columns.extend(
+             column
+             for video_key in self._meta.video_keys
+-            for column in (f"videos/{video_key}/from_timestamp", f"videos/{video_key}/to_timestamp")
++            for column in (
++                f"videos/{video_key}/from_timestamp", f"videos/{video_key}/to_timestamp",
++                f"videos/{video_key}/chunk_index", f"videos/{video_key}/file_index",
++            )
+         )
+         episode_columns = [column for column in episode_columns if column in self._meta.episodes.column_names]
+         episode_rows = self._meta.episodes.data.table.select(episode_columns).to_pylist()
+@@ -294,6 +298,27 @@
+             if episode["episode_index"] is not None
+         }
+ 
++        # A subsequent episode sharing the video file is an exclusive boundary.
++        # Include unselected episodes: filtering rows must not allow decoding their pictures.
++        next_video_start = {}
++        for video_key in self._meta.video_keys:
++            starts_by_file = {}
++            for episode_index, episode in episode_metadata_by_index.items():
++                try:
++                    file_key = (
++                        int(episode[f"videos/{video_key}/chunk_index"]),
++                        int(episode[f"videos/{video_key}/file_index"]),
++                    )
++                    start = float(episode[f"videos/{video_key}/from_timestamp"])
++                except (KeyError, TypeError, ValueError):
++                    continue
++                if math.isfinite(start):
++                    starts_by_file.setdefault(file_key, []).append((start, episode_index))
++            for entries in starts_by_file.values():
++                entries.sort()
++                for (_, episode_index), (next_start, next_index) in zip(entries, entries[1:], strict=False):
++                    next_video_start[video_key, episode_index] = (next_start, next_index)
++
+         for episode_index in sorted(set(rows_by_episode) - requested_episodes):
+             errors.append(f"loaded data contains unexpected episode_index {episode_index}")
+ 
+@@ -341,6 +366,24 @@
+                     )
+                     continue
+ 
++                # Compare the timestamps that will actually be decoded, rather than
++                # interpreting every to_timestamp as exclusive (some standalone
++                # clips declare their last presentation timestamp as the end).
++                boundary = next_video_start.get((video_key, episode_index))
++                last_timestamp = row["timestamp_max"]
++                if boundary is not None and last_timestamp is not None:
++                    next_start, next_index = boundary
++                    last_query = from_timestamp + float(last_timestamp)
++                    # The decoder may match a frame within tolerance. Cap the
++                    # guard at half a nominal frame to preserve clean adjacency
++                    # when a caller supplies an unusually broad tolerance.
++                    guard = min(self._tolerance_s, 0.5 / self._meta.fps)
++                    if math.isfinite(last_query) and last_query >= next_start - guard:
++                        errors.append(
++                            f"episode {episode_index}: last query for {video_key} at {last_query} "
++                            f"can reach episode {next_index}'s start at {next_start} in the same video file"
++                        )
++
+                 if (
+                     not math.isfinite(from_timestamp)
+                     or not math.isfinite(to_timestamp)

@@ -1,0 +1,70 @@
+{
+  "clean": {
+    "actions": 41,
+    "states": 41,
+    "camera_info": {
+      "top": {
+        "count": 41,
+        "average_fps": 30.0,
+        "difference_from_states": 0
+      },
+      "wrist": {
+        "count": 41,
+        "average_fps": 30.0,
+        "difference_from_states": 0
+      }
+    },
+    "warn": false
+  },
+  "count_neutral": {
+    "actions": 41,
+    "states": 41,
+    "camera_info": {
+      "top": {
+        "count": 41,
+        "average_fps": 30.0,
+        "difference_from_states": 0
+      },
+      "wrist": {
+        "count": 41,
+        "average_fps": 30.0,
+        "difference_from_states": 0
+      }
+    },
+    "warn": false
+  },
+  "interior_drop": {
+    "actions": 41,
+    "states": 41,
+    "camera_info": {
+      "top": {
+        "count": 41,
+        "average_fps": 30.0,
+        "difference_from_states": 0
+      },
+      "wrist": {
+        "count": 40,
+        "average_fps": 30.0,
+        "difference_from_states": -1
+      }
+    },
+    "warn": true
+  },
+  "tail_drop": {
+    "actions": 41,
+    "states": 41,
+    "camera_info": {
+      "top": {
+        "count": 41,
+        "average_fps": 30.0,
+        "difference_from_states": 0
+      },
+      "wrist": {
+        "count": 40,
+        "average_fps": 30.0,
+        "difference_from_states": -1
+      }
+    },
+    "warn": true
+  }
+}

@@ -1,0 +1,5254 @@
+[
+  {
+    "case": "clean",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 0,
+    "tolerance": 0.04,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 0,
+    "tolerance": 0.04,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 0,
+    "tolerance": 0.04,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "clean",
+    "episode": 0,
+    "tolerance": 0.04,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "drop",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/drop' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "drop",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/drop' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "drop",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/drop' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "drop",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/drop' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "drop",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "drop",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "drop",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "drop",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "different_chunks",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "different_chunks",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "different_chunks",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "different_chunks",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "different_chunks",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "different_chunks",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "different_chunks",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "different_chunks",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "mixed_cameras",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/mixed_cameras' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "mixed_cameras",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/mixed_cameras' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "mixed_cameras",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/mixed_cameras' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "mixed_cameras",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/mixed_cameras' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "mixed_cameras",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "mixed_cameras",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "mixed_cameras",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "mixed_cameras",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "duplicate_start",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/duplicate_start' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 0.0 in the same video file"
+  },
+  {
+    "case": "duplicate_start",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/duplicate_start' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 0.0 in the same video file"
+  },
+  {
+    "case": "duplicate_start",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/duplicate_start' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 0.0 in the same video file"
+  },
+  {
+    "case": "duplicate_start",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/duplicate_start' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999999523162842 can reach episode 1's start at 0.0 in the same video file"
+  },
+  {
+    "case": "duplicate_start",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/duplicate_start' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 1: last query for observation.images.top at 1.2999999523162842 can reach episode 0's start at 0.0 in the same video file"
+  },
+  {
+    "case": "duplicate_start",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/duplicate_start' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 1: last query for observation.images.top at 1.2999999523162842 can reach episode 0's start at 0.0 in the same video file"
+  },
+  {
+    "case": "duplicate_start",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/duplicate_start' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 1: last query for observation.images.top at 1.2999999523162842 can reach episode 0's start at 0.0 in the same video file"
+  },
+  {
+    "case": "duplicate_start",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/duplicate_start' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 1: last query for observation.images.top at 1.2999999523162842 can reach episode 0's start at 0.0 in the same video file"
+  },
+  {
+    "case": "reverse_clean",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_clean",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_clean",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_clean",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_clean",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_clean",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_clean",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100
+        ],
+        "images": {
+          "observation.images.top": [
+            100
+          ],
+          "observation.images.wrist": [
+            100
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          112
+        ],
+        "images": {
+          "observation.images.top": [
+            112
+          ],
+          "observation.images.wrist": [
+            112
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          130
+        ],
+        "images": {
+          "observation.images.top": [
+            130
+          ],
+          "observation.images.wrist": [
+            130
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            131
+          ],
+          "observation.images.wrist": [
+            131
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          138
+        ],
+        "images": {
+          "observation.images.top": [
+            138
+          ],
+          "observation.images.wrist": [
+            138
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            139
+          ],
+          "observation.images.wrist": [
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_clean",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          100,
+          100,
+          101
+        ],
+        "images": {
+          "observation.images.top": [
+            100,
+            100,
+            101
+          ],
+          "observation.images.wrist": [
+            100,
+            100,
+            101
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          111,
+          112,
+          113
+        ],
+        "images": {
+          "observation.images.top": [
+            111,
+            112,
+            113
+          ],
+          "observation.images.wrist": [
+            111,
+            112,
+            113
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          129,
+          130,
+          131
+        ],
+        "images": {
+          "observation.images.top": [
+            129,
+            130,
+            131
+          ],
+          "observation.images.wrist": [
+            129,
+            130,
+            131
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          130,
+          131,
+          132
+        ],
+        "images": {
+          "observation.images.top": [
+            130,
+            131,
+            132
+          ],
+          "observation.images.wrist": [
+            130,
+            131,
+            132
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          137,
+          138,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            137,
+            138,
+            139
+          ],
+          "observation.images.wrist": [
+            137,
+            138,
+            139
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          138,
+          139,
+          139
+        ],
+        "images": {
+          "observation.images.top": [
+            138,
+            139,
+            139
+          ],
+          "observation.images.wrist": [
+            138,
+            139,
+            139
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_drop",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_drop",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_drop",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_drop",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "reverse_drop",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/reverse_drop' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 1: last query for observation.images.top at 1.2999999523162842 can reach episode 0's start at 1.3 in the same video file"
+  },
+  {
+    "case": "reverse_drop",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/reverse_drop' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 1: last query for observation.images.top at 1.2999999523162842 can reach episode 0's start at 1.3 in the same video file"
+  },
+  {
+    "case": "reverse_drop",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/reverse_drop' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 1: last query for observation.images.top at 1.2999999523162842 can reach episode 0's start at 1.3 in the same video file"
+  },
+  {
+    "case": "reverse_drop",
+    "episode": 1,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/reverse_drop' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 1: last query for observation.images.top at 1.2999999523162842 can reach episode 0's start at 1.3 in the same video file"
+  },
+  {
+    "case": "almost_cross",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/almost_cross' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999500036239624 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "almost_cross",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/almost_cross' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999500036239624 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "almost_cross",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/almost_cross' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999500036239624 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "almost_cross",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/almost_cross' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.2999500036239624 can reach episode 1's start at 1.3 in the same video file"
+  },
+  {
+    "case": "actual_cross",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/actual_cross' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.3333333730697632 can reach episode 1's start at 1.3333333333333333 in the same video file\n  - episode 0: last query for observation.images.wrist at 1.3333333730697632 can reach episode 1's start at 1.3333333333333333 in the same video file"
+  },
+  {
+    "case": "actual_cross",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/actual_cross' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.3333333730697632 can reach episode 1's start at 1.3333333333333333 in the same video file\n  - episode 0: last query for observation.images.wrist at 1.3333333730697632 can reach episode 1's start at 1.3333333333333333 in the same video file"
+  },
+  {
+    "case": "actual_cross",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/actual_cross' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.3333333730697632 can reach episode 1's start at 1.3333333333333333 in the same video file\n  - episode 0: last query for observation.images.wrist at 1.3333333730697632 can reach episode 1's start at 1.3333333333333333 in the same video file"
+  },
+  {
+    "case": "actual_cross",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": true,
+    "rejected": "ValueError",
+    "message": "Episode metadata for 'synthetic/actual_cross' contradicts the loaded dataset rows; samples may mix frames or data from different episodes:\n  - episode 0: last query for observation.images.top at 1.3333333730697632 can reach episode 1's start at 1.3333333333333333 in the same video file\n  - episode 0: last query for observation.images.wrist at 1.3333333730697632 can reach episode 1's start at 1.3333333333333333 in the same video file"
+  },
+  {
+    "case": "inclusive",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "inclusive",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "pyav",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "inclusive",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": false,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0
+        ],
+        "images": {
+          "observation.images.top": [
+            0
+          ],
+          "observation.images.wrist": [
+            0
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          12
+        ],
+        "images": {
+          "observation.images.top": [
+            12
+          ],
+          "observation.images.wrist": [
+            12
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          30
+        ],
+        "images": {
+          "observation.images.top": [
+            30
+          ],
+          "observation.images.wrist": [
+            30
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            31
+          ],
+          "observation.images.wrist": [
+            31
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          38
+        ],
+        "images": {
+          "observation.images.top": [
+            38
+          ],
+          "observation.images.wrist": [
+            38
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            39
+          ],
+          "observation.images.wrist": [
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  },
+  {
+    "case": "inclusive",
+    "episode": 0,
+    "tolerance": 0.0001,
+    "backend": "torchcodec",
+    "delta": true,
+    "expected_reject": false,
+    "rows": {
+      "0": {
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "images": {
+          "observation.images.top": [
+            0,
+            0,
+            1
+          ],
+          "observation.images.wrist": [
+            0,
+            0,
+            1
+          ]
+        },
+        "correct": true
+      },
+      "12": {
+        "actions": [
+          11,
+          12,
+          13
+        ],
+        "images": {
+          "observation.images.top": [
+            11,
+            12,
+            13
+          ],
+          "observation.images.wrist": [
+            11,
+            12,
+            13
+          ]
+        },
+        "correct": true
+      },
+      "30": {
+        "actions": [
+          29,
+          30,
+          31
+        ],
+        "images": {
+          "observation.images.top": [
+            29,
+            30,
+            31
+          ],
+          "observation.images.wrist": [
+            29,
+            30,
+            31
+          ]
+        },
+        "correct": true
+      },
+      "31": {
+        "actions": [
+          30,
+          31,
+          32
+        ],
+        "images": {
+          "observation.images.top": [
+            30,
+            31,
+            32
+          ],
+          "observation.images.wrist": [
+            30,
+            31,
+            32
+          ]
+        },
+        "correct": true
+      },
+      "38": {
+        "actions": [
+          37,
+          38,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            37,
+            38,
+            39
+          ],
+          "observation.images.wrist": [
+            37,
+            38,
+            39
+          ]
+        },
+        "correct": true
+      },
+      "39": {
+        "actions": [
+          38,
+          39,
+          39
+        ],
+        "images": {
+          "observation.images.top": [
+            38,
+            39,
+            39
+          ],
+          "observation.images.wrist": [
+            38,
+            39,
+            39
+          ]
+        },
+        "correct": true
+      }
+    },
+    "correct": 6
+  }
+]

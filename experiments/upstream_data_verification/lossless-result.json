@@ -1,0 +1,16 @@
+{
+  "rows": 179,
+  "exact": {
+    "action": 179,
+    "observation.images.wrist": 179,
+    "observation.images.top": 179
+  },
+  "mean_abs_pixel_diff_0_1": {
+    "observation.images.wrist": 0.0,
+    "observation.images.top": 0.0
+  },
+  "max_frame_mae": {
+    "observation.images.wrist": 0.0,
+    "observation.images.top": 0.0
+  }
+}

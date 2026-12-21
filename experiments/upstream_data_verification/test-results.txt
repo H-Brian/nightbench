@@ -1,0 +1,9 @@
+Native dataset_reader.py targeted suite, candidate v2 final: 37 passed, 1 warning.
+Original upstream dataset_reader.py tests on v2 before adding native cases: 33 passed.
+New native cases against stock test merge: 3 failed, 1 passed (33 deselected). Expected regression failures.
+Ruff lint: All checks passed. Format: 2 files already formatted.
+Patch dry run applied to pinned test merge and PR head; full tests run against patched test merge only.
+Layout actual integration: 72 configurations per revision x 3 versions; see JSON.
+Public actual export compare: see JSON including default compression effect and lossless retry.
+Independent project actual Robo-JEPA loader: 80 successful calls after correcting probe tuple indices.
+Saved results verify.py recount: all counts verified. Not a rerun.

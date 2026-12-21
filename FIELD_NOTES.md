@@ -2,6 +2,10 @@
 
 [Ongoing investigations](https://rumirobotics.com/field-notes/) from Rumi Robotics. Each starts with a problem a builder can check. The links to LeRobot discussions lead to our own reports under H-Brian.
 
+## A camera picture can cross a recording boundary
+
+An image from the next demonstration can be returned with the last command of the selected demonstration. This known upstream problem was independently reproduced in [LeRobot PR #4989](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929). Our proposed metadata guard rejected all 28 targeted synthetic ambiguous/crossing cases and accepted 44 controls. We also tested real-data export and found that a default re-encode altered one camera view; a verified lossless retry preserved the decoded samples. Robo-JEPA ordinal-reader tests exposed complementary count-neutral mispairing cases. [Code, results, limits and sources](experiments/upstream_data_verification/). No automatic repair, no physical trials, no estimate of prevalence.
+
 ## Editing and merging recordings can change which pictures a command gets
 
 **Keep the original recordings and verify the newly merged copy.** We reproduced [LeRobot issue #5576](https://github.com/huggingface/lerobot/issues/5576) using two sets of real published recordings whose videos used different timestamp units. We deliberately constructed the problematic join. Of 2,668 recorded commands, 241 matched their immediate source, 2,426 raised reader exceptions and command 2,250 loaded both images from command 256. Keeping files separate preserved all 2,668 in both orders. Both proposed clock fixes also matched every forward command; reverse patch outputs were sampled.
