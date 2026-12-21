@@ -1,6 +1,8 @@
-# Nightbench
+# Nightbench by [Rumi Robotics](https://rumirobotics.com/)
 
-**Check a robot recording before you train on it.** Nightbench reviews local LeRobot datasets for missing pictures, questionable camera labels and sensor statistics that disagree with the readings. It runs on a CPU and leaves your files untouched.
+An open-source toolkit for inspecting robot training data, testing AI models and evaluating robot learning.
+
+**Check a robot recording before you train on it.** Nightbench Inspect reviews local LeRobot datasets for missing pictures, questionable camera labels and sensor statistics that disagree with the readings. It runs on a CPU and leaves your files untouched.
 
 [Try the interactive example](https://rumirobotics.com/inspect/) · [Browser tools](https://huggingface.co/spaces/H-Brian/nightbench) · [New to robot training?](https://rumirobotics.com/primer/)
 
@@ -35,7 +37,7 @@ nightbench inspect ./my-dataset --video
 
 ## Research and Field Notes
 
-Nightbench is the open-source toolkit of [Rumi Robotics](https://rumirobotics.com/), an independent lab for builders of affordable robots. We run software checks, replay published models on recordings and test ideas in simulation. We haven’t run our own physical arm trials.
+[Rumi Robotics](https://rumirobotics.com/) is an independent lab for builders of affordable robots. We run software checks, replay published models on recordings and test ideas in simulation. We haven’t run our own physical arm trials.
 
 - [Can three tools spot a missing picture?](experiments/inspect_comparison/) One missing picture shifted 34 of 40 training pairs in a controlled test. A second example shows why automatic deletion could discard good data.
 - [Did the model do worse?](experiments/camera_slots/LAG.md) We moved one camera ahead by a frame in ten recorded examples. Arm prediction error rose five times and fell five times.
