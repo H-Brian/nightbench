@@ -45,6 +45,7 @@ nightbench inspect ./my-dataset --video
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent lab for builders of affordable robots. We run software checks, replay published models on recordings and test ideas in simulation. We haven’t run our own physical arm trials.
 
+- [Does a small local model need to be tuned?](experiments/model_specializer/) In an exploratory simulated skill-selection study, a conventional text classifier beat several adaptations of SmolLM2-135M; it still failed all indirect instructions. The same physics controller carried out each choice. Not arm or camera-policy performance.
 - [Can a merged recording return the wrong pictures?](experiments/merge_intervals/) In a deliberately mixed-clock merge of 2,668 recorded commands, 2,426 raised read errors and one returned both earlier pictures. Keeping files separate preserved every command and both views. Two proposed fixes also passed forward joins.
 - [Can three tools spot a missing picture?](experiments/inspect_comparison/) One missing picture shifted 34 of 40 training pairs in a controlled test. A second example shows why automatic deletion could discard good data.
 - [Did the model do worse?](experiments/camera_slots/LAG.md) We moved one camera ahead by a frame in ten recorded examples. Arm prediction error rose five times and fell five times.

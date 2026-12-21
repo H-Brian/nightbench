@@ -16,7 +16,9 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 ## From words and images to commands
 
-A robot can get the right instruction and the wrong camera views. We fixed the instruction within each task and changed which picture reached each input. These tests measure the effect of camera assignment. Language understanding remains a separate question.
+**Exploratory language-to-skill test:** [small local model vs. conventional rules and text classifiers](model_specializer/). A text classifier completed 43 of 64 ordinary simulated tasks; the original SmolLM2-135M completed 16. It failed all 16 indirect instructions. The task uses four fixed skills and a coordinate-aware pusher, not an articulated arm. The model never sees camera images.
+
+A robot can get the right instruction and the wrong camera views. We fixed the instruction within each task and changed which picture reached each input. These tests measure the effect of camera assignment. The camera tests do not measure language understanding.
 
 | Builder’s question | Method | Evidence |
 | --- | --- | --- |

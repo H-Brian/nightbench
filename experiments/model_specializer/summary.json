@@ -1,0 +1,330 @@
+{
+  "test_instructions": 64,
+  "physics_rollouts": 320,
+  "oracle": {
+    "False": 64,
+    "True": 13
+  },
+  "methods": {
+    "plain": {
+      "families": {
+        "contrast": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 5
+        },
+        "direct": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 5
+        },
+        "indirect": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 3
+        },
+        "paraphrase": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 3
+        }
+      },
+      "normal": {
+        "n": 64,
+        "attempted": 64,
+        "requested_success": 16,
+        "selected_skill_success": 64,
+        "selected_skill_pass_but_requested_failure": 48,
+        "controller_returned_but_requested_failure": 48
+      },
+      "barrier": {
+        "n": 16,
+        "attempted": 16,
+        "requested_success": 3,
+        "selected_skill_success": 15,
+        "selected_skill_pass_but_requested_failure": 12,
+        "controller_returned_but_requested_failure": 13
+      }
+    },
+    "optimized": {
+      "families": {
+        "contrast": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 4
+        },
+        "direct": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 3
+        },
+        "indirect": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 3
+        },
+        "paraphrase": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 1
+        }
+      },
+      "normal": {
+        "n": 64,
+        "attempted": 64,
+        "requested_success": 11,
+        "selected_skill_success": 64,
+        "selected_skill_pass_but_requested_failure": 53,
+        "controller_returned_but_requested_failure": 53
+      },
+      "barrier": {
+        "n": 16,
+        "attempted": 16,
+        "requested_success": 3,
+        "selected_skill_success": 16,
+        "selected_skill_pass_but_requested_failure": 13,
+        "controller_returned_but_requested_failure": 13
+      }
+    },
+    "adapted": {
+      "families": {
+        "contrast": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 6
+        },
+        "direct": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 7
+        },
+        "indirect": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 4
+        },
+        "paraphrase": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 5
+        }
+      },
+      "normal": {
+        "n": 64,
+        "attempted": 64,
+        "requested_success": 22,
+        "selected_skill_success": 64,
+        "selected_skill_pass_but_requested_failure": 42,
+        "controller_returned_but_requested_failure": 42
+      },
+      "barrier": {
+        "n": 16,
+        "attempted": 16,
+        "requested_success": 3,
+        "selected_skill_success": 15,
+        "selected_skill_pass_but_requested_failure": 12,
+        "controller_returned_but_requested_failure": 13
+      }
+    },
+    "partial_tuned": {
+      "families": {
+        "contrast": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 2
+        },
+        "direct": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 5
+        },
+        "indirect": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 2
+        },
+        "paraphrase": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 6
+        }
+      },
+      "normal": {
+        "n": 64,
+        "attempted": 64,
+        "requested_success": 15,
+        "selected_skill_success": 64,
+        "selected_skill_pass_but_requested_failure": 49,
+        "controller_returned_but_requested_failure": 49
+      },
+      "barrier": {
+        "n": 16,
+        "attempted": 16,
+        "requested_success": 6,
+        "selected_skill_success": 14,
+        "selected_skill_pass_but_requested_failure": 8,
+        "controller_returned_but_requested_failure": 10
+      }
+    },
+    "tfidf": {
+      "families": {
+        "contrast": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 12
+        },
+        "direct": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 16
+        },
+        "indirect": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 0
+        },
+        "paraphrase": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 15
+        }
+      },
+      "normal": {
+        "n": 64,
+        "attempted": 64,
+        "requested_success": 43,
+        "selected_skill_success": 64,
+        "selected_skill_pass_but_requested_failure": 21,
+        "controller_returned_but_requested_failure": 21
+      },
+      "barrier": {
+        "n": 16,
+        "attempted": 16,
+        "requested_success": 7,
+        "selected_skill_success": 13,
+        "selected_skill_pass_but_requested_failure": 6,
+        "controller_returned_but_requested_failure": 9
+      }
+    },
+    "rule": {
+      "families": {
+        "contrast": {
+          "n": 16,
+          "chosen": 0,
+          "correct": 0
+        },
+        "direct": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 16
+        },
+        "indirect": {
+          "n": 16,
+          "chosen": 0,
+          "correct": 0
+        },
+        "paraphrase": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 16
+        }
+      },
+      "normal": {
+        "n": 64,
+        "attempted": 32,
+        "requested_success": 32,
+        "selected_skill_success": 32,
+        "selected_skill_pass_but_requested_failure": 0,
+        "controller_returned_but_requested_failure": 0
+      },
+      "barrier": {
+        "n": 16,
+        "attempted": 8,
+        "requested_success": 5,
+        "selected_skill_success": 5,
+        "selected_skill_pass_but_requested_failure": 0,
+        "controller_returned_but_requested_failure": 3
+      }
+    },
+    "hybrid": {
+      "families": {
+        "contrast": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 6
+        },
+        "direct": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 16
+        },
+        "indirect": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 4
+        },
+        "paraphrase": {
+          "n": 16,
+          "chosen": 16,
+          "correct": 16
+        }
+      },
+      "normal": {
+        "n": 64,
+        "attempted": 64,
+        "requested_success": 42,
+        "selected_skill_success": 64,
+        "selected_skill_pass_but_requested_failure": 22,
+        "controller_returned_but_requested_failure": 22
+      },
+      "barrier": {
+        "n": 16,
+        "attempted": 16,
+        "requested_success": 6,
+        "selected_skill_success": 13,
+        "selected_skill_pass_but_requested_failure": 7,
+        "controller_returned_but_requested_failure": 10
+      }
+    },
+    "agreement_only": {
+      "families": {
+        "contrast": {
+          "n": 16,
+          "chosen": 0,
+          "correct": 0
+        },
+        "direct": {
+          "n": 16,
+          "chosen": 7,
+          "correct": 7
+        },
+        "indirect": {
+          "n": 16,
+          "chosen": 0,
+          "correct": 0
+        },
+        "paraphrase": {
+          "n": 16,
+          "chosen": 5,
+          "correct": 5
+        }
+      },
+      "normal": {
+        "n": 64,
+        "attempted": 12,
+        "requested_success": 12,
+        "selected_skill_success": 12,
+        "selected_skill_pass_but_requested_failure": 0,
+        "controller_returned_but_requested_failure": 0
+      },
+      "barrier": {
+        "n": 16,
+        "attempted": 3,
+        "requested_success": 2,
+        "selected_skill_success": 2,
+        "selected_skill_pass_but_requested_failure": 0,
+        "controller_returned_but_requested_failure": 1
+      }
+    }
+  }
+}

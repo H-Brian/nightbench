@@ -49,6 +49,14 @@ Our [eight connected investigations](experiments/robot_agent_verification/) incl
 
 **Next:** examine observation provenance in existing camera adapters before adding a new gate. Use supported / contradicted / unknown outcomes with a declared scope. No LLM-judge comparison or hardware safety certification. Keep other programs and Field Notes active.
 
+### Agent-assisted model specialization and independent evaluation — exploratory
+
+[Google Model Specializer](https://arxiv.org/abs/2612.25603) motivates a workflow for choosing a model and tuning strategy, checking the data, comparing simpler controls and auditing outcomes rather than trusting the agent's conclusion. We apply the methodology independently, not Google's implementation. Related robotics systems include [Berkeley Agentic Robotics Toolkit](https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit), [Robo-COP](https://arxiv.org/abs/2610.09228), [SayCan](https://say-can.github.io/) and [RoboGen](https://proceedings.mlr.press/v235/wang24cc.html). We are not proposing another general training platform.
+
+[First CPU pilot](experiments/model_specializer/): SmolLM2-135M selected the requested fixed skill on 16/64 synthetic held-out instructions; dev-selected prompting scored 11/64, a fitted frozen-base head 22/64 and partial fine-tuning 15/64. A traditional text classifier scored 43/64 and a rule-plus-model hybrid 42/64; the text classifier failed every indirect request. A selective rule completed 32/32 attempted tasks and abstained on 32. The 320 actual MuJoCo trials shared a coordinate-aware pusher, not an SO-101 or camera policy. On all ordinary scenes, even a wrongly selected skill could succeed on its own terms. The reference labels know the actual requested goal.
+
+**Next:** use independent instructions, a stronger local model, a compositional parser and goal clarification, with a separate development set and untouched final test. Score intended task completion, wrongly selected skills, abstention, latency, and budget separately. Expand to camera-based feedback only once the language interface is reliable. Keep data/observation verification and upstream regression work as the near-term priority. Stop if simple existing approaches suffice.
+
 ## Ongoing Field Notes
 
 [Field Notes](FIELD_NOTES.md) cover specific software problems wherever we find them. Our first two trace a dropped picture through a training batch and check how rounding makes a still sensor appear to move. Each links to earlier work and reproducible tests. Our [video merge study](experiments/merge_intervals/) distinguishes read errors, wrong returned pictures and edits that fail even when commands load. We are investigating offline comparisons with original recordings as an optional Inspect feature. We also have an [external replication of the dropped-picture case](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929).
