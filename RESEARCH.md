@@ -39,6 +39,61 @@ These are ideas for future tests. The links give background on what prompted eac
 - **Autonomous improvement.** Can an arm use a previous miss to do better on a new attempt? Our [timing experiment](experiments/visual_timing/) used a fixed rule and tested no learning from mistakes.
 - **Alternative architectures.** When can a small language model [selecting from a set of movement skills](https://rumirobotics.com/primer/#pretrained) match a model that predicts commands directly? Include a simple keyword rule for comparison.
 
+## Beyond LeRobot: exploratory cross-ecosystem agenda
+
+*Landscape review, December 21, 2026. Proposed investigations, not completed Nightbench experiments or validated product gaps.*
+
+Better robot AI does not eliminate the need to test the software around it. A policy (a model or program that chooses a robot's actions) can produce a perfectly sensible command that is misinterpreted by an adapter, controller or simulator. Likewise, an AI-written skill can report completion without accomplishing its task. The same independent testing approach that we use for recordings can investigate these boundaries. Our initial focus remains affordable robots, public artifacts and CPU-friendly, reproducible checks. We are not committing to a new standalone product or replacing our existing Inspect work.
+
+### 1. Robot-command compatibility — first investigation
+
+**Question:** Does the command the model intended retain its meaning all the way to the robot? Joint ordering, angles in degrees versus radians, relative versus absolute movement, gripper direction and coordinate frames can all cause valid-looking commands to behave incorrectly.
+
+- [OpenPI](https://github.com/Physical-Intelligence/openpi) / [ALOHA issue #606](https://github.com/Physical-Intelligence/openpi/issues/606): historical discussion of the ordering of joint and gripper inputs.
+- [OpenPI issue #899](https://github.com/Physical-Intelligence/openpi/issues/899): a closed report of dimension and unit compatibility problems with a Pi0/LeIsaac/SO-100 integration. The reported symptoms and suggested causes are leads, not our own confirmed diagnosis.
+- [OpenVLA](https://github.com/openvla/openvla), [Octo](https://github.com/octo-models/octo), and [Open X-Embodiment](https://github.com/google-deepmind/open_x_embodiment): meaningful differences in action representations, data conventions and conversions are worth examining.
+- Existing infrastructure overlaps substantially: [Policy Space](https://github.com/X-Square-Robot/policy-space) defines interfaces for observations, actions and evaluation; [XPolicyLab](https://github.com/XPolicyLab/XPolicyLab) integrates policies with common deployment and evaluation interfaces; [RoboPolicy Gateway](https://github.com/browingkourtsr122-oss/robopolicy-gateway) provides command checks and replay. We should use or contribute to existing interfaces rather than build another generic gateway.
+
+**First test:** Select two accessible adapters, pin their revisions and compare historical problem cases with current and clean configurations. Exercise the actual conversion code with known joint, gripper and coordinate commands. Use a documented reference or an independently computed expected result, not merely round-tripping through the same implementation. Compare against ordinary schema, dimension and range validation; record the exact affected fields, intended and interpreted values and false alarms. Use simulation or mock controllers only. If the existing checks already catch the problem, prefer a regression test or upstream contribution to another tool.
+
+### 2. AI-generated robot skills and small models — longer-term opportunity
+
+**Question:** Can a robot-control program written by an AI agent be treated like software that has tests, rather than relying on a successful demo or the agent's own claim that it finished?
+
+[OpenRUA](https://github.com/terminalworld/OpenRUA) connects coding agents to native ROS 2 interfaces and records benchmark runs, transcripts and workspaces. [Kinex](https://arxiv.org/abs/2612.12448) explores reusable AI-generated skills and programs that can execute without further language-model calls. Both are relevant prior work, not evidence that the proposed Nightbench checks are unique.
+
+Start with accessible, frozen programs or public examples. In simulation, vary starting poses, object positions, stale observations, missed grasps and interrupted commands. Measure verified task completion, false completion claims, recovery attempts and resource use. Include unmodified controls, simple scripted or keyword baselines and held-out variations. Later, compare small local models against larger ones under the same task and timing budget. Credit existing benchmarks and recovery tests; do not create a new benchmark unless a practical gap remains. No hardware or fresh large-model experiment is required to begin investigating frozen code.
+
+### 3. Simulation reproducibility
+
+**Question:** Can we reproduce a successful demonstration by executing its commands, rather than simply resetting the robot to each recorded position?
+
+[ManiSkill issue #1372](https://github.com/mani-skill/ManiSkill/issues/1372) documents action-replay divergence on a dynamic task; a maintainer explains why state replay can avoid accumulated simulation differences. [robomimic](https://github.com/ARISE-Initiative/robomimic) already supports playback of demonstrations. Compare these modes on existing public artifacts, keeping the task, starting state and controller fixed. Measure first divergence, end-effector deviation, object motion and final task score. Check relevant simulator and dependency versions. A prettier replay is not necessarily evidence of a reproducible policy; discrepancies also need not imply a simulator bug.
+
+### 4. Virtual robot model verification
+
+**Question:** Do two published descriptions of the same robot actually specify equivalent motion and constraints?
+
+[Source Robotics](https://github.com/Source-Robotics/robot_descriptions) provides URDF and MuJoCo descriptions of desktop robot arms including PAROL6. Start with PAROL6 and SO-101 where compatible descriptions are available. Compare named joint positions, end-effector transforms, gripper motion and limits, collision geometry and relevant actuator parameters. Account for intended differences in configurations and conventions. [urdf2any](https://github.com/syundo0730/urdf2any) already converts formats and checks parity with reference importers. Build on that work; any future registry should record tested configurations and revisions, not claim that virtual equivalence proves real-robot accuracy.
+
+### 5. Field investigations beyond one ecosystem
+
+[MoveIt 2 issue #3778](https://github.com/moveit/moveit2/issues/3778) reports commanded acceleration exceeding configured limits by as much as 2.75 times in a mock-hardware setup. This is a candidate for independent reproduction and checking which limits apply at each interface, not a verified Nightbench result. ROS 2 data timing and synchronization also deserve attention where specific reports warrant it, but [rosbag-doctor](https://github.com/sylvesterkaczmarek/rosbag-doctor) already offers recording diagnostics.
+
+Look for documented, consequential reports, reproduce the smallest useful case, compare old and fixed revisions, test clean counterexamples and contribute regression evidence to existing projects when it improves their work. Avoid asserting hardware safety from software-only tests.
+
+### Priorities and decision rules
+
+| Direction | Feasibility at home | Qualitative potential |
+|---|---|---|
+| Command semantics and adapter compatibility | High | Very high |
+| AI-written skills and regression tests | Medium–high | Very high |
+| Simulation replay and reproducibility | High | High |
+| Virtual robot model validation | High | High |
+| Independent bug investigations | High | High |
+
+These are working judgments, not market validation. Begin with command compatibility, then inspect executable OpenRUA examples and available benchmark artifacts. The common research theme is verifying whether intentions become correct actions and outcomes as robotics software changes, while leaving room for data integrity, low-cost models, simulation and unrelated field investigations. Prioritize results that change a builder's decision. Stop or pivot if existing tests suffice, realistic failures cannot be reproduced, or the proposed improvement cannot beat a simple control. Record null results too.
+
 ## How we evaluate a result
 
 1. Pick a decision someone building a robot faces. Check existing tools, open fixes and published tests first. State which unanswered question could change the decision.
