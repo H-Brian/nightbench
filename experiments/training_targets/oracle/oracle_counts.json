@@ -1,0 +1,115 @@
+{
+  "rl": {
+    "source": "TakuyaHiraoka/so101_pick_diverse_objects_rl_round1",
+    "revision": "1b8ae961e180e288d8e2e043b4026477f613bc85",
+    "episodes": 101,
+    "rows": 46016,
+    "tasks": 2,
+    "by_task": {
+      "0": {
+        "attempts": 93,
+        "successes": 49
+      },
+      "1": {
+        "attempts": 8,
+        "successes": 0
+      }
+    },
+    "assisted_success_ids": [
+      34,
+      38,
+      39,
+      41,
+      43
+    ],
+    "included_episodes": 49,
+    "horizons": {
+      "30": {
+        "starts": 17437,
+        "distinct_human_commands": 1098,
+        "padded_slots": 21315,
+        "padding_with_human_tail_if_clamped": 2175,
+        "valid_slots": 501795,
+        "human_slots": 32940,
+        "mixed_starts": 145,
+        "policy_starts": 16339,
+        "policy_start_valid_slots": 471030,
+        "policy_start_human_slots": 2175,
+        "policy_starts_with_help": 145,
+        "both_ends_policy_with_help": 0,
+        "hidden_human_slots_between_unmarked_ends": 0,
+        "distinct_human_from_policy_starts": 145,
+        "unmarked_starts": 16194,
+        "unmarked_valid_slots": 466680,
+        "distinct_commands_in_unmarked_windows": 16339
+      },
+      "100": {
+        "starts": 17437,
+        "distinct_human_commands": 1098,
+        "padded_slots": 242550,
+        "padding_with_human_tail_if_clamped": 24750,
+        "valid_slots": 1501150,
+        "human_slots": 109800,
+        "mixed_starts": 495,
+        "policy_starts": 16339,
+        "policy_start_valid_slots": 1416100,
+        "policy_start_human_slots": 24750,
+        "policy_starts_with_help": 495,
+        "both_ends_policy_with_help": 0,
+        "hidden_human_slots_between_unmarked_ends": 0,
+        "distinct_human_from_policy_starts": 495,
+        "unmarked_starts": 15844,
+        "unmarked_valid_slots": 1366600,
+        "distinct_commands_in_unmarked_windows": 16339
+      }
+    }
+  },
+  "hil": {
+    "source": "TakuyaHiraoka/so101_pick_diverse_objects_hil_round1",
+    "revision": "9c6638fd71027d26b98524134436d7443030c48d",
+    "episodes": 563,
+    "rows": 164795,
+    "tasks": 30,
+    "included_episodes": 563,
+    "horizons": {
+      "30": {
+        "starts": 164795,
+        "distinct_human_commands": 77888,
+        "padded_slots": 244905,
+        "padding_with_human_tail_if_clamped": 204450,
+        "valid_slots": 4698945,
+        "human_slots": 2333595,
+        "mixed_starts": 13834,
+        "policy_starts": 86907,
+        "policy_start_valid_slots": 2566221,
+        "policy_start_human_slots": 203170,
+        "policy_starts_with_help": 13688,
+        "both_ends_policy_with_help": 115,
+        "hidden_human_slots_between_unmarked_ends": 524,
+        "distinct_human_from_policy_starts": 13502,
+        "unmarked_starts": 73219,
+        "unmarked_valid_slots": 2156268,
+        "distinct_commands_in_unmarked_windows": 86907
+      },
+      "100": {
+        "starts": 164795,
+        "distinct_human_commands": 77888,
+        "padded_slots": 2786850,
+        "padding_with_human_tail_if_clamped": 2326500,
+        "valid_slots": 13692650,
+        "human_slots": 7733790,
+        "mixed_starts": 45276,
+        "policy_starts": 86907,
+        "policy_start_valid_slots": 8211443,
+        "policy_start_human_slots": 2269048,
+        "policy_starts_with_help": 44890,
+        "both_ends_policy_with_help": 391,
+        "hidden_human_slots_between_unmarked_ends": 5222,
+        "distinct_human_from_policy_starts": 45440,
+        "unmarked_starts": 42017,
+        "unmarked_valid_slots": 3746444,
+        "distinct_commands_in_unmarked_windows": 76865
+      }
+    }
+  }
+}

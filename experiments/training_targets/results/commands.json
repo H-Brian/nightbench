@@ -1,0 +1,80 @@
+{
+  "episodes": 49,
+  "horizon": 100,
+  "counts": {
+    "starts": 17437,
+    "distinct_human_commands": 1098,
+    "padded_slots": 242550,
+    "padding_with_human_tail_if_clamped": 24750,
+    "valid_slots": 1501150,
+    "human_slots": 109800,
+    "mixed_starts": 495,
+    "policy_starts": 16339,
+    "policy_start_valid_slots": 1416100,
+    "policy_start_human_slots": 24750,
+    "policy_starts_with_help": 495,
+    "both_ends_policy_with_help": 0,
+    "hidden_human_slots_between_unmarked_ends": 0,
+    "distinct_human_from_policy_starts": 495,
+    "unmarked_starts": 15844,
+    "unmarked_valid_slots": 1366600,
+    "distinct_commands_in_unmarked_windows": 16339
+  },
+  "crossovers": {
+    "34": {
+      "human_switches": [
+        233
+      ],
+      "robot_starts_including_human": [
+        [
+          134,
+          233
+        ]
+      ]
+    },
+    "38": {
+      "human_switches": [
+        168
+      ],
+      "robot_starts_including_human": [
+        [
+          69,
+          168
+        ]
+      ]
+    },
+    "39": {
+      "human_switches": [
+        277
+      ],
+      "robot_starts_including_human": [
+        [
+          178,
+          277
+        ]
+      ]
+    },
+    "41": {
+      "human_switches": [
+        140
+      ],
+      "robot_starts_including_human": [
+        [
+          41,
+          140
+        ]
+      ]
+    },
+    "43": {
+      "human_switches": [
+        194
+      ],
+      "robot_starts_including_human": [
+        [
+          95,
+          194
+        ]
+      ]
+    }
+  }
+}

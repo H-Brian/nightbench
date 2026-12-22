@@ -1,0 +1,10 @@
+{
+  "starts": 17437,
+  "human_starts": 1098,
+  "human_slots": 109800,
+  "valid_slots": 1501150,
+  "pad": 242550,
+  "crossovers": 495,
+  "human_after_robot_start": 24750,
+  "valid_after_robot_start": 1416100
+}

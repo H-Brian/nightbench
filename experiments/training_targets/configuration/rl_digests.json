@@ -1,0 +1,19 @@
+{
+  "dataset": "TakuyaHiraoka/so101_pick_diverse_objects_rl_round1",
+  "revision": "1b8ae961e180e288d8e2e043b4026477f613bc85",
+  "sha256": {
+    "data/chunk-000/file-000.parquet": "028f4a8930cc8068e7ce0d9b1b76d5030e17b3f148c9063604d64b444f1aa8df",
+    "data/chunk-000/file-001.parquet": "6ff31d699b4f612099ec30a77e4a3ed4164cf513ed076cdc02c6d7c34e2d3f95",
+    "data/chunk-000/file-002.parquet": "cfb1de0abba93e7dd020f867441686669d9b02a7f4eea412bfdc507ed7c06e2d",
+    "data/chunk-000/file-003.parquet": "67fa3bc6850015a3348a1b53fbd7a38a1d5ae7770a942aef6005124e15f9754e",
+    "data/chunk-000/file-004.parquet": "37b6068d7a9fcecebc30960c8c68d77023a635f8018a83442b76beebb7f9e735",
+    "data/chunk-000/file-005.parquet": "b128a604f841e120313f1f6c84074acfb4432887da7404ac83255ab051ff463d",
+    "data/chunk-000/file-006.parquet": "839a808ae0537613b8f73a3f0829aadc431c51fd76f678bdfd8ccc99f800e3a5",
+    "data/chunk-000/file-007.parquet": "f6658347f6a6c4ccd7c8e0f3c434c4c04a22fd8bfec8f3dc000d286dc217bf62",
+    "data/chunk-000/file-008.parquet": "bf107f4d4a8f9ed665e6050939f4ee303f45229ca79ac2a3c87af8819351638f",
+    "data/chunk-000/file-009.parquet": "8106e249eb13c0e2a423ed093dd3615ae65b0c6e95523214ba6b3ae904503f10",
+    "data/chunk-000/file-010.parquet": "c375ee880b8fd02d650daddf58629307cf0fa71ec42e2c0ac1f4a3435b670c20",
+    "data/chunk-000/file-011.parquet": "e18baf9e7d17444ac216668ea2ddc6894e564703e97427144ae180459e54bcfe",
+    "meta/info.json": "73d115be71bf931c4477e7b251a7758460101b5fb3f6d518103649c36bbc0f6b"
+  }
+}

@@ -32,6 +32,8 @@ Small local AI models, simulator reliability and independent bug investigations 
 
 **Which examples help an arm learn, and how can a builder tell whether it improved?**
 
+In [49 successful SO-101 recordings](experiments/training_targets/), a model could learn human corrections even when the first command in each training example came from software. Excluding later corrections changed prediction error little in the matched output-layer test and more when we concentrated on handoffs. Next, compare assisted and unassisted outcomes from the same starting positions. Keep the checker read-only while the value of excluding corrections is unresolved.
+
 In a [simulated pickup study](experiments/so101-next/), four evenly spaced demonstrations came within 0.1 percentage point of four chosen by a planner. The controller already knew the cube’s coordinates. We would repeat the comparison with a camera model that has to locate the cube, using equal training budgets and the same unseen starting positions.
 
 [Changing the camera order](experiments/camera_routing/) also showed why we separate command predictions from completed tasks. A model’s prediction error rose sharply on recorded eraser movements. In a different model and task, each camera order produced one simulated cube lift in five starts. Those five starts leave the effect on pickup success unresolved.

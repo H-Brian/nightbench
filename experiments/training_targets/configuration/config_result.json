@@ -1,0 +1,89 @@
+{
+  "model": "TakuyaHiraoka/act_so101_pick_diverse_objects_reinforce",
+  "model_revision": "c15297abaf2c152e7fd965322b55a6621aaf4858",
+  "dataset": "TakuyaHiraoka/so101_pick_diverse_objects_rl_round1",
+  "dataset_inspected": "1b8ae961e180e288d8e2e043b4026477f613bc85",
+  "dataset_revision_in_config": null,
+  "config_options": {
+    "batch_size": 32,
+    "steps": 1000,
+    "seed": 1000,
+    "use_rabc": false
+  },
+  "policy_options": {
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "use_vae": true,
+    "kl_weight": 10.0
+  },
+  "configured_episodes": 49,
+  "all_ids_and_order_match_success_selection": true,
+  "marked_episodes": {
+    "34": {
+      "starts": 569,
+      "marked_rows": 336,
+      "valid_slots": 51950,
+      "marked_slots": 33600,
+      "padding": 4950,
+      "only_human_starts": 336,
+      "mixed_starts": 99,
+      "unmarked_starts_including_help": 99,
+      "marked_slots_after_unmarked_start": 4950
+    },
+    "38": {
+      "starts": 336,
+      "marked_rows": 168,
+      "valid_slots": 28650,
+      "marked_slots": 16800,
+      "padding": 4950,
+      "only_human_starts": 168,
+      "mixed_starts": 99,
+      "unmarked_starts_including_help": 99,
+      "marked_slots_after_unmarked_start": 4950
+    },
+    "39": {
+      "starts": 511,
+      "marked_rows": 234,
+      "valid_slots": 46150,
+      "marked_slots": 23400,
+      "padding": 4950,
+      "only_human_starts": 234,
+      "mixed_starts": 99,
+      "unmarked_starts_including_help": 99,
+      "marked_slots_after_unmarked_start": 4950
+    },
+    "41": {
+      "starts": 336,
+      "marked_rows": 196,
+      "valid_slots": 28650,
+      "marked_slots": 19600,
+      "padding": 4950,
+      "only_human_starts": 196,
+      "mixed_starts": 99,
+      "unmarked_starts_including_help": 99,
+      "marked_slots_after_unmarked_start": 4950
+    },
+    "43": {
+      "starts": 358,
+      "marked_rows": 164,
+      "valid_slots": 30850,
+      "marked_slots": 16400,
+      "padding": 4950,
+      "only_human_starts": 164,
+      "mixed_starts": 99,
+      "unmarked_starts_including_help": 99,
+      "marked_slots_after_unmarked_start": 4950
+    }
+  },
+  "counts_if_each_start_used_once": {
+    "starts": 17437,
+    "marked_rows": 1098,
+    "valid_slots": 1501150,
+    "marked_slots": 109800,
+    "padding": 242550,
+    "only_human_starts": 1098,
+    "mixed_starts": 495,
+    "unmarked_starts_including_help": 495,
+    "marked_slots_after_unmarked_start": 24750
+  }
+}

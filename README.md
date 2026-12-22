@@ -48,6 +48,8 @@ nightbench inspect ./my-dataset --video
 
 ## Research and Field Notes
 
+**Who gave the commands?** In 49 successful SO-101 pickups, 495 training examples started under software control and included human corrections later. Ignoring those corrections lowered command prediction error by only 0.03% in a matched output-layer test. Pickup success remains untested. [Check your own recordings](experiments/training_targets/) or [explore a handoff](https://rumirobotics.com/data-verification/#training-targets).
+
 [Rumi Robotics](https://rumirobotics.com/) is an independent lab for builders of affordable robots. We run software checks, replay published models on recordings and test ideas in simulation. We haven’t run our own physical arm trials.
 
 - [Does a small local model need to be tuned?](experiments/model_specializer/) In an exploratory simulated skill-selection study, a conventional text classifier beat several adaptations of SmolLM2-135M; it still failed all indirect instructions. The same physics controller carried out each choice. Not arm or camera-policy performance.

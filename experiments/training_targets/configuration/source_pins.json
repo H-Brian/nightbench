@@ -1,0 +1,70 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/TakuyaHiraoka/LeRobot-Playground/e56196c0afea029da212b6b518226eda3ddf8056/README.md",
+    "sha256": "14bdac3f213f0af4725c801ed455dfc8cf701dda2e582ede8540381586b1cb0a"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TakuyaHiraoka/LeRobot-Playground/e56196c0afea029da212b6b518226eda3ddf8056/train_act_filtered.py",
+    "sha256": "6a98a035755d3e4e2802677b33419a7f94976c0c95dce8e42c19db5f06a453f6"
+  },
+  {
+    "source": "https://huggingface.co/datasets/TakuyaHiraoka/so101_pick_diverse_objects_rl_round1/resolve/1b8ae961e180e288d8e2e043b4026477f613bc85/README.md",
+    "sha256": "2ff0768220ccafbfc97bb3f1b00ed48e9d1da62ccbf6c659ca8d3f843cc776af"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TakuyaHiraoka/LeRobot-Playground/e56196c0afea029da212b6b518226eda3ddf8056/rl_rollout_act.py",
+    "sha256": "09bf2b5871df4ba51851e14687ee139c3999961fc6c0207ae269b03b3d000f2d"
+  },
+  {
+    "source": "https://huggingface.co/TakuyaHiraoka/act_so101_pick_diverse_objects_reinforce/resolve/c15297abaf2c152e7fd965322b55a6621aaf4858/train_config.json",
+    "sha256": "0bd211c570c760119841393c957dcd30c3b293b626d1b492f33fe1f73f5d1231"
+  },
+  {
+    "source": "https://huggingface.co/TakuyaHiraoka/act_so101_pick_diverse_objects_reinforce/resolve/c15297abaf2c152e7fd965322b55a6621aaf4858/config.json",
+    "sha256": "397698b63a5ed3f3cdf1fe698dbd8b53068badd0aeef174d41e997b328ba5e4b"
+  },
+  {
+    "source": "https://huggingface.co/TakuyaHiraoka/act_so101_pick_diverse_objects_reinforce/resolve/c15297abaf2c152e7fd965322b55a6621aaf4858/README.md",
+    "sha256": "61d0cec27072bf9e56447258508de6d18d02127a8620e4c54f475dd515fcb9fe"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/8fff0fde7c79f23a93d845d1a50e985de01f8b8a/src/lerobot/policies/act/configuration_act.py",
+    "sha256": "11aa9037f981a957d63632561c795fac243e7898ee9302f7afac2f5d45920f7b"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/8fff0fde7c79f23a93d845d1a50e985de01f8b8a/src/lerobot/datasets/factory.py",
+    "sha256": "adc786de92b9d79f84f1b950e141fce7ad28d48c885be3b66176a3f6d36c63ef"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/8fff0fde7c79f23a93d845d1a50e985de01f8b8a/src/lerobot/scripts/lerobot_train.py",
+    "sha256": "827a2b7e74341f1d89d5c508d62ce52592bb9cab0c74fe8a3de38e9f03886410"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/8fff0fde7c79f23a93d845d1a50e985de01f8b8a/src/lerobot/datasets/lerobot_dataset.py",
+    "sha256": "e0930de3c1dac7aedec3458cdabc6f5838e61c020927de2f7fe41308bd639809"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/8fff0fde7c79f23a93d845d1a50e985de01f8b8a/src/lerobot/policies/act/modeling_act.py",
+    "sha256": "69301fff11cbb8f4ba7bfe473a55ba488c3d2f89c25ecdfe512347a93b4ad04f"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/059f344f98de95cbe221819b7d62683f9a4a43c6/src/lerobot/policies/act/modeling_act.py",
+    "sha256": "f53e3f40909db3042f3788ecce5aac120271288b080237ec88479d8de0de9f15"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/e536ac5e4b6f692a05f69b40078ea16ce2faa8fd/src/lerobot/policies/act/modeling_act.py",
+    "sha256": "c6c20780001336efed882d56ebb69c97297f4d2131cb5a76c2669a49bd118c8d"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/e536ac5e4b6f692a05f69b40078ea16ce2faa8fd/docs/source/hil_data_collection.mdx",
+    "sha256": "9311166f58b0f601e6dc5a623354ead5671760c33632eecb0f58597e09268e93"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/e536ac5e4b6f692a05f69b40078ea16ce2faa8fd/src/lerobot/utils/sample_weighting.py",
+    "sha256": "26789cbed41d5ae77dde0b68c3154e670d0bd6c8acd64a548301f37cdd5f4cbe"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/huggingface/lerobot/e536ac5e4b6f692a05f69b40078ea16ce2faa8fd/src/lerobot/scripts/lerobot_train.py",
+    "sha256": "cda079e81f8f21871724ab3b2547755f3a39f236f0f94a2ebf9d09c3d6f27f5f"
+  }
+]

@@ -2,6 +2,14 @@
 
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
 
+## Check human corrections in training examples
+
+```sh
+(cd experiments/training_targets && python verify.py)
+```
+
+This checks saved counts and model comparisons. [Run the read-only checker or repeat CPU training from pinned inputs](experiments/training_targets/METHODS.md) in a separate environment with LeRobot 0.4.4.
+
 ## Compare the reviewed task stop with the last valid frame
 
 ```sh

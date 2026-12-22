@@ -1,0 +1,53 @@
+{
+  "source": "https://huggingface.co/TakuyaHiraoka/act_so101_pick_diverse_objects_reinforce/resolve/c15297abaf2c152e7fd965322b55a6621aaf4858/policy_preprocessor_step_3_normalizer_processor.safetensors",
+  "sha256": "f6f30875234edb4c55fabf24ff0bca003332633f7e8dee7b4d5666079d4b2a01",
+  "action": {
+    "saved_mean_std_match_dataset_float32": true,
+    "saved_mean_std_match_base": false,
+    "all": {
+      "n": 46016,
+      "max_mean_diff_from_saved": 3.060614993444233e-06,
+      "max_std_diff_from_saved": 7.749265421352902e-06,
+      "average_change_vs_policy_only_scaling": 0.12829087834773473
+    },
+    "successful": {
+      "n": 17437,
+      "max_mean_diff_from_saved": 7.91648833279109,
+      "max_std_diff_from_saved": 3.37032609540703,
+      "average_change_vs_policy_only_scaling": 0.018856724725966344
+    },
+    "successful_without_human": {
+      "n": 16339,
+      "max_mean_diff_from_saved": 6.730429229979137,
+      "max_std_diff_from_saved": 4.193949228116999,
+      "average_change_vs_policy_only_scaling": 0.0
+    }
+  },
+  "observation.state": {
+    "saved_mean_std_match_dataset_float32": true,
+    "saved_mean_std_match_base": false,
+    "all": {
+      "n": 46016,
+      "max_mean_diff_from_saved": 9.508375711675399e-06,
+      "max_std_diff_from_saved": 3.816454755778409e-05,
+      "average_change_vs_policy_only_scaling": 0.12237246442092449
+    },
+    "successful": {
+      "n": 17437,
+      "max_mean_diff_from_saved": 7.338092526056585,
+      "max_std_diff_from_saved": 3.442935701122302,
+      "average_change_vs_policy_only_scaling": 0.01630733191124796
+    },
+    "successful_without_human": {
+      "n": 16339,
+      "max_mean_diff_from_saved": 6.275168285507533,
+      "max_std_diff_from_saved": 4.16612728027793,
+      "average_change_vs_policy_only_scaling": 0.0
+    }
+  },
+  "observation.images.wrist": {
+    "saved_mean_std_match_dataset_float32": false,
+    "saved_mean_std_match_base": true
+  },
+  "stored_count_action": 46016
+}
