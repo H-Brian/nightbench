@@ -45,6 +45,19 @@ def main(argv=None):
         metavar="N",
         help="Sample up to N episodes for --video (1 to 32, default 3)",
     )
+    inspection.add_argument(
+        "--verify-reads",
+        nargs="+",
+        type=int,
+        metavar="EPISODE",
+        help="Only check selected episodes at each stored command time with LeRobot (1–32 IDs)",
+    )
+    inspection.add_argument(
+        "--read-cameras",
+        nargs="+",
+        metavar="CAMERA",
+        help="Limit --verify-reads to named video views (default all)",
+    )
     inspection.add_argument("--format", choices=["text", "json"], default="text")
     inspection.add_argument(
         "--fail-on-review",
@@ -143,7 +156,15 @@ def main(argv=None):
 
             if (args.views or args.sample is not None) and not args.video:
                 cli.error("--views and --sample require --video")
-            if args.demo:
+            if args.read_cameras and not args.verify_reads:
+                cli.error("--read-cameras requires --verify-reads")
+            if args.verify_reads:
+                if args.demo or args.split or args.video or args.model:
+                    cli.error("--verify-reads runs separately on a local dataset")
+                from .inspector import verify_reads
+
+                report = verify_reads(args.root, args.verify_reads, args.read_cameras)
+            elif args.demo:
                 if args.split or args.video or args.model:
                     cli.error("--demo uses its own split and has no video or model")
                 from .inspect_demo import synthetic
@@ -167,6 +188,8 @@ def main(argv=None):
             if counts["error"]:
                 return 2
             requested = {"repeated_frames"} if args.video else set()
+            if args.verify_reads:
+                requested.add("camera_reads")
             if args.views:
                 requested.add("camera_order")
             missing = any(

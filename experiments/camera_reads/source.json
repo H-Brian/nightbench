@@ -1,0 +1,14 @@
+{
+  "files": {
+    "data/chunk-000/file-000.parquet": "b2d5f259b0cb851fa0ce2072ad0f8496c71908471f209854dce2a3de0d06975f",
+    "meta/episodes/chunk-000/file-000.parquet": "be94cc6981fb563b7dbd737e70d7233d1f0817065ed51ad0acf254991ca2bf00",
+    "meta/info.json": "27720503edcd3204a7e6001efd409ad13da2f532ea3f3c1a9147b82d556705df",
+    "quality/exclusion_sets.json": "314d2bde94568a466c4b43fc11dc31f9a6bfbb9922a7e22201f568de9509dd0c",
+    "splits/with_sim_train.json": "45908688ad33520a8e49e26bcb30f6d873a21e7d22ffcf96d7a2b739a2c56949",
+    "splits/without_sim_train.json": "3813d6ac3ed728d75c8086420c5785bc8d8ce8b8c1716e9a177d418fb83568a4",
+    "videos/observation.images.left_wrist_0_rgb/chunk-000/file-001.mp4": "dfd611abae149d465127cccce13ecf52539172b81ba42382c844acf334f29b80",
+    "videos/observation.images.left_wrist_0_rgb/chunk-000/file-002.mp4": "a7e9406d5112b7093d47c9a30e561ab7567bc0b415a490dea2b50dba09f2cfee"
+  },
+  "id": "arash2060/so101-generalist-pretrain-v1",
+  "revision": "d9fd943b692b8c10ad07017377f65162a9d3d661"
+}

@@ -42,6 +42,16 @@ class InspectCommand(unittest.TestCase):
         self.info = self.meta / "info.json"
         self.split = self.root / "split.json"
 
+    def test_targeted_reads_do_not_silently_replace_other_checks(self):
+        for flags in (
+            ("--read-cameras", "wrist"),
+            ("--video", "--verify-reads", "0"),
+            ("--model", "example", "--verify-reads", "0"),
+        ):
+            with self.subTest(flags), self.assertRaises(SystemExit) as raised:
+                invoke(self.root, *flags)
+            self.assertEqual(raised.exception.code, 2)
+
     def test_read_only_and_explanations(self):
         before = contents(self.root)
         result = inspect_dataset(self.root, split=self.split)

@@ -1,0 +1,78 @@
+{
+  "27": [
+    {
+      "group": "multi",
+      "pr": "interval",
+      "v2": "boundary",
+      "v3": "boundary",
+      "n": 27
+    },
+    {
+      "group": "other",
+      "pr": "interval",
+      "v2": "interval",
+      "v3": "interval",
+      "n": 25
+    },
+    {
+      "group": "other",
+      "pr": "pass",
+      "v2": "pass",
+      "v3": "pass",
+      "n": 112
+    },
+    {
+      "group": "single",
+      "pr": "pass",
+      "v2": "boundary",
+      "v3": "boundary",
+      "n": 12
+    }
+  ],
+  "32": [
+    {
+      "group": "multi",
+      "pr": "interval",
+      "v2": "boundary",
+      "v3": "boundary",
+      "n": 10
+    },
+    {
+      "group": "other",
+      "pr": "interval",
+      "v2": "interval",
+      "v3": "interval",
+      "n": 34
+    },
+    {
+      "group": "other",
+      "pr": "pass",
+      "v2": "pass",
+      "v3": "pass",
+      "n": 106
+    },
+    {
+      "group": "single",
+      "pr": "pass",
+      "v2": "boundary",
+      "v3": "boundary",
+      "n": 10
+    }
+  ],
+  "100": [
+    {
+      "group": "mapped overlap",
+      "pr": "pass",
+      "v2": "boundary",
+      "v3": "pass",
+      "n": 550
+    },
+    {
+      "group": "other",
+      "pr": "pass",
+      "v2": "pass",
+      "v3": "pass",
+      "n": 50
+    }
+  ]
+}

@@ -6,7 +6,7 @@ An open-source toolkit for inspecting robot training data, testing AI models and
 
 [Try the interactive example](https://rumirobotics.com/inspect/) · [Browser tools](https://huggingface.co/spaces/H-Brian/nightbench) · [New to robot training?](https://rumirobotics.com/primer/)
 
-**Latest research — [Can a training batch trust its pictures?](experiments/upstream_data_verification/)** A candidate LeRobot reader check rejected 28 of 28 synthetic ambiguous or crossing configurations and accepted all 44 controls. We also preserved 575 recorded commands and both camera views across three previously unexportable public episodes with a verified export (one required a lossless setting). Separate Robo-JEPA tests show why frame counts alone cannot establish correspondence. These are data and software checks, not training or physical performance results.
+**Can your training code read the wrist camera?** A public video opened at the start, yet two readers failed on the same 2,498 requests across four demonstrations. Both read the next 911. [Check specific commands locally](INSPECT.md#check-the-pictures-for-specific-commands) or [see the evidence and the correction to our overlap rule](experiments/camera_reads/).
 
 **Research — [Robot agent verification](experiments/robot_agent_verification/).** In published simulated robot-agent logs, 1,217 of 1,578 episodes with positive status on every command still failed the task. We are testing ways to judge the evidence of an outcome, not building a generic safety gate. [Explore the evidence and limitations](experiments/robot_agent_verification/).
 
@@ -35,6 +35,7 @@ nightbench inspect ./my-dataset --video
 | Job | Command |
 |---|---|
 | [Review recordings and match model camera names](INSPECT.md) | `nightbench inspect ./data-folder --video --model ./checkpoint` |
+| [Locate camera read failures in selected episodes](INSPECT.md#check-the-pictures-for-specific-commands) | `nightbench inspect ./data-folder --verify-reads 7 8 --read-cameras wrist` (requires LeRobot) |
 | [Check for shared video or matching movement at clip edges](TOOLS.md#check-a-split) | `nightbench check ./data-folder --method both --split split.json` |
 | [Compare whole movements and labels across collections](MIX.md) | `nightbench mix ./first ./second --format text` |
 | [Explore a hypothetical input change](experiments/input_stress/) | `nightbench stress --help` |

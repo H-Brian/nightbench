@@ -28,6 +28,34 @@ nightbench inspect ./my-dataset --video --sample 5 --model ./checkpoint --split 
 
 The optional split file lists episode numbers, for example `{"train":[0,2],"evaluation":[1]}`. An episode is one recorded demonstration. Unassigned episodes are counted separately.
 
+## Check the pictures for specific commands
+
+If training stops on a camera read, start with that episode and a neighboring one. An episode is one recorded attempt. The command rows are numbered across the dataset, starting at zero. A video can open normally and still fail at the time the arm is supposed to move.
+
+This optional mode runs separately from the general scan. Use a local Python 3.12 environment with Nightbench, LeRobot 0.7.1, PyAV and a TorchCodec build compatible with your PyTorch and FFmpeg versions. See the [tested versions and public example](experiments/camera_reads/). The normal Inspect command does not need LeRobot.
+
+```sh
+# Change the numbers and camera name to match your local files.
+nightbench inspect ./my-dataset --verify-reads 7 8 --read-cameras wrist
+nightbench inspect ./my-dataset --verify-reads 7 8 --format json --fail-on-review
+```
+
+Inspect asks both readers for one image at a time using each stored command time plus the camera’s start offset. It checks the selected views even when their mask is zero. Some loaders request those pictures anyway. It does not execute a model, apply training transforms or reproduce your entire training job.
+
+| Result | What to try first |
+|---|---|
+| Only one reader fails | Try the working reader on a real training batch. Keep the recording. |
+| Both fail | Check the file and camera offset for the reported rows. If that view is required, obtain a verified export or omit just those episodes from a copy of the training list and test a batch. |
+| A view is unused | Confirm the loader skips the view. A mask alone may do nothing until after decoding. |
+| A file or reader is unavailable | Restore the file or install the missing reader. Coverage stays uncertain, even if one reader works. |
+| Both read successfully | The pictures loaded. Verify the scene and its timing separately if there are other reasons for concern. |
+
+Supply the full v3 episode table and only the needed local data and video shards, in the standard layout. Use 1–32 distinct episode IDs, up to eight RGB views and at most 10,000 picture requests. Omit `--read-cameras` for all views. Each request may require a separate seek. The text report shows up to ten ranges. JSON includes them all with camera, relative file, episode, inclusive rows, first query time in seconds, mask if available and decoder results. The dataset totals in the heading describe the source. Check `checked` against `requested` for coverage. Stored-time checks can run when nominal camera rates disagree, because they do not generate request times from those rates.
+
+### What if the duration looks one picture short?
+
+Some standalone videos list the time of the last picture as the end. With `--video`, Inspect can review these when one episode uses the file, it starts at zero, the command and picture counts agree, and command, packet and decoded picture times match the expected clock within 0.0001 seconds. The duration warning remains visible. A shared file or a missing picture cannot use this exception. [See the controls](experiments/camera_reads/#readable-clips-with-a-short-looking-duration).
+
 ## After trimming or merging recordings
 
 The [experimental camera timing review](experiments/merge_intervals/) checks the actual presentation times in conventional local LeRobot v3 MP4s against each command’s stored time. From a checkout with Python 3.12, PyAV 15.1.0 and PyArrow 22.0.0:

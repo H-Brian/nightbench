@@ -2,9 +2,13 @@
 
 [Ongoing investigations](https://rumirobotics.com/field-notes/) from Rumi Robotics. Each starts with a problem a builder can check. The links to LeRobot discussions lead to our own reports under H-Brian.
 
+## The video opens but the training example fails
+
+[Inspect can now request each picture for selected episodes](INSPECT.md#check-the-pictures-for-specific-commands). Both readers failed on four left-wrist clips and loaded the next two. [See the exact command ranges and controls](experiments/camera_reads/).
+
 ## A camera picture can cross a recording boundary
 
-An image from the next demonstration can be returned with the last command of the selected demonstration. This known upstream problem was independently reproduced in [LeRobot PR #4989](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929). Our proposed metadata guard rejected all 28 targeted synthetic ambiguous/crossing cases and accepted 44 controls. We also tested real-data export and found that a default re-encode altered one camera view; a verified lossless retry preserved the decoded samples. Robo-JEPA ordinal-reader tests exposed complementary count-neutral mispairing cases. [Code, results, limits and sources](experiments/upstream_data_verification/). No automatic repair, no physical trials, no estimate of prevalence.
+The [independent reproduction](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929) showed a command receiving the next episode’s picture. Our synthetic regression still matters. We [withdrew the blanket rejection](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7937652957) because it would block deliberate overlap too. We also tested real-data export and found that a default re-encode altered one camera view; a verified lossless retry preserved the decoded samples. Robo-JEPA ordinal-reader tests exposed complementary count-neutral mispairing cases. [Code, results, limits and sources](experiments/upstream_data_verification/). No automatic repair, no physical trials, no estimate of prevalence.
 
 ## Editing and merging recordings can change which pictures a command gets
 

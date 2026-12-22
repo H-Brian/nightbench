@@ -12,6 +12,7 @@ from .mix_data import load_source
 from .timing import analyze
 
 TITLES = {
+    "camera_reads": "Camera reads",
     "timing": "Video duration",
     "constant_stats": "Constant channels",
     "camera_order": "Wrist camera",
@@ -35,7 +36,7 @@ def _json(path):
     return obj
 
 
-def _inputs(root):
+def _inputs(root, *, stored_times=False):
     info = _json(root / "meta/info.json")
     if not str(info.get("codebase_version", "")).lstrip("v").startswith("3."):
         raise ValueError("Expected a local LeRobot v3 dataset")
@@ -55,7 +56,8 @@ def _inputs(root):
     fps = info.get("fps")
     if type(fps) not in (float, int) or not math.isfinite(fps) or fps <= 0:
         raise ValueError("Invalid fps in meta/info.json")
-    if any(
+    # Targeted reads use actual row timestamps and camera offsets, never a nominal FPS.
+    if not stored_times and any(
         not isinstance(features[k].get("info") or {}, dict)
         or (features[k].get("info") or {}).get("video.fps", fps) != fps
         for k in cameras
@@ -89,7 +91,12 @@ def _inputs(root):
                 )
             cols.extend(
                 k
-                for k in ("dataset_from_index", "dataset_to_index")
+                for k in (
+                    "dataset_from_index",
+                    "dataset_to_index",
+                    "data/chunk_index",
+                    "data/file_index",
+                )
                 if k in table.columns
             )
             projection = ['"' + k.replace('"', '""') + '"' for k in cols]
@@ -114,7 +121,7 @@ def _inputs(root):
     if any(bounds.intersection(row) for row in episodes):
         start, conventions = 0, set()
         for row in episodes:
-            lo, hi = (row.get(k) for k in ("dataset_from_index", "dataset_to_index"))
+            lo, hi = row.get("dataset_from_index"), row.get("dataset_to_index")
             end = start + row["length"]
             if (
                 type(lo) is not int
@@ -354,14 +361,35 @@ def inspect_dataset(
             result(k, "skipped", reason) for k in ("camera_order", "repeated_frames")
         )
     rows.sort(key=lambda r: list(TITLES).index(r["id"]))
+    return _report(rows, len(ids), info["total_frames"])
+
+
+def verify_reads(root, episode_ids, cameras=None):
+    """Targeted reads only. Do not require unrelated data or video shards."""
+    from .inspect_reader import check_reads
+
+    root = Path(root).resolve(strict=True)
+    info, _, episodes, _ = _inputs(root, stored_times=True)
+    if not episodes:
+        raise ValueError("Targeted reads require local episode metadata")
+    row = check_reads(root, info, episodes, episode_ids=episode_ids, cameras=cameras)
+    report = _report([row], len(episodes), info["total_frames"])
+    report["limit"] = (
+        "Targeted check only. The header gives dataset totals. Only selected images "
+        "were requested. A readable picture can still show the wrong moment."
+    )
+    return report
+
+
+def _report(rows, episodes, frames):
     counts = {
         s: sum(row["status"] == s for row in rows)
         for s in ("review", "uncertain", "clear", "skipped", "error")
     }
     return dict(
         schema_version=1,
-        episodes=len(ids),
-        frames=info["total_frames"],
+        episodes=episodes,
+        frames=frames,
         counts=counts,
         checks=rows,
         limit=LIMIT,
@@ -376,6 +404,10 @@ def describe(report):
             f"{row['status'].upper():9} {TITLES[row['id']]}  ·  {row['message']}"
         )
         d = row["details"]
+        if row["id"] == "camera_reads":
+            from .inspect_reader import describe_reads
+
+            lines.extend(describe_reads(d))
         if row["id"] == "timing" and d.get("reviews"):
             for reason, items in d["examples"].items():
                 for item in items[:2]:

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "episodes": 13969,
+  "frames": 7272752,
+  "counts": {
+    "review": 1,
+    "uncertain": 0,
+    "clear": 0,
+    "skipped": 0,
+    "error": 0
+  },
+  "checks": [
+    {
+      "id": "camera_reads",
+      "status": "review",
+      "message": "Checked 3,409 of 3,409 selected camera requests via pyav and torchcodec. 2,498 failed on every available reader. Check the time offset and source video before omitting affected episodes from a copy of your training list.",
+      "details": {
+        "readers": [
+          "pyav",
+          "torchcodec"
+        ],
+        "requested": 3409,
+        "checked": 3409,
+        "failed_all_available": 2498,
+        "disagreed": 0,
+        "clips": [
+          {
+            "episode": 270,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-001.mp4",
+            "first": 74645,
+            "last": 75100
+          },
+          {
+            "episode": 271,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-001.mp4",
+            "first": 75101,
+            "last": 75511
+          },
+          {
+            "episode": 272,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-001.mp4",
+            "first": 75512,
+            "last": 75980
+          },
+          {
+            "episode": 273,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-001.mp4",
+            "first": 75981,
+            "last": 77142
+          },
+          {
+            "episode": 274,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-002.mp4",
+            "first": 77143,
+            "last": 77582
+          },
+          {
+            "episode": 275,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-002.mp4",
+            "first": 77583,
+            "last": 78053
+          }
+        ],
+        "ranges": [
+          {
+            "episode": 270,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-001.mp4",
+            "first": 74645,
+            "last": 75100,
+            "first_time_s": 818.8,
+            "mask": 1,
+            "results": {
+              "pyav": "InvalidDataError",
+              "torchcodec": "RuntimeError"
+            }
+          },
+          {
+            "episode": 271,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-001.mp4",
+            "first": 75101,
+            "last": 75511,
+            "first_time_s": 834.0,
+            "mask": 1,
+            "results": {
+              "pyav": "InvalidDataError",
+              "torchcodec": "RuntimeError"
+            }
+          },
+          {
+            "episode": 272,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-001.mp4",
+            "first": 75512,
+            "last": 75980,
+            "first_time_s": 847.7,
+            "mask": 1,
+            "results": {
+              "pyav": "InvalidDataError",
+              "torchcodec": "RuntimeError"
+            }
+          },
+          {
+            "episode": 273,
+            "camera": "observation.images.left_wrist_0_rgb",
+            "file": "videos/observation.images.left_wrist_0_rgb/chunk-000/file-001.mp4",
+            "first": 75981,
+            "last": 77142,
+            "first_time_s": 863.3333333333334,
+            "mask": 1,
+            "results": {
+              "pyav": "InvalidDataError",
+              "torchcodec": "RuntimeError"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "limit": "Targeted check only. The header gives dataset totals. Only selected images were requested. A readable picture can still show the wrong moment."
+}

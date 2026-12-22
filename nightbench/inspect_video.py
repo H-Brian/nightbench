@@ -1,6 +1,8 @@
 """Read bounded spans of local LeRobot v3 MP4s. No model or robot connection."""
 
+import math
 import re
+from collections import Counter
 from pathlib import Path
 from statistics import median
 
@@ -8,6 +10,7 @@ import numpy as np
 
 _LAYOUT = "videos/{video_key}/chunk-{chunk_index:03d}/file-{file_index:03d}.mp4"
 _MAX_EPISODES, _MAX_CAMERAS, _MAX_FRAMES = 32, 8, 3600
+_GRID_SECONDS = 1e-4
 
 
 def _pair(keys, views):
@@ -56,18 +59,63 @@ def _window(root, row, key, fps):
     if any(abs(t * fps - round(t * fps)) >= 0.01 for t in times):
         raise ValueError("Timestamp off the frame grid")
     length = row.get("length")
-    if (
-        type(length) is not int
-        or stop - start != length
-        or not 2 <= length <= _MAX_FRAMES
+    if type(length) is not int or not 2 <= length <= _MAX_FRAMES:
+        raise ValueError("Expected 2–3,600 command rows")
+    # A candidate for *extra checks*, never a general one-frame allowance.
+    inclusive = (
+        times[0] == 0
+        and stop == length - 1
+        and abs(times[1] - stop / fps) <= _GRID_SECONDS
+    )
+    if not inclusive and stop - start != length:
+        raise ValueError("Duration disagrees with row count")
+    return path, start, stop + int(inclusive), inclusive
+
+
+def _single_files(episodes, key):
+    prefix = f"videos/{key}/"
+    uses = Counter()
+    for row in episodes:
+        address = tuple(row.get(prefix + k) for k in ("chunk_index", "file_index"))
+        if any(type(i) is not int or i < 0 for i in address):
+            return set()
+        uses[address] += 1
+    return {address for address, count in uses.items() if count == 1}
+
+
+def _check_commands(root, info, episode, fps):
+    from .inspect_reader import _DATA, command_rows
+
+    if info.get("data_path", _DATA) != _DATA:
+        raise ValueError("Expected standard local LeRobot v3 command shards")
+    count = 0
+    for _, timestamp, _ in command_rows(root, episode):
+        if not math.isclose(timestamp, count / fps, abs_tol=_GRID_SECONDS, rel_tol=0):
+            raise ValueError("Command times do not match the expected frame times")
+        count += 1
+    if count != episode["length"]:
+        raise ValueError("Command count disagrees with episode length")
+
+
+def _standalone_frames(video, stream, n, fps):
+    # Validate packet times and decoded pictures in a single pass. B-frames
+    # can make packet order differ from presentation order.
+    if stream.frames != n:
+        raise ValueError("Expected one picture per command in this standalone file")
+    times = []
+    for packet in video.demux(stream):
+        if packet.size:
+            if packet.pts is None or packet.is_corrupt or len(times) >= n:
+                raise ValueError("Cannot verify standalone video packets")
+            times.append(float(packet.pts * stream.time_base))
+        yield from packet.decode()
+    if len(times) != n or any(
+        abs(t - i / fps) > _GRID_SECONDS for i, t in enumerate(sorted(times))
     ):
-        raise ValueError(
-            "Duration disagrees with row count or falls outside 2–3,600 frames"
-        )
-    return path, start, stop
+        raise ValueError("Video packets do not match the command clock")
 
 
-def _decode(av, path, start, stop, fps):
+def _decode(av, path, start, stop, fps, inclusive=False):
     # Reuse the nested 3/5/9 schedules and RGB grid in experiments/camera_sampling.
     n = stop - start
     wanted = {n * i // 10 for i in range(1, 10)} if n >= 10 else set()
@@ -98,12 +146,17 @@ def _decode(av, path, start, stop, fps):
         if start:
             video.seek(int(start / (fps * float(s.time_base))), stream=s, backward=True)
         count = 0
-        for decoded, frame in enumerate(video.decode(s)):
+        frames = _standalone_frames(video, s, n, fps) if inclusive else video.decode(s)
+        for decoded, frame in enumerate(frames):
             if decoded >= n + _MAX_FRAMES or frame.pts is None or frame.is_corrupt:
                 raise ValueError(
                     "Cannot verify frame timing or decode the requested interval"
                 )
             t = float(frame.pts * s.time_base) * fps
+            if inclusive and (count >= n or abs(t - count) > fps * _GRID_SECONDS):
+                raise ValueError(
+                    "Unexpected picture count or timing in standalone video"
+                )
             if t < start - 0.01 and not count:
                 continue
             if abs(t - start - count) > 0.01 or (frame.width, frame.height) != (
@@ -122,7 +175,7 @@ def _decode(av, path, start, stop, fps):
                 x = (2 * np.arange(16) + 1) * s.width // 32
                 grids.append(rgb[y[:, None], x, :].astype(np.int16))
             count += 1
-            if count == n:
+            if count == n and not inclusive:
                 break
         if count != n:
             raise ValueError("Incomplete video interval")
@@ -198,14 +251,36 @@ def check_videos(
         return both("skipped", "Install PyAV to inspect local videos.")
     root = Path(root).resolve()
     clips, skipped, results = [], [], []
+    single_files = {}
+    verified_rows = set()
     comparisons = count = 0
     for episode in rows:
         episode_id = episode["episode_index"]
         scores = {}
         for key in selected:
             try:
-                path, start, stop = _window(root, episode, key, fps)
-                scores[key], hits, first = _decode(av, path, start, stop, fps)
+                path, start, stop, inclusive = _window(root, episode, key, fps)
+                if inclusive:
+                    if key not in single_files:
+                        single_files[key] = _single_files(episodes, key)
+                    prefix = f"videos/{key}/"
+                    address = (
+                        episode[prefix + "chunk_index"],
+                        episode[prefix + "file_index"],
+                    )
+                    if (
+                        len(episodes) != info.get("total_episodes")
+                        or address not in single_files[key]
+                    ):
+                        raise ValueError(
+                            "Cannot confirm a standalone last-frame endpoint"
+                        )
+                    if episode_id not in verified_rows:
+                        _check_commands(root, info, episode, fps)
+                        verified_rows.add(episode_id)
+                scores[key], hits, first = _decode(
+                    av, path, start, stop, fps, inclusive
+                )
             except (
                 OSError,
                 ValueError,
@@ -226,6 +301,7 @@ def check_videos(
                     camera=key,
                     start_frame=start,
                     stop_exclusive=stop,
+                    inclusive_end=inclusive,
                     repeated_pairs=hits,
                     first_repeat_in_episode=first,
                 )
@@ -274,6 +350,13 @@ def check_videos(
         status, message = (
             "clear",
             "No consecutive RGB matches in the sample. Timing may still be wrong.",
+        )
+    inclusive_count = sum(clip["inclusive_end"] for clip in clips)
+    if inclusive_count:
+        noun = "clip" if inclusive_count == 1 else "clips"
+        message += (
+            f" Checked {inclusive_count} standalone {noun} ending at the last picture. "
+            "The duration warning still applies to the original metadata."
         )
     return [
         camera,
