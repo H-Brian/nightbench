@@ -2,6 +2,14 @@
 
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
 
+## Check concept tags against recorded outcomes
+
+```sh
+(cd experiments/concept_tags/vision && python offline_check.py && python -m unittest test_recount)
+```
+
+This needs only the standard library. It recounts the 44 held-out pen attempts and checks which pictures shared tags. [Run the image models](experiments/concept_tags/vision/REPRODUCE.md) or [repeat the separate text checks](experiments/concept_tags/#reproduce-the-text-checks) for fresh predictions.
+
 ## Check simulated pickups after a change of control
 
 Run from a separate Python 3.12 environment. Recount the main comparison and two extensions from the saved results with NumPy alone.

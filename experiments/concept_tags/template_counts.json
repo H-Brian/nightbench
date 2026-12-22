@@ -1,0 +1,29 @@
+{
+  "n": 262,
+  "opens_with_common_phrase": 262,
+  "diagnostic_conclusion": 259,
+  "text": {
+    "all": {
+      "max_jaccard": 0.88679,
+      "rows_ge_0_6": 47,
+      "rows_ge_0_8": 10
+    },
+    "different_groups": {
+      "max_jaccard": 0.70588,
+      "rows_ge_0_6": 4,
+      "rows_ge_0_8": 0
+    }
+  },
+  "masked": {
+    "all": {
+      "max_jaccard": 0.925,
+      "rows_ge_0_6": 54,
+      "rows_ge_0_8": 28
+    },
+    "different_groups": {
+      "max_jaccard": 0.67273,
+      "rows_ge_0_6": 4,
+      "rows_ge_0_8": 0
+    }
+  }
+}

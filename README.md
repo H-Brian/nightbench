@@ -6,6 +6,8 @@ An open-source toolkit for inspecting robot training data, testing AI models and
 
 [Try the interactive example](https://rumirobotics.com/inspect/) · [Browser tools](https://huggingface.co/spaces/H-Brian/nightbench) · [New to robot training?](https://rumirobotics.com/primer/)
 
+**Did the robot pick up the pen?** A classifier using AI tags counted 10 of 23 failed pickups as successes. A tiny color image caught all 23 failures and missed two successful pickups. [Compare the 44 recorded attempts](experiments/concept_tags/) and [see what the tags missed](https://rumirobotics.com/concepts/).
+
 **When should a robot learn from a correction?** A simulated arm kept hold of a cube in 406 of 512 trials after learning from late software takeovers, compared with 364 when we excluded those commands. An earlier switch gave a much smaller, uncertain difference. The arm knew the cube’s position. [Compare the trials](https://rumirobotics.com/pickup-handoffs/) or [run the simulation](experiments/pickup_handoffs/).
 
 **Can your training code read the wrist camera?** A public video opened at the start, yet two readers failed on the same 2,498 requests across four demonstrations. Both read the next 911. [Check specific commands locally](INSPECT.md#check-the-pictures-for-specific-commands) or [see the evidence and the correction to our overlap rule](experiments/camera_reads/).
@@ -13,8 +15,6 @@ An open-source toolkit for inspecting robot training data, testing AI models and
 **When is a robot task finished?** A gripper can open after a robot stops trying. Counting those later frames changed the release signal in 6 of 50 marker attempts and none of 50 nut placements. [Compare the stopping points](experiments/review_endpoints/) or [try the interactive example](https://rumirobotics.com/data-verification/#review-endpoints).
 
 **Did the robot fail, or did someone reset the table?** In 67 recorded bowl placements, the last picture flagged 10 successful attempts. Checking both ends of the final four seconds cut that to three. Both checks caught all 23 failures. [See why a later drop could fool this check](experiments/review_timing/).
-
-**Research — [Robot agent verification](experiments/robot_agent_verification/).** In published simulated robot-agent logs, 1,217 of 1,578 episodes with positive status on every command still failed the task. We are testing ways to judge the evidence of an outcome, not building a generic safety gate. [Explore the evidence and limitations](experiments/robot_agent_verification/).
 
 ## Run Nightbench Inspect
 
@@ -49,6 +49,8 @@ nightbench inspect ./my-dataset --video
 [All tools and examples](TOOLS.md) · [Training guide](TRAINING.md)
 
 ## Research and Field Notes
+
+**Research — [Robot agent verification](experiments/robot_agent_verification/).** In published simulated robot-agent logs, 1,217 of 1,578 episodes with positive status on every command still failed the task. We are testing ways to judge the evidence of an outcome, not building a generic safety gate. [Explore the evidence and limitations](experiments/robot_agent_verification/).
 
 **Who gave the commands?** In 49 successful SO-101 pickups, 495 training examples started under software control and included human corrections later. Ignoring those corrections lowered command prediction error by only 0.03% in a matched output-layer test. We didn’t measure pickup success on this pen task. [Check your own recordings](experiments/training_targets/) or [explore a handoff](https://rumirobotics.com/data-verification/#training-targets).
 

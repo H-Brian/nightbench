@@ -1,0 +1,1847 @@
+{
+  "masked": {
+    "classes": [
+      "grasping error",
+      "orientation deviation",
+      "position deviation"
+    ],
+    "n": 480,
+    "tasks": 6,
+    "active_mean": 11.766666666666667,
+    "unique_concepts": 88,
+    "empty": 0,
+    "methods": {
+      "majority": {
+        "n": 480,
+        "correct": 280,
+        "accuracy": 0.5833333333333334,
+        "balanced": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            0,
+            140
+          ],
+          [
+            0,
+            0,
+            60
+          ],
+          [
+            0,
+            0,
+            280
+          ]
+        ],
+        "macro_average_precision": 0.3333333333333333,
+        "per_class_ap": [
+          0.2916666666666667,
+          0.125,
+          0.5833333333333334
+        ],
+        "precision_at_5": 0.33333333333333326,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 60
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 40
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 40
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 60
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 40
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 40
+          }
+        }
+      },
+      "keywords": {
+        "n": 480,
+        "correct": 401,
+        "accuracy": 0.8354166666666667,
+        "balanced": 0.8575396825396825,
+        "matrix": [
+          [
+            125,
+            0,
+            15
+          ],
+          [
+            0,
+            53,
+            7
+          ],
+          [
+            34,
+            23,
+            223
+          ]
+        ],
+        "macro_average_precision": 0.7358121192629886,
+        "per_class_ap": [
+          0.7331817160826596,
+          0.6305921052631578,
+          0.8436625364431487
+        ],
+        "precision_at_5": 0.658445740160943,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 95
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 42
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 46
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 117
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 42
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 59
+          }
+        }
+      },
+      "tfidf": {
+        "n": 480,
+        "correct": 425,
+        "accuracy": 0.8854166666666666,
+        "balanced": 0.6944444444444443,
+        "matrix": [
+          [
+            140,
+            0,
+            0
+          ],
+          [
+            10,
+            5,
+            45
+          ],
+          [
+            0,
+            0,
+            280
+          ]
+        ],
+        "macro_average_precision": 0.9371426985409311,
+        "per_class_ap": [
+          0.9968214323195665,
+          0.8181263739849249,
+          0.996480289318302
+        ],
+        "precision_at_5": 0.7777777777777778,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 85
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 60
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 60
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 100
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 60
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 60
+          }
+        }
+      },
+      "dense": {
+        "n": 480,
+        "correct": 419,
+        "accuracy": 0.8729166666666667,
+        "balanced": 0.6849206349206348,
+        "matrix": [
+          [
+            138,
+            0,
+            2
+          ],
+          [
+            11,
+            5,
+            44
+          ],
+          [
+            4,
+            0,
+            276
+          ]
+        ],
+        "macro_average_precision": 0.8568428499763652,
+        "per_class_ap": [
+          0.9889131472826348,
+          0.5989294893546541,
+          0.9826859132918065
+        ],
+        "precision_at_5": 0.7777777777777778,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 84
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 59
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 59
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 99
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 59
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 59
+          }
+        }
+      },
+      "uce": {
+        "n": 480,
+        "correct": 298,
+        "accuracy": 0.6208333333333333,
+        "balanced": 0.5027777777777778,
+        "matrix": [
+          [
+            106,
+            13,
+            21
+          ],
+          [
+            43,
+            5,
+            12
+          ],
+          [
+            80,
+            13,
+            187
+          ]
+        ],
+        "macro_average_precision": 0.5191323815089146,
+        "per_class_ap": [
+          0.5573805813424735,
+          0.11462686610330457,
+          0.8853896970809658
+        ],
+        "precision_at_5": 0.5944444444444444,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 64
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 41
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 41
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 69
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 37
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 46
+          }
+        }
+      },
+      "soft": {
+        "n": 480,
+        "correct": 416,
+        "accuracy": 0.8666666666666667,
+        "balanced": 0.6801587301587301,
+        "matrix": [
+          [
+            137,
+            0,
+            3
+          ],
+          [
+            19,
+            5,
+            36
+          ],
+          [
+            5,
+            1,
+            274
+          ]
+        ],
+        "macro_average_precision": 0.7397081460726002,
+        "per_class_ap": [
+          0.8938532218829234,
+          0.3667647985118249,
+          0.9585064178230525
+        ],
+        "precision_at_5": 0.7555555555555555,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 82
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 60
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 59
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 99
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 57
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 59
+          }
+        }
+      },
+      "shuffled": {
+        "n": 480,
+        "correct": 186,
+        "accuracy": 0.3875,
+        "balanced": 0.4170634920634921,
+        "matrix": [
+          [
+            25,
+            41,
+            74
+          ],
+          [
+            6,
+            38,
+            16
+          ],
+          [
+            52,
+            105,
+            123
+          ]
+        ],
+        "macro_average_precision": 0.3935790917192974,
+        "per_class_ap": [
+          0.3162380877135371,
+          0.27099680290926814,
+          0.5935023845350867
+        ],
+        "precision_at_5": 0.36666666666666664,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 25
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 36
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 21
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 57
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 21
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 26
+          }
+        }
+      }
+    },
+    "uce_vs_tfidf": {
+      "only_uce": 4,
+      "only_other": 131,
+      "both": 294,
+      "neither": 51
+    },
+    "uce_vs_dense": {
+      "only_uce": 3,
+      "only_other": 124,
+      "both": 295,
+      "neither": 58
+    }
+  },
+  "sim_masked": {
+    "classes": [
+      "grasping error",
+      "orientation deviation",
+      "position deviation"
+    ],
+    "n": 161,
+    "tasks": 1,
+    "active_mean": 12.459627329192546,
+    "unique_concepts": 114,
+    "empty": 0,
+    "methods": {
+      "majority": {
+        "n": 161,
+        "correct": 115,
+        "accuracy": 0.7142857142857143,
+        "balanced": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            0,
+            18
+          ],
+          [
+            0,
+            0,
+            28
+          ],
+          [
+            0,
+            0,
+            115
+          ]
+        ],
+        "macro_average_precision": 0.3333333333333333,
+        "per_class_ap": [
+          0.11180124223602485,
+          0.17391304347826086,
+          0.7142857142857143
+        ],
+        "precision_at_5": 0.3333333333333333,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 115
+          }
+        }
+      },
+      "keywords": {
+        "n": 161,
+        "correct": 105,
+        "accuracy": 0.6521739130434783,
+        "balanced": 0.8106625258799172,
+        "matrix": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            1,
+            25,
+            2
+          ],
+          [
+            42,
+            11,
+            62
+          ]
+        ],
+        "macro_average_precision": 0.595076781801657,
+        "per_class_ap": [
+          0.29508196721311475,
+          0.6386732229123534,
+          0.851475155279503
+        ],
+        "precision_at_5": 0.6527588038858531,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 105
+          }
+        }
+      },
+      "tfidf": {
+        "n": 161,
+        "correct": 138,
+        "accuracy": 0.8571428571428571,
+        "balanced": 0.8072463768115942,
+        "matrix": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            5,
+            14,
+            9
+          ],
+          [
+            7,
+            2,
+            106
+          ]
+        ],
+        "macro_average_precision": 0.942270235564663,
+        "per_class_ap": [
+          0.9944444444444445,
+          0.8485733691026489,
+          0.9837928931468959
+        ],
+        "precision_at_5": 1.0,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 138
+          }
+        }
+      },
+      "dense": {
+        "n": 161,
+        "correct": 122,
+        "accuracy": 0.7577639751552795,
+        "balanced": 0.6618012422360249,
+        "matrix": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            5,
+            3,
+            20
+          ],
+          [
+            11,
+            3,
+            101
+          ]
+        ],
+        "macro_average_precision": 0.7415772746360023,
+        "per_class_ap": [
+          0.879189838246968,
+          0.4130001758889047,
+          0.9325418097721343
+        ],
+        "precision_at_5": 0.8666666666666667,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 122
+          }
+        }
+      },
+      "uce": {
+        "n": 161,
+        "correct": 106,
+        "accuracy": 0.6583850931677019,
+        "balanced": 0.5998044628479411,
+        "matrix": [
+          [
+            17,
+            0,
+            1
+          ],
+          [
+            14,
+            3,
+            11
+          ],
+          [
+            23,
+            6,
+            86
+          ]
+        ],
+        "macro_average_precision": 0.5692018544469358,
+        "per_class_ap": [
+          0.5765073674618408,
+          0.22337012244019439,
+          0.9077280734387724
+        ],
+        "precision_at_5": 0.6666666666666666,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 106
+          }
+        }
+      },
+      "soft": {
+        "n": 161,
+        "correct": 114,
+        "accuracy": 0.7080745341614907,
+        "balanced": 0.6566252587991719,
+        "matrix": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            13,
+            5,
+            10
+          ],
+          [
+            21,
+            3,
+            91
+          ]
+        ],
+        "macro_average_precision": 0.735427424701291,
+        "per_class_ap": [
+          0.8652311657746441,
+          0.41636353718725194,
+          0.9246875711419769
+        ],
+        "precision_at_5": 0.8666666666666667,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 114
+          }
+        }
+      },
+      "shuffled": {
+        "n": 161,
+        "correct": 58,
+        "accuracy": 0.36024844720496896,
+        "balanced": 0.3825741890959282,
+        "matrix": [
+          [
+            12,
+            1,
+            5
+          ],
+          [
+            14,
+            3,
+            11
+          ],
+          [
+            57,
+            15,
+            43
+          ]
+        ],
+        "macro_average_precision": 0.39144939237092635,
+        "per_class_ap": [
+          0.30665884213462374,
+          0.17119228551004434,
+          0.696497049468111
+        ],
+        "precision_at_5": 0.4666666666666667,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 58
+          }
+        }
+      }
+    },
+    "uce_vs_tfidf": {
+      "only_uce": 4,
+      "only_other": 36,
+      "both": 102,
+      "neither": 19
+    },
+    "uce_vs_dense": {
+      "only_uce": 11,
+      "only_other": 27,
+      "both": 95,
+      "neither": 28
+    }
+  },
+  "raw": {
+    "classes": [
+      "grasping error",
+      "orientation deviation",
+      "position deviation"
+    ],
+    "n": 480,
+    "tasks": 6,
+    "active_mean": 12.125,
+    "unique_concepts": 82,
+    "empty": 0,
+    "methods": {
+      "majority": {
+        "n": 480,
+        "correct": 280,
+        "accuracy": 0.5833333333333334,
+        "balanced": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            0,
+            140
+          ],
+          [
+            0,
+            0,
+            60
+          ],
+          [
+            0,
+            0,
+            280
+          ]
+        ],
+        "macro_average_precision": 0.3333333333333333,
+        "per_class_ap": [
+          0.2916666666666667,
+          0.125,
+          0.5833333333333334
+        ],
+        "precision_at_5": 0.33333333333333326,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 60
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 40
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 40
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 60
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 40
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 40
+          }
+        }
+      },
+      "keywords": {
+        "n": 480,
+        "correct": 410,
+        "accuracy": 0.8541666666666666,
+        "balanced": 0.9011904761904761,
+        "matrix": [
+          [
+            127,
+            0,
+            13
+          ],
+          [
+            0,
+            60,
+            0
+          ],
+          [
+            34,
+            23,
+            223
+          ]
+        ],
+        "macro_average_precision": 0.7789515738448457,
+        "per_class_ap": [
+          0.7426556492162083,
+          0.7228915662650602,
+          0.8713075060532688
+        ],
+        "precision_at_5": 0.6708576454706486,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 95
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 42
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 46
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 125
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 43
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 59
+          }
+        }
+      },
+      "tfidf": {
+        "n": 480,
+        "correct": 432,
+        "accuracy": 0.9,
+        "balanced": 0.7365079365079366,
+        "matrix": [
+          [
+            139,
+            0,
+            1
+          ],
+          [
+            11,
+            13,
+            36
+          ],
+          [
+            0,
+            0,
+            280
+          ]
+        ],
+        "macro_average_precision": 0.9639977876877707,
+        "per_class_ap": [
+          0.996924185258169,
+          0.8970365717784201,
+          0.998032606026723
+        ],
+        "precision_at_5": 0.7777777777777778,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 93
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 60
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 59
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 100
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 60
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 60
+          }
+        }
+      },
+      "dense": {
+        "n": 480,
+        "correct": 423,
+        "accuracy": 0.88125,
+        "balanced": 0.6996031746031747,
+        "matrix": [
+          [
+            139,
+            0,
+            1
+          ],
+          [
+            10,
+            7,
+            43
+          ],
+          [
+            3,
+            0,
+            277
+          ]
+        ],
+        "macro_average_precision": 0.8658675776943542,
+        "per_class_ap": [
+          0.9930834604259656,
+          0.6256353967629209,
+          0.9788838758941761
+        ],
+        "precision_at_5": 0.7777777777777778,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 85
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 59
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 60
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 100
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 59
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 60
+          }
+        }
+      },
+      "uce": {
+        "n": 480,
+        "correct": 299,
+        "accuracy": 0.6229166666666667,
+        "balanced": 0.4805555555555556,
+        "matrix": [
+          [
+            101,
+            23,
+            16
+          ],
+          [
+            42,
+            1,
+            17
+          ],
+          [
+            69,
+            14,
+            197
+          ]
+        ],
+        "macro_average_precision": 0.5500055391417044,
+        "per_class_ap": [
+          0.6340353110616037,
+          0.12069459377722942,
+          0.8952867125862798
+        ],
+        "precision_at_5": 0.6703703703703703,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 63
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 44
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 40
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 68
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 35
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 49
+          }
+        }
+      },
+      "soft": {
+        "n": 480,
+        "correct": 421,
+        "accuracy": 0.8770833333333333,
+        "balanced": 0.7123015873015873,
+        "matrix": [
+          [
+            137,
+            0,
+            3
+          ],
+          [
+            17,
+            11,
+            32
+          ],
+          [
+            6,
+            1,
+            273
+          ]
+        ],
+        "macro_average_precision": 0.7637237813255092,
+        "per_class_ap": [
+          0.9123498340560949,
+          0.4304895001643456,
+          0.948332009756087
+        ],
+        "precision_at_5": 0.7666666666666667,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 87
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 60
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 59
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 98
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 57
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 60
+          }
+        }
+      },
+      "shuffled": {
+        "n": 480,
+        "correct": 159,
+        "accuracy": 0.33125,
+        "balanced": 0.38690476190476186,
+        "matrix": [
+          [
+            34,
+            60,
+            46
+          ],
+          [
+            9,
+            36,
+            15
+          ],
+          [
+            68,
+            123,
+            89
+          ]
+        ],
+        "macro_average_precision": 0.3539725142000834,
+        "per_class_ap": [
+          0.28749211166933253,
+          0.16996421723641308,
+          0.6044612136945047
+        ],
+        "precision_at_5": 0.365925925925926,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 100,
+            "right": 18
+          },
+          "PickCubeInBox": {
+            "n": 60,
+            "right": 38
+          },
+          "PullCube": {
+            "n": 60,
+            "right": 21
+          },
+          "PullCubeByTool": {
+            "n": 140,
+            "right": 57
+          },
+          "PushCube": {
+            "n": 60,
+            "right": 10
+          },
+          "StackCube": {
+            "n": 60,
+            "right": 15
+          }
+        }
+      }
+    },
+    "uce_vs_tfidf": {
+      "only_uce": 1,
+      "only_other": 134,
+      "both": 298,
+      "neither": 47
+    },
+    "uce_vs_dense": {
+      "only_uce": 2,
+      "only_other": 126,
+      "both": 297,
+      "neither": 55
+    }
+  },
+  "sim_raw": {
+    "classes": [
+      "grasping error",
+      "orientation deviation",
+      "position deviation"
+    ],
+    "n": 161,
+    "tasks": 1,
+    "active_mean": 12.70807453416149,
+    "unique_concepts": 115,
+    "empty": 0,
+    "methods": {
+      "majority": {
+        "n": 161,
+        "correct": 115,
+        "accuracy": 0.7142857142857143,
+        "balanced": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            0,
+            18
+          ],
+          [
+            0,
+            0,
+            28
+          ],
+          [
+            0,
+            0,
+            115
+          ]
+        ],
+        "macro_average_precision": 0.3333333333333333,
+        "per_class_ap": [
+          0.11180124223602485,
+          0.17391304347826086,
+          0.7142857142857143
+        ],
+        "precision_at_5": 0.3333333333333333,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 115
+          }
+        }
+      },
+      "keywords": {
+        "n": 161,
+        "correct": 108,
+        "accuracy": 0.6708074534161491,
+        "balanced": 0.8463768115942029,
+        "matrix": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            0,
+            28,
+            0
+          ],
+          [
+            42,
+            11,
+            62
+          ]
+        ],
+        "macro_average_precision": 0.6287572331050592,
+        "per_class_ap": [
+          0.3,
+          0.717948717948718,
+          0.8683229813664597
+        ],
+        "precision_at_5": 0.6726495726495726,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 108
+          }
+        }
+      },
+      "tfidf": {
+        "n": 161,
+        "correct": 146,
+        "accuracy": 0.906832298136646,
+        "balanced": 0.884472049689441,
+        "matrix": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            2,
+            20,
+            6
+          ],
+          [
+            5,
+            2,
+            108
+          ]
+        ],
+        "macro_average_precision": 0.966003536594051,
+        "per_class_ap": [
+          1.0,
+          0.9086541121011728,
+          0.9893564976809803
+        ],
+        "precision_at_5": 1.0,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 146
+          }
+        }
+      },
+      "dense": {
+        "n": 161,
+        "correct": 127,
+        "accuracy": 0.7888198757763976,
+        "balanced": 0.6853002070393375,
+        "matrix": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            18
+          ],
+          [
+            7,
+            3,
+            105
+          ]
+        ],
+        "macro_average_precision": 0.8472291812532576,
+        "per_class_ap": [
+          0.9907216297825173,
+          0.5856256446115382,
+          0.9653402693657172
+        ],
+        "precision_at_5": 0.8666666666666667,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 127
+          }
+        }
+      },
+      "uce": {
+        "n": 161,
+        "correct": 101,
+        "accuracy": 0.6273291925465838,
+        "balanced": 0.5853117092247527,
+        "matrix": [
+          [
+            17,
+            0,
+            1
+          ],
+          [
+            17,
+            3,
+            8
+          ],
+          [
+            23,
+            11,
+            81
+          ]
+        ],
+        "macro_average_precision": 0.5741748281978194,
+        "per_class_ap": [
+          0.5607108080996724,
+          0.2594616928048714,
+          0.9023519836889142
+        ],
+        "precision_at_5": 0.6,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 101
+          }
+        }
+      },
+      "soft": {
+        "n": 161,
+        "correct": 116,
+        "accuracy": 0.7204968944099379,
+        "balanced": 0.6444099378881988,
+        "matrix": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            17,
+            3,
+            8
+          ],
+          [
+            18,
+            2,
+            95
+          ]
+        ],
+        "macro_average_precision": 0.8515211651626355,
+        "per_class_ap": [
+          0.9835445962896945,
+          0.6101147419152511,
+          0.9609041572829611
+        ],
+        "precision_at_5": 0.8666666666666667,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 116
+          }
+        }
+      },
+      "shuffled": {
+        "n": 161,
+        "correct": 51,
+        "accuracy": 0.3167701863354037,
+        "balanced": 0.31120312859443294,
+        "matrix": [
+          [
+            7,
+            3,
+            8
+          ],
+          [
+            17,
+            6,
+            5
+          ],
+          [
+            55,
+            22,
+            38
+          ]
+        ],
+        "macro_average_precision": 0.39296549864707725,
+        "per_class_ap": [
+          0.2561422291781323,
+          0.204805772235509,
+          0.7179484945275905
+        ],
+        "precision_at_5": 0.4666666666666667,
+        "review_slots": 15,
+        "tasks": {
+          "unseen_sim": {
+            "n": 161,
+            "right": 51
+          }
+        }
+      }
+    },
+    "uce_vs_tfidf": {
+      "only_uce": 5,
+      "only_other": 50,
+      "both": 96,
+      "neither": 10
+    },
+    "uce_vs_dense": {
+      "only_uce": 7,
+      "only_other": 33,
+      "both": 94,
+      "neither": 27
+    }
+  },
+  "no_literal": {
+    "classes": [
+      "grasping error",
+      "orientation deviation",
+      "position deviation"
+    ],
+    "n": 327,
+    "tasks": 6,
+    "active_mean": 12.091743119266056,
+    "unique_concepts": 77,
+    "empty": 0,
+    "methods": {
+      "majority": {
+        "n": 327,
+        "correct": 220,
+        "accuracy": 0.672782874617737,
+        "balanced": 0.3333333333333333,
+        "matrix": [
+          [
+            0,
+            0,
+            79
+          ],
+          [
+            0,
+            0,
+            28
+          ],
+          [
+            0,
+            0,
+            220
+          ]
+        ],
+        "macro_average_precision": 0.3333333333333333,
+        "per_class_ap": [
+          0.2415902140672783,
+          0.0856269113149847,
+          0.672782874617737
+        ],
+        "precision_at_5": 0.3333333333333333,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 69,
+            "right": 56
+          },
+          "PickCubeInBox": {
+            "n": 41,
+            "right": 35
+          },
+          "PullCube": {
+            "n": 47,
+            "right": 30
+          },
+          "PullCubeByTool": {
+            "n": 81,
+            "right": 41
+          },
+          "PushCube": {
+            "n": 44,
+            "right": 27
+          },
+          "StackCube": {
+            "n": 45,
+            "right": 31
+          }
+        }
+      },
+      "keywords": {
+        "n": 327,
+        "correct": 268,
+        "accuracy": 0.8195718654434251,
+        "balanced": 0.8754507096279248,
+        "matrix": [
+          [
+            66,
+            0,
+            13
+          ],
+          [
+            0,
+            28,
+            0
+          ],
+          [
+            31,
+            15,
+            174
+          ]
+        ],
+        "macro_average_precision": 0.7119876032165319,
+        "per_class_ap": [
+          0.6082011300977213,
+          0.6511627906976745,
+          0.8765988888541997
+        ],
+        "precision_at_5": 0.6278534919387411,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 69,
+            "right": 64
+          },
+          "PickCubeInBox": {
+            "n": 41,
+            "right": 23
+          },
+          "PullCube": {
+            "n": 47,
+            "right": 35
+          },
+          "PullCubeByTool": {
+            "n": 81,
+            "right": 69
+          },
+          "PushCube": {
+            "n": 44,
+            "right": 32
+          },
+          "StackCube": {
+            "n": 45,
+            "right": 45
+          }
+        }
+      },
+      "tfidf": {
+        "n": 327,
+        "correct": 298,
+        "accuracy": 0.9113149847094801,
+        "balanced": 0.6624472573839663,
+        "matrix": [
+          [
+            78,
+            0,
+            1
+          ],
+          [
+            8,
+            0,
+            20
+          ],
+          [
+            0,
+            0,
+            220
+          ]
+        ],
+        "macro_average_precision": 0.8839857955776179,
+        "per_class_ap": [
+          0.9902918333005837,
+          0.6647318592420547,
+          0.9969336941902155
+        ],
+        "precision_at_5": 0.7666666666666667,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 69,
+            "right": 60
+          },
+          "PickCubeInBox": {
+            "n": 41,
+            "right": 41
+          },
+          "PullCube": {
+            "n": 47,
+            "right": 46
+          },
+          "PullCubeByTool": {
+            "n": 81,
+            "right": 62
+          },
+          "PushCube": {
+            "n": 44,
+            "right": 44
+          },
+          "StackCube": {
+            "n": 45,
+            "right": 45
+          }
+        }
+      },
+      "dense": {
+        "n": 327,
+        "correct": 297,
+        "accuracy": 0.908256880733945,
+        "balanced": 0.6636363636363637,
+        "matrix": [
+          [
+            79,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            21
+          ],
+          [
+            2,
+            0,
+            218
+          ]
+        ],
+        "macro_average_precision": 0.8246920522826192,
+        "per_class_ap": [
+          0.9899657833192944,
+          0.4958418744972175,
+          0.9882684990313455
+        ],
+        "precision_at_5": 0.7666666666666667,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 69,
+            "right": 59
+          },
+          "PickCubeInBox": {
+            "n": 41,
+            "right": 40
+          },
+          "PullCube": {
+            "n": 47,
+            "right": 47
+          },
+          "PullCubeByTool": {
+            "n": 81,
+            "right": 62
+          },
+          "PushCube": {
+            "n": 44,
+            "right": 44
+          },
+          "StackCube": {
+            "n": 45,
+            "right": 45
+          }
+        }
+      },
+      "uce": {
+        "n": 327,
+        "correct": 200,
+        "accuracy": 0.6116207951070336,
+        "balanced": 0.45446873801304183,
+        "matrix": [
+          [
+            56,
+            8,
+            15
+          ],
+          [
+            22,
+            0,
+            6
+          ],
+          [
+            64,
+            12,
+            144
+          ]
+        ],
+        "macro_average_precision": 0.49144126383659925,
+        "per_class_ap": [
+          0.47880524365172045,
+          0.08761676018101093,
+          0.9079017876770664
+        ],
+        "precision_at_5": 0.6037037037037036,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 69,
+            "right": 49
+          },
+          "PickCubeInBox": {
+            "n": 41,
+            "right": 22
+          },
+          "PullCube": {
+            "n": 47,
+            "right": 29
+          },
+          "PullCubeByTool": {
+            "n": 81,
+            "right": 38
+          },
+          "PushCube": {
+            "n": 44,
+            "right": 31
+          },
+          "StackCube": {
+            "n": 45,
+            "right": 31
+          }
+        }
+      },
+      "soft": {
+        "n": 327,
+        "correct": 295,
+        "accuracy": 0.9021406727828746,
+        "balanced": 0.6863663762397939,
+        "matrix": [
+          [
+            77,
+            0,
+            2
+          ],
+          [
+            12,
+            3,
+            13
+          ],
+          [
+            5,
+            0,
+            215
+          ]
+        ],
+        "macro_average_precision": 0.7330706486019093,
+        "per_class_ap": [
+          0.8799581424489537,
+          0.34389002709735056,
+          0.975363776259424
+        ],
+        "precision_at_5": 0.7333333333333333,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 69,
+            "right": 59
+          },
+          "PickCubeInBox": {
+            "n": 41,
+            "right": 41
+          },
+          "PullCube": {
+            "n": 47,
+            "right": 46
+          },
+          "PullCubeByTool": {
+            "n": 81,
+            "right": 62
+          },
+          "PushCube": {
+            "n": 44,
+            "right": 42
+          },
+          "StackCube": {
+            "n": 45,
+            "right": 45
+          }
+        }
+      },
+      "shuffled": {
+        "n": 327,
+        "correct": 124,
+        "accuracy": 0.37920489296636084,
+        "balanced": 0.2681516795440846,
+        "matrix": [
+          [
+            22,
+            23,
+            34
+          ],
+          [
+            3,
+            2,
+            23
+          ],
+          [
+            68,
+            52,
+            100
+          ]
+        ],
+        "macro_average_precision": 0.33169034664533487,
+        "per_class_ap": [
+          0.2537589555564334,
+          0.06423755107103493,
+          0.6770745333085362
+        ],
+        "precision_at_5": 0.32222222222222224,
+        "review_slots": 90,
+        "tasks": {
+          "InsertCylinder": {
+            "n": 69,
+            "right": 22
+          },
+          "PickCubeInBox": {
+            "n": 41,
+            "right": 12
+          },
+          "PullCube": {
+            "n": 47,
+            "right": 10
+          },
+          "PullCubeByTool": {
+            "n": 81,
+            "right": 41
+          },
+          "PushCube": {
+            "n": 44,
+            "right": 21
+          },
+          "StackCube": {
+            "n": 45,
+            "right": 18
+          }
+        }
+      }
+    },
+    "uce_vs_tfidf": {
+      "only_uce": 1,
+      "only_other": 99,
+      "both": 199,
+      "neither": 28
+    },
+    "uce_vs_dense": {
+      "only_uce": 0,
+      "only_other": 97,
+      "both": 200,
+      "neither": 30
+    }
+  }
+}

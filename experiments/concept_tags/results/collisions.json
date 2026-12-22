@@ -1,0 +1,38 @@
+{
+  "realworld": {
+    "n": 480,
+    "distinct_texts": 480,
+    "tag_sets": 367,
+    "mixed_sets": 16,
+    "mixed_sets_spanning_multiple_groups": 6,
+    "notes_in_mixed_sets": 89,
+    "least_mistakes_single_tagset_mapping": 35
+  },
+  "sim": {
+    "n": 161,
+    "distinct_texts": 161,
+    "tag_sets": 161,
+    "mixed_sets": 0,
+    "mixed_sets_spanning_multiple_groups": 0,
+    "notes_in_mixed_sets": 0,
+    "least_mistakes_single_tagset_mapping": 0
+  },
+  "vifailback": {
+    "n": 262,
+    "distinct_texts": 262,
+    "tag_sets": 254,
+    "mixed_sets": 1,
+    "mixed_sets_spanning_multiple_groups": 0,
+    "notes_in_mixed_sets": 2,
+    "least_mistakes_single_tagset_mapping": 1
+  },
+  "guardian": {
+    "n": 125,
+    "distinct_texts": 121,
+    "tag_sets": 119,
+    "mixed_sets": 6,
+    "mixed_sets_spanning_multiple_groups": 0,
+    "notes_in_mixed_sets": 12,
+    "least_mistakes_single_tagset_mapping": 6
+  }
+}

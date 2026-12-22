@@ -2,6 +2,10 @@
 
 [Run Inspect](INSPECT.md) · [Experiments](experiments/) · [Research agenda](RESEARCH.md) · [Back to the toolkit](README.md)
 
+## Can a picture tag tell us whether a pickup worked?
+
+[Two SO-101 wrist pictures had identical tags](experiments/concept_tags/) even though one showed the pen in the gripper and the other showed it outside. On 44 final pictures, a classifier using on/off tags agreed with 30 recorded outcomes. Tiny color thumbnails agreed with 42. This was one familiar setup. Keep the pictures available for review.
+
 ## When does a robot’s attempt end?
 
 [We traced 100 exported attempts back to their original evaluations](experiments/review_endpoints/). Frame numbers and gripper readings matched, yet including the time after the reviewed stop changed six gripper flags in 50 marker attempts. None changed in 50 nut placements. Keep the reviewed stopping point with each attempt when exporting data.

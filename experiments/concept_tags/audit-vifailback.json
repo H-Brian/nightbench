@@ -1,0 +1,41 @@
+{
+  "qa_rows": 5710,
+  "type_rows": 445,
+  "reason_rows": 432,
+  "paired_labels": {
+    "gripper 6d-pose": 290,
+    "gripper state": 81,
+    "task planning": 52,
+    "human intervention": 3
+  },
+  "before": {
+    "rows": 426,
+    "distinct": 272,
+    "repeated_keys": 44,
+    "mixed_keys": 1,
+    "mixed_rows": 9
+  },
+  "after": {
+    "rows": 426,
+    "distinct": 266,
+    "repeated_keys": 49,
+    "mixed_keys": 1,
+    "mixed_rows": 9
+  },
+  "unambiguous_unique": 271,
+  "masked_eligible": {
+    "rows": 268,
+    "distinct": 262,
+    "repeated_keys": 6,
+    "mixed_keys": 0,
+    "mixed_rows": 0
+  },
+  "labels": {
+    "gripper 6d-pose": 155,
+    "gripper state": 62,
+    "task planning": 45
+  },
+  "tasks": 26,
+  "groups": 21,
+  "final": 262
+}

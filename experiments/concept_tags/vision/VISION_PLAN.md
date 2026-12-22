@@ -1,0 +1,7 @@
+# Can concept tags distinguish a successful pickup from a failed one?
+
+This pilot follows Nightbench's existing review_timing protocol on a single real pen pickup dataset with public reward labels. It uses one final wrist image per episode. Compare the UCE binary default, continuous scores for its top 128, the same 768-dimensional dense visual input and raw RGB resized to 24×24. Freeze the feature models. For each representation, normalize each row, average the reference rows of each class and normalize those two centroids. Assign each test image to the closer centroid by cosine similarity. Count ties as misses. Also report tie-aware pairwise AUC. Repeat on the first frame to check for shortcuts.
+
+Use the first six files for reference, the last six for testing. Keep only the 88 autonomous pen pickups. These are known recordings from an earlier experiment. The split and comparison are fixed locally before held-out scoring, not a public preregistration.
+
+Exploratory secondary check chosen after seeing top activations on the first three reference examples. Count pen tag 42289, then either that or 10520 (writing instruments), among successful and failed test episodes and eight toy-task controls. Toy episodes occur in earlier files. Task labels identify the intended object, not what is actually visible in a frame. This is a check on task association, not a test with object bounding boxes.

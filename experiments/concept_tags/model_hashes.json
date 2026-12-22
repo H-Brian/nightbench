@@ -1,0 +1,23 @@
+{
+  "MODEL_CARD.md": "b40c70198e5b3bae4b582d1405aeac0747cff221b73edeaa8e882e0b4887a361",
+  "README.md": "cb338be5762e59e078508bde577e030df43046681f3763a1618b4f2e772fe042",
+  "_model.py": "41a21a3e83353be4bb5cbc35394076fedaa64e9d7aa53c0ffa3eb214418bfd15",
+  "categories.json": "c0e315f69ba132f269b252513210d893cb856232e74e3d43d1b57e2f42e26823",
+  "concept_metadata.py": "81ff5e47e4eb521a59283a3ca7987f484bcf9cf3e1901b9494483d58795fd87f",
+  "config.json": "0afe4df71068609df746586fa0506ed0f3a5bd1405c260ef58484aebe543ae24",
+  "encoder.safetensors": "507cae4b1a87e2977cfe16a42b7dfdf7382a9e9a87dd41218ff01746d6b41199",
+  "example_outputs.json": "f591836a15ec51e742817f1f884ba1df6881be1fe882c2c8c4bdcc999784c41f",
+  "fidelities.csv": "f94a34d21da8353c80efd22eb2607fd07ed934f69bd8112b54a6cae3f2df75e0",
+  "fidelities.json": "7a1f81deb3769c60744b6fbaaa33cb9a4f9779768bbe2df0aee69ceb1b76e899",
+  "gemma_embedder/config.json": "56e5c13095a2893237a73c0dbcb85390aad49dec5a057349e9add60621cb2850",
+  "gemma_embedder/model.safetensors": "6ea747ffa2874be5a2143e5a8947d950efde1cf9c506ffc8812c859618615759",
+  "gemma_embedder/tokenizer.json": "4d777ef5bdc1aa36227abdfb77c3e49e7b9c892d16e1b6bda41c393504828be4",
+  "gemma_embedder/tokenizer.model": "e594c8a90eb08d8bda498ff4747977dc827ae0c3c56b5c0d41a605a22d02ef03",
+  "gemma_embedder/tokenizer_config.json": "da75e6d7b70664992ad75e35a89a9a4cc4638f003546454b2743f5f5c34ee77c",
+  "labels.csv": "31dcdc4d261a8f541be4f38b041471cc973e4e5823c2f90fad8eb8e7ceb5f84e",
+  "package_provenance.json": "e9c1a9d6fcd02b7b2a5fd5f8d25f422ecd57e2f31e202201ded16b235f93e173",
+  "prevalences.npz": "ffebb99b1bb652dbf77eb117ab5756922d862a26984847fd91ff7cbba2dc9a42",
+  "previous_ids.csv": "e7ce17ce0f2ba6f19939a0d90d9c2b87457b38999630f9027219e066209200bd",
+  "requirements.txt": "9ae649d3fe4f7d761633425e0e282f5c65329398f8ed89e97a0cfbf5a0713561",
+  "uce_gemma.py": "efc9349a80e887b31987e2b4ec8109f94cba0e228579197619068a157bf7ea0e"
+}

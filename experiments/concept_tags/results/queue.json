@@ -1,0 +1,262 @@
+{
+  "real": {
+    "summary": {
+      "total": 480,
+      "errors": 55,
+      "inspect": 48,
+      "caught": 21,
+      "unseen_vocabulary": 0,
+      "random_expected": 5.5
+    },
+    "by_group": {
+      "InsertCylinder": {
+        "total": 100,
+        "errors": 15,
+        "inspect": 10,
+        "caught": 7,
+        "unseen_vocabulary": 0,
+        "random_expected": 1.5
+      },
+      "PickCubeInBox": {
+        "total": 60,
+        "errors": 0,
+        "inspect": 6,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "PullCube": {
+        "total": 60,
+        "errors": 0,
+        "inspect": 6,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "PullCubeByTool": {
+        "total": 140,
+        "errors": 40,
+        "inspect": 14,
+        "caught": 14,
+        "unseen_vocabulary": 0,
+        "random_expected": 4.0
+      },
+      "PushCube": {
+        "total": 60,
+        "errors": 0,
+        "inspect": 6,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "StackCube": {
+        "total": 60,
+        "errors": 0,
+        "inspect": 6,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      }
+    }
+  },
+  "sim": {
+    "summary": {
+      "total": 161,
+      "errors": 23,
+      "inspect": 17,
+      "caught": 12,
+      "unseen_vocabulary": 0,
+      "random_expected": 2.4285714285714284
+    },
+    "by_group": {
+      "unseen_sim": {
+        "total": 161,
+        "errors": 23,
+        "inspect": 17,
+        "caught": 12,
+        "unseen_vocabulary": 0,
+        "random_expected": 2.4285714285714284
+      }
+    }
+  },
+  "second": {
+    "summary": {
+      "total": 262,
+      "errors": 8,
+      "inspect": 40,
+      "caught": 6,
+      "unseen_vocabulary": 0,
+      "random_expected": 1.0892522080602578
+    },
+    "by_group": {
+      "grab_socket_unplug_charger": {
+        "total": 14,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "lift_lid_and_place_cube": {
+        "total": 12,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "pick_marker_draw_cross": {
+        "total": 24,
+        "errors": 3,
+        "inspect": 3,
+        "caught": 2,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.375
+      },
+      "pick_mouse_place_laptop": {
+        "total": 11,
+        "errors": 1,
+        "inspect": 2,
+        "caught": 1,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.18181818181818182
+      },
+      "pick_object_place_left_box": {
+        "total": 9,
+        "errors": 0,
+        "inspect": 1,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "pick_orange_block_place_into_microwave": {
+        "total": 11,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "pick_pen_transfer_plate": {
+        "total": 12,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "pick_pepsi_transfer_place_plate": {
+        "total": 19,
+        "errors": 1,
+        "inspect": 2,
+        "caught": 1,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.10526315789473684
+      },
+      "pick_place_chem": {
+        "total": 14,
+        "errors": 1,
+        "inspect": 2,
+        "caught": 1,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.14285714285714285
+      },
+      "pick_plate_from_drawer_put_pink_cube": {
+        "total": 12,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "pick_tape_thread_marker": {
+        "total": 11,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "place_block_into_drawer": {
+        "total": 2,
+        "errors": 0,
+        "inspect": 1,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "place_spoon_drawer_push": {
+        "total": 12,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "pour_sausage_into_pot": {
+        "total": 5,
+        "errors": 0,
+        "inspect": 1,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "pour_water_transparent_cup": {
+        "total": 21,
+        "errors": 0,
+        "inspect": 3,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "pull_bottom_drawer_put_can": {
+        "total": 17,
+        "errors": 1,
+        "inspect": 2,
+        "caught": 1,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.11764705882352941
+      },
+      "pull_top_drawer_put_controller": {
+        "total": 12,
+        "errors": 1,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.16666666666666666
+      },
+      "put_doll_pink_plate_stapler_purple_plate": {
+        "total": 14,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "put_mouse_basket_from_tray": {
+        "total": 12,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "stack_cup_cola": {
+        "total": 7,
+        "errors": 0,
+        "inspect": 1,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      },
+      "stack_three_color_cubes": {
+        "total": 11,
+        "errors": 0,
+        "inspect": 2,
+        "caught": 0,
+        "unseen_vocabulary": 0,
+        "random_expected": 0.0
+      }
+    }
+  }
+}

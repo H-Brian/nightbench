@@ -1,0 +1,1598 @@
+{
+  "reference_n": 44,
+  "reference_successes": 23,
+  "test_n": 44,
+  "test_successes": 21,
+  "views": {
+    "end": {
+      "binary_detail": {
+        "unique_images": 88,
+        "active_ids": 33,
+        "always_active_ids": 0,
+        "blank_count": 0,
+        "unique_binary_vectors": 48,
+        "median_count": 4.0,
+        "frequent_ids": [
+          [
+            37564,
+            84
+          ],
+          [
+            41030,
+            62
+          ],
+          [
+            42289,
+            61
+          ],
+          [
+            9288,
+            27
+          ],
+          [
+            10520,
+            25
+          ],
+          [
+            58658,
+            14
+          ],
+          [
+            37607,
+            11
+          ],
+          [
+            38521,
+            10
+          ],
+          [
+            1143,
+            8
+          ],
+          [
+            38435,
+            8
+          ]
+        ]
+      },
+      "held_out_binary_collisions": {
+        "unique_binary_vectors": 26,
+        "vectors_with_both_outcomes": 2,
+        "episodes_with_both_outcomes": 12,
+        "minimum_misses_using_binary_only": 4
+      },
+      "performance": {
+        "rgb24": {
+          "correct": 42,
+          "false_success": 0,
+          "false_failure": 2,
+          "tied": 0,
+          "pairwise_auc": 0.993789
+        },
+        "dense": {
+          "correct": 41,
+          "false_success": 0,
+          "false_failure": 3,
+          "tied": 0,
+          "pairwise_auc": 0.993789
+        },
+        "uce_binary": {
+          "correct": 30,
+          "false_success": 10,
+          "false_failure": 4,
+          "tied": 0,
+          "pairwise_auc": 0.818841
+        },
+        "uce_continuous": {
+          "correct": 37,
+          "false_success": 3,
+          "false_failure": 4,
+          "tied": 0,
+          "pairwise_auc": 0.935818
+        }
+      },
+      "exploratory_tag_counts": {
+        "42289": {
+          "success_21": 18,
+          "failure_23": 11,
+          "toy_8": 0
+        },
+        "42289_10520": {
+          "success_21": 18,
+          "failure_23": 11,
+          "toy_8": 0
+        }
+      },
+      "held_out": [
+        {
+          "episode": 57,
+          "success": 1,
+          "active_ids": [
+            9288,
+            10520,
+            37564,
+            38521,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.029547533682,
+            "dense": 0.053878124596,
+            "uce_binary": 0.181312726516,
+            "uce_continuous": 0.2559648992
+          }
+        },
+        {
+          "episode": 58,
+          "success": 0,
+          "active_ids": [
+            9288,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.041876846408,
+            "dense": -0.016563226803,
+            "uce_binary": 0.138838820684,
+            "uce_continuous": -0.00899719773
+          }
+        },
+        {
+          "episode": 59,
+          "success": 1,
+          "active_ids": [
+            9288,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.009736387945,
+            "dense": 0.023451565195,
+            "uce_binary": 0.138838820684,
+            "uce_continuous": 0.138556004656
+          }
+        },
+        {
+          "episode": 60,
+          "success": 1,
+          "active_ids": [
+            9288,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.040445876629,
+            "dense": 0.021117239321,
+            "uce_binary": 0.138838820684,
+            "uce_continuous": 0.112145260646
+          }
+        },
+        {
+          "episode": 61,
+          "success": 1,
+          "active_ids": [
+            1143,
+            10520,
+            37564,
+            38521,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.042023773747,
+            "dense": 0.041504204828,
+            "uce_binary": 0.136349706297,
+            "uce_continuous": 0.237185170825
+          }
+        },
+        {
+          "episode": 62,
+          "success": 1,
+          "active_ids": [
+            10520,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.018133248073,
+            "dense": 0.04009547517,
+            "uce_binary": 0.13093026338,
+            "uce_continuous": 0.233299054964
+          }
+        },
+        {
+          "episode": 63,
+          "success": 1,
+          "active_ids": [
+            10520,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.001799195158,
+            "dense": 0.027950801153,
+            "uce_binary": 0.13093026338,
+            "uce_continuous": 0.127777332337
+          }
+        },
+        {
+          "episode": 64,
+          "success": 0,
+          "active_ids": [
+            37564
+          ],
+          "scores": {
+            "rgb24": -0.024350636631,
+            "dense": -0.039423336159,
+            "uce_binary": -0.187467126086,
+            "uce_continuous": -0.229132760212
+          }
+        },
+        {
+          "episode": 65,
+          "success": 1,
+          "active_ids": [
+            1143,
+            10520,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.034793789289,
+            "dense": 0.054115634183,
+            "uce_binary": 0.130658752621,
+            "uce_continuous": 0.280198878737
+          }
+        },
+        {
+          "episode": 66,
+          "success": 0,
+          "active_ids": [
+            7086,
+            37564,
+            38521,
+            41030
+          ],
+          "scores": {
+            "rgb24": -0.00853008666,
+            "dense": -0.00476571485,
+            "uce_binary": 0.025363852799,
+            "uce_continuous": 0.085419568771
+          }
+        },
+        {
+          "episode": 67,
+          "success": 1,
+          "active_ids": [
+            1143,
+            10520,
+            13946,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.03924118627,
+            "dense": 0.050753444963,
+            "uce_binary": 0.142377312562,
+            "uce_continuous": 0.214399371269
+          }
+        },
+        {
+          "episode": 68,
+          "success": 1,
+          "active_ids": [
+            9288,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.042857572581,
+            "dense": 0.007007196886,
+            "uce_binary": 0.138838820684,
+            "uce_continuous": -0.028478217399
+          }
+        },
+        {
+          "episode": 69,
+          "success": 0,
+          "active_ids": [
+            38435,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.028227472822,
+            "dense": -0.083230516389,
+            "uce_binary": -0.248016401978,
+            "uce_continuous": -0.352350589963
+          }
+        },
+        {
+          "episode": 70,
+          "success": 1,
+          "active_ids": [
+            37564,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.018114047662,
+            "dense": 0.024908764121,
+            "uce_binary": -0.028179109922,
+            "uce_continuous": 0.125675661673
+          }
+        },
+        {
+          "episode": 71,
+          "success": 0,
+          "active_ids": [
+            9288,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.023470007242,
+            "dense": -0.029523322161,
+            "uce_binary": 0.138838820684,
+            "uce_continuous": -0.04666337312
+          }
+        },
+        {
+          "episode": 72,
+          "success": 0,
+          "active_ids": [
+            37564,
+            37607,
+            38435,
+            58347,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.024201005491,
+            "dense": -0.06729127733,
+            "uce_binary": -0.339385808099,
+            "uce_continuous": -0.386396901472
+          }
+        },
+        {
+          "episode": 73,
+          "success": 0,
+          "active_ids": [
+            26,
+            9288,
+            37564,
+            41030
+          ],
+          "scores": {
+            "rgb24": -0.022394097919,
+            "dense": -0.029078751868,
+            "uce_binary": 0.065030897355,
+            "uce_continuous": -0.111433682653
+          }
+        },
+        {
+          "episode": 74,
+          "success": 1,
+          "active_ids": [
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.035987315604,
+            "dense": 0.020580521032,
+            "uce_binary": 0.079235469296,
+            "uce_continuous": 0.112277805194
+          }
+        },
+        {
+          "episode": 75,
+          "success": 0,
+          "active_ids": [
+            37607,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.030155257276,
+            "dense": -0.070293775022,
+            "uce_binary": -0.319918499244,
+            "uce_continuous": -0.384229150772
+          }
+        },
+        {
+          "episode": 76,
+          "success": 1,
+          "active_ids": [
+            10520,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.030037361192,
+            "dense": 0.053943609466,
+            "uce_binary": 0.13093026338,
+            "uce_continuous": 0.258878775547
+          }
+        },
+        {
+          "episode": 77,
+          "success": 1,
+          "active_ids": [
+            37564,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.022480424389,
+            "dense": 0.006008850597,
+            "uce_binary": -0.028179109922,
+            "uce_continuous": -0.150347602597
+          }
+        },
+        {
+          "episode": 78,
+          "success": 1,
+          "active_ids": [
+            9288,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.035089968887,
+            "dense": 0.035523859329,
+            "uce_binary": 0.138838820684,
+            "uce_continuous": 0.230456616357
+          }
+        },
+        {
+          "episode": 79,
+          "success": 0,
+          "active_ids": [
+            37607,
+            38435,
+            58347,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.031809646434,
+            "dense": -0.074146190832,
+            "uce_binary": -0.285711305711,
+            "uce_continuous": -0.326654688644
+          }
+        },
+        {
+          "episode": 80,
+          "success": 1,
+          "active_ids": [
+            9288,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.0141506595,
+            "dense": -0.005755877119,
+            "uce_binary": 0.138838820684,
+            "uce_continuous": -0.101247088273
+          }
+        },
+        {
+          "episode": 81,
+          "success": 1,
+          "active_ids": [
+            13946,
+            37564,
+            42289,
+            43183
+          ],
+          "scores": {
+            "rgb24": 0.01860221474,
+            "dense": 0.017400880586,
+            "uce_binary": -0.020088615489,
+            "uce_continuous": -0.059905316264
+          }
+        },
+        {
+          "episode": 82,
+          "success": 1,
+          "active_ids": [
+            1143,
+            10520,
+            13946,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.019403061361,
+            "dense": 0.056546732672,
+            "uce_binary": 0.142377312562,
+            "uce_continuous": 0.243288403356
+          }
+        },
+        {
+          "episode": 83,
+          "success": 0,
+          "active_ids": [
+            37564
+          ],
+          "scores": {
+            "rgb24": -0.036373204908,
+            "dense": -0.0602827977,
+            "uce_binary": -0.187467126086,
+            "uce_continuous": -0.324288978491
+          }
+        },
+        {
+          "episode": 84,
+          "success": 0,
+          "active_ids": [
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.015392662027,
+            "dense": -0.017256589005,
+            "uce_binary": 0.079235469296,
+            "uce_continuous": 0.016480441734
+          }
+        },
+        {
+          "episode": 85,
+          "success": 0,
+          "active_ids": [
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.01440755538,
+            "dense": -0.01463823023,
+            "uce_binary": -0.150414601201,
+            "uce_continuous": -0.197130725732
+          }
+        },
+        {
+          "episode": 86,
+          "success": 0,
+          "active_ids": [
+            9288,
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.026130215919,
+            "dense": -0.045347532703,
+            "uce_binary": -0.060043974347,
+            "uce_continuous": -0.270768022539
+          }
+        },
+        {
+          "episode": 87,
+          "success": 0,
+          "active_ids": [
+            37564,
+            41030,
+            42289,
+            43183
+          ],
+          "scores": {
+            "rgb24": -0.039049659274,
+            "dense": -0.034771653392,
+            "uce_binary": 0.040161996511,
+            "uce_continuous": -0.151152083096
+          }
+        },
+        {
+          "episode": 88,
+          "success": 0,
+          "active_ids": [
+            38435,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.028455003714,
+            "dense": -0.073462828891,
+            "uce_binary": -0.248016401978,
+            "uce_continuous": -0.349422904643
+          }
+        },
+        {
+          "episode": 89,
+          "success": 1,
+          "active_ids": [
+            9288,
+            11257,
+            37564,
+            41030
+          ],
+          "scores": {
+            "rgb24": 0.002304609251,
+            "dense": -0.013304862311,
+            "uce_binary": 0.065030897355,
+            "uce_continuous": 0.021531061705
+          }
+        },
+        {
+          "episode": 90,
+          "success": 0,
+          "active_ids": [
+            37564,
+            38435,
+            42289,
+            43183
+          ],
+          "scores": {
+            "rgb24": -0.029272891374,
+            "dense": -0.056802869931,
+            "uce_binary": -0.107878337962,
+            "uce_continuous": -0.318603183491
+          }
+        },
+        {
+          "episode": 91,
+          "success": 1,
+          "active_ids": [
+            9288,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.03713378465,
+            "dense": 0.020268480333,
+            "uce_binary": 0.138838820684,
+            "uce_continuous": 0.088875706152
+          }
+        },
+        {
+          "episode": 92,
+          "success": 1,
+          "active_ids": [
+            7805,
+            9288,
+            37564,
+            38521,
+            41030
+          ],
+          "scores": {
+            "rgb24": 0.007081349737,
+            "dense": 0.012186004407,
+            "uce_binary": 0.076870269925,
+            "uce_continuous": 0.078248391303
+          }
+        },
+        {
+          "episode": 93,
+          "success": 1,
+          "active_ids": [
+            37564,
+            39560,
+            41030
+          ],
+          "scores": {
+            "rgb24": -0.015723561037,
+            "dense": -0.01151918581,
+            "uce_binary": -0.005990579509,
+            "uce_continuous": 0.004073858329
+          }
+        },
+        {
+          "episode": 94,
+          "success": 0,
+          "active_ids": [
+            37564,
+            38521,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.020048687009,
+            "dense": -0.031529529648,
+            "uce_binary": 0.089532606436,
+            "uce_continuous": -0.006839704919
+          }
+        },
+        {
+          "episode": 95,
+          "success": 0,
+          "active_ids": [
+            37564
+          ],
+          "scores": {
+            "rgb24": -0.02335353212,
+            "dense": -0.045461618338,
+            "uce_binary": -0.187467126086,
+            "uce_continuous": -0.156373846452
+          }
+        },
+        {
+          "episode": 96,
+          "success": 0,
+          "active_ids": [
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.035576426826,
+            "dense": -0.038947266771,
+            "uce_binary": 0.079235469296,
+            "uce_continuous": -0.156044552907
+          }
+        },
+        {
+          "episode": 97,
+          "success": 0,
+          "active_ids": [
+            9288,
+            37564,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.029447841182,
+            "dense": -0.018453892033,
+            "uce_binary": 0.138838820684,
+            "uce_continuous": 0.055569264739
+          }
+        },
+        {
+          "episode": 98,
+          "success": 0,
+          "active_ids": [
+            37564,
+            38521,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.02864198647,
+            "dense": -0.016519736406,
+            "uce_binary": 0.089532606436,
+            "uce_continuous": -0.102799742934
+          }
+        },
+        {
+          "episode": 99,
+          "success": 0,
+          "active_ids": [
+            37564,
+            41030
+          ],
+          "scores": {
+            "rgb24": -0.030110217676,
+            "dense": -0.056375750413,
+            "uce_binary": -0.00733693153,
+            "uce_continuous": -0.18034345281
+          }
+        },
+        {
+          "episode": 100,
+          "success": 0,
+          "active_ids": [
+            37504,
+            37564,
+            37904,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.017474511641,
+            "dense": -0.028671554652,
+            "uce_binary": -0.226283148324,
+            "uce_continuous": -0.196232681489
+          }
+        }
+      ]
+    },
+    "start": {
+      "binary_detail": {
+        "unique_images": 88,
+        "active_ids": 34,
+        "always_active_ids": 0,
+        "blank_count": 0,
+        "unique_binary_vectors": 68,
+        "median_count": 4.0,
+        "frequent_ids": [
+          [
+            37564,
+            70
+          ],
+          [
+            37607,
+            56
+          ],
+          [
+            42289,
+            50
+          ],
+          [
+            58658,
+            25
+          ],
+          [
+            7346,
+            18
+          ],
+          [
+            41030,
+            15
+          ],
+          [
+            43183,
+            13
+          ],
+          [
+            37904,
+            11
+          ],
+          [
+            38435,
+            11
+          ],
+          [
+            4864,
+            9
+          ]
+        ]
+      },
+      "held_out_binary_collisions": {
+        "unique_binary_vectors": 35,
+        "vectors_with_both_outcomes": 5,
+        "episodes_with_both_outcomes": 12,
+        "minimum_misses_using_binary_only": 5
+      },
+      "performance": {
+        "rgb24": {
+          "correct": 18,
+          "false_success": 20,
+          "false_failure": 6,
+          "tied": 0,
+          "pairwise_auc": 0.436853
+        },
+        "dense": {
+          "correct": 23,
+          "false_success": 19,
+          "false_failure": 2,
+          "tied": 0,
+          "pairwise_auc": 0.621118
+        },
+        "uce_binary": {
+          "correct": 28,
+          "false_success": 14,
+          "false_failure": 2,
+          "tied": 0,
+          "pairwise_auc": 0.638716
+        },
+        "uce_continuous": {
+          "correct": 25,
+          "false_success": 17,
+          "false_failure": 2,
+          "tied": 0,
+          "pairwise_auc": 0.534161
+        }
+      },
+      "exploratory_tag_counts": {
+        "42289": {
+          "success_21": 9,
+          "failure_23": 13,
+          "toy_8": 0
+        },
+        "42289_10520": {
+          "success_21": 9,
+          "failure_23": 13,
+          "toy_8": 0
+        }
+      },
+      "held_out": [
+        {
+          "episode": 57,
+          "success": 1,
+          "active_ids": [
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.000156032172,
+            "dense": -0.003756038429,
+            "uce_binary": 0.051141903511,
+            "uce_continuous": -0.004627675758
+          }
+        },
+        {
+          "episode": 58,
+          "success": 0,
+          "active_ids": [
+            7346,
+            37607
+          ],
+          "scores": {
+            "rgb24": 0.002857917254,
+            "dense": -0.001728205118,
+            "uce_binary": 0.219103795579,
+            "uce_continuous": 0.035448221143
+          }
+        },
+        {
+          "episode": 59,
+          "success": 1,
+          "active_ids": [
+            7346,
+            37564,
+            37607,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.002386545435,
+            "dense": 0.0198527428,
+            "uce_binary": 0.140360139287,
+            "uce_continuous": 0.076449453983
+          }
+        },
+        {
+          "episode": 60,
+          "success": 1,
+          "active_ids": [
+            37607
+          ],
+          "scores": {
+            "rgb24": -0.001845899084,
+            "dense": 0.015641737376,
+            "uce_binary": 0.124470579684,
+            "uce_continuous": 0.044139380001
+          }
+        },
+        {
+          "episode": 61,
+          "success": 1,
+          "active_ids": [
+            16,
+            37607,
+            58347
+          ],
+          "scores": {
+            "rgb24": -0.002732683269,
+            "dense": 0.000544651925,
+            "uce_binary": 0.121117139297,
+            "uce_continuous": 0.008791802269
+          }
+        },
+        {
+          "episode": 62,
+          "success": 1,
+          "active_ids": [
+            37564,
+            37607,
+            38435,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.003615832805,
+            "dense": 0.002327364465,
+            "uce_binary": 0.033565896614,
+            "uce_continuous": 0.040987808947
+          }
+        },
+        {
+          "episode": 63,
+          "success": 1,
+          "active_ids": [
+            7431,
+            9288,
+            10520,
+            37564,
+            37904,
+            39779,
+            41030,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.004308098565,
+            "dense": -0.002487778061,
+            "uce_binary": -0.063378936687,
+            "uce_continuous": -0.008685530992
+          }
+        },
+        {
+          "episode": 64,
+          "success": 0,
+          "active_ids": [
+            9288,
+            37564,
+            37904,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.007684494431,
+            "dense": 0.013255545877,
+            "uce_binary": 0.051693464701,
+            "uce_continuous": 0.081968516573
+          }
+        },
+        {
+          "episode": 65,
+          "success": 1,
+          "active_ids": [
+            7346,
+            13946,
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.002699650956,
+            "dense": 0.006876835209,
+            "uce_binary": 0.108345817502,
+            "uce_continuous": 0.038768850784
+          }
+        },
+        {
+          "episode": 66,
+          "success": 0,
+          "active_ids": [
+            37607
+          ],
+          "scores": {
+            "rgb24": 0.00292113222,
+            "dense": 0.000203230117,
+            "uce_binary": 0.124470579684,
+            "uce_continuous": 0.048934981867
+          }
+        },
+        {
+          "episode": 67,
+          "success": 1,
+          "active_ids": [
+            37564,
+            37607,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.002898086415,
+            "dense": 0.015950644708,
+            "uce_binary": 0.05503955113,
+            "uce_continuous": 0.078510451214
+          }
+        },
+        {
+          "episode": 68,
+          "success": 1,
+          "active_ids": [
+            37564,
+            37607,
+            42289,
+            43183
+          ],
+          "scores": {
+            "rgb24": 0.001535774592,
+            "dense": 0.013519598148,
+            "uce_binary": 0.026301760665,
+            "uce_continuous": 0.036688773202
+          }
+        },
+        {
+          "episode": 69,
+          "success": 0,
+          "active_ids": [
+            37564,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.001472150192,
+            "dense": -0.002636143524,
+            "uce_binary": -0.025378206914,
+            "uce_continuous": -0.044018262024
+          }
+        },
+        {
+          "episode": 70,
+          "success": 1,
+          "active_ids": [
+            37565,
+            38435,
+            38850,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.004927788846,
+            "dense": 0.007541601377,
+            "uce_binary": -0.067888750761,
+            "uce_continuous": 0.014158295453
+          }
+        },
+        {
+          "episode": 71,
+          "success": 0,
+          "active_ids": [
+            13946,
+            37564,
+            37904,
+            42289,
+            43183
+          ],
+          "scores": {
+            "rgb24": 0.004604153485,
+            "dense": 0.006959677761,
+            "uce_binary": -0.001619185974,
+            "uce_continuous": 0.030209288858
+          }
+        },
+        {
+          "episode": 72,
+          "success": 0,
+          "active_ids": [
+            37607,
+            38435,
+            58658
+          ],
+          "scores": {
+            "rgb24": 2.7050908e-05,
+            "dense": 0.000587817164,
+            "uce_binary": -0.006528054367,
+            "uce_continuous": -0.002876161731
+          }
+        },
+        {
+          "episode": 73,
+          "success": 0,
+          "active_ids": [
+            7346,
+            37564,
+            37607,
+            37904,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.00584813968,
+            "dense": 0.023989848482,
+            "uce_binary": 0.170239667447,
+            "uce_continuous": 0.124603521063
+          }
+        },
+        {
+          "episode": 74,
+          "success": 1,
+          "active_ids": [
+            7346,
+            37504,
+            37607
+          ],
+          "scores": {
+            "rgb24": 0.002715525767,
+            "dense": 0.027802863775,
+            "uce_binary": 0.178897499959,
+            "uce_continuous": 0.135187053475
+          }
+        },
+        {
+          "episode": 75,
+          "success": 0,
+          "active_ids": [
+            37564,
+            37607,
+            40252,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.003845279652,
+            "dense": 0.01889519323,
+            "uce_binary": 0.047665649491,
+            "uce_continuous": 0.092671485197
+          }
+        },
+        {
+          "episode": 76,
+          "success": 1,
+          "active_ids": [
+            4864,
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.003366916721,
+            "dense": 0.015123510096,
+            "uce_binary": 0.091935802665,
+            "uce_continuous": 0.056323776198
+          }
+        },
+        {
+          "episode": 77,
+          "success": 1,
+          "active_ids": [
+            4864,
+            7346,
+            37564,
+            37607,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.00466289908,
+            "dense": 0.019053657315,
+            "uce_binary": 0.168157458723,
+            "uce_continuous": 0.090993372516
+          }
+        },
+        {
+          "episode": 78,
+          "success": 1,
+          "active_ids": [
+            37564,
+            37607,
+            40252
+          ],
+          "scores": {
+            "rgb24": 0.004273414498,
+            "dense": 0.019721187995,
+            "uce_binary": 0.117149735945,
+            "uce_continuous": 0.093830094652
+          }
+        },
+        {
+          "episode": 79,
+          "success": 0,
+          "active_ids": [
+            7346,
+            37607,
+            42289,
+            43183
+          ],
+          "scores": {
+            "rgb24": 0.003539748538,
+            "dense": 0.014325954476,
+            "uce_binary": 0.079776892928,
+            "uce_continuous": 0.046372621221
+          }
+        },
+        {
+          "episode": 80,
+          "success": 1,
+          "active_ids": [
+            37564,
+            37607,
+            43183,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.003077525914,
+            "dense": 0.008336250056,
+            "uce_binary": 0.029677222518,
+            "uce_continuous": 0.010679073451
+          }
+        },
+        {
+          "episode": 81,
+          "success": 1,
+          "active_ids": [
+            37564,
+            37607,
+            37904,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.000333714765,
+            "dense": 0.007783880687,
+            "uce_binary": 0.097639244643,
+            "uce_continuous": 0.043163160237
+          }
+        },
+        {
+          "episode": 82,
+          "success": 1,
+          "active_ids": [
+            37607,
+            38435,
+            58347
+          ],
+          "scores": {
+            "rgb24": 0.001722851722,
+            "dense": 0.003207560136,
+            "uce_binary": 0.085907014402,
+            "uce_continuous": 0.020371029483
+          }
+        },
+        {
+          "episode": 83,
+          "success": 0,
+          "active_ids": [
+            37564,
+            37607,
+            38435,
+            58658
+          ],
+          "scores": {
+            "rgb24": -0.000292915838,
+            "dense": 0.015341456888,
+            "uce_binary": 0.033565896614,
+            "uce_continuous": 0.099051171606
+          }
+        },
+        {
+          "episode": 84,
+          "success": 0,
+          "active_ids": [
+            37504,
+            37607,
+            38435,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.002137676496,
+            "dense": 0.013004771052,
+            "uce_binary": -0.005653460919,
+            "uce_continuous": 0.086652694783
+          }
+        },
+        {
+          "episode": 85,
+          "success": 0,
+          "active_ids": [
+            37564,
+            37607,
+            39779
+          ],
+          "scores": {
+            "rgb24": 0.001835066851,
+            "dense": 0.021438631551,
+            "uce_binary": 0.14953603899,
+            "uce_continuous": 0.112675743391
+          }
+        },
+        {
+          "episode": 86,
+          "success": 0,
+          "active_ids": [
+            7346,
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.001689972299,
+            "dense": 0.005460301602,
+            "uce_binary": 0.136984677434,
+            "uce_continuous": 0.023077540625
+          }
+        },
+        {
+          "episode": 87,
+          "success": 0,
+          "active_ids": [
+            37607,
+            43183,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.001241784849,
+            "dense": 0.009694223759,
+            "uce_binary": -0.01101830844,
+            "uce_continuous": 0.056004912816
+          }
+        },
+        {
+          "episode": 88,
+          "success": 0,
+          "active_ids": [
+            37564,
+            37607,
+            42289,
+            43183
+          ],
+          "scores": {
+            "rgb24": 0.000257918924,
+            "dense": 0.000809031765,
+            "uce_binary": 0.026301760665,
+            "uce_continuous": -0.014585970155
+          }
+        },
+        {
+          "episode": 89,
+          "success": 1,
+          "active_ids": [
+            4864,
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": -9.8705969e-05,
+            "dense": 0.013538302455,
+            "uce_binary": 0.091935802665,
+            "uce_continuous": 0.054885935733
+          }
+        },
+        {
+          "episode": 90,
+          "success": 0,
+          "active_ids": [
+            4864,
+            37564,
+            42289
+          ],
+          "scores": {
+            "rgb24": -0.000168621074,
+            "dense": 0.005052076623,
+            "uce_binary": 0.034295198147,
+            "uce_continuous": 0.0282983725
+          }
+        },
+        {
+          "episode": 91,
+          "success": 1,
+          "active_ids": [
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.003952487212,
+            "dense": 0.009112104611,
+            "uce_binary": 0.051141903511,
+            "uce_continuous": 0.038198109358
+          }
+        },
+        {
+          "episode": 92,
+          "success": 1,
+          "active_ids": [
+            7346,
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.006960476122,
+            "dense": 0.014350960209,
+            "uce_binary": 0.136984677434,
+            "uce_continuous": 0.06991145303
+          }
+        },
+        {
+          "episode": 93,
+          "success": 1,
+          "active_ids": [
+            4864,
+            7346,
+            37504,
+            37564,
+            37607,
+            42289,
+            42909,
+            43183
+          ],
+          "scores": {
+            "rgb24": 0.003483665388,
+            "dense": 0.017062572783,
+            "uce_binary": 0.127361514249,
+            "uce_continuous": 0.085287586281
+          }
+        },
+        {
+          "episode": 94,
+          "success": 0,
+          "active_ids": [
+            7346,
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.003013113805,
+            "dense": 0.01501420918,
+            "uce_binary": 0.136984677434,
+            "uce_continuous": 0.068885119312
+          }
+        },
+        {
+          "episode": 95,
+          "success": 0,
+          "active_ids": [
+            37564,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.00332705298,
+            "dense": 0.006937896085,
+            "uce_binary": -0.025378206914,
+            "uce_continuous": 0.035802913997
+          }
+        },
+        {
+          "episode": 96,
+          "success": 0,
+          "active_ids": [
+            37564,
+            37607,
+            42289
+          ],
+          "scores": {
+            "rgb24": 0.003272632647,
+            "dense": -0.003113488057,
+            "uce_binary": 0.051141903511,
+            "uce_continuous": -0.033615564774
+          }
+        },
+        {
+          "episode": 97,
+          "success": 0,
+          "active_ids": [
+            1947,
+            9288,
+            37564,
+            41030
+          ],
+          "scores": {
+            "rgb24": -0.001076634617,
+            "dense": -0.00499090323,
+            "uce_binary": -0.044121179967,
+            "uce_continuous": -0.03078827387
+          }
+        },
+        {
+          "episode": 98,
+          "success": 0,
+          "active_ids": [
+            37564,
+            37904,
+            38521,
+            42289,
+            44727,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.00539689393,
+            "dense": 0.010962525432,
+            "uce_binary": -0.018652806998,
+            "uce_continuous": 0.058746666697
+          }
+        },
+        {
+          "episode": 99,
+          "success": 0,
+          "active_ids": [
+            7346,
+            37564,
+            37607,
+            42289,
+            58658
+          ],
+          "scores": {
+            "rgb24": 0.003198586463,
+            "dense": 0.013186694676,
+            "uce_binary": 0.074412477964,
+            "uce_continuous": 0.063394133756
+          }
+        },
+        {
+          "episode": 100,
+          "success": 0,
+          "active_ids": [
+            9288,
+            37564,
+            37607,
+            41030,
+            42289,
+            43183
+          ],
+          "scores": {
+            "rgb24": 0.004761520867,
+            "dense": 0.000974791371,
+            "uce_binary": -0.046571966266,
+            "uce_continuous": -0.0371717106
+          }
+        }
+      ]
+    }
+  }
+}

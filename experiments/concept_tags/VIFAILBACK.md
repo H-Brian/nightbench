@@ -1,0 +1,13 @@
+# A text search check using ViFailback
+
+Run `python vifailback.py` and then `python audit_templates.py` with Python 3.10 or newer. Both use the standard library. Keep the generated JSONL local. The scripts use only the public [ViFailback benchmark question and answer file](https://huggingface.co/datasets/sii-rhos-ai/ViFailback-Dataset/blob/21df46c2585c52e5a62df5f4b946bae6cbc6fed7/VQA/ViFailback_VQA_benchmark.json). They download no images or robot commands.
+
+The [authors’ annotation protocol](https://arxiv.org/html/2512.02787v1) describes human diagnoses and correction symbols followed by Qwen3-VL-235B explanations generated with the annotations and then reviewed by humans. The source is based on real robot recordings. We test whether software can retrieve an existing diagnosis from its written explanation. This design cannot establish whether a model can diagnose a new failure from a video or predict a remedy that works.
+
+- We joined failure type to high-level reason by the exact ordered list of image paths. There were 445 type answers, 432 reason answers and 426 pairs. No answer letters, multiple-choice prompts, task descriptions or file paths enter the text input.
+- After ignoring case, repeated whitespace and apostrophe style, 272 distinct explanations remained. One explanation covered nine recordings with conflicting categories. We removed the entire conflict. We excluded the three human-intervention answers because all came from one task. There were 268 unambiguous unique answers across three retained classes.
+- The second version removes the conclusion beginning “This indicates” and direct category cues such as “6D”, “pose”, “state” and “planning”. This created six more duplicate pairs. We kept the first of each pair in both versions for a matched comparison of 262 explanations. The variants still have meaningful synonyms and shared style. Removing cues sometimes leaves unusual grammar.
+- The retained categories are 155 gripper pose errors, 62 gripper state errors and 45 planning errors. Removing the final `_epN` suffix from 26 remaining task directory names creates 21 task groups. These groups approximate task families and do not guarantee independent objects, text styles or environments.
+- In the 262 retained rows, 10 raw and 28 edited explanations have another explanation with word-trigram Jaccard similarity at least 0.80. Restricting comparisons to different task groups reduces both counts to zero. Pairing sentences by this rule catches repeated wording and misses some paraphrases. The threshold is descriptive only.
+
+ViFailback's dataset card lists MIT. See the [project website](https://x1nyuzhou.github.io/vifailback.github.io/) for authors, attribution and original datasets.

@@ -1,0 +1,1586 @@
+{
+  "masked": {
+    "classes": [
+      "no_close",
+      "rotation",
+      "slip",
+      "translation",
+      "wrong_object",
+      "wrong_sequence"
+    ],
+    "n": 125,
+    "tasks": 10,
+    "active_mean": 10.984,
+    "unique_concepts": 79,
+    "empty": 0,
+    "methods": {
+      "majority": {
+        "n": 125,
+        "correct": 7,
+        "accuracy": 0.056,
+        "balanced": 0.04487179487179487,
+        "matrix": [
+          [
+            0,
+            10,
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0,
+            19,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            7,
+            0
+          ]
+        ],
+        "macro_average_precision": 0.16157796257796256,
+        "per_class_ap": [
+          0.136,
+          0.17746777546777548,
+          0.12,
+          0.208,
+          0.208,
+          0.12
+        ],
+        "precision_at_5": 0.16666666666666669,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 0
+          },
+          "close_door": {
+            "n": 6,
+            "right": 0
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 0
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 0
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 0
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 0
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 2
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 0
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 0
+          },
+          "tower4": {
+            "n": 57,
+            "right": 5
+          }
+        }
+      },
+      "keywords": {
+        "n": 125,
+        "correct": 43,
+        "accuracy": 0.344,
+        "balanced": 0.3333333333333333,
+        "matrix": [
+          [
+            17,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            15,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            15,
+            0,
+            0
+          ]
+        ],
+        "macro_average_precision": 0.31612345679012344,
+        "per_class_ap": [
+          1.0,
+          0.208,
+          0.12,
+          0.24074074074074073,
+          0.208,
+          0.12
+        ],
+        "precision_at_5": 0.21116557005730768,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 2
+          },
+          "close_door": {
+            "n": 6,
+            "right": 3
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 3
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 1
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 3
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 5
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 7
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 3
+          },
+          "tower4": {
+            "n": 57,
+            "right": 15
+          }
+        }
+      },
+      "tfidf": {
+        "n": 125,
+        "correct": 116,
+        "accuracy": 0.928,
+        "balanced": 0.9423076923076924,
+        "matrix": [
+          [
+            17,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            18,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            25,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            26,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            15
+          ]
+        ],
+        "macro_average_precision": 0.9748519136914785,
+        "per_class_ap": [
+          1.0,
+          0.9416932799009657,
+          1.0,
+          0.9074182022479048,
+          0.9999999999999999,
+          1.0
+        ],
+        "precision_at_5": 0.38333333333333336,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 5
+          },
+          "close_door": {
+            "n": 6,
+            "right": 6
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 5
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 1
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 6
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 15
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 14
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 6
+          },
+          "tower4": {
+            "n": 57,
+            "right": 57
+          }
+        }
+      },
+      "dense": {
+        "n": 125,
+        "correct": 91,
+        "accuracy": 0.728,
+        "balanced": 0.7773504273504274,
+        "matrix": [
+          [
+            17,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            16,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            19,
+            0,
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            14
+          ]
+        ],
+        "macro_average_precision": 0.8913852745969711,
+        "per_class_ap": [
+          0.9567386381400221,
+          0.7189768566299133,
+          1.0,
+          0.6725961528118921,
+          1.0,
+          1.0
+        ],
+        "precision_at_5": 0.3729166666666667,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 5
+          },
+          "close_door": {
+            "n": 6,
+            "right": 5
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 6
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 1
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 4
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 12
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 14
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 5
+          },
+          "tower4": {
+            "n": 57,
+            "right": 38
+          }
+        }
+      },
+      "uce": {
+        "n": 125,
+        "correct": 84,
+        "accuracy": 0.672,
+        "balanced": 0.6893916540975366,
+        "matrix": [
+          [
+            14,
+            0,
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            17,
+            2,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            9,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            9,
+            1,
+            15,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            9,
+            16,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            13
+          ]
+        ],
+        "macro_average_precision": 0.7358044761476181,
+        "per_class_ap": [
+          0.915723400954553,
+          0.5732720375866239,
+          0.6136298268684861,
+          0.5372988605454679,
+          0.8434507107285576,
+          0.9314520202020202
+        ],
+        "precision_at_5": 0.3458333333333333,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 5
+          },
+          "close_door": {
+            "n": 6,
+            "right": 4
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 3
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 0
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 3
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 15
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 12
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 5
+          },
+          "tower4": {
+            "n": 57,
+            "right": 36
+          }
+        }
+      },
+      "soft": {
+        "n": 125,
+        "correct": 90,
+        "accuracy": 0.72,
+        "balanced": 0.7474358974358974,
+        "matrix": [
+          [
+            17,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            18,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            13,
+            0,
+            3,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0,
+            9
+          ]
+        ],
+        "macro_average_precision": 0.8910512932104178,
+        "per_class_ap": [
+          0.886533065114659,
+          0.8288421911888005,
+          0.981498778998779,
+          0.7779714842474712,
+          0.926261001322703,
+          0.945201238390093
+        ],
+        "precision_at_5": 0.36666666666666664,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 5
+          },
+          "close_door": {
+            "n": 6,
+            "right": 5
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 5
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 1
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 4
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 14
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 11
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 6
+          },
+          "tower4": {
+            "n": 57,
+            "right": 38
+          }
+        }
+      },
+      "shuffled": {
+        "n": 125,
+        "correct": 23,
+        "accuracy": 0.184,
+        "balanced": 0.2046254399195576,
+        "matrix": [
+          [
+            3,
+            2,
+            3,
+            5,
+            0,
+            4
+          ],
+          [
+            6,
+            4,
+            2,
+            3,
+            3,
+            8
+          ],
+          [
+            4,
+            1,
+            1,
+            1,
+            1,
+            7
+          ],
+          [
+            4,
+            2,
+            5,
+            6,
+            3,
+            6
+          ],
+          [
+            2,
+            0,
+            11,
+            12,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1,
+            1,
+            2,
+            9
+          ]
+        ],
+        "macro_average_precision": 0.20709135092804828,
+        "per_class_ap": [
+          0.22920729988285016,
+          0.26315528463991833,
+          0.12276129359657335,
+          0.22749525811489113,
+          0.13775414154929366,
+          0.262174827784763
+        ],
+        "precision_at_5": 0.15833333333333333,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 0
+          },
+          "close_door": {
+            "n": 6,
+            "right": 1
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 0
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 1
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 0
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 1
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 5
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 3
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 1
+          },
+          "tower4": {
+            "n": 57,
+            "right": 11
+          }
+        }
+      }
+    },
+    "uce_vs_tfidf": {
+      "only_uce": 5,
+      "only_other": 37,
+      "both": 79,
+      "neither": 4
+    },
+    "uce_vs_dense": {
+      "only_uce": 19,
+      "only_other": 26,
+      "both": 65,
+      "neither": 15
+    }
+  },
+  "raw": {
+    "classes": [
+      "no_close",
+      "rotation",
+      "slip",
+      "translation",
+      "wrong_object",
+      "wrong_sequence"
+    ],
+    "n": 125,
+    "tasks": 10,
+    "active_mean": 10.744,
+    "unique_concepts": 83,
+    "empty": 0,
+    "methods": {
+      "majority": {
+        "n": 125,
+        "correct": 7,
+        "accuracy": 0.056,
+        "balanced": 0.04487179487179487,
+        "matrix": [
+          [
+            0,
+            10,
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0,
+            19,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            7,
+            0
+          ]
+        ],
+        "macro_average_precision": 0.16157796257796256,
+        "per_class_ap": [
+          0.136,
+          0.17746777546777548,
+          0.12,
+          0.208,
+          0.208,
+          0.12
+        ],
+        "precision_at_5": 0.16666666666666669,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 0
+          },
+          "close_door": {
+            "n": 6,
+            "right": 0
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 0
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 0
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 0
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 0
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 2
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 0
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 0
+          },
+          "tower4": {
+            "n": 57,
+            "right": 5
+          }
+        }
+      },
+      "keywords": {
+        "n": 125,
+        "correct": 84,
+        "accuracy": 0.672,
+        "balanced": 0.6666666666666666,
+        "matrix": [
+          [
+            17,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            15,
+            0,
+            0
+          ]
+        ],
+        "macro_average_precision": 0.6193432835820896,
+        "per_class_ap": [
+          1.0,
+          1.0,
+          1.0,
+          0.3880597014925373,
+          0.208,
+          0.12
+        ],
+        "precision_at_5": 0.31543111762248743,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 5
+          },
+          "close_door": {
+            "n": 6,
+            "right": 5
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 6
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 1
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 6
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 12
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 14
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 6
+          },
+          "tower4": {
+            "n": 57,
+            "right": 27
+          }
+        }
+      },
+      "tfidf": {
+        "n": 125,
+        "correct": 125,
+        "accuracy": 1.0,
+        "balanced": 1.0,
+        "matrix": [
+          [
+            17,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            26,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            15
+          ]
+        ],
+        "macro_average_precision": 1.0,
+        "per_class_ap": [
+          1.0,
+          0.9999999999999999,
+          1.0,
+          0.9999999999999999,
+          0.9999999999999999,
+          1.0
+        ],
+        "precision_at_5": 0.3958333333333333,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 6
+          },
+          "close_door": {
+            "n": 6,
+            "right": 6
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 7
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 1
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 6
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 16
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 17
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 7
+          },
+          "tower4": {
+            "n": 57,
+            "right": 57
+          }
+        }
+      },
+      "dense": {
+        "n": 125,
+        "correct": 108,
+        "accuracy": 0.864,
+        "balanced": 0.891025641025641,
+        "matrix": [
+          [
+            17,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            17,
+            0,
+            0,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            15
+          ]
+        ],
+        "macro_average_precision": 0.9938002649394017,
+        "per_class_ap": [
+          0.9628015896364104,
+          0.9999999999999999,
+          1.0,
+          0.9999999999999999,
+          0.9999999999999999,
+          1.0
+        ],
+        "precision_at_5": 0.3958333333333333,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 6
+          },
+          "close_door": {
+            "n": 6,
+            "right": 6
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 7
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 1
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 6
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 14
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 17
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 7
+          },
+          "tower4": {
+            "n": 57,
+            "right": 42
+          }
+        }
+      },
+      "uce": {
+        "n": 125,
+        "correct": 96,
+        "accuracy": 0.768,
+        "balanced": 0.7702362996480643,
+        "matrix": [
+          [
+            11,
+            3,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            19,
+            1,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            4,
+            1,
+            21,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            13
+          ]
+        ],
+        "macro_average_precision": 0.8751920292578875,
+        "per_class_ap": [
+          0.8971744595274007,
+          0.7857896966731563,
+          0.8196100880543604,
+          0.9247836235190634,
+          0.8747033986824353,
+          0.949090909090909
+        ],
+        "precision_at_5": 0.375,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 6
+          },
+          "close_door": {
+            "n": 6,
+            "right": 6
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 4
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 1
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 5
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 13
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 14
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 7
+          },
+          "tower4": {
+            "n": 57,
+            "right": 38
+          }
+        }
+      },
+      "soft": {
+        "n": 125,
+        "correct": 107,
+        "accuracy": 0.856,
+        "balanced": 0.8752136752136753,
+        "matrix": [
+          [
+            17,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0
+          ],
+          [
+            16,
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            13
+          ]
+        ],
+        "macro_average_precision": 0.952659473879263,
+        "per_class_ap": [
+          0.8917161364731697,
+          0.9999999999999999,
+          0.9558085433085433,
+          0.9999999999999999,
+          0.9265274015891032,
+          0.9419047619047618
+        ],
+        "precision_at_5": 0.3875,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 6
+          },
+          "close_door": {
+            "n": 6,
+            "right": 6
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 7
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 1
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 6
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 14
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 15
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 7
+          },
+          "tower4": {
+            "n": 57,
+            "right": 43
+          }
+        }
+      },
+      "shuffled": {
+        "n": 125,
+        "correct": 28,
+        "accuracy": 0.224,
+        "balanced": 0.2319758672699849,
+        "matrix": [
+          [
+            3,
+            4,
+            4,
+            3,
+            0,
+            3
+          ],
+          [
+            7,
+            6,
+            4,
+            0,
+            2,
+            7
+          ],
+          [
+            5,
+            3,
+            1,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            6,
+            4,
+            8,
+            3,
+            4
+          ],
+          [
+            0,
+            0,
+            13,
+            10,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            0,
+            1,
+            2,
+            8
+          ]
+        ],
+        "macro_average_precision": 0.2593435480194231,
+        "per_class_ap": [
+          0.24483393783673568,
+          0.2695260385607663,
+          0.09634459804745918,
+          0.36765406673176604,
+          0.19695400657929676,
+          0.38074864036051453
+        ],
+        "precision_at_5": 0.18333333333333332,
+        "review_slots": 240,
+        "tasks": {
+          "close_box": {
+            "n": 6,
+            "right": 0
+          },
+          "close_door": {
+            "n": 6,
+            "right": 1
+          },
+          "close_drawer": {
+            "n": 2,
+            "right": 0
+          },
+          "close_grill": {
+            "n": 7,
+            "right": 1
+          },
+          "lamp_on": {
+            "n": 1,
+            "right": 0
+          },
+          "open_fridge": {
+            "n": 6,
+            "right": 0
+          },
+          "put_all_groceries_in_cupboard": {
+            "n": 16,
+            "right": 8
+          },
+          "take_shoes_out_of_box": {
+            "n": 17,
+            "right": 7
+          },
+          "toilet_seat_up": {
+            "n": 7,
+            "right": 2
+          },
+          "tower4": {
+            "n": 57,
+            "right": 9
+          }
+        }
+      }
+    },
+    "uce_vs_tfidf": {
+      "only_uce": 0,
+      "only_other": 29,
+      "both": 96,
+      "neither": 0
+    },
+    "uce_vs_dense": {
+      "only_uce": 11,
+      "only_other": 23,
+      "both": 85,
+      "neither": 6
+    }
+  }
+}

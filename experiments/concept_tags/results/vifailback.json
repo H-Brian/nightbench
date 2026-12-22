@@ -1,0 +1,1692 @@
+{
+  "masked": {
+    "classes": [
+      "gripper 6d-pose",
+      "gripper state",
+      "task planning"
+    ],
+    "n": 262,
+    "tasks": 21,
+    "active_mean": 9.572519083969466,
+    "unique_concepts": 145,
+    "empty": 0,
+    "methods": {
+      "majority": {
+        "n": 262,
+        "correct": 155,
+        "accuracy": 0.5916030534351145,
+        "balanced": 0.3333333333333333,
+        "matrix": [
+          [
+            155,
+            0,
+            0
+          ],
+          [
+            62,
+            0,
+            0
+          ],
+          [
+            45,
+            0,
+            0
+          ]
+        ],
+        "macro_average_precision": 0.3333333333333333,
+        "per_class_ap": [
+          0.5916030534351145,
+          0.2366412213740458,
+          0.1717557251908397
+        ],
+        "precision_at_5": 0.33333333333333326,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 9
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 4
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 17
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 6
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 5
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 6
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 5
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 12
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 8
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 6
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 5
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 6
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 4
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 19
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 10
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 6
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 9
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 7
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 5
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 4
+          }
+        }
+      },
+      "keywords": {
+        "n": 262,
+        "correct": 159,
+        "accuracy": 0.6068702290076335,
+        "balanced": 0.5372759856630824,
+        "matrix": [
+          [
+            106,
+            13,
+            36
+          ],
+          [
+            0,
+            41,
+            21
+          ],
+          [
+            28,
+            5,
+            12
+          ]
+        ],
+        "macro_average_precision": 0.4800066239331118,
+        "per_class_ap": [
+          0.7279954573353375,
+          0.5396934043965125,
+          0.17233101006748536
+        ],
+        "precision_at_5": 0.44978735616235627,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 12
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 7
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 15
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 9
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 6
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 5
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 8
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 14
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 9
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 3
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 8
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 8
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 4
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 15
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 7
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 3
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 10
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 7
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 5
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 3
+          }
+        }
+      },
+      "tfidf": {
+        "n": 262,
+        "correct": 254,
+        "accuracy": 0.9694656488549618,
+        "balanced": 0.9500597371565114,
+        "matrix": [
+          [
+            154,
+            0,
+            1
+          ],
+          [
+            2,
+            60,
+            0
+          ],
+          [
+            4,
+            1,
+            40
+          ]
+        ],
+        "macro_average_precision": 0.9906867207497037,
+        "per_class_ap": [
+          0.9948180319868878,
+          0.997430918737721,
+          0.9798112115245021
+        ],
+        "precision_at_5": 0.67,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 14
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 21
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 10
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 9
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 11
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 18
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 13
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 11
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 12
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 5
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 21
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 16
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 11
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 14
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 12
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 7
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 11
+          }
+        }
+      },
+      "dense": {
+        "n": 262,
+        "correct": 235,
+        "accuracy": 0.8969465648854962,
+        "balanced": 0.881720430107527,
+        "matrix": [
+          [
+            141,
+            4,
+            10
+          ],
+          [
+            4,
+            58,
+            0
+          ],
+          [
+            7,
+            2,
+            36
+          ]
+        ],
+        "macro_average_precision": 0.9445464913572379,
+        "per_class_ap": [
+          0.9736756467064653,
+          0.9690732773999944,
+          0.890890549965254
+        ],
+        "precision_at_5": 0.66,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 14
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 16
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 10
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 9
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 9
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 18
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 14
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 9
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 11
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 5
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 18
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 15
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 9
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 14
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 10
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 7
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 10
+          }
+        }
+      },
+      "uce": {
+        "n": 262,
+        "correct": 160,
+        "accuracy": 0.6106870229007634,
+        "balanced": 0.6053763440860216,
+        "matrix": [
+          [
+            96,
+            24,
+            35
+          ],
+          [
+            20,
+            37,
+            5
+          ],
+          [
+            12,
+            6,
+            27
+          ]
+        ],
+        "macro_average_precision": 0.650858857667019,
+        "per_class_ap": [
+          0.8158762649486497,
+          0.6674832881404094,
+          0.46921701991199793
+        ],
+        "precision_at_5": 0.5433333333333333,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 9
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 5
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 6
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 7
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 7
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 8
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 6
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 13
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 10
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 6
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 5
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 7
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 4
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 16
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 9
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 7
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 11
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 8
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 6
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 9
+          }
+        }
+      },
+      "soft": {
+        "n": 262,
+        "correct": 232,
+        "accuracy": 0.8854961832061069,
+        "balanced": 0.8793309438470729,
+        "matrix": [
+          [
+            138,
+            4,
+            13
+          ],
+          [
+            5,
+            56,
+            1
+          ],
+          [
+            6,
+            1,
+            38
+          ]
+        ],
+        "macro_average_precision": 0.9143364587098319,
+        "per_class_ap": [
+          0.9438445676845673,
+          0.953133085646069,
+          0.8460317227988593
+        ],
+        "precision_at_5": 0.65,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 14
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 11
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 12
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 11
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 9
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 10
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 18
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 14
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 11
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 9
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 11
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 4
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 18
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 16
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 9
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 14
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 10
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 7
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 11
+          }
+        }
+      },
+      "shuffled": {
+        "n": 262,
+        "correct": 118,
+        "accuracy": 0.45038167938931295,
+        "balanced": 0.37526881720430105,
+        "matrix": [
+          [
+            86,
+            51,
+            18
+          ],
+          [
+            29,
+            23,
+            10
+          ],
+          [
+            24,
+            12,
+            9
+          ]
+        ],
+        "macro_average_precision": 0.3653073924962444,
+        "per_class_ap": [
+          0.6083191493860586,
+          0.2629150165451797,
+          0.22468801155749485
+        ],
+        "precision_at_5": 0.33,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 8
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 4
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 15
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 2
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 4
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 6
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 5
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 10
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 6
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 4
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 6
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 2
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 4
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 5
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 11
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 3
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 8
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 7
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 2
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 5
+          }
+        }
+      }
+    },
+    "uce_vs_tfidf": {
+      "only_uce": 5,
+      "only_other": 99,
+      "both": 155,
+      "neither": 3
+    },
+    "uce_vs_dense": {
+      "only_uce": 7,
+      "only_other": 82,
+      "both": 153,
+      "neither": 20
+    }
+  },
+  "raw": {
+    "classes": [
+      "gripper 6d-pose",
+      "gripper state",
+      "task planning"
+    ],
+    "n": 262,
+    "tasks": 21,
+    "active_mean": 10.312977099236642,
+    "unique_concepts": 137,
+    "empty": 0,
+    "methods": {
+      "majority": {
+        "n": 262,
+        "correct": 155,
+        "accuracy": 0.5916030534351145,
+        "balanced": 0.3333333333333333,
+        "matrix": [
+          [
+            155,
+            0,
+            0
+          ],
+          [
+            62,
+            0,
+            0
+          ],
+          [
+            45,
+            0,
+            0
+          ]
+        ],
+        "macro_average_precision": 0.3333333333333333,
+        "per_class_ap": [
+          0.5916030534351145,
+          0.2366412213740458,
+          0.1717557251908397
+        ],
+        "precision_at_5": 0.33333333333333326,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 9
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 4
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 17
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 6
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 5
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 6
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 5
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 12
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 8
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 6
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 5
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 6
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 4
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 19
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 10
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 6
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 9
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 7
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 5
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 4
+          }
+        }
+      },
+      "keywords": {
+        "n": 262,
+        "correct": 173,
+        "accuracy": 0.6603053435114504,
+        "balanced": 0.6672640382317802,
+        "matrix": [
+          [
+            101,
+            13,
+            41
+          ],
+          [
+            0,
+            41,
+            21
+          ],
+          [
+            12,
+            2,
+            31
+          ]
+        ],
+        "macro_average_precision": 0.5452994483626806,
+        "per_class_ap": [
+          0.788521943023755,
+          0.5643116579308404,
+          0.2830647441334464
+        ],
+        "precision_at_5": 0.5080710678210678,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 13
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 8
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 17
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 10
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 8
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 5
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 9
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 14
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 9
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 3
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 9
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 10
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 4
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 15
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 8
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 5
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 9
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 8
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 4
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 4
+          }
+        }
+      },
+      "tfidf": {
+        "n": 262,
+        "correct": 260,
+        "accuracy": 0.9923664122137404,
+        "balanced": 0.990442054958184,
+        "matrix": [
+          [
+            154,
+            0,
+            1
+          ],
+          [
+            0,
+            62,
+            0
+          ],
+          [
+            1,
+            0,
+            44
+          ]
+        ],
+        "macro_average_precision": 0.9996295568238306,
+        "per_class_ap": [
+          0.9998342969490329,
+          1.0,
+          0.9990543735224588
+        ],
+        "precision_at_5": 0.67,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 14
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 22
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 11
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 9
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 11
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 19
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 14
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 11
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 12
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 5
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 21
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 17
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 12
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 14
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 12
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 7
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 11
+          }
+        }
+      },
+      "dense": {
+        "n": 262,
+        "correct": 258,
+        "accuracy": 0.9847328244274809,
+        "balanced": 0.9861409796893668,
+        "matrix": [
+          [
+            152,
+            0,
+            3
+          ],
+          [
+            0,
+            62,
+            0
+          ],
+          [
+            0,
+            1,
+            44
+          ]
+        ],
+        "macro_average_precision": 0.9962828309171087,
+        "per_class_ap": [
+          0.9994706828212738,
+          1.0,
+          0.9893778099300522
+        ],
+        "precision_at_5": 0.67,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 14
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 21
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 11
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 9
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 11
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 19
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 14
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 11
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 12
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 5
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 21
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 16
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 12
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 14
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 12
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 7
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 11
+          }
+        }
+      },
+      "uce": {
+        "n": 262,
+        "correct": 232,
+        "accuracy": 0.8854961832061069,
+        "balanced": 0.8498207885304659,
+        "matrix": [
+          [
+            144,
+            6,
+            5
+          ],
+          [
+            3,
+            55,
+            4
+          ],
+          [
+            2,
+            10,
+            33
+          ]
+        ],
+        "macro_average_precision": 0.9150661574483507,
+        "per_class_ap": [
+          0.9860303497231082,
+          0.9209394201128501,
+          0.838228702509094
+        ],
+        "precision_at_5": 0.6433333333333333,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 14
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 9
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 20
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 9
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 8
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 11
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 11
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 15
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 14
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 10
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 11
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 5
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 20
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 11
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 10
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 14
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 9
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 7
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 10
+          }
+        }
+      },
+      "soft": {
+        "n": 262,
+        "correct": 258,
+        "accuracy": 0.9847328244274809,
+        "balanced": 0.9861409796893668,
+        "matrix": [
+          [
+            152,
+            0,
+            3
+          ],
+          [
+            0,
+            62,
+            0
+          ],
+          [
+            0,
+            1,
+            44
+          ]
+        ],
+        "macro_average_precision": 0.9943803382115769,
+        "per_class_ap": [
+          0.998849413084393,
+          0.9989506103641822,
+          0.9853409911861555
+        ],
+        "precision_at_5": 0.6666666666666666,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 14
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 21
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 11
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 9
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 11
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 19
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 14
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 12
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 11
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 2
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 12
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 5
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 21
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 16
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 12
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 14
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 12
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 7
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 11
+          }
+        }
+      },
+      "shuffled": {
+        "n": 262,
+        "correct": 113,
+        "accuracy": 0.4312977099236641,
+        "balanced": 0.35890083632019115,
+        "matrix": [
+          [
+            84,
+            36,
+            35
+          ],
+          [
+            23,
+            18,
+            21
+          ],
+          [
+            23,
+            11,
+            11
+          ]
+        ],
+        "macro_average_precision": 0.40326130885644745,
+        "per_class_ap": [
+          0.6849118411997336,
+          0.32295431258927204,
+          0.20191777278033668
+        ],
+        "precision_at_5": 0.35,
+        "review_slots": 300,
+        "tasks": {
+          "grab_socket_unplug_charger": {
+            "n": 14,
+            "right": 10
+          },
+          "lift_lid_and_place_cube": {
+            "n": 12,
+            "right": 4
+          },
+          "pick_marker_draw_cross": {
+            "n": 24,
+            "right": 10
+          },
+          "pick_mouse_place_laptop": {
+            "n": 11,
+            "right": 2
+          },
+          "pick_object_place_left_box": {
+            "n": 9,
+            "right": 5
+          },
+          "pick_orange_block_place_into_microwave": {
+            "n": 11,
+            "right": 5
+          },
+          "pick_pen_transfer_plate": {
+            "n": 12,
+            "right": 7
+          },
+          "pick_pepsi_transfer_place_plate": {
+            "n": 19,
+            "right": 7
+          },
+          "pick_place_chem": {
+            "n": 14,
+            "right": 8
+          },
+          "pick_plate_from_drawer_put_pink_cube": {
+            "n": 12,
+            "right": 0
+          },
+          "pick_tape_thread_marker": {
+            "n": 11,
+            "right": 5
+          },
+          "place_block_into_drawer": {
+            "n": 2,
+            "right": 1
+          },
+          "place_spoon_drawer_push": {
+            "n": 12,
+            "right": 2
+          },
+          "pour_sausage_into_pot": {
+            "n": 5,
+            "right": 2
+          },
+          "pour_water_transparent_cup": {
+            "n": 21,
+            "right": 14
+          },
+          "pull_bottom_drawer_put_can": {
+            "n": 17,
+            "right": 3
+          },
+          "pull_top_drawer_put_controller": {
+            "n": 12,
+            "right": 4
+          },
+          "put_doll_pink_plate_stapler_purple_plate": {
+            "n": 14,
+            "right": 8
+          },
+          "put_mouse_basket_from_tray": {
+            "n": 12,
+            "right": 6
+          },
+          "stack_cup_cola": {
+            "n": 7,
+            "right": 5
+          },
+          "stack_three_color_cubes": {
+            "n": 11,
+            "right": 5
+          }
+        }
+      }
+    },
+    "uce_vs_tfidf": {
+      "only_uce": 1,
+      "only_other": 29,
+      "both": 231,
+      "neither": 1
+    },
+    "uce_vs_dense": {
+      "only_uce": 2,
+      "only_other": 28,
+      "both": 230,
+      "neither": 2
+    }
+  }
+}

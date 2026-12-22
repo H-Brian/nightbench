@@ -14,6 +14,8 @@
 
 [Review timing](experiments/review_timing/) showed that an operator resetting a scene can make a successful placement look like a failure. Two pictures four seconds apart matched a denser check on all 67 attempts. Requiring a small vision model to agree with the color check hid both known label errors. These results support showing people the relevant pictures for review. Inspect still leaves outcome decisions to the builder.
 
+[Testing what an image tag preserves](experiments/concept_tags/) gave us a reason to keep the pictures. Two pen pickups with opposite outcomes shared exactly the same tags at both levels of image detail we tried. Next, keep the decision rule fixed and change the object, background or camera. Measure both failed pickups accepted and good examples discarded.
+
 [Comparing two stopping points](experiments/review_endpoints/) revealed a different problem. In 67 of 100 public Mulligan attempts the recording contained valid readings beyond the reviewed stop. Including them changed six gripper flags in marker insertion and none in nut placement. We [proposed a check upstream](https://github.com/ankile/mulligan/pull/1) for exports that lack the original results file.
 
 **Next steps**

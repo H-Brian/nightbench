@@ -1,0 +1,11 @@
+/model/
+/cache/
+/raw/
+/robofac_source/
+/vision/bowlsprep/
+/vision/google/
+/vision/sensitivity_cache/
+/vision/*.npy
+/vision/recomputed.json
+*.partial
+*.jsonl

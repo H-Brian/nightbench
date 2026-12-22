@@ -1,0 +1,104 @@
+{
+  "grasping error": {
+    "uce": {
+      "cue": "The word family \u201clift\u201d",
+      "index": 40461,
+      "real": {
+        "hits": 13,
+        "flagged": 17,
+        "possible": 140,
+        "n": 480
+      },
+      "sim": {
+        "hits": 5,
+        "flagged": 5,
+        "possible": 18,
+        "n": 161
+      }
+    },
+    "word": {
+      "cue": "tightly",
+      "index": 587,
+      "real": {
+        "hits": 77,
+        "flagged": 77,
+        "possible": 140,
+        "n": 480
+      },
+      "sim": {
+        "hits": 4,
+        "flagged": 4,
+        "possible": 18,
+        "n": 161
+      }
+    }
+  },
+  "orientation deviation": {
+    "uce": {
+      "cue": "Mentions of \u201celbow\u201d",
+      "index": 43527,
+      "real": {
+        "hits": 11,
+        "flagged": 14,
+        "possible": 60,
+        "n": 480
+      },
+      "sim": {
+        "hits": 0,
+        "flagged": 0,
+        "possible": 28,
+        "n": 161
+      }
+    },
+    "word": {
+      "cue": "posture",
+      "index": 443,
+      "real": {
+        "hits": 38,
+        "flagged": 38,
+        "possible": 60,
+        "n": 480
+      },
+      "sim": {
+        "hits": 0,
+        "flagged": 0,
+        "possible": 28,
+        "n": 161
+      }
+    }
+  },
+  "position deviation": {
+    "uce": {
+      "cue": "Align / alignment and bringing into line",
+      "index": 42830,
+      "real": {
+        "hits": 82,
+        "flagged": 84,
+        "possible": 280,
+        "n": 480
+      },
+      "sim": {
+        "hits": 28,
+        "flagged": 29,
+        "possible": 115,
+        "n": 161
+      }
+    },
+    "word": {
+      "cue": "align",
+      "index": 23,
+      "real": {
+        "hits": 179,
+        "flagged": 179,
+        "possible": 280,
+        "n": 480
+      },
+      "sim": {
+        "hits": 37,
+        "flagged": 42,
+        "possible": 115,
+        "n": 161
+      }
+    }
+  }
+}

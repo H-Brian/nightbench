@@ -6,6 +6,8 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 ## Where to start
 
+- **Can a tag tell you the robot picked up a pen?** [Compare tiny pictures, image vectors and named concepts](concept_tags/) on the same 44 recorded attempts. Includes a separate test of sorting written failure explanations.
+
 - **Who gave each command?** [Check whole action sequences for human takeovers](training_targets/). See how much the predictions changed when we trained with and without the corrections.
 
 - **Did the gripper reopen during the attempt?** [Compare the task stop with the end of the recording](review_endpoints/). Check exported evaluation data against the original and see how the last picture affects AI judgments.

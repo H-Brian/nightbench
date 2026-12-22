@@ -1,0 +1,9 @@
+# Add to the parent experiment's environment. Use the matching CPU versions of
+# torch 2.8.0 and torchvision 0.23.0 from the PyTorch CPU index.
+numpy==2.3.5
+av==15.1.0
+pyarrow==22.0.0
+opencv-python-headless==4.13.0.92
+Pillow==12.0.0
+transformers==5.20.2
+safetensors==0.8.0
