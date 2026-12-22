@@ -12,7 +12,11 @@
 
 [Camera read checks](experiments/camera_reads/) located 2,498 failed requests in four episodes and 911 readable requests in two neighbors. Our [earlier proposal](experiments/upstream_data_verification/) passed 28 synthetic failure cases and 44 controls, yet it rejected 550 deliberate overlaps. We [withdrew the blanket rule](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7937652957) and kept the regression cases. A verified export also retained 575 recorded commands and both decoded images exactly across three previously unexportable public episodes after one lossless retry. In the unrelated Robo-JEPA loader, an interior dropped image yielded 275/300 wrong sampled wrist-image/command pairs and swapping two images yielded 22/300; a tail-drop control yielded zero in sampled windows. These are deliberately generated synthetic cases, not prevalence or task-success estimates.
 
+[Review timing](experiments/review_timing/) showed that an operator resetting a scene can make a successful placement look like a failure. Two pictures four seconds apart matched a denser check on all 67 attempts. Requiring a small vision model to agree with the color check hid both known label errors. These results support showing people the relevant pictures for review. Inspect still leaves outcome decisions to the builder.
+
 **Next steps**
+
+- Hold the timing rule fixed on another setup. Include attempts where the robot briefly gets the object into place and then drops it. Compare false alarms with missed failures at the same review workload. Keep it experimental if temporary success can conceal failure.
 
 1. Seek independent reproduction of the reported camera ranges. Check whether builders can keep unaffected views and verify a working batch. For mislabeled tasks, compare a small local vision model against a simple movement check and the publisher’s mapping. Count wrong warnings on unchanged examples.
 2. Investigate opt-in verified export with real datasets and existing editing tools. Preserve source files; separate decoded readback from actual physical synchronization. Do not silently repair or relabel.

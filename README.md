@@ -8,6 +8,8 @@ An open-source toolkit for inspecting robot training data, testing AI models and
 
 **Can your training code read the wrist camera?** A public video opened at the start, yet two readers failed on the same 2,498 requests across four demonstrations. Both read the next 911. [Check specific commands locally](INSPECT.md#check-the-pictures-for-specific-commands) or [see the evidence and the correction to our overlap rule](experiments/camera_reads/).
 
+**Did the robot fail, or did someone reset the table?** In 67 recorded bowl placements, the last picture flagged 10 successful attempts. Checking both ends of the final four seconds cut that to three. Both checks caught all 23 failures. [See why a later drop could fool this check](experiments/review_timing/).
+
 **Research — [Robot agent verification](experiments/robot_agent_verification/).** In published simulated robot-agent logs, 1,217 of 1,578 episodes with positive status on every command still failed the task. We are testing ways to judge the evidence of an outcome, not building a generic safety gate. [Explore the evidence and limitations](experiments/robot_agent_verification/).
 
 ## Run Nightbench Inspect

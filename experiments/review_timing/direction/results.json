@@ -1,0 +1,83 @@
+{
+  "success": {
+    "opening": {
+      "agrees": 8,
+      "opposes": 0,
+      "abstains": 2
+    },
+    "motion": {
+      "agrees": 2,
+      "opposes": 0,
+      "abstains": 8
+    },
+    "tinyclip_end": {
+      "agrees": 5,
+      "opposes": 5,
+      "abstains": 0
+    },
+    "tinyclip_change": {
+      "agrees": 1,
+      "opposes": 0,
+      "abstains": 9
+    },
+    "agree_only": {
+      "agrees": 0,
+      "opposes": 0,
+      "abstains": 10
+    }
+  },
+  "failure": {
+    "opening": {
+      "agrees": 5,
+      "opposes": 1,
+      "abstains": 4
+    },
+    "motion": {
+      "agrees": 3,
+      "opposes": 0,
+      "abstains": 7
+    },
+    "tinyclip_end": {
+      "agrees": 2,
+      "opposes": 8,
+      "abstains": 0
+    },
+    "tinyclip_change": {
+      "agrees": 2,
+      "opposes": 2,
+      "abstains": 6
+    },
+    "agree_only": {
+      "agrees": 1,
+      "opposes": 0,
+      "abstains": 9
+    }
+  },
+  "suboptimal": {
+    "opening": {
+      "agrees": 10,
+      "opposes": 0,
+      "abstains": 0
+    },
+    "motion": {
+      "agrees": 5,
+      "opposes": 0,
+      "abstains": 5
+    },
+    "tinyclip_end": {
+      "agrees": 6,
+      "opposes": 4,
+      "abstains": 0
+    },
+    "tinyclip_change": {
+      "agrees": 0,
+      "opposes": 0,
+      "abstains": 10
+    },
+    "agree_only": {
+      "agrees": 0,
+      "opposes": 0,
+      "abstains": 10
+    }
+  }
+}

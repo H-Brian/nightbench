@@ -2,6 +2,10 @@
 
 [Run Inspect](INSPECT.md) · [Experiments](experiments/) · [Research agenda](RESEARCH.md) · [Back to the toolkit](README.md)
 
+## Can the last picture hide a successful attempt?
+
+In [67 physical SO-101 placements recorded by Shisso Robotics](experiments/review_timing/), every false alarm from the last picture came from a clip with a marked operator reset. Checking the start and end of the final four seconds cut false alarms from 10 to 3. It flagged all 23 recorded failures, but none of them ever looked successful to the check. A later drop remains an open test. These are new measurements on public videos.
+
 ## When does a missing picture matter?
 
 In [eight controlled examples](experiments/inspect_comparison/), we put numbers in the pictures to see exactly what the training software returned. A loss at picture 6 shifted 34 of 40 pairs. Repeating a later picture hid the shortage while leaving 24 pairs wrong. A genuine pause raised the same repeat alert with no wrong pairs.

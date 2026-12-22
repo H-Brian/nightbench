@@ -6,6 +6,8 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 ## Where to start
 
+- **Did the robot succeed before the scene was reset?** [Compare the last picture with a short window](review_timing/). Includes a small-model comparison, two historical label corrections and a check for misleading shortcuts.
+
 - **Before training**, [try Inspect](../INSPECT.md), [compare three tools on eight recordings](inspect_comparison/) or [see how a one-frame shift changed commands](camera_slots/LAG.md).
 - **A video opens but a training batch fails?** [Check the requested times, views and command ranges](camera_reads/).
 - **Edited or merged recordings?** [Compare actual command and camera pairs, editing failures and possible remedies](merge_intervals/). Includes a read-only local timing prototype and counterexamples.

@@ -1,0 +1,37 @@
+{
+ "sources": [
+  {
+   "revision": "34884db788e058cf3ef6430c948b071ac2b5d305",
+   "labels_url": "https://huggingface.co/datasets/ravediamond/so101-bowls-policy-rollouts/resolve/34884db788e058cf3ef6430c948b071ac2b5d305/meta/rollout_labels.csv",
+   "sha256": "4d03c9d39eb41a0b09680edb1aec60be53dc7e8013271534db47961f15282c4f",
+   "media_manifest": "https://huggingface.co/api/datasets/ravediamond/so101-bowls-policy-rollouts/tree/34884db788e058cf3ef6430c948b071ac2b5d305/videos/observation.images.front_top_camera/chunk-000",
+   "front_video_lfs_matches": 7
+  },
+  {
+   "revision": "bad1c8ea363789f5f55f9098e775f7361a0f019f",
+   "labels_url": "https://huggingface.co/datasets/ravediamond/so101-bowls-policy-rollouts/resolve/bad1c8ea363789f5f55f9098e775f7361a0f019f/meta/rollout_labels.csv",
+   "sha256": "8216fc19b7c418a1744405c3b0608a02c33880f183727cafd771484b8d84a70f",
+   "media_manifest": "https://huggingface.co/api/datasets/ravediamond/so101-bowls-policy-rollouts/tree/bad1c8ea363789f5f55f9098e775f7361a0f019f/videos/observation.images.front_top_camera/chunk-000",
+   "front_video_lfs_matches": 7
+  },
+  {
+   "revision": "e74822a9cb6d727fc4d58897809a2e0e5b3c3238",
+   "labels_url": "https://huggingface.co/datasets/ravediamond/so101-bowls-policy-rollouts/resolve/e74822a9cb6d727fc4d58897809a2e0e5b3c3238/meta/rollout_labels.csv",
+   "sha256": "8216fc19b7c418a1744405c3b0608a02c33880f183727cafd771484b8d84a70f",
+   "media_manifest": "https://huggingface.co/api/datasets/ravediamond/so101-bowls-policy-rollouts/tree/e74822a9cb6d727fc4d58897809a2e0e5b3c3238/videos/observation.images.front_top_camera/chunk-000",
+   "front_video_lfs_matches": 7
+  }
+ ],
+ "changes": [
+  [
+   29,
+   "success",
+   "failure"
+  ],
+  [
+   30,
+   "success",
+   "failure"
+  ]
+ ]
+}

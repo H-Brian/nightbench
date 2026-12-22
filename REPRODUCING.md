@@ -2,6 +2,14 @@
 
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
 
+## Check the last four seconds
+
+```sh
+(cd experiments/review_timing && python window_check.py && python -m unittest test_recount direction.test_results test_window)
+```
+
+This recounts saved decisions. [Run the original videos or the separate CPU image models](experiments/review_timing/REPRODUCE.md) to repeat inference.
+
 ## Verify Nightbench Inspect and the one-frame replay
 
 ```sh

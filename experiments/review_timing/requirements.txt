@@ -1,0 +1,12 @@
+# CPU • Python 3.12.16 • direct dependencies. See README for PyTorch.
+torch==2.8.0+cpu
+torchvision==0.23.0+cpu
+Pillow==13.0.0
+av==15.1.0
+huggingface-hub==1.33.0
+numpy==2.3.5
+opencv-python-headless==4.13.0.92
+pyarrow==22.0.0
+safetensors==0.6.2
+tokenizers==0.22.2
+transformers==5.5.0

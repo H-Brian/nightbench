@@ -1,0 +1,66 @@
+{
+  "id": "ravediamond/so101-bowls-policy-rollouts",
+  "revision": "e74822a9cb6d727fc4d58897809a2e0e5b3c3238",
+  "files": [
+    {
+      "path": "data/chunk-000/file-000.parquet",
+      "size": 2679591,
+      "sha256": "2beb39a9a8b1408af5d60b5cec42b04981e775ca3338d7f8dd13f2ac3dca6814",
+      "git": "33ebca8dcb9814a3f467a45c93b67f1f9a8f2e97"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-000.parquet",
+      "size": 195091,
+      "sha256": "6a6849f8066f981ff5d4f1c4232b3baae76dcb2f49e665b418c52a005d5957ec",
+      "git": "091e6e70da7a7f4aa76ba2ce719887938ffb6754"
+    },
+    {
+      "path": "meta/rollout_labels.csv",
+      "size": 21986,
+      "sha256": null,
+      "git": "fcba92478b8c8d5cd8ad7902eaa960ba417831b2"
+    },
+    {
+      "path": "videos/observation.images.front_top_camera/chunk-000/file-000.mp4",
+      "size": 194765138,
+      "sha256": "17112a93fc6e41ff9e1e21a6d0b9fa041278d92531fbe322e96e722cbec630f0",
+      "git": "bff9a852a3355fd61a005492b970dcf2ae15841e"
+    },
+    {
+      "path": "videos/observation.images.front_top_camera/chunk-000/file-001.mp4",
+      "size": 193600431,
+      "sha256": "756f2774e3eb718696485916ebaa6ad8316542a231d725acac9fc70d68518b01",
+      "git": "d85190b92488e50e1f49232674d27a207979d3ad"
+    },
+    {
+      "path": "videos/observation.images.front_top_camera/chunk-000/file-002.mp4",
+      "size": 180304800,
+      "sha256": "13c33b0fb40a7d4c94dabd55d0ddb47601334aace6845adb36acb8dafa784428",
+      "git": "f537a5b453f55c2c3e48cc9185beede8e50961ad"
+    },
+    {
+      "path": "videos/observation.images.front_top_camera/chunk-000/file-003.mp4",
+      "size": 199276206,
+      "sha256": "036a7810cbef15810cb16e07384cd78b56b332cf927eefbf9a061236b3c2b1bf",
+      "git": "cff0e17a5847ae985fbeed64d3c4f7e24222905d"
+    },
+    {
+      "path": "videos/observation.images.front_top_camera/chunk-000/file-004.mp4",
+      "size": 184865911,
+      "sha256": "dfa1d3b8e69e3b0916187d4acbf2be2ff1f5702b27991ba1fd0e73d8772ca978",
+      "git": "20e4672d5eb7eddff93c7fc72408e93eb91f72b8"
+    },
+    {
+      "path": "videos/observation.images.front_top_camera/chunk-000/file-005.mp4",
+      "size": 107772646,
+      "sha256": "ef48b7a81867cfaabd830bf2a5fcbfa8349e8c37a866ff747d9a843bb5b50e25",
+      "git": "bee0df674a911a0e07b4a84e4f04a22fcd1f3b3a"
+    },
+    {
+      "path": "videos/observation.images.front_top_camera/chunk-000/file-006.mp4",
+      "size": 190205747,
+      "sha256": "0a3490b903a77d1abea311bee873d20095bd5ca3ed64df446ca152ae67c2f5a8",
+      "git": "226c7727992aa48d932d48f1733f4aaea08efa10"
+    }
+  ]
+}

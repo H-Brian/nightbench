@@ -1,0 +1,662 @@
+[
+  {
+    "video": 0,
+    "label": "failure",
+    "frames": 32,
+    "features": {
+      "start": null,
+      "end": 0.055924010791366906,
+      "start_area": 0.0015755208333333333,
+      "end_area": 0.0036197916666666666,
+      "dx": null,
+      "text_preference": -0.005964308977127075,
+      "preference_change": 0.000708848237991333
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 0,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 1,
+    "label": "failure",
+    "frames": 32,
+    "features": {
+      "start": null,
+      "end": 0.6709685114503816,
+      "start_area": 0.0019270833333333334,
+      "end_area": 0.003411458333333333,
+      "dx": null,
+      "text_preference": -0.0013403892517089844,
+      "preference_change": -0.0014025568962097168
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 0,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 2,
+    "label": "failure",
+    "frames": 32,
+    "features": {
+      "start": 0.10846656976744187,
+      "end": 0.32244959677419355,
+      "start_area": 0.0022395833333333334,
+      "end_area": 0.004036458333333334,
+      "dx": 0.21398302700675167,
+      "text_preference": -0.0010781288146972656,
+      "preference_change": -0.006068229675292969
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 1,
+      "tinyclip_end": -1,
+      "tinyclip_change": -1,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 3,
+    "label": "failure",
+    "frames": 32,
+    "features": {
+      "start": null,
+      "end": 0.4850263466042154,
+      "start_area": 0.0017447916666666666,
+      "end_area": 0.005559895833333333,
+      "dx": null,
+      "text_preference": -0.004875004291534424,
+      "preference_change": -0.006494432687759399
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 0,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": -1,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 4,
+    "label": "failure",
+    "frames": 32,
+    "features": {
+      "start": 0.10953525641025641,
+      "end": 0.11314883474576272,
+      "start_area": 0.0025390625,
+      "end_area": 0.0030729166666666665,
+      "dx": 0.0036135783355063095,
+      "text_preference": -0.009489864110946655,
+      "preference_change": 0.0008214414119720459
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 5,
+    "label": "failure",
+    "frames": 21,
+    "features": {
+      "start": 0.10793720657276995,
+      "end": 0.13016456582633054,
+      "start_area": 0.0027734375,
+      "end_area": 0.0046484375,
+      "dx": 0.02222735925356059,
+      "text_preference": -0.0011716783046722412,
+      "preference_change": 0.0011532306671142578
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 6,
+    "label": "failure",
+    "frames": 32,
+    "features": {
+      "start": 0.8604799107142858,
+      "end": 0.5178381962864721,
+      "start_area": 0.0036458333333333334,
+      "end_area": 0.004908854166666666,
+      "dx": -0.34264171442781366,
+      "text_preference": 0.0046072304248809814,
+      "preference_change": -0.0027325451374053955
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": -1,
+      "tinyclip_end": 1,
+      "tinyclip_change": -1,
+      "agree_only": -1
+    }
+  },
+  {
+    "video": 7,
+    "label": "failure",
+    "frames": 32,
+    "features": {
+      "start": 0.8758620689655172,
+      "end": 0.6214139344262295,
+      "start_area": 0.0033984375,
+      "end_area": 0.0071484375,
+      "dx": -0.2544481345392877,
+      "text_preference": 0.002730339765548706,
+      "preference_change": -0.0018853843212127686
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": -1,
+      "tinyclip_end": 1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 8,
+    "label": "failure",
+    "frames": 32,
+    "features": {
+      "start": 0.914174723756906,
+      "end": 0.8663670091324202,
+      "start_area": 0.0023567708333333335,
+      "end_area": 0.0028515625,
+      "dx": -0.04780771462448585,
+      "text_preference": -0.005058318376541138,
+      "preference_change": 0.0006221234798431396
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 9,
+    "label": "failure",
+    "frames": 32,
+    "features": {
+      "start": null,
+      "end": 0.6123472505091649,
+      "start_area": 0.0014322916666666666,
+      "end_area": 0.006393229166666667,
+      "dx": null,
+      "text_preference": 0.0074312686920166016,
+      "preference_change": -0.0029731392860412598
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": 0,
+      "motion": 0,
+      "tinyclip_end": 1,
+      "tinyclip_change": -1,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 50,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": 0.13722587719298246,
+      "end": null,
+      "start_area": 0.0037109375,
+      "end_area": 0.0003385416666666667,
+      "dx": null,
+      "text_preference": -0.0007848739624023438,
+      "preference_change": -0.0013309717178344727
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 51,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": 0.10676200564971752,
+      "end": null,
+      "start_area": 0.0023046875,
+      "end_area": 0.0006380208333333333,
+      "dx": null,
+      "text_preference": -0.008385151624679565,
+      "preference_change": 0.0001335442066192627
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 52,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": null,
+      "end": null,
+      "start_area": 0.0007291666666666667,
+      "end_area": 0.0007421875,
+      "dx": null,
+      "text_preference": -0.003207981586456299,
+      "preference_change": -0.000835031270980835
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 0,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 53,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": 0.08456657088122606,
+      "end": null,
+      "start_area": 0.0033984375,
+      "end_area": 0.0005729166666666667,
+      "dx": null,
+      "text_preference": -0.004544585943222046,
+      "preference_change": -0.0019312798976898193
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 54,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": 0.08162259615384615,
+      "end": null,
+      "start_area": 0.0033854166666666668,
+      "end_area": 0.0009114583333333333,
+      "dx": null,
+      "text_preference": -0.008017659187316895,
+      "preference_change": -0.0013810396194458008
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 55,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": 0.8962949101796408,
+      "end": null,
+      "start_area": 0.004348958333333333,
+      "end_area": 0.0017447916666666666,
+      "dx": null,
+      "text_preference": -0.006641983985900879,
+      "preference_change": -0.0022608041763305664
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": -1,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 56,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": 0.8945718344155844,
+      "end": null,
+      "start_area": 0.0040104166666666665,
+      "end_area": 0.0019921875,
+      "dx": null,
+      "text_preference": -0.006738096475601196,
+      "preference_change": 0.00029772520065307617
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 57,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": 0.9257333032490974,
+      "end": 0.09666193181818182,
+      "start_area": 0.0036067708333333334,
+      "end_area": 0.0022916666666666667,
+      "dx": -0.8290713714309156,
+      "text_preference": -0.007979214191436768,
+      "preference_change": 0.00032463669776916504
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": -1,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 58,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": 0.9136041666666668,
+      "end": 0.11152777777777778,
+      "start_area": 0.00390625,
+      "end_area": 0.00234375,
+      "dx": -0.802076388888889,
+      "text_preference": -0.008016258478164673,
+      "preference_change": 0.001831144094467163
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": -1,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 59,
+    "label": "success",
+    "frames": 32,
+    "features": {
+      "start": null,
+      "end": null,
+      "start_area": 0.0008984375,
+      "end_area": 0.0018359375,
+      "dx": null,
+      "text_preference": -0.006406724452972412,
+      "preference_change": 9.292364120483398e-05
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": 0,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 90,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.024794600938967137,
+      "end": null,
+      "start_area": 0.0027734375,
+      "end_area": 0.00036458333333333335,
+      "dx": null,
+      "text_preference": -0.007935166358947754,
+      "preference_change": -0.0017680525779724121
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 91,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.06240458015267175,
+      "end": 0.4454373003194888,
+      "start_area": 0.003411458333333333,
+      "end_area": 0.004075520833333333,
+      "dx": 0.38303272016681705,
+      "text_preference": 0.0004767775535583496,
+      "preference_change": 0.0008840262889862061
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 1,
+      "tinyclip_end": 1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 92,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.0838844476744186,
+      "end": null,
+      "start_area": 0.0022395833333333334,
+      "end_area": 0.0006380208333333333,
+      "dx": null,
+      "text_preference": -0.007961153984069824,
+      "preference_change": -0.0011273324489593506
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 93,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.07336721453287197,
+      "end": null,
+      "start_area": 0.0037630208333333335,
+      "end_area": 0.0001171875,
+      "dx": null,
+      "text_preference": -0.007703900337219238,
+      "preference_change": -0.0018887221813201904
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 94,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.05905172413793104,
+      "end": null,
+      "start_area": 0.0037760416666666667,
+      "end_area": 0.0017838541666666667,
+      "dx": null,
+      "text_preference": -0.0011587142944335938,
+      "preference_change": 0.0005141794681549072
+    },
+    "direction": 1,
+    "predictions": {
+      "opening": 1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 95,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.9066908307210031,
+      "end": 0.11207561728395062,
+      "start_area": 0.004153645833333333,
+      "end_area": 0.002109375,
+      "dx": -0.7946152134370524,
+      "text_preference": -0.004193812608718872,
+      "preference_change": -0.0010105371475219727
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": -1,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 96,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.9030063291139241,
+      "end": 0.11654094827586207,
+      "start_area": 0.005143229166666667,
+      "end_area": 0.002265625,
+      "dx": -0.7864653808380621,
+      "text_preference": -0.003888070583343506,
+      "preference_change": -0.00043135881423950195
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": -1,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 97,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.8901545698924732,
+      "end": 0.11240384615384616,
+      "start_area": 0.00484375,
+      "end_area": 0.0025390625,
+      "dx": -0.7777507237386271,
+      "text_preference": -0.0027573108673095703,
+      "preference_change": -0.0005461275577545166
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": -1,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 98,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.8947381756756757,
+      "end": 0.0686698717948718,
+      "start_area": 0.0048177083333333336,
+      "end_area": 0.00203125,
+      "dx": -0.8260683038808039,
+      "text_preference": -0.00414702296257019,
+      "preference_change": 0.00023663043975830078
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": -1,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  },
+  {
+    "video": 99,
+    "label": "suboptimal",
+    "frames": 32,
+    "features": {
+      "start": 0.9284426510989011,
+      "end": null,
+      "start_area": 0.0047395833333333335,
+      "end_area": 0.000703125,
+      "dx": null,
+      "text_preference": -0.007485747337341309,
+      "preference_change": -0.0015299320220947266
+    },
+    "direction": -1,
+    "predictions": {
+      "opening": -1,
+      "motion": 0,
+      "tinyclip_end": -1,
+      "tinyclip_change": 0,
+      "agree_only": 0
+    }
+  }
+]

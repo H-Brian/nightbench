@@ -1,0 +1,357 @@
+{
+ "counts": {
+  "success": {
+   "quarters": {
+    "agrees": 5,
+    "opposes": 0,
+    "abstains": 5
+   },
+   "still_quarters": {
+    "agrees": 0,
+    "opposes": 0,
+    "abstains": 10
+   },
+   "still_opening": {
+    "agrees": 8,
+    "opposes": 0,
+    "abstains": 2
+   }
+  },
+  "failure": {
+   "quarters": {
+    "agrees": 3,
+    "opposes": 0,
+    "abstains": 7
+   },
+   "still_quarters": {
+    "agrees": 0,
+    "opposes": 0,
+    "abstains": 10
+   },
+   "still_opening": {
+    "agrees": 5,
+    "opposes": 1,
+    "abstains": 4
+   }
+  },
+  "suboptimal": {
+   "quarters": {
+    "agrees": 6,
+    "opposes": 0,
+    "abstains": 4
+   },
+   "still_quarters": {
+    "agrees": 0,
+    "opposes": 0,
+    "abstains": 10
+   },
+   "still_opening": {
+    "agrees": 10,
+    "opposes": 0,
+    "abstains": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "video": 0,
+   "label": "failure",
+   "direction": 1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": 0
+   }
+  },
+  {
+   "video": 1,
+   "label": "failure",
+   "direction": 1,
+   "predictions": {
+    "quarters": 1,
+    "still_quarters": 0,
+    "still_opening": 0
+   }
+  },
+  {
+   "video": 2,
+   "label": "failure",
+   "direction": 1,
+   "predictions": {
+    "quarters": 1,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 3,
+   "label": "failure",
+   "direction": 1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": 0
+   }
+  },
+  {
+   "video": 4,
+   "label": "failure",
+   "direction": 1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 5,
+   "label": "failure",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 6,
+   "label": "failure",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 7,
+   "label": "failure",
+   "direction": -1,
+   "predictions": {
+    "quarters": -1,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 8,
+   "label": "failure",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 9,
+   "label": "failure",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": 0
+   }
+  },
+  {
+   "video": 50,
+   "label": "success",
+   "direction": 1,
+   "predictions": {
+    "quarters": 1,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 51,
+   "label": "success",
+   "direction": 1,
+   "predictions": {
+    "quarters": 1,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 52,
+   "label": "success",
+   "direction": 1,
+   "predictions": {
+    "quarters": 1,
+    "still_quarters": 0,
+    "still_opening": 0
+   }
+  },
+  {
+   "video": 53,
+   "label": "success",
+   "direction": 1,
+   "predictions": {
+    "quarters": 1,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 54,
+   "label": "success",
+   "direction": 1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 55,
+   "label": "success",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 56,
+   "label": "success",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 57,
+   "label": "success",
+   "direction": -1,
+   "predictions": {
+    "quarters": -1,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 58,
+   "label": "success",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 59,
+   "label": "success",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": 0
+   }
+  },
+  {
+   "video": 90,
+   "label": "suboptimal",
+   "direction": 1,
+   "predictions": {
+    "quarters": 1,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 91,
+   "label": "suboptimal",
+   "direction": 1,
+   "predictions": {
+    "quarters": 1,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 92,
+   "label": "suboptimal",
+   "direction": 1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 93,
+   "label": "suboptimal",
+   "direction": 1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 94,
+   "label": "suboptimal",
+   "direction": 1,
+   "predictions": {
+    "quarters": 1,
+    "still_quarters": 0,
+    "still_opening": 1
+   }
+  },
+  {
+   "video": 95,
+   "label": "suboptimal",
+   "direction": -1,
+   "predictions": {
+    "quarters": -1,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 96,
+   "label": "suboptimal",
+   "direction": -1,
+   "predictions": {
+    "quarters": -1,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 97,
+   "label": "suboptimal",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 98,
+   "label": "suboptimal",
+   "direction": -1,
+   "predictions": {
+    "quarters": -1,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  },
+  {
+   "video": 99,
+   "label": "suboptimal",
+   "direction": -1,
+   "predictions": {
+    "quarters": 0,
+    "still_quarters": 0,
+    "still_opening": -1
+   }
+  }
+ ]
+}

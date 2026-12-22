@@ -1,0 +1,222 @@
+{
+  "id": "TakuyaHiraoka/so101_pick_diverse_objects_rl_round1",
+  "revision": "1b8ae961e180e288d8e2e043b4026477f613bc85",
+  "files": [
+    {
+      "path": "data/chunk-000/file-000.parquet",
+      "size": 292274,
+      "sha256": "028f4a8930cc8068e7ce0d9b1b76d5030e17b3f148c9063604d64b444f1aa8df",
+      "git": "1959f7d8f3cd6b97df5b8966bd396f0a8864079e"
+    },
+    {
+      "path": "data/chunk-000/file-001.parquet",
+      "size": 246604,
+      "sha256": "6ff31d699b4f612099ec30a77e4a3ed4164cf513ed076cdc02c6d7c34e2d3f95",
+      "git": "41dcfa85ab8e3e78ad9e74ad6bacb85f2fc0c90b"
+    },
+    {
+      "path": "data/chunk-000/file-002.parquet",
+      "size": 84750,
+      "sha256": "cfb1de0abba93e7dd020f867441686669d9b02a7f4eea412bfdc507ed7c06e2d",
+      "git": "5a97c1b231508813f67b0a61bf590e19aa052c7d"
+    },
+    {
+      "path": "data/chunk-000/file-003.parquet",
+      "size": 582687,
+      "sha256": "67fa3bc6850015a3348a1b53fbd7a38a1d5ae7770a942aef6005124e15f9754e",
+      "git": "5bdcd6517f7dadedeabfbd72cfa54260d45303fd"
+    },
+    {
+      "path": "data/chunk-000/file-004.parquet",
+      "size": 44151,
+      "sha256": "37b6068d7a9fcecebc30960c8c68d77023a635f8018a83442b76beebb7f9e735",
+      "git": "1bd305286d6ac8b89e27a2db1eee28e691868580"
+    },
+    {
+      "path": "data/chunk-000/file-005.parquet",
+      "size": 633784,
+      "sha256": "b128a604f841e120313f1f6c84074acfb4432887da7404ac83255ab051ff463d",
+      "git": "67f4245dc250cd8f14ff57f40a0067acef1d2031"
+    },
+    {
+      "path": "data/chunk-000/file-006.parquet",
+      "size": 596965,
+      "sha256": "839a808ae0537613b8f73a3f0829aadc431c51fd76f678bdfd8ccc99f800e3a5",
+      "git": "ac2b8bb9c0e894f4c332555ae44a28758b2aabc9"
+    },
+    {
+      "path": "data/chunk-000/file-007.parquet",
+      "size": 366763,
+      "sha256": "f6658347f6a6c4ccd7c8e0f3c434c4c04a22fd8bfec8f3dc000d286dc217bf62",
+      "git": "d19e214abe9d8f213b2bda4094539c17cd9389c2"
+    },
+    {
+      "path": "data/chunk-000/file-008.parquet",
+      "size": 83706,
+      "sha256": "bf107f4d4a8f9ed665e6050939f4ee303f45229ca79ac2a3c87af8819351638f",
+      "git": "74655273c650301dff33143fa29818e882097b71"
+    },
+    {
+      "path": "data/chunk-000/file-009.parquet",
+      "size": 27090,
+      "sha256": "8106e249eb13c0e2a423ed093dd3615ae65b0c6e95523214ba6b3ae904503f10",
+      "git": "9b34b55e78187f4f659c85c812fc4150d3697682"
+    },
+    {
+      "path": "data/chunk-000/file-010.parquet",
+      "size": 241722,
+      "sha256": "c375ee880b8fd02d650daddf58629307cf0fa71ec42e2c0ac1f4a3435b670c20",
+      "git": "0e85fb3056c114bcc6f57a13145a9b26050473cf"
+    },
+    {
+      "path": "data/chunk-000/file-011.parquet",
+      "size": 163629,
+      "sha256": "e18baf9e7d17444ac216668ea2ddc6894e564703e97427144ae180459e54bcfe",
+      "git": "4709b09bf2229346842dbc4e983c39bf08ea79f4"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-000.parquet",
+      "size": 69034,
+      "sha256": "6c89274bc537fc5d9a4ad62079808e06dbf299fc6fa0c4acd5ff1b1b12654820",
+      "git": "647d88b82daddb7c9bcaf63ca0ffb6e0015033d8"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-001.parquet",
+      "size": 64155,
+      "sha256": "d3115a7a027bea1b24c40c13b0279fbcb5e5117455a60eb4e1b8b57d8ac32656",
+      "git": "00e1ff8464f46f6df439eba4cc823d9aa0a96768"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-002.parquet",
+      "size": 59119,
+      "sha256": "d3e70ff1cd622e6f6daba3112ded5fed161f8ff3891a748d4028da3bd5a45111",
+      "git": "d6081e1c010c50268ae4f8141eb72b33ba7a2e2d"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-003.parquet",
+      "size": 112380,
+      "sha256": "d712a83cc36925e8eb69aad3153f9c05d576efa90e7a1f891326ad1541510a11",
+      "git": "94a0728cb2eb71ed2315a46006c4f0709cec75d5"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-004.parquet",
+      "size": 57547,
+      "sha256": "0df768b70a5df3dee2649c9e811f52e06341b3239ddba033ff1c848b25d6884f",
+      "git": "d7632c8b164b7db80ea9bc840e8592ba6eb9d9dd"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-005.parquet",
+      "size": 113779,
+      "sha256": "d7f4a5ef8add2d79439052b89db94876b99618318f150c128d7190285fc4ab26",
+      "git": "4260f2b0437f3848879ad136d194e35843bea8af"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-006.parquet",
+      "size": 114225,
+      "sha256": "7538a9113ec9068fdb769fc6fddf73511b89c717b6c5addfa61191d45ea6abda",
+      "git": "612ba3f1f33521e466d71b989d09cc1c061cb249"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-007.parquet",
+      "size": 69842,
+      "sha256": "729160c284c5895bdf8d000d0878014f93fbf67f9a0f102126df488997d47ad6",
+      "git": "dd15a76020fd892de046d35edb30f40de4ea679d"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-008.parquet",
+      "size": 59038,
+      "sha256": "c03526560ea122eb85b1797f979cf5f22586b6e65bb09cebee9a0bd72fc92e5d",
+      "git": "f8e6d03f0f1789970e591bc5ae999c074b8f4dea"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-009.parquet",
+      "size": 57540,
+      "sha256": "abac16a46163d8e86a5905bdbfac5076aebb91a3aafaf1124bc944535ee27fe4",
+      "git": "e052ce4950f8aa21e75cc37369f0a40807e0bc19"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-010.parquet",
+      "size": 66254,
+      "sha256": "8eec63c38a3e088649c132998ee408fba34e284bad38807d7b73a3ae24c26c89",
+      "git": "a92ea5359f29e2ef3816f55116049cdca2b19e04"
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-011.parquet",
+      "size": 61661,
+      "sha256": "7bcf62b4cd024b5c2e3e4118f8b8b4d354bbd67ce65fd04e8455a1c30ccdf24f",
+      "git": "b2d61601225befe3703f874d669f75d7e569c5c9"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-000.mp4",
+      "size": 5450714,
+      "sha256": "4f83bafaba62f3437ff0f8d547a3c710275cabcd865a639a74c240c3bada9eed",
+      "git": "06c5eac6d8e5ee99d24a2bd2a56e8f26be2ed120"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-001.mp4",
+      "size": 6442324,
+      "sha256": "ce7f08378c87ffecbebe61560bbf073dacaa7a15737705012a31be5e10da1d01",
+      "git": "aedf2a034ff6c3b20af99affa9fe984c4681e6f1"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-002.mp4",
+      "size": 2158069,
+      "sha256": "e912f5db5ce4ef1c2ff6dde9491a18ffc63753a31cb5504be357211430e5d999",
+      "git": "389885cbd8d11a8ad864325f90479e80fd68a3d7"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-003.mp4",
+      "size": 11565662,
+      "sha256": "d5c91452f6beaa08185a7431336e4bf8fa148a99f6c84115c4bd467e710f6bb5",
+      "git": "9546a566a31dc91613ca91963d40b293d60da960"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-004.mp4",
+      "size": 723830,
+      "sha256": "e43c877917cc33abc686553f2e03e5b239fc8e2b5dc4f2f3d180789122b73962",
+      "git": "ca396351d3d53c4641b6107197d219985e4e39bf"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-005.mp4",
+      "size": 11861613,
+      "sha256": "d4e4bb3e27415e126ee054acd339595836c994bbc5fa97eb9ea9183b8efa99aa",
+      "git": "3c2be882465c7314f73e8c54149249fc0dcdc073"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-006.mp4",
+      "size": 10657082,
+      "sha256": "48619b535f5c5468810e23b96d440f6b80842eb861d48b326867ddb0a97fd978",
+      "git": "6d602142effbd47b999ec377915d375a55fa0802"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-007.mp4",
+      "size": 6360824,
+      "sha256": "adb7499be590cf8a48a14f94d05afdaffb684ab713a4ff445d37d1586077938c",
+      "git": "6020d49869fee53c55f24de2f347c607d81ff067"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-008.mp4",
+      "size": 1283241,
+      "sha256": "46fb17e18410d4b08959478621d0375172f000ca70a94be53c43db1943f20db4",
+      "git": "bb0b303e444233e328cbfc2852b416d97ca4360f"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-009.mp4",
+      "size": 476166,
+      "sha256": "2e94c3fc2e665ba734a37ce3055ef09afe8753e02134c13ee3a4fef94dcefd3c",
+      "git": "e9e785fa3261587d9fce364be75bde5608ea3f6b"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-010.mp4",
+      "size": 4561955,
+      "sha256": "ff5c3df0d13f59f836b3b7020cd6bcdcf0df2597fbea87aa1ff158da543f4de7",
+      "git": "5a762611f9acbfec8cca1bfffbdcd95fcb1b4308"
+    },
+    {
+      "path": "videos/observation.images.wrist/chunk-000/file-011.mp4",
+      "size": 3201903,
+      "sha256": "4397c6c51525ef9c2f2a7da25507bdf57e6a0bba0ba74c612735dfe5407e0001",
+      "git": "57d1435eecc5c3bd87182f6dafc25a0f2257a5e2"
+    }
+  ]
+}

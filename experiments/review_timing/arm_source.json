@@ -1,0 +1,1372 @@
+{
+ "eval": {
+  "url": "https://huggingface.co/datasets/josefchen/RoboJev-evals/resolve/5605d71129e4407c85381d2cefbc3c71ed8eeb71/benchmark.jsonl",
+  "sha256": "c0f91f3587a400408cad927c07df09c1de1ab6d945b0b98015db73867538254e"
+ },
+ "arm": {
+  "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/so101/train-00000-of-00001.parquet",
+  "sha256": "0c249334caef8506ee4d15b5ea4d7b52ecc6afa7662010eadeff5d88d0dfc320"
+ },
+ "media": {
+  "videos/block_stack/act/eval_debug_task_cell_1_11h37m_26-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/act/eval_debug_task_cell_1_11h37m_26-jun-2026_ep000006_front.mp4",
+   "sha256": "b80a75319ab72e8d542872a5cc71e145c92d0ef1debbc95b93bb2bf052101969"
+  },
+  "videos/block_stack/act/eval_debug_task_cell_1_11h37m_26-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/act/eval_debug_task_cell_1_11h37m_26-jun-2026_ep000014_front.mp4",
+   "sha256": "096345aa3ee3ae4085bc461404a8b90bc5f7609799fd8eb3a66c06e15fe33304"
+  },
+  "videos/block_stack/diffusion/eval_debug_task_cell_1_14h19m_25-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/diffusion/eval_debug_task_cell_1_14h19m_25-jun-2026_ep000010_front.mp4",
+   "sha256": "fdb41d7aa135b9cf363a84ff716252b0bab689ce9ca554d0b823d71f510cf3cc"
+  },
+  "videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000000_front.mp4",
+   "sha256": "561af696f6fc78d0a49ad253dce3b06099e158f6e66b2b88bea73718a3de4b43"
+  },
+  "videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000005_front.mp4",
+   "sha256": "d733f6fa26cd03078a7f86e31b0eed8f2cb887cd083858ae8fbda3e0ea56fb5e"
+  },
+  "videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000008_front.mp4",
+   "sha256": "6dd6a422416bbbfab7f7c56e5dcf8b525c7070a03b537fc9a7b99078f417afb0"
+  },
+  "videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000010_front.mp4",
+   "sha256": "15c495bf9fa1e1518bef2ae139eb7b8f806ea1dd4c78909ee81c08146ed35b92"
+  },
+  "videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000012_front.mp4",
+   "sha256": "32bc6448b3cd480d67ef77b4c084025a7349040341862d22853e5efcef121978"
+  },
+  "videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026_ep000014_front.mp4",
+   "sha256": "e5e7d17cd2b98effeaa56e48c4d4ea9eb893971b84fa7fadf8620067842b6d85"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000000_front.mp4",
+   "sha256": "7b6d783801cc07a9615257ecd0f22844c7de752d4b5bdf6ef15ce24c70803924"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000002_front.mp4",
+   "sha256": "7bd6585c06a1fd34acf856eb4ab15a21a11bded062c3bad0a7142bd631ac0f31"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000004_front.mp4",
+   "sha256": "4248f4655043f6a928e9ff682f6dcade95e1c0c51669c1ab3939175d7334c41a"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000006_front.mp4",
+   "sha256": "5e40e7f0627f002b9120bcd1d6c7b743e920f05436d3716b12ba156450e7db92"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000007_front.mp4",
+   "sha256": "7519dca0af6ede75d3026691d5c6a7be7df7f23d1073133e667af72b3b3c583b"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000008_front.mp4",
+   "sha256": "16147263849d7b90ce149073b110937c6c74a7a4f61a43ca81a7fc2e847ca4c9"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000009_front.mp4",
+   "sha256": "7c834eef016282f87af574f848b48f2c340a1dbeb2886951b9e32b1b374812b6"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000010_front.mp4",
+   "sha256": "d11f64602ce597f18ac2ac356877bfc774ff1c0ffe60cfc2f1ff9b9bf29ece78"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000014_front.mp4",
+   "sha256": "e10c9d5e252f25313e2d5376db5802f102773b383d1e637f6deb87ebf9f1de48"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000015_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000015_front.mp4",
+   "sha256": "b5ac207f1094b261fd43b2430955acb411d244c1f403070046901f4e084cc0f5"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000016_front.mp4",
+   "sha256": "dd746fb2286851b3b7ce61442721807fa092afa4a609854bcf62c0d73004af0e"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000018_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000018_front.mp4",
+   "sha256": "97fb22fdc9a9d11dc6b2980d7f5987bfa151573fb4dc7fb465529acbfaa1ca88"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000019_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000019_front.mp4",
+   "sha256": "7dd4296bc0754a5e07fcaa59cb6dc5d196d0a8b17d706f57086033e717e5a7ce"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000020_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000020_front.mp4",
+   "sha256": "08b83de8160cb91a2452509fe2c1883fac3c339e73b78fa45c87d9dd2f3e2efb"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000022_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000022_front.mp4",
+   "sha256": "65cab3cebc3f6b128d7b85f11136c417713559d25e78f6db809a79699d7796d4"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000023_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000023_front.mp4",
+   "sha256": "b4592f86f725942c79546c8ac90920ccd42d5d943995393ffae283839395f9b4"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000024_front.mp4",
+   "sha256": "52b69d21944a5b9ca913a32968b58380d2a20b28ce66b1dc16178a94738ee4bb"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000025_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000025_front.mp4",
+   "sha256": "f4dc66aaa97334d46eed5c5272085c3631aa1f07106bc2635297fa70805c407d"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000026_front.mp4",
+   "sha256": "3deb1eeeedefa2b60a0e0d60193d7db32287209e3111b2d65f7183e7e1703e2e"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000027_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000027_front.mp4",
+   "sha256": "fb4923a41fbd4c0664ca339146be2e46f72c7ff91b34c112d8d228e1a7397564"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000028_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000028_front.mp4",
+   "sha256": "4494c1ee50a8e18afc381515e60c7c4220d09890ebc162ddfd0a60de55f86594"
+  },
+  "videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000029_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026_ep000029_front.mp4",
+   "sha256": "55347b12bd81636746ccc538a9e00bdf0ddcebe8e7aec9aa5cacfeee2f77f2d2"
+  },
+  "videos/block_stack/molmoact2/eval_block_stack_15h51m_08-jul-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/molmoact2/eval_block_stack_15h51m_08-jul-2026_ep000026_front.mp4",
+   "sha256": "ef17b21efd2095e00fd47c18186378b8b6c98fff93a590fce219d62185fada0a"
+  },
+  "videos/block_stack/molmoact2/eval_debug_task_cell_1_13h52m_27-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/molmoact2/eval_debug_task_cell_1_13h52m_27-jun-2026_ep000001_front.mp4",
+   "sha256": "17c1d9d0542dfd661aa4cf8947010e8ed1ccbf6626b74766cabf7cf80f99dc2e"
+  },
+  "videos/block_stack/molmoact2/eval_debug_task_cell_1_13h52m_27-jun-2026_ep000018_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/molmoact2/eval_debug_task_cell_1_13h52m_27-jun-2026_ep000018_front.mp4",
+   "sha256": "7704d11b1c155ee16b573637c28f31816b91d588427eb34201aa8f557041cb92"
+  },
+  "videos/block_stack/pi0.5/eval_debug_task_cell_1_12h11m_29-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/pi0.5/eval_debug_task_cell_1_12h11m_29-jun-2026_ep000009_front.mp4",
+   "sha256": "ea73ec2bcf703128ba341bdc1406c567ed2ff5bf3ddc6f59516fcab4b194e224"
+  },
+  "videos/block_stack/pi0/eval_debug_task_cell_1_10h34m_29-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/pi0/eval_debug_task_cell_1_10h34m_29-jun-2026_ep000005_front.mp4",
+   "sha256": "984ab9a52f7ec1c54135db2ab7ac9f1eb986def3f3eb3e7b852bd5dbbb73065c"
+  },
+  "videos/block_stack/pi0/eval_debug_task_cell_1_10h34m_29-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/pi0/eval_debug_task_cell_1_10h34m_29-jun-2026_ep000011_front.mp4",
+   "sha256": "64069789f701aebc9c0b1d55126cb492b75587b0f40eafdd801b98784472d80e"
+  },
+  "videos/block_stack/pi0/eval_debug_task_cell_1_10h34m_29-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/pi0/eval_debug_task_cell_1_10h34m_29-jun-2026_ep000014_front.mp4",
+   "sha256": "14b455816788451989c1a3bcaac1900e23d316979152bf8930ecc3659b3b0da3"
+  },
+  "videos/block_stack/smolvla/eval_debug_task_cell_1_10h00m_26-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/smolvla/eval_debug_task_cell_1_10h00m_26-jun-2026_ep000003_front.mp4",
+   "sha256": "e95105c7f77e4b54fd7eeb29da6a3a41eaa374d47d6070613c72cce2c5ae1b17"
+  },
+  "videos/block_stack/smolvla/eval_debug_task_cell_1_10h32m_26-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/block_stack/smolvla/eval_debug_task_cell_1_10h32m_26-jun-2026_ep000014_front.mp4",
+   "sha256": "0f43d0b91142f58684cfbba36f20c2cc195ac540c88fee4d1cad95646898009f"
+  },
+  "videos/cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026_ep000000_front.mp4",
+   "sha256": "72be7a6cfd746698c52d3d59199fc60adbfd20e0fee1df265c0d0a38efd61c4b"
+  },
+  "videos/cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026_ep000001_front.mp4",
+   "sha256": "0ea42aeb9e680ff480492fbc249eb538333d406e8e016cd23626c720b659eb12"
+  },
+  "videos/cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026_ep000007_front.mp4",
+   "sha256": "c16fe939d4cb0e3a6c5a22f25017f16f4e93268b4ed366fcb1f4a213ea2308cf"
+  },
+  "videos/cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026_ep000008_front.mp4",
+   "sha256": "7fc270eb300c5845c964208ff1ebbc70f6919ef58d685dd9c81fca5a2735a927"
+  },
+  "videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000002_front.mp4",
+   "sha256": "851e5032677b74737f790e1b1bed997e5a758de7cde7fa61eaf42e95f06595d7"
+  },
+  "videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000003_front.mp4",
+   "sha256": "cc843cbb0e89c2199142d1daae9a7925c88489e7f4f83a085c72cbbf33283953"
+  },
+  "videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000006_front.mp4",
+   "sha256": "61171860563d9f202f2159bc264e9400f2bd07d94ee692fc1d96f4bc567c0633"
+  },
+  "videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000007_front.mp4",
+   "sha256": "d83a013d2c68d9aa9ba2166026e22295fb74f7969941c3f3a61180f633b6b975"
+  },
+  "videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000009_front.mp4",
+   "sha256": "8bafca6a3eb5c9b525579030137d7d73c92778a33ee31487e1475df01aeb9b88"
+  },
+  "videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000010_front.mp4",
+   "sha256": "ef448e97b64b90e0b43f9f8f5369eb0a468791ec24aeae4a73dacf05cb400db8"
+  },
+  "videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026_ep000011_front.mp4",
+   "sha256": "243bdba4595fee046741ace2adbfbd73a5ee3f5832a72ae521ee14ab96aa56db"
+  },
+  "videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000002_front.mp4",
+   "sha256": "c86fd6294fb92833831d075361e9f26411a4f2007e4df6af9240f042ca0cb261"
+  },
+  "videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000008_front.mp4",
+   "sha256": "bdb55bec4fcb45f5ca947d98a3fd16c868247bdfe8fa0b84779db097feb3c310"
+  },
+  "videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000011_front.mp4",
+   "sha256": "517540a7505b3c6a63450550300e05e11dfa8081ccc800ecd9fb27ae0215e49c"
+  },
+  "videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000012_front.mp4",
+   "sha256": "fbd0a74b0cdf2c865c9d092ac450baee71e76f7c86ca8bfeef0f15ed3d206735"
+  },
+  "videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000014_front.mp4",
+   "sha256": "14d939bc2ff9f8a264851cc8706a4f82a3e224b9a6c5598844e3faeccb3911dc"
+  },
+  "videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000016_front.mp4",
+   "sha256": "bf675a2c1d71ec3ec8681bb09a1a1a1582df92f98dd476c88741dd4043d4e39a"
+  },
+  "videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000020_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000020_front.mp4",
+   "sha256": "702ec5dc7d849e43bda5c7c6dae3a4e52b353237026d6a4b0e6fec45ecb70943"
+  },
+  "videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000023_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000023_front.mp4",
+   "sha256": "7582b6a0d283b52438b61e2daaed49cf1692f3f19a16641e6ae8582801df002c"
+  },
+  "videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000025_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026_ep000025_front.mp4",
+   "sha256": "d7df87d44d02e0d128d5d89f1333bae087eec09736c307d5c3eb9fa2996448df"
+  },
+  "videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000002_front.mp4",
+   "sha256": "a9cd79759590634c258d5d52ab948224dd376b2ec8d488ffc1671ad18f29c19a"
+  },
+  "videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000007_front.mp4",
+   "sha256": "53e1530c1874dd693f9805fa4a6249786febe57400d848320d8da1ce95f4f93d"
+  },
+  "videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000015_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000015_front.mp4",
+   "sha256": "45762913f8016aac859222c8bd4ca673bbea0a245c5be6e43d21a89f01d20a58"
+  },
+  "videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000018_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000018_front.mp4",
+   "sha256": "cb679b8a2e69f7a15e953fb84124c6481b2b7fb4452e98ee4955f8cd83998c0a"
+  },
+  "videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000023_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000023_front.mp4",
+   "sha256": "cdf3ce33ab0c46aa24ddb97ad0787c40f389d45416ca72341a03d5ef6d48f74f"
+  },
+  "videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000029_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026_ep000029_front.mp4",
+   "sha256": "4684724c261828b7fe24295b2e9472b77be354619c938fbe2175769a6c3044c5"
+  },
+  "videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h08m_24-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h08m_24-jun-2026_ep000000_front.mp4",
+   "sha256": "df3e16b58f6b059d5ce21d28a1304add4f34366b2c4e9268fea8912d7e01f9ec"
+  },
+  "videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h08m_24-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h08m_24-jun-2026_ep000002_front.mp4",
+   "sha256": "0fcf40adb17237d718b634d62c90dc98aad540bae678608792236c8ab2d4bbce"
+  },
+  "videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h08m_24-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h08m_24-jun-2026_ep000009_front.mp4",
+   "sha256": "172ebadc0ec22a948292a71865c958f6832be36dde0c17a6f127cd3a97cd960b"
+  },
+  "videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026_ep000000_front.mp4",
+   "sha256": "70f29dc60d65234e657d76585f14e2ab65c3cb07f0ba167db1fe39e33055c6e5"
+  },
+  "videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026_ep000002_front.mp4",
+   "sha256": "e2deedbd98314bc663ffa48db3ab2c7e13b1f577af5acdae82e6ca405718d536"
+  },
+  "videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026_ep000007_front.mp4",
+   "sha256": "16b91df93edad050465768fa2b02817e8ba30cd264b542de7009f9951b043026"
+  },
+  "videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026_ep000012_front.mp4",
+   "sha256": "9311aa9e8843c140d8ad0fd5424b5adf97442d19c2e111529f22d315f58070c6"
+  },
+  "videos/cable_unclip/grootn1.7/eval_debug_task_cell_3_12h33m_27-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/grootn1.7/eval_debug_task_cell_3_12h33m_27-jun-2026_ep000000_front.mp4",
+   "sha256": "3151ed6adbb6cf7db946cfc2dab71f993f5f92cc6590d14cb481b0e987360e7c"
+  },
+  "videos/cable_unclip/grootn1.7/eval_debug_task_cell_3_12h33m_27-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/grootn1.7/eval_debug_task_cell_3_12h33m_27-jun-2026_ep000010_front.mp4",
+   "sha256": "85c0e465750aeddd09acf6e79d273436a856ca5f169f70d936cd28914afd2f86"
+  },
+  "videos/cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026_ep000008_front.mp4",
+   "sha256": "1be7482406e40303cebd2630198e2347ff0a099f9f7256ffe2b42e6c173a0224"
+  },
+  "videos/cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026_ep000010_front.mp4",
+   "sha256": "477f95bf5a5ab9a9613795f8d2e4370e72504fe4350af334529d5591c60bc22b"
+  },
+  "videos/cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026_ep000013_front.mp4",
+   "sha256": "8489b8b64ad74eb664f13c6e3318c18cbcd5ad2e2322f2946ff93bac5b56daf9"
+  },
+  "videos/cable_unclip/molmoact2/eval_cable_unclip_15h58m_08-jul-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/molmoact2/eval_cable_unclip_15h58m_08-jul-2026_ep000004_front.mp4",
+   "sha256": "0467ce7d35fda93abb6013672636395559b23191f1a89104cf6efb1c361e06a7"
+  },
+  "videos/cable_unclip/molmoact2/eval_cable_unclip_15h58m_08-jul-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/molmoact2/eval_cable_unclip_15h58m_08-jul-2026_ep000008_front.mp4",
+   "sha256": "c4ac4470bfa0f1aa0edfe60fbda66d41260c26cde4019ba8fdff1cf5948668dd"
+  },
+  "videos/cable_unclip/molmoact2/eval_debug_task_cell_3_12h06m_27-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/molmoact2/eval_debug_task_cell_3_12h06m_27-jun-2026_ep000003_front.mp4",
+   "sha256": "af17696fbe01a9c2788b6ab3d646ffc86b030def623c96f2a168edd67df2c563"
+  },
+  "videos/cable_unclip/molmoact2/eval_debug_task_cell_3_12h06m_27-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/molmoact2/eval_debug_task_cell_3_12h06m_27-jun-2026_ep000007_front.mp4",
+   "sha256": "a2461c7a8bee5adb5996f7868f177a43c562d41eab6ee04e8561c835f7f63d49"
+  },
+  "videos/cable_unclip/molmoact2/eval_debug_task_cell_3_12h06m_27-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/molmoact2/eval_debug_task_cell_3_12h06m_27-jun-2026_ep000010_front.mp4",
+   "sha256": "daccbd1f9e0dae8063c525bb9d4593597a5151ca282007a134b11998e2088f00"
+  },
+  "videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026_ep000002_front.mp4",
+   "sha256": "93dbf73e25c128595ebf34d57e9a0609dee93cc83204c0599b1d0fff71b07471"
+  },
+  "videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026_ep000005_front.mp4",
+   "sha256": "6d02f9d6502db0b1b5507fb8b11b1166b7cd140186f76410d37c74f6aab227ef"
+  },
+  "videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026_ep000009_front.mp4",
+   "sha256": "f5a97a4de68e2e627f16d6f1a6aab6f6a606c5b4ad4ddcf42b877ce867953a8c"
+  },
+  "videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026_ep000012_front.mp4",
+   "sha256": "27220e3dd73fb54424709d4ef680d28a6ab1c2015c90b8239e2d4703941b9211"
+  },
+  "videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000001_front.mp4",
+   "sha256": "bdcfec324632382476c744ebf69a605ed5001fe4cd92a4b86feaf3b02e1f8458"
+  },
+  "videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000003_front.mp4",
+   "sha256": "03a12de33ff3de4504f99f6f1847d522a9d0fc432d30ec55a435abfe5901044f"
+  },
+  "videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000004_front.mp4",
+   "sha256": "f6fcba0fbcd5cd1451603149a4e5f7ebb60b235b51b691058f899af8433a9da2"
+  },
+  "videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000005_front.mp4",
+   "sha256": "4e342b0514197e3bd26725b4a7c2ddc68a4aa29debc6b33eba43994dc2ad33aa"
+  },
+  "videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026_ep000009_front.mp4",
+   "sha256": "dca6c25d45894ef593d6a74d99b906ff0d1a747517c8e191fa5bd4fa3b3a149b"
+  },
+  "videos/cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026_ep000001_front.mp4",
+   "sha256": "ec4dacccdf59157eea529de19ee6638bc236c7068029b83af9a4f1c38e74153e"
+  },
+  "videos/cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026_ep000004_front.mp4",
+   "sha256": "759c9fc98d7b44ef0cada82778cc112417b2d85ac7f302cceb82857d9024c156"
+  },
+  "videos/cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026_ep000007_front.mp4",
+   "sha256": "aab5d010bb8b67a5ff1af770095e5fb6c62eb80b284561db6b19333cb286f1f6"
+  },
+  "videos/cable_unclip/pi0/eval_debug_task_cell_3_08h03m_30-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0/eval_debug_task_cell_3_08h03m_30-jun-2026_ep000002_front.mp4",
+   "sha256": "0c5146ec49ce625172ac03d3f11f408eb85eb64adce231dc13cb4b939436b20c"
+  },
+  "videos/cable_unclip/pi0/eval_debug_task_cell_3_08h03m_30-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0/eval_debug_task_cell_3_08h03m_30-jun-2026_ep000004_front.mp4",
+   "sha256": "167854c9f5fadb50fccdc4206ce46df181b1a387c64670bf1d14c63b2b6f3ce6"
+  },
+  "videos/cable_unclip/pi0/eval_debug_task_cell_3_08h15m_30-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/pi0/eval_debug_task_cell_3_08h15m_30-jun-2026_ep000001_front.mp4",
+   "sha256": "02fd19eddac83f95a97bd3719d5775bc7f9c66b545dce2e66e8c22cfe5a0aa41"
+  },
+  "videos/cable_unclip/smolvla/eval_debug_task_cell_3_10h33m_24-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/smolvla/eval_debug_task_cell_3_10h33m_24-jun-2026_ep000005_front.mp4",
+   "sha256": "d4dfee35a86405c1cba6e3ea109aefa5eed0abacbc6514ea2173cc37ed610307"
+  },
+  "videos/cable_unclip/smolvla/eval_debug_task_cell_3_10h33m_24-jun-2026_ep000017_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/cable_unclip/smolvla/eval_debug_task_cell_3_10h33m_24-jun-2026_ep000017_front.mp4",
+   "sha256": "aa409fa1635537b13c6d980b0feade9311710e31b6205979c5b53e6737931030"
+  },
+  "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000004_front.mp4",
+   "sha256": "37f1c7341f4391d4baf3ff2d756b821fa990dbaecb53579c8fcf8faa8f7c11ab"
+  },
+  "videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026_ep000016_front.mp4",
+   "sha256": "a48e8fe0e49a588a5ea9dd06f4e0ea71bdc77d187bd6d3e8efbef7824e8795a9"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000000_front.mp4",
+   "sha256": "8951924c298fe4391051f01e99e4c5002f7b423f55170b3086bcb9476aae99a2"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000001_front.mp4",
+   "sha256": "c2806521abab5a7288826cf98c6d86a4046caae472b0737384809391254ec072"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000002_front.mp4",
+   "sha256": "4f67fed9dbce7814685f96dc314b29850a242343c62a9efdbfdb9026af0443c6"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000003_front.mp4",
+   "sha256": "e668e0cb6fb3b7250ce09b864bd9dd798d92e089280085c9c07ff249c77d69b8"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000004_front.mp4",
+   "sha256": "5ed205c733fd9fbe94b5b8b18fb22e5eae809d23304834c0cffd3b2509eeb24e"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000005_front.mp4",
+   "sha256": "93cb44d29af0e095169af81e12f00cc9cb4cf2c02e54f9026e402040ddc57781"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000006_front.mp4",
+   "sha256": "696d3579b5db032731c2bfe20b8c58a31d0edd93deb52dd0784f6bc6b49dee82"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000007_front.mp4",
+   "sha256": "065be2611cbd676415a7fdcbbf92757e6a5b003e8475a0f12bc2c177be9b68a9"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000008_front.mp4",
+   "sha256": "455d51e7f6ec4fecf822fb9c068865154b2249f20e334f820ffcf0aaa5fc0757"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000009_front.mp4",
+   "sha256": "83d4baf1facc2c90f163f9006b22503509aa904af7a206f67e768e8dc8286d63"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000010_front.mp4",
+   "sha256": "6ca10818ba8d2e65ef38f7238b401fa534830de3d2b1f204d91604c9bfc76303"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000011_front.mp4",
+   "sha256": "061072392838d8ba17878a3209c7f20fd0e8a387ae7c7b809e704f13d0a3d293"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000012_front.mp4",
+   "sha256": "8c37baf715024963a66dfbeff71f6befc4ce2a4bca014bd5da9dc668858ae5a5"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000013_front.mp4",
+   "sha256": "6449902f8098e7563351c818f0b1945a416cfad6295f32df8047931c7c8347af"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000014_front.mp4",
+   "sha256": "a15463927911b690b7b3326ff728c14eb5a68950888c9a3f58aa4d0bd48acc46"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000015_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000015_front.mp4",
+   "sha256": "918ba2977d4d5ae2b0eb678e768997e28206a44ab39f35b02aba65ed5b16ae9b"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000016_front.mp4",
+   "sha256": "425d069400c307a2c4dd8307b0c18487aaa141467c52061a1ad4b0685a42f1b7"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000017_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000017_front.mp4",
+   "sha256": "579b4a8e3a8ff1c795caa585ab370260c84f3b2652a83448f0330decbb425964"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000018_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000018_front.mp4",
+   "sha256": "306b77cf9b2a9e1d3660e530f0c8f4b915ea01fc2ebbaa8dad8c9830a106bc11"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000019_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000019_front.mp4",
+   "sha256": "f705ba46a31e0c98fcd0ac5f37344227936aaa8aa089b0e81b73f0968c32ce6e"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000020_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000020_front.mp4",
+   "sha256": "8ff2f54617036a5446e0b7e544436affe4d06d50eeb32ec25948eea973e73e5b"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000021_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000021_front.mp4",
+   "sha256": "4015f04865179763a295d94299a4889792ccbb5bb4887a0acd9da351154946b7"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000022_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000022_front.mp4",
+   "sha256": "3f38add8ba4dfbee77fdf5d718353c979b5540d257c719ff9371c8e1d66a1404"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000023_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000023_front.mp4",
+   "sha256": "0b566e06f2a24a939de136109076c74d4e542f8dd3302f1f9208d8a9d25cd2db"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000024_front.mp4",
+   "sha256": "95e73fc73bb9b0e167966aeed54f74963a8e2cee35774d94e44592728390b566"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000025_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000025_front.mp4",
+   "sha256": "54b9ce021e9f72efcedf5214d31b1966bda853161ffb2406d24bba51fae69ddb"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000026_front.mp4",
+   "sha256": "5732c2b5b29de77892929f4226d4248976e7cdef456bc4998ff403f0ce8ceba1"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000027_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000027_front.mp4",
+   "sha256": "436d651b35fba032d0de75d0646ad052080bcc4a06af6d1c2d753f9bc2ad44c8"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000028_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000028_front.mp4",
+   "sha256": "fb7ee3b1bd8e5b644e43098b1a90b50ee585143c88f9a32d333fdf3e20270da4"
+  },
+  "videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000029_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026_ep000029_front.mp4",
+   "sha256": "2297ded2c0d20a3fd52d1f25709ef7d0b8da166521f79f4adef0b22546bd1731"
+  },
+  "videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h31m_27-jun-2026_ep000000_front.mp4",
+   "sha256": "df30308dc522a80baa1ffd2f3f78aa7777b5d52d1bf87befae08ec4f4b1719bf"
+  },
+  "videos/eye_drops_to_basket/molmoact2/eval_debug_task_cell_3_16h53m_27-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/molmoact2/eval_debug_task_cell_3_16h53m_27-jun-2026_ep000007_front.mp4",
+   "sha256": "ce6a7c5cb8b8d34e5838a2d712393d895f29ab631c6b128228f15c18183bb0ec"
+  },
+  "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000012_front.mp4",
+   "sha256": "564b6865ae35df151abcd81a791426678fbe3bef2908fc6e01df869ea134d821"
+  },
+  "videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000015_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/molmoact2/eval_eye_drops_to_basket_13h39m_08-jul-2026_ep000015_front.mp4",
+   "sha256": "e65b258bcb2dce7d61beca13d4312a11e3e0244104af9f973529325f944c4989"
+  },
+  "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h21m_29-jun-2026_ep000006_front.mp4",
+   "sha256": "4fbc595c39f08838b7cc1a39a893563463a5d890ec0bc9f958aceafb2e115d8c"
+  },
+  "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000001_front.mp4",
+   "sha256": "2681bb81533a0bd6e7f09201d53e45d70f40235e35b04e1076dc10f59d7a09fa"
+  },
+  "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000008_front.mp4",
+   "sha256": "f08ae174ebdc165599471714fa844e0eb5cd096de91eb596e9f8340b9b438405"
+  },
+  "videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026_ep000011_front.mp4",
+   "sha256": "8da0c68c02fdc79a966837f00fd8f427ce0cdf6424ba21157db951ab96520f9e"
+  },
+  "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000011_front.mp4",
+   "sha256": "f88cf91a6d40893cc3e29a5218970c46821db9659469aec3f4c2a43d0ace7004"
+  },
+  "videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_basket/pi0/eval_debug_task_cell_3_15h12m_29-jun-2026_ep000013_front.mp4",
+   "sha256": "7edb2c099c8aeac159bf183c72d6d56a428827be87b28c50c0d39b72c9dd52bc"
+  },
+  "videos/eye_drops_to_shelf/act/eval_debug_task_cell_3_09h39m_25-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/act/eval_debug_task_cell_3_09h39m_25-jun-2026_ep000005_front.mp4",
+   "sha256": "0c8ff340911ce99aa5a7e07882e62990f43107ab4023d9ceaf14505d8269ae4e"
+  },
+  "videos/eye_drops_to_shelf/act/eval_debug_task_cell_3_15h07m_26-jun-2026_ep000019_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/act/eval_debug_task_cell_3_15h07m_26-jun-2026_ep000019_front.mp4",
+   "sha256": "2c1bf69be6662f63bae242ae35034ca9133ce4ca1214e18020a21606f445426c"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000001_front.mp4",
+   "sha256": "a764587260f34846d144f5b53b20239dd4dd9368e50f786f9c5c4bd87bb6a72a"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000002_front.mp4",
+   "sha256": "bded6fd7ef9f9ec2452e8e39e6c8be7f06db59d5e7c329e0964df9826d63507e"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000005_front.mp4",
+   "sha256": "3ad9e9c2c8f39c9bb4bcbe33eb4ce0deb273fb3546584222e112d9375156c715"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000006_front.mp4",
+   "sha256": "35d662a2018709f8480410911fef57f4a969c0ed309a0e12f9bae36a46f18435"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000007_front.mp4",
+   "sha256": "1d677a72d55d1a40776bb717cee74477d6ec2f769350d22dee5e4b026c30b439"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000008_front.mp4",
+   "sha256": "81aa4f690bd2b6a287553498769309d2973cd717660179ab1070aa2be98cd649"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000010_front.mp4",
+   "sha256": "721772c4bfe308979210b53adc0ce5f7bf49b968ea2e05a806a941c41457af9d"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000011_front.mp4",
+   "sha256": "8c228ca99c9397368a0caa78ef01ad791223f51f1cce36aefcd0e4384b1bde06"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000012_front.mp4",
+   "sha256": "823ab006ff3be3daef3234efeb59b3f61c933263c802c7f998115f0b50ddb405"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000014_front.mp4",
+   "sha256": "76416aac72147ebe310dfda039cf9007d6c9e8fd2132f77930003d76f29f2bfa"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000016_front.mp4",
+   "sha256": "1438838756b5df6511ec250b7855f590ad5a4e785daea9d6381ac34d4697970e"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000021_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000021_front.mp4",
+   "sha256": "1877a2ea1d3f6c46d61b519c70fe36d630caea514282ba49d10f8abe2433e33a"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000022_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000022_front.mp4",
+   "sha256": "73ae4bf52359d261cabd324998aa895c9fc792ce5e04e5cbbadd5512a5ad231d"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000025_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000025_front.mp4",
+   "sha256": "678ba34199e3603b3c635c16deff3b37df3d7f97f82cb3af41bcd24a66443102"
+  },
+  "videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000028_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026_ep000028_front.mp4",
+   "sha256": "4bdf998ad510ae598a34644a6ab9acc33b707a6ebfe2842840eea2b4fb23f9bc"
+  },
+  "videos/eye_drops_to_shelf/grootn1.7/eval_debug_task_cell_3_13h49m_27-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/grootn1.7/eval_debug_task_cell_3_13h49m_27-jun-2026_ep000003_front.mp4",
+   "sha256": "d0eaba2eab8450d7177fee16f74989f5b168ec5bd7bbeb347696781025ae9713"
+  },
+  "videos/eye_drops_to_shelf/grootn1.7/eval_debug_task_cell_3_13h49m_27-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/grootn1.7/eval_debug_task_cell_3_13h49m_27-jun-2026_ep000011_front.mp4",
+   "sha256": "c7bfbc03d8018cb01654f389bb3983d52d7103f28e504107724023c75a990c43"
+  },
+  "videos/eye_drops_to_shelf/grootn1.7/eval_debug_task_cell_3_13h49m_27-jun-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/grootn1.7/eval_debug_task_cell_3_13h49m_27-jun-2026_ep000013_front.mp4",
+   "sha256": "ea5b5708d3ac1e0c0d0149a7d2f4dca416f0509f31a9b2125363c22117dcf845"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_debug_task_cell_3_13h21m_27-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_debug_task_cell_3_13h21m_27-jun-2026_ep000001_front.mp4",
+   "sha256": "76121b584befd784283b421f7dd7e8dce7fa82a29b37e5f83bb56bb681b88ae5"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_debug_task_cell_3_13h21m_27-jun-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_debug_task_cell_3_13h21m_27-jun-2026_ep000026_front.mp4",
+   "sha256": "053b5f17bd5f9cade720feaee9b4d611bba6b6010a3bce2a10b3697ea7376507"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_12h45m_08-jul-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_12h45m_08-jul-2026_ep000005_front.mp4",
+   "sha256": "021a8274cd7f22e0e35a0c370578d44c6e4d084164122c9b86d1a66ff5b87811"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000000_front.mp4",
+   "sha256": "dc782c9f9edd9d9bc012d1e49762b627b8095bab43ccd148387fae32eaeb9bcb"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000003_front.mp4",
+   "sha256": "ea3847e571a5a57c7f3f30256fd5da9eb2897962c1a3c43174ddf2346c90756d"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000006_front.mp4",
+   "sha256": "b6c73919ea0f5c3d78a5c1e81cb3708184357f06270809e4f4b2762cd1bd44ef"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000008_front.mp4",
+   "sha256": "adc17af1b72bf51f5224bcd5e2bf572fc482c5921c75e3cade71b3aba7364ea6"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000009_front.mp4",
+   "sha256": "4d6f68b680dd367f238ac5cbb7f9d2bc8e5f43be99b20362364862e041c592dc"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000012_front.mp4",
+   "sha256": "42dfa799ec001c4f9e760463ca7f88af34d7b67c37168193f210b827610ebf88"
+  },
+  "videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026_ep000013_front.mp4",
+   "sha256": "d95f981f1333aa3c3461ddab74465c0744cfe2947355ad4534ab003b44c53bb9"
+  },
+  "videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h36m_29-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h36m_29-jun-2026_ep000004_front.mp4",
+   "sha256": "255e878f6c0eeddd8dc67d859f0f1711aaee8c8321a7cd3f67d252a0a42d716b"
+  },
+  "videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000002_front.mp4",
+   "sha256": "0019f5176d3c11557a923eb4f28cd48a3b968e2427766b4f28ac3dbea9fd6ff9"
+  },
+  "videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000005_front.mp4",
+   "sha256": "a60b10b57fef301b8463ba0d594bfb4805c9e11a29dee835911bde93cb92030a"
+  },
+  "videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000006_front.mp4",
+   "sha256": "928333bb0b27e66eb1b406091c1253fbc0d6f7b9b2d82c758191d409cdc6ab45"
+  },
+  "videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000008_front.mp4",
+   "sha256": "b1cb46a8a850b9f4f9ac64155b9ee2e01185572b6cc1135d866f064b9c3939b9"
+  },
+  "videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000010_front.mp4",
+   "sha256": "0eeb677d1a3182456b6092a507a3c38c9717fd9bafcac5048335ce0d14b01551"
+  },
+  "videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026_ep000013_front.mp4",
+   "sha256": "55ad7f5eba508f14de4e7f28ba9f41c7697cc667734f72fdbb580b35e4aeeb33"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000000_front.mp4",
+   "sha256": "e36f1e5edf50455dafeeb228d7a6bf90a56c2e928c0566fb3e55b8208249aad2"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000007_front.mp4",
+   "sha256": "1efe458b623e7a095eb6ddbf9b04503a2dfce04ef3556ea925464644e914e00e"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000008_front.mp4",
+   "sha256": "8cd1d1e337f8059c18b83258a2f14903c87e06d96daac983bed1e7d6b12cc114"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000010_front.mp4",
+   "sha256": "3c85bfc58d311fcbf8b7439b5c41d0d792648f029b1de871e70d379dbedd5be7"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000012_front.mp4",
+   "sha256": "56e4217c27ad8ebfbffd6544043b341f086379b3fe70bd6246c10b36c601bc2b"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000013_front.mp4",
+   "sha256": "d5e7afeec37cf4a99e076cbec9770c77f57f349034487bcbfa1d32cc06bd0a9f"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000016_front.mp4",
+   "sha256": "a47d68670034131570786c4067d6f8b946b892ce59ae170364b6a87d1ba8fd59"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000017_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000017_front.mp4",
+   "sha256": "4829e21e07a74e2080b9339b78eb687caaac193b774b26c88073984b47827b55"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000020_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000020_front.mp4",
+   "sha256": "0b4dbe642b450bcca41218fdc29c5df86249720b4d004cceed9844ebacb3535f"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000024_front.mp4",
+   "sha256": "1c0e7d63ead6d03f03016f4095c9403c6be9e2470ba65821379976c5e217c365"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000025_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000025_front.mp4",
+   "sha256": "13ba6bb94db96c23627d5c8d30a38a11fbc14733471aa699b0a4541327b0866e"
+  },
+  "videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026_ep000026_front.mp4",
+   "sha256": "1574e007aceb09ea43f4b0cb14e92ae3a34c7fe885916ccd980d76e87b9812c1"
+  },
+  "videos/eye_drops_to_shelf/smolvla/eval_debug_task_cell_3_14h07m_24-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/smolvla/eval_debug_task_cell_3_14h07m_24-jun-2026_ep000006_front.mp4",
+   "sha256": "b22cc4f24d7eefe5d192fa7e9194ca4b545096b57ccdbcd8c29ce146b37f749c"
+  },
+  "videos/eye_drops_to_shelf/smolvla/eval_debug_task_cell_3_14h07m_24-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/smolvla/eval_debug_task_cell_3_14h07m_24-jun-2026_ep000024_front.mp4",
+   "sha256": "d55b299eded53067ed2d221057dd22cd60212c09289168b9d221ea77d48865d7"
+  },
+  "videos/eye_drops_to_shelf/smolvla/eval_debug_task_cell_3_14h46m_26-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/eye_drops_to_shelf/smolvla/eval_debug_task_cell_3_14h46m_26-jun-2026_ep000024_front.mp4",
+   "sha256": "348b9f90aedd89dad351db57993535560b872c8688f9279df98de7dea2eaad27"
+  },
+  "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000007_front.mp4",
+   "sha256": "156721e7d1df40974581f82c4cdf10dbfced2cb43d50047c4d5d452a8b30601f"
+  },
+  "videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026_ep000012_front.mp4",
+   "sha256": "34ebc866bdcc10294dd9764417221fa2d9cb3d1efd92a590b623f146f69ba6ce"
+  },
+  "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000002_front.mp4",
+   "sha256": "edf9518b48f82070329d241496e2b60e7ddd4dff05993f7c1f271b5b149358f1"
+  },
+  "videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026_ep000007_front.mp4",
+   "sha256": "0779249e89776cdcdd2f12b3b94a9a542f976a307ee8b71d67de4fdb791bf2a8"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000003_front.mp4",
+   "sha256": "736a91415663033fda7c0a2447b96ed0ac19b2ba6a401e8ba3f27801a8cce71e"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000004_front.mp4",
+   "sha256": "70e915518df90e58b8c4c84b161fd4f821b771df7dc93f23bddd2485d786e2f6"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000007_front.mp4",
+   "sha256": "4aa2fdc0d5fe1b3f4597d506fabe695368eb3a2440ba46484f235e0d6f989d28"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000008_front.mp4",
+   "sha256": "bcd125bb98a8ee47d0f223540b017a13efff72111e86341baf36e80109e18984"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000009_front.mp4",
+   "sha256": "66660d27c227a979aafaf5b0b2b8cdfbedbb8278927547805400046d90169f22"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000011_front.mp4",
+   "sha256": "c338901a59f5d3d2cfe444a5eed21edf71192416c15f2ac53acb1521c5290932"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_08h59m_24-jun-2026_ep000012_front.mp4",
+   "sha256": "55cad01100f126e9582525fcf0bbe93a74ce4bc7438c4202b668e97e87de7dac"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000000_front.mp4",
+   "sha256": "bf756b2f3fc760876df87a4962dc7916f3783dd6b59f190b23ab29112a829f42"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000004_front.mp4",
+   "sha256": "3bcc178fd582e0905573379ec34743e480b6af4ab7d4bae2da655f8f81750709"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000007_front.mp4",
+   "sha256": "da16c0eb8604abae2426ce5ad16980492e957055b74c5ce5fae3a8dd66594647"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000010_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000010_front.mp4",
+   "sha256": "bd30dd8fd49ffad392f8686056015eb09855036eff9b7099b9aac1c6387eef09"
+  },
+  "videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026_ep000013_front.mp4",
+   "sha256": "4392e7083f7542f9a9f5e5178b7e18fb5d7b7638394049da9dae55af8e1487d3"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000003_front.mp4",
+   "sha256": "0842986285eb9aa1f61a533870f5b27117cb3649765a9df7616c545571a73bcc"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000004_front.mp4",
+   "sha256": "3b5955e79d510816b8decd9ef9b3094d46c3ab074b340293584acf216ed26eae"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000006_front.mp4",
+   "sha256": "47fd2e56d562a24434349c9f5c684c5606a5f5950ed9037ff21047926b1c8af9"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000007_front.mp4",
+   "sha256": "9de38a235266ba0d4a37f1c59954f1d13d10508d2dbbb20b7ba0b49be6263dd4"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000009_front.mp4",
+   "sha256": "af96fc1de7e7f461cc99790033377b7e608d2cfc7cce236636d5508a6d5ace27"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000019_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000019_front.mp4",
+   "sha256": "4b5fd2929075b3ccb4d89e2431e709233363abb14bfae0807d289f76bd5bec81"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000022_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000022_front.mp4",
+   "sha256": "5ee22b0e670d065725930f3d5d8ec8bd093957d00a664b571251306cc5907006"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000026_front.mp4",
+   "sha256": "bbf794f718ac10fafa31e8a7c43edecca1ba50ffe17f147b541a5385b72eb28d"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000027_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000027_front.mp4",
+   "sha256": "cc4dc6f9ba7084d751eea91b62ac7c1981d2cf818fc976163cc7ae894ecdb704"
+  },
+  "videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000029_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026_ep000029_front.mp4",
+   "sha256": "0009d92b1dbc1faca86c81e4c105cd653864d0441c29c33b35837e7eeffd6147"
+  },
+  "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000002_front.mp4",
+   "sha256": "5ad7e1d542c7c600ebd28e0dfc323775190d66b775ec9c52915e844ebfc3c818"
+  },
+  "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000024_front.mp4",
+   "sha256": "4335c219f52d8d8ec41a015823a7258fa9e5db818fb58cb66fef81a78d734012"
+  },
+  "videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000029_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026_ep000029_front.mp4",
+   "sha256": "dff00dfa19977ad07a28a75f2f4cf9185f4922d0a1cf27aa9253371cf58b697e"
+  },
+  "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000000_front.mp4",
+   "sha256": "b97c5cdd50f0d8a2495f9ee276f242bfaa54164db93919c1dfef629b9f33e9fd"
+  },
+  "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000005_front.mp4",
+   "sha256": "25596dcdaba2e2e7c6014c80f284561e637c55ec1ea86b23638a69ffe394a34c"
+  },
+  "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000008_front.mp4",
+   "sha256": "f2f53855d332f618ba0e0ad5cf04afb99cf0aa3612017963c60546b9a6eee9b0"
+  },
+  "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000014_front.mp4",
+   "sha256": "c70a377b35ec7ec2f2ebc5596fbe25a1fbd863708b9dfd4afb2fabd6fe72a763"
+  },
+  "videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000021_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026_ep000021_front.mp4",
+   "sha256": "0b36e11efc4e1924cb7700be9e9f503c91ad2c52d8e4571bf02676c0556fd208"
+  },
+  "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h24m_30-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h24m_30-jun-2026_ep000006_front.mp4",
+   "sha256": "7bee60bc4ec0fa0db2adb7b8df4c14254efee5a2e12bf35b3c9c0d65f305124b"
+  },
+  "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000000_front.mp4",
+   "sha256": "e56bb9cb076ea1f9064001632c8c9f887f13df492cf53657815a5dd16994a1b3"
+  },
+  "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000001_front.mp4",
+   "sha256": "8e3da50737f3a74e5c34feb3ed8938d6af85f21bbef17bfb77f382317ca529b8"
+  },
+  "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000002_front.mp4",
+   "sha256": "1c0a2a481625ddb2792854b023b15f1fa3e9e401ac602e12935e82a3e2441db4"
+  },
+  "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000011_front.mp4",
+   "sha256": "bfbf3f85006f68386a7df79cff1a13577bfba1a3ac1fcc3aba8fa2fd9531d87c"
+  },
+  "videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026_ep000012_front.mp4",
+   "sha256": "4c8732487e4630bd20c93c524076a328847f93c980034b1a3eb31c1632847164"
+  },
+  "videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026_ep000014_front.mp4",
+   "sha256": "5443c0dcb517bb97398eabeed73fd14f60b83fbd1d7c1544e19b51d07dab5d69"
+  },
+  "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000003_front.mp4",
+   "sha256": "939399eb9303d12a6cdc0e135453ed242e8af5e45638a3c94c2d2d3e31edcf6f"
+  },
+  "videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026_ep000012_front.mp4",
+   "sha256": "c81233a5324cf3d44ddc5fc1c4a021456250f8894fec82cedfb33127b30eae5f"
+  },
+  "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000005_front.mp4",
+   "sha256": "aa271d5b3e9e73b24cce1a9d47bc00be1779ffa8a2b3241e35052d59675c65dd"
+  },
+  "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000006_front.mp4",
+   "sha256": "ed2bb654907fa2b75a4cc637551180725ba9ebc3f8ff94243c14ce22c21798db"
+  },
+  "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000011_front.mp4",
+   "sha256": "6011b18706711899be156ae15f96de409a639aea90ee59bab8a96583dd571c45"
+  },
+  "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000016_front.mp4",
+   "sha256": "63e6070b2c8ca4b2eec484579bf93e7b7b3dc1d8593ecb65cb68ab92d37432b3"
+  },
+  "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000027_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000027_front.mp4",
+   "sha256": "41a194845649f092d1fdc348dd9f39d3bdbcccd9ded2d6a8b35a15b0e6f4644f"
+  },
+  "videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000028_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026_ep000028_front.mp4",
+   "sha256": "ec5bf5fb37de2236ac291815a6e29f16e063fba997c45b7d076d49e93f218ff3"
+  },
+  "videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000002_front.mp4",
+   "sha256": "068348e4820f276be2afbaa104b40b363a4b8f002de126f8f7e1999b94568c91"
+  },
+  "videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000008_front.mp4",
+   "sha256": "55019e83d44803fee95a765407996f60c6056d1bbb4472c5c57ed8f04a29f8a0"
+  },
+  "videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026_ep000009_front.mp4",
+   "sha256": "2f9b04992ef408c522d97ea526e949bac3cfd858911af4451d0abe69d830b0a6"
+  },
+  "videos/tool_insert/act/eval_debug_task_cell_1_15h22m_26-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/act/eval_debug_task_cell_1_15h22m_26-jun-2026_ep000005_front.mp4",
+   "sha256": "74b37580d75e3bf7fe4ecac9af65bb7f7849bb0215a01b96c1f8a9b9ea34ca23"
+  },
+  "videos/tool_insert/act/eval_debug_task_cell_1_15h22m_26-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/act/eval_debug_task_cell_1_15h22m_26-jun-2026_ep000024_front.mp4",
+   "sha256": "7679ad2afb6d888bb40c870113dfb93f32d4747eaa74c955f8fc03218b2e6646"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000001_front.mp4",
+   "sha256": "cf845e2b93acd6475a8f7d00469a9df690297099f77de6fb450d40de79dbca48"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000002_front.mp4",
+   "sha256": "b8c04e6a5a7674467afd0fd391bcf63b9254ed837bd0bec39f931f62cce42882"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000004_front.mp4",
+   "sha256": "d048878371abc1a8993744c07d1c3c7b2c40f510c6b99d2f5603dbc58bb6c0d3"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000006_front.mp4",
+   "sha256": "87b1690ace3d53bc8189e0ebdc88aa5f96d39ccc36184c2afbd32b07b0530fec"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000009_front.mp4",
+   "sha256": "ab6ae89bdf525337260183e7a61ce3a63b5f066c9599f719463b20f34766a758"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000011_front.mp4",
+   "sha256": "639a68f8d92bd5185cee93afb52b6bc490ca41ccc1cf3fe445c5213c0fbc31fb"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000012_front.mp4",
+   "sha256": "555dd3b9e028a4f97fe264fb237d45dc653c27954db775b82a1964a512f5f9e5"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000013_front.mp4",
+   "sha256": "32a971813f834972b9dee64962026dc69e43f640bce8a5211386ea8514862d65"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000014_front.mp4",
+   "sha256": "ed718f9ee3cfb3fe49ecef67801d1d5d65121584987e57436ff39262ca487edd"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000015_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000015_front.mp4",
+   "sha256": "73121c107d68e4494a6286ff96d20b7a5e10d26d42b89e529f060b7334ca7a29"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000016_front.mp4",
+   "sha256": "8c048a820427c5db3d16ef9b9823cd84bbab92c600d44a36ee01cf7f738e62ed"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000017_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000017_front.mp4",
+   "sha256": "a33f878a1c8876302d15eb59125de3b2e6fef8d6631a2fc572e8b84de9671523"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000019_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000019_front.mp4",
+   "sha256": "5fa360eaa91ebe1a528f5924cced98e195457f24dedf2afe211d5804721f245d"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000020_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000020_front.mp4",
+   "sha256": "7c16594a16d59b5bd5a258c2de9c4051ff08e83d36882a12579d402568480ea5"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000021_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000021_front.mp4",
+   "sha256": "a381abbcf220b9ed7bfc2ab931c5fc1e87f3c9d1a010e2c3779b32434b928dd0"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000024_front.mp4",
+   "sha256": "9bebf1ee0a56503806891f253b80e3f44fff130205e03fd67841f2b0b74b1535"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000026_front.mp4",
+   "sha256": "711e60ce0ca63259fa0e0455a7ca92fed8c0a82dcefaa0a2955905db163acf3e"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000027_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000027_front.mp4",
+   "sha256": "c6a492844c247f1a66d90a417056563b6cb1551358fbdc13600c04557bfaa32b"
+  },
+  "videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000029_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026_ep000029_front.mp4",
+   "sha256": "1226e08b375527190a70985c40ebf09e5af97d79f39e5b6a42c4d9afcaff4d6d"
+  },
+  "videos/tool_insert/grootn1.7/eval_debug_task_cell_1_15h02m_27-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/grootn1.7/eval_debug_task_cell_1_15h02m_27-jun-2026_ep000001_front.mp4",
+   "sha256": "2e5d3149f7699d2623b1857fcbbac55b41c46c5a22b73b7e3c3f4373fb7fcedb"
+  },
+  "videos/tool_insert/molmoact2/eval_debug_task_cell_1_14h26m_27-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/molmoact2/eval_debug_task_cell_1_14h26m_27-jun-2026_ep000016_front.mp4",
+   "sha256": "795ad7f876ad309ba56fc49c7d0a0f96c4c7f8c271bfe76d1abfedce14a0f271"
+  },
+  "videos/tool_insert/molmoact2/eval_tool_insert_13h21m_08-jul-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/molmoact2/eval_tool_insert_13h21m_08-jul-2026_ep000026_front.mp4",
+   "sha256": "1905649b4a5057d8a7f1e2a7e500571855153c2b9ef601428a73b2b2c1b1b25a"
+  },
+  "videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000005_front.mp4",
+   "sha256": "51b38fa16dd50da0ae45759f9a1386791f7af0aafa27fa87b477100200e0a6d7"
+  },
+  "videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000012_front.mp4",
+   "sha256": "506223a9bd1b110c544b91eca7947ce06af859f47b6085b5b51c1d3217a6b37a"
+  },
+  "videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000014_front.mp4",
+   "sha256": "2ad4e94147ada942a34645de2a7bc91158153062954a11e74d2a48ebea0b40d7"
+  },
+  "videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000022_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000022_front.mp4",
+   "sha256": "f244b3b38c15899648e6b20088349e65f2600dba117f0c5a8b1f3fb731b633b7"
+  },
+  "videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0.5/eval_debug_task_cell_1_13h54m_29-jun-2026_ep000024_front.mp4",
+   "sha256": "7e8775193ec3ec34848106e433fb2b3f1d7bc6f9bc56b044c2bd7677376c2fc1"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000000_front.mp4",
+   "sha256": "60aeb3a3379538caae0e8fa1b4f93501776540ba7c8b11a13747fb555333f773"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000001_front.mp4",
+   "sha256": "c66399d0bf7488da6b9a168710d6f7f1ac93ac655399f89d8b889e2baeff1ff7"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000002_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000002_front.mp4",
+   "sha256": "fd9cc6bd8c2de0860ed36121ac6ab4829e2f1e124afd8731171c2bd7c75ff7d1"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000003_front.mp4",
+   "sha256": "6d15e16337ff27aece0a3076956c0d37eb5ad10995c45250392761faee88e439"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000004_front.mp4",
+   "sha256": "e43e1975b5e5d8b63c3ba352b35ec18c5ee0e5bf29a6046fcbf8049c6b7d8b11"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000005_front.mp4",
+   "sha256": "6d3abd92044066574d15786115b0c2e4e264f7e90472bb544888cc7e2731fa65"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000008_front.mp4",
+   "sha256": "d8967fb21ff2f51b04182f26e6d3cb209b52dda3bf867bc3f6d55c7654ebc78f"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000009_front.mp4",
+   "sha256": "fbd07dc9f7a3adbc43efb94be869ec3a233a53286c7ccc5f37191fbf0dca76a4"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000013_front.mp4",
+   "sha256": "0b336869d4e92fd107623c4e97e768b4a97cfa72dff07873aa0b13c5f9891a9d"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000014_front.mp4",
+   "sha256": "7a9c219674cde587fc518edd753d51bec39fadeec00e987a8dd8488ae026d5e8"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000015_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000015_front.mp4",
+   "sha256": "1b0d8882551b4e9bf338979d02cbaa6a8129b419f1ab964abb431138e11c4561"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000017_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000017_front.mp4",
+   "sha256": "36d5471bd6c21dcbd4ecf292795df9fe68084dde7714f16d3f34b36119797879"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000020_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000020_front.mp4",
+   "sha256": "e2c40396be1f85402c85ecf1f254e791ac4e51e9127069c0091bdafbbb712783"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000021_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000021_front.mp4",
+   "sha256": "4313687e01da07d5af29e151bcd255432afb4c18f25f0cc6a07dd7640539f6f6"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000022_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000022_front.mp4",
+   "sha256": "a7c021ca2aee0a295d2c69c853a6f41a745624106ca3c01e3899e2ea5fd2ece8"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000024_front.mp4",
+   "sha256": "7780bbcbe09dc8043b0a693fe1fd246aacc155b2de505de98f37e57c0ef6ff59"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000025_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000025_front.mp4",
+   "sha256": "362dba132fe596f941c22c39873b9bae81de517bd078d841b85242803c3e1b7c"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000026_front.mp4",
+   "sha256": "49396b2799569ef5de332a527754088dbf894f0cd3de40717e0db52c891164d2"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000027_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000027_front.mp4",
+   "sha256": "adabb7fec7e9bb9a784d48385186ab7391b8a69083b5b04d45eca3d0254b3eb1"
+  },
+  "videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000029_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026_ep000029_front.mp4",
+   "sha256": "2845aabe6743bad9810c307a5a057738bd2b9d77ef1e773f8444456dc938f1a4"
+  },
+  "videos/tool_insert/smolvla/eval_debug_task_cell_1_14h44m_26-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/smolvla/eval_debug_task_cell_1_14h44m_26-jun-2026_ep000001_front.mp4",
+   "sha256": "0f279abc60a70b7b73410b3dc6fc9aab15248f511918e1654c50adaaa58c4fd0"
+  },
+  "videos/tool_insert/smolvla/eval_debug_task_cell_1_15h08m_26-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_insert/smolvla/eval_debug_task_cell_1_15h08m_26-jun-2026_ep000001_front.mp4",
+   "sha256": "4ce010de2b3633f21f7afbd40fc0e39f70c88b0dec8e52d673b5b4b011cc044a"
+  },
+  "videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000000_front.mp4",
+   "sha256": "9307336911250eba274aaa9654c04be05c0bbd43759647f03015bf2349c57819"
+  },
+  "videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000006_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000006_front.mp4",
+   "sha256": "07f51ecbc15bbb4f6ee904320f39209865caee004388ea71461ce8a65c0010b0"
+  },
+  "videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000012_front.mp4",
+   "sha256": "da2544e6b4f6d52906afca33a55dcf041c270984b630793c59a81213146bb13f"
+  },
+  "videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000019_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000019_front.mp4",
+   "sha256": "fb19da00d313cf8fc03e747fc7adc296bdb13cf34bc37fb69e49555da0b6b4ca"
+  },
+  "videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000024_front.mp4",
+   "sha256": "7d5c3f5c6e06e19aa88dcbb4f01454f52cb64a257a40ef9f705f0810decd104b"
+  },
+  "videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000028_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026_ep000028_front.mp4",
+   "sha256": "217ec626849c830ed9fc03d2f212db98a809065b322bc3f1f9d5b044eb0b8907"
+  },
+  "videos/tool_removal/diffusion/eval_debug_task_cell_1_14h59m_25-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/diffusion/eval_debug_task_cell_1_14h59m_25-jun-2026_ep000004_front.mp4",
+   "sha256": "4166e01837c1a2d0225381e1dcd950b95de16350a0ab543e077c48be4c3c87a7"
+  },
+  "videos/tool_removal/grootn1.7/eval_debug_task_cell_1_13h20m_27-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/grootn1.7/eval_debug_task_cell_1_13h20m_27-jun-2026_ep000003_front.mp4",
+   "sha256": "9492f3305bdde219ce99db40790854f27af7bf2a74fabbf8e4788d56a13e41ac"
+  },
+  "videos/tool_removal/grootn1.7/eval_debug_task_cell_1_13h20m_27-jun-2026_ep000017_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/grootn1.7/eval_debug_task_cell_1_13h20m_27-jun-2026_ep000017_front.mp4",
+   "sha256": "ca56d5399a835eabd10e4c63076fac55c744f18e0078d404544f37f47ac82baf"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000000_front.mp4",
+   "sha256": "76f901cae3a20935c8c69cd77333336c29be84a76c5a3c7397a6b0f7542a74f8"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000001_front.mp4",
+   "sha256": "db95e1ed8176dd16947007a1e70ffdf4ecb11a1e98c87a0285962ff0cd2ba459"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000003_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000003_front.mp4",
+   "sha256": "51d21a6da49d91a24a38cf77678d38866379c9b0c93eae2ee374eb536ece4495"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000005_front.mp4",
+   "sha256": "d3c698dc37dce25faccdab04fd4bab5ff64b4a4de51342bb5ff6d9a782c57e96"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000009_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000009_front.mp4",
+   "sha256": "1332ddc7c59873724280cd94a1b159e923f1a2c6b118e06f2588261ac9926b99"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000011_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000011_front.mp4",
+   "sha256": "8eaf960cd0f49f12368f7e9ebaebea3725407755a67b5d558bb4d1d9e99f985e"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000012_front.mp4",
+   "sha256": "ce09dcbb69c0fde747cae5850a377d034bd8d28c76f1b749a023ebdfeabe0dfc"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000016_front.mp4",
+   "sha256": "ccab94bcca8939a34aa8a4323619f6a528b0c4fc6d4dea2e9ce4e8e97b834b9e"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000017_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000017_front.mp4",
+   "sha256": "5d619929d8bbd48ce7b2e47c7c9aee0a47638579f08915fb2c916b4e519c085a"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000021_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000021_front.mp4",
+   "sha256": "2579a21faf37377780578fe7b86a3dbcf7b4d20468d262bc4051a38decc38906"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000023_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000023_front.mp4",
+   "sha256": "debe32d7c96ed7e5e96a2becd31d5f109e084035c855ffdc7c879684ea8d0b62"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000026_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000026_front.mp4",
+   "sha256": "1a50510a236a2bd225916de1548f156ae67f616847520d6f78fc1ee403bf005a"
+  },
+  "videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000028_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026_ep000028_front.mp4",
+   "sha256": "1e2341dad27fc2fd98e231237c708e67c3cfe78a6d27b4892f1ff604843a9688"
+  },
+  "videos/tool_removal/molmoact2/eval_tool_removal_13h58m_08-jul-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/molmoact2/eval_tool_removal_13h58m_08-jul-2026_ep000016_front.mp4",
+   "sha256": "03873c9e800b5f18e323cdf7d26a7d142ecd13da536125baa914b760c73b6682"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000000_front.mp4",
+   "sha256": "ebf1cd30476abbb37d93bbffa9a6f1c8a6b16cd073e763a43777aae25463f50d"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000001_front.mp4",
+   "sha256": "2f516aa05132bce05d06955aadb2f09c7dd15053d8eba56e8659ad91288bf174"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000004_front.mp4",
+   "sha256": "3644e26d2df5cd76caaf3c494cd180f467ecfd4f73f9da4a0feb16ef110a27ae"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000005_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000005_front.mp4",
+   "sha256": "41edcd7d8a40e70896848e25e1751cc0ae5e2e77826dc76de5ff284e93a22ee3"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026_ep000014_front.mp4",
+   "sha256": "874d2e6f0ef77463f7bd89642f3f2a746fbd60b7632e81fd99ef03480279dfe1"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000001_front.mp4",
+   "sha256": "dd77d7b2da5c42dd46508821114ea3f9bf413aa1e32f54de60b3940c74b6d942"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000004_front.mp4",
+   "sha256": "5a5518f5d171da0ad315a9cc127d801ac5c6370e672e687c73767eaacf2572c3"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000007_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000007_front.mp4",
+   "sha256": "62c173c167a34bcb183b9662e43f30bf82f7702e240fcb3392ce91530bfd6555"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000013_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000013_front.mp4",
+   "sha256": "45edf379ad10d0ac47255393dd2066681176138a708a3cecee2a5315246c04c0"
+  },
+  "videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000014_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026_ep000014_front.mp4",
+   "sha256": "5599d6e11effbdccae8cc8ae1703a79bbce06bdb382ddd41645747c44db5fc7b"
+  },
+  "videos/tool_removal/pi0/eval_debug_task_cell_1_15h03m_29-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0/eval_debug_task_cell_1_15h03m_29-jun-2026_ep000001_front.mp4",
+   "sha256": "f8b8d6ecfb8f71efe7afaae0d0a929445665b33f6fa8789a8b2928910d5abeb4"
+  },
+  "videos/tool_removal/pi0/eval_debug_task_cell_1_15h03m_29-jun-2026_ep000008_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/pi0/eval_debug_task_cell_1_15h03m_29-jun-2026_ep000008_front.mp4",
+   "sha256": "a1d4c75a551a1b4654a5f622dd67ab8cee06cd56cf44234b7722343f03a1f692"
+  },
+  "videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000000_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000000_front.mp4",
+   "sha256": "8b7203ea45101d74a9a9a22e97edfb17943e298eaf02c26b04111eafe3f348dc"
+  },
+  "videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000001_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000001_front.mp4",
+   "sha256": "8ad67178c8e20df4b4c944be58d4ac6846c50185cc31c57485ecd71423250e34"
+  },
+  "videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000004_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000004_front.mp4",
+   "sha256": "561dfc021c48a08718ae01ad8da4c2187cd38b78b5ec757fb4f0c6e29fb3139a"
+  },
+  "videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000012_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000012_front.mp4",
+   "sha256": "7ea832e8ce406803da3e2640ead4d7324c3c8a543e95679c1436cd7f6f5100a9"
+  },
+  "videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000016_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000016_front.mp4",
+   "sha256": "23f7b02b1e2845730b55c57e1080847374cc03644563da270ecb0191983df983"
+  },
+  "videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000022_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000022_front.mp4",
+   "sha256": "1fe8ee528b4b6f2a5a93ad39655e1015680094a27b723d63cecd62e1785b26cc"
+  },
+  "videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000024_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000024_front.mp4",
+   "sha256": "3ff7bb528bb613a17b7b3e504551b70d76a1c3de3d5d84301d1cc7b7f45a8415"
+  },
+  "videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000027_front.mp4": {
+   "url": "https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/resolve/087b1d4f42a4e2df4ca79a191a943a4f756865e7/videos/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026_ep000027_front.mp4",
+   "sha256": "c7cab8eb3e4cfa179eb8ef759560fb5379e830bd1ce763a19435a61aea901ecf"
+  }
+ }
+}

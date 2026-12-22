@@ -1,0 +1,3220 @@
+{
+ "episodes": [
+  {
+   "key": "block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026/ep000000",
+   "idx": 3,
+   "task": "block_stack",
+   "policy": "diffusion",
+   "n": 457,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026/ep000005",
+   "idx": 4,
+   "task": "block_stack",
+   "policy": "diffusion",
+   "n": 449,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026/ep000008",
+   "idx": 5,
+   "task": "block_stack",
+   "policy": "diffusion",
+   "n": 438,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026/ep000010",
+   "idx": 6,
+   "task": "block_stack",
+   "policy": "diffusion",
+   "n": 462,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026/ep000012",
+   "idx": 7,
+   "task": "block_stack",
+   "policy": "diffusion",
+   "n": 440,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/diffusion/eval_debug_task_cell_1_14h32m_25-jun-2026/ep000014",
+   "idx": 8,
+   "task": "block_stack",
+   "policy": "diffusion",
+   "n": 449,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000000",
+   "idx": 9,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 460,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000002",
+   "idx": 10,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 465,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000004",
+   "idx": 11,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 439,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000006",
+   "idx": 12,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 304,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000007",
+   "idx": 13,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 438,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000008",
+   "idx": 14,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 290,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000009",
+   "idx": 15,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 240,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000010",
+   "idx": 16,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 442,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000014",
+   "idx": 17,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 444,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000015",
+   "idx": 18,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 439,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000016",
+   "idx": 19,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 180,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000018",
+   "idx": 20,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 438,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000019",
+   "idx": 21,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 451,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000020",
+   "idx": 22,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 417,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000022",
+   "idx": 23,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 369,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000023",
+   "idx": 24,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 416,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000024",
+   "idx": 25,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 435,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000025",
+   "idx": 26,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 216,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000026",
+   "idx": 27,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 433,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000027",
+   "idx": 28,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 449,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000028",
+   "idx": 29,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 250,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000029",
+   "idx": 30,
+   "task": "block_stack",
+   "policy": "grootn1.7",
+   "n": 448,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026/ep000000",
+   "idx": 40,
+   "task": "cable_clip",
+   "policy": "act",
+   "n": 977,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026/ep000001",
+   "idx": 41,
+   "task": "cable_clip",
+   "policy": "act",
+   "n": 956,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026/ep000007",
+   "idx": 42,
+   "task": "cable_clip",
+   "policy": "act",
+   "n": 891,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/act/eval_debug_task_cell_3_14h57m_18-jun-2026/ep000008",
+   "idx": 43,
+   "task": "cable_clip",
+   "policy": "act",
+   "n": 918,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026/ep000002",
+   "idx": 44,
+   "task": "cable_clip",
+   "policy": "diffusion",
+   "n": 927,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026/ep000003",
+   "idx": 45,
+   "task": "cable_clip",
+   "policy": "diffusion",
+   "n": 930,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026/ep000006",
+   "idx": 46,
+   "task": "cable_clip",
+   "policy": "diffusion",
+   "n": 907,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026/ep000007",
+   "idx": 47,
+   "task": "cable_clip",
+   "policy": "diffusion",
+   "n": 919,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026/ep000009",
+   "idx": 48,
+   "task": "cable_clip",
+   "policy": "diffusion",
+   "n": 924,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026/ep000010",
+   "idx": 49,
+   "task": "cable_clip",
+   "policy": "diffusion",
+   "n": 912,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/diffusion/eval_debug_task_cell_3_16h48m_18-jun-2026/ep000011",
+   "idx": 50,
+   "task": "cable_clip",
+   "policy": "diffusion",
+   "n": 912,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026/ep000002",
+   "idx": 51,
+   "task": "cable_clip",
+   "policy": "smolvla",
+   "n": 871,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026/ep000008",
+   "idx": 52,
+   "task": "cable_clip",
+   "policy": "smolvla",
+   "n": 861,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026/ep000011",
+   "idx": 53,
+   "task": "cable_clip",
+   "policy": "smolvla",
+   "n": 864,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026/ep000012",
+   "idx": 54,
+   "task": "cable_clip",
+   "policy": "smolvla",
+   "n": 850,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026/ep000014",
+   "idx": 55,
+   "task": "cable_clip",
+   "policy": "smolvla",
+   "n": 869,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026/ep000016",
+   "idx": 56,
+   "task": "cable_clip",
+   "policy": "smolvla",
+   "n": 865,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026/ep000020",
+   "idx": 57,
+   "task": "cable_clip",
+   "policy": "smolvla",
+   "n": 862,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026/ep000023",
+   "idx": 58,
+   "task": "cable_clip",
+   "policy": "smolvla",
+   "n": 871,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_clip/smolvla/eval_debug_task_cell_3_10h15m_26-jun-2026/ep000025",
+   "idx": 59,
+   "task": "cable_clip",
+   "policy": "smolvla",
+   "n": 869,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026/ep000002",
+   "idx": 60,
+   "task": "cable_unclip",
+   "policy": "act",
+   "n": 116,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026/ep000007",
+   "idx": 61,
+   "task": "cable_unclip",
+   "policy": "act",
+   "n": 140,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026/ep000015",
+   "idx": 62,
+   "task": "cable_unclip",
+   "policy": "act",
+   "n": 150,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026/ep000018",
+   "idx": 63,
+   "task": "cable_unclip",
+   "policy": "act",
+   "n": 498,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026/ep000023",
+   "idx": 64,
+   "task": "cable_unclip",
+   "policy": "act",
+   "n": 169,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026/ep000029",
+   "idx": 65,
+   "task": "cable_unclip",
+   "policy": "act",
+   "n": 499,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/diffusion/eval_debug_task_cell_3_09h08m_24-jun-2026/ep000000",
+   "idx": 66,
+   "task": "cable_unclip",
+   "policy": "diffusion",
+   "n": 684,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/diffusion/eval_debug_task_cell_3_09h08m_24-jun-2026/ep000002",
+   "idx": 67,
+   "task": "cable_unclip",
+   "policy": "diffusion",
+   "n": 702,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/diffusion/eval_debug_task_cell_3_09h08m_24-jun-2026/ep000009",
+   "idx": 68,
+   "task": "cable_unclip",
+   "policy": "diffusion",
+   "n": 380,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026/ep000000",
+   "idx": 69,
+   "task": "cable_unclip",
+   "policy": "diffusion",
+   "n": 692,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026/ep000002",
+   "idx": 70,
+   "task": "cable_unclip",
+   "policy": "diffusion",
+   "n": 675,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026/ep000007",
+   "idx": 71,
+   "task": "cable_unclip",
+   "policy": "diffusion",
+   "n": 685,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/diffusion/eval_debug_task_cell_3_09h36m_24-jun-2026/ep000012",
+   "idx": 72,
+   "task": "cable_unclip",
+   "policy": "diffusion",
+   "n": 707,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/grootn1.7/eval_debug_task_cell_3_12h33m_27-jun-2026/ep000000",
+   "idx": 73,
+   "task": "cable_unclip",
+   "policy": "grootn1.7",
+   "n": 145,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/grootn1.7/eval_debug_task_cell_3_12h33m_27-jun-2026/ep000010",
+   "idx": 74,
+   "task": "cable_unclip",
+   "policy": "grootn1.7",
+   "n": 369,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026/ep000008",
+   "idx": 75,
+   "task": "cable_unclip",
+   "policy": "molmoact2",
+   "n": 202,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026/ep000010",
+   "idx": 76,
+   "task": "cable_unclip",
+   "policy": "molmoact2",
+   "n": 448,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026/ep000013",
+   "idx": 77,
+   "task": "cable_unclip",
+   "policy": "molmoact2",
+   "n": 186,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/molmoact2/eval_cable_unclip_15h58m_08-jul-2026/ep000004",
+   "idx": 78,
+   "task": "cable_unclip",
+   "policy": "molmoact2",
+   "n": 180,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/molmoact2/eval_cable_unclip_15h58m_08-jul-2026/ep000008",
+   "idx": 79,
+   "task": "cable_unclip",
+   "policy": "molmoact2",
+   "n": 424,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/molmoact2/eval_debug_task_cell_3_12h06m_27-jun-2026/ep000003",
+   "idx": 80,
+   "task": "cable_unclip",
+   "policy": "molmoact2",
+   "n": 398,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/molmoact2/eval_debug_task_cell_3_12h06m_27-jun-2026/ep000007",
+   "idx": 81,
+   "task": "cable_unclip",
+   "policy": "molmoact2",
+   "n": 141,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/molmoact2/eval_debug_task_cell_3_12h06m_27-jun-2026/ep000010",
+   "idx": 82,
+   "task": "cable_unclip",
+   "policy": "molmoact2",
+   "n": 180,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026/ep000002",
+   "idx": 83,
+   "task": "cable_unclip",
+   "policy": "pi0.5",
+   "n": 199,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026/ep000005",
+   "idx": 84,
+   "task": "cable_unclip",
+   "policy": "pi0.5",
+   "n": 481,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026/ep000009",
+   "idx": 85,
+   "task": "cable_unclip",
+   "policy": "pi0.5",
+   "n": 480,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0.5/eval_debug_task_cell_3_08h29m_30-jun-2026/ep000012",
+   "idx": 86,
+   "task": "cable_unclip",
+   "policy": "pi0.5",
+   "n": 283,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026/ep000001",
+   "idx": 87,
+   "task": "cable_unclip",
+   "policy": "pi0.5",
+   "n": 233,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026/ep000003",
+   "idx": 88,
+   "task": "cable_unclip",
+   "policy": "pi0.5",
+   "n": 472,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026/ep000004",
+   "idx": 89,
+   "task": "cable_unclip",
+   "policy": "pi0.5",
+   "n": 481,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026/ep000005",
+   "idx": 90,
+   "task": "cable_unclip",
+   "policy": "pi0.5",
+   "n": 471,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0.5/eval_debug_task_cell_3_08h38m_30-jun-2026/ep000009",
+   "idx": 91,
+   "task": "cable_unclip",
+   "policy": "pi0.5",
+   "n": 246,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026/ep000001",
+   "idx": 92,
+   "task": "cable_unclip",
+   "policy": "pi0",
+   "n": 463,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026/ep000004",
+   "idx": 93,
+   "task": "cable_unclip",
+   "policy": "pi0",
+   "n": 354,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026/ep000007",
+   "idx": 94,
+   "task": "cable_unclip",
+   "policy": "pi0",
+   "n": 180,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0/eval_debug_task_cell_3_08h03m_30-jun-2026/ep000002",
+   "idx": 95,
+   "task": "cable_unclip",
+   "policy": "pi0",
+   "n": 480,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0/eval_debug_task_cell_3_08h03m_30-jun-2026/ep000004",
+   "idx": 96,
+   "task": "cable_unclip",
+   "policy": "pi0",
+   "n": 484,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/pi0/eval_debug_task_cell_3_08h15m_30-jun-2026/ep000001",
+   "idx": 97,
+   "task": "cable_unclip",
+   "policy": "pi0",
+   "n": 378,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/smolvla/eval_debug_task_cell_3_10h33m_24-jun-2026/ep000005",
+   "idx": 98,
+   "task": "cable_unclip",
+   "policy": "smolvla",
+   "n": 311,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "cable_unclip/smolvla/eval_debug_task_cell_3_10h33m_24-jun-2026/ep000017",
+   "idx": 99,
+   "task": "cable_unclip",
+   "policy": "smolvla",
+   "n": 779,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000000",
+   "idx": 102,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 164,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000001",
+   "idx": 103,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 425,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000002",
+   "idx": 104,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 419,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000003",
+   "idx": 105,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 412,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000004",
+   "idx": 106,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 433,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000005",
+   "idx": 107,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 161,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000006",
+   "idx": 108,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 304,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000007",
+   "idx": 109,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 420,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000008",
+   "idx": 110,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 193,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000009",
+   "idx": 111,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 281,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000010",
+   "idx": 112,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 178,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000011",
+   "idx": 113,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 187,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000012",
+   "idx": 114,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 132,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000013",
+   "idx": 115,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 143,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000014",
+   "idx": 116,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 414,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000015",
+   "idx": 117,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 417,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000016",
+   "idx": 118,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 435,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000017",
+   "idx": 119,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 388,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000018",
+   "idx": 120,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 425,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000019",
+   "idx": 121,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 323,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000020",
+   "idx": 122,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 340,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000021",
+   "idx": 123,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 340,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000022",
+   "idx": 124,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 421,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000023",
+   "idx": 125,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 132,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000024",
+   "idx": 126,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 417,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000025",
+   "idx": 127,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 424,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000026",
+   "idx": 128,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 425,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000027",
+   "idx": 129,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 175,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000028",
+   "idx": 130,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 437,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_basket/diffusion/eval_debug_task_cell_3_14h59m_25-jun-2026/ep000029",
+   "idx": 131,
+   "task": "eye_drops_to_basket",
+   "policy": "diffusion",
+   "n": 417,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000001",
+   "idx": 144,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 422,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000002",
+   "idx": 145,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 320,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000005",
+   "idx": 146,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 321,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000006",
+   "idx": 147,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 297,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000007",
+   "idx": 148,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 408,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000008",
+   "idx": 149,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 427,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000010",
+   "idx": 150,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 417,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000011",
+   "idx": 151,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 416,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000012",
+   "idx": 152,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 417,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000014",
+   "idx": 153,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 354,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000016",
+   "idx": 154,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 408,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000021",
+   "idx": 155,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 321,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000022",
+   "idx": 156,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 421,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000025",
+   "idx": 157,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 434,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000028",
+   "idx": 158,
+   "task": "eye_drops_to_shelf",
+   "policy": "diffusion",
+   "n": 417,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026/ep000000",
+   "idx": 165,
+   "task": "eye_drops_to_shelf",
+   "policy": "molmoact2",
+   "n": 402,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026/ep000003",
+   "idx": 166,
+   "task": "eye_drops_to_shelf",
+   "policy": "molmoact2",
+   "n": 413,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026/ep000006",
+   "idx": 167,
+   "task": "eye_drops_to_shelf",
+   "policy": "molmoact2",
+   "n": 424,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026/ep000008",
+   "idx": 168,
+   "task": "eye_drops_to_shelf",
+   "policy": "molmoact2",
+   "n": 416,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026/ep000009",
+   "idx": 169,
+   "task": "eye_drops_to_shelf",
+   "policy": "molmoact2",
+   "n": 170,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026/ep000012",
+   "idx": 170,
+   "task": "eye_drops_to_shelf",
+   "policy": "molmoact2",
+   "n": 448,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026/ep000013",
+   "idx": 171,
+   "task": "eye_drops_to_shelf",
+   "policy": "molmoact2",
+   "n": 170,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026/ep000002",
+   "idx": 173,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0.5",
+   "n": 304,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026/ep000005",
+   "idx": 174,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0.5",
+   "n": 176,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026/ep000006",
+   "idx": 175,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0.5",
+   "n": 163,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026/ep000008",
+   "idx": 176,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0.5",
+   "n": 174,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026/ep000010",
+   "idx": 177,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0.5",
+   "n": 481,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h49m_29-jun-2026/ep000013",
+   "idx": 178,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0.5",
+   "n": 169,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000000",
+   "idx": 179,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 486,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000007",
+   "idx": 180,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 176,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000008",
+   "idx": 181,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 160,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000010",
+   "idx": 182,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 414,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000012",
+   "idx": 183,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 194,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000013",
+   "idx": 184,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 245,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000016",
+   "idx": 185,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 168,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000017",
+   "idx": 186,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 182,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000020",
+   "idx": 187,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 175,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000024",
+   "idx": 188,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 196,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000025",
+   "idx": 189,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 180,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "eye_drops_to_shelf/pi0/eval_debug_task_cell_3_13h52m_29-jun-2026/ep000026",
+   "idx": 190,
+   "task": "eye_drops_to_shelf",
+   "policy": "pi0",
+   "n": 475,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026/ep000007",
+   "idx": 194,
+   "task": "ring_insert",
+   "policy": "act",
+   "n": 462,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/act/eval_debug_task_cell_1_12h18m_26-jun-2026/ep000012",
+   "idx": 195,
+   "task": "ring_insert",
+   "policy": "act",
+   "n": 240,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026/ep000002",
+   "idx": 196,
+   "task": "ring_insert",
+   "policy": "act",
+   "n": 200,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/act/eval_debug_task_cell_1_12h27m_26-jun-2026/ep000007",
+   "idx": 197,
+   "task": "ring_insert",
+   "policy": "act",
+   "n": 464,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000003",
+   "idx": 210,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 236,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000004",
+   "idx": 211,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 229,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000006",
+   "idx": 212,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 340,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000007",
+   "idx": 213,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 304,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000009",
+   "idx": 214,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 452,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000019",
+   "idx": 215,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 236,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000022",
+   "idx": 216,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 360,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000026",
+   "idx": 217,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 433,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000027",
+   "idx": 218,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 273,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/grootn1.7/eval_debug_task_cell_1_16h34m_27-jun-2026/ep000029",
+   "idx": 219,
+   "task": "ring_insert",
+   "policy": "grootn1.7",
+   "n": 432,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026/ep000002",
+   "idx": 220,
+   "task": "ring_insert",
+   "policy": "molmoact2",
+   "n": 280,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026/ep000024",
+   "idx": 221,
+   "task": "ring_insert",
+   "policy": "molmoact2",
+   "n": 442,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/molmoact2/eval_debug_task_cell_1_16h09m_27-jun-2026/ep000029",
+   "idx": 222,
+   "task": "ring_insert",
+   "policy": "molmoact2",
+   "n": 477,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026/ep000000",
+   "idx": 223,
+   "task": "ring_insert",
+   "policy": "molmoact2",
+   "n": 460,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026/ep000005",
+   "idx": 224,
+   "task": "ring_insert",
+   "policy": "molmoact2",
+   "n": 467,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026/ep000008",
+   "idx": 225,
+   "task": "ring_insert",
+   "policy": "molmoact2",
+   "n": 235,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026/ep000014",
+   "idx": 226,
+   "task": "ring_insert",
+   "policy": "molmoact2",
+   "n": 443,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026/ep000021",
+   "idx": 227,
+   "task": "ring_insert",
+   "policy": "molmoact2",
+   "n": 217,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/pi0.5/eval_debug_task_cell_1_09h24m_30-jun-2026/ep000006",
+   "idx": 228,
+   "task": "ring_insert",
+   "policy": "pi0.5",
+   "n": 567,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026/ep000000",
+   "idx": 229,
+   "task": "ring_insert",
+   "policy": "pi0.5",
+   "n": 184,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026/ep000001",
+   "idx": 230,
+   "task": "ring_insert",
+   "policy": "pi0.5",
+   "n": 200,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026/ep000002",
+   "idx": 231,
+   "task": "ring_insert",
+   "policy": "pi0.5",
+   "n": 196,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026/ep000011",
+   "idx": 232,
+   "task": "ring_insert",
+   "policy": "pi0.5",
+   "n": 532,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/pi0.5/eval_debug_task_cell_1_09h40m_30-jun-2026/ep000012",
+   "idx": 233,
+   "task": "ring_insert",
+   "policy": "pi0.5",
+   "n": 539,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/pi0/eval_debug_task_cell_1_08h29m_30-jun-2026/ep000014",
+   "idx": 234,
+   "task": "ring_insert",
+   "policy": "pi0",
+   "n": 566,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026/ep000003",
+   "idx": 235,
+   "task": "ring_insert",
+   "policy": "pi0",
+   "n": 576,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026/ep000012",
+   "idx": 236,
+   "task": "ring_insert",
+   "policy": "pi0",
+   "n": 566,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026/ep000005",
+   "idx": 237,
+   "task": "ring_insert",
+   "policy": "smolvla",
+   "n": 569,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026/ep000006",
+   "idx": 238,
+   "task": "ring_insert",
+   "policy": "smolvla",
+   "n": 555,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026/ep000011",
+   "idx": 239,
+   "task": "ring_insert",
+   "policy": "smolvla",
+   "n": 558,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026/ep000016",
+   "idx": 240,
+   "task": "ring_insert",
+   "policy": "smolvla",
+   "n": 250,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026/ep000027",
+   "idx": 241,
+   "task": "ring_insert",
+   "policy": "smolvla",
+   "n": 200,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/smolvla/eval_debug_task_cell_1_10h35m_24-jun-2026/ep000028",
+   "idx": 242,
+   "task": "ring_insert",
+   "policy": "smolvla",
+   "n": 220,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026/ep000002",
+   "idx": 243,
+   "task": "ring_insert",
+   "policy": "smolvla",
+   "n": 200,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026/ep000008",
+   "idx": 244,
+   "task": "ring_insert",
+   "policy": "smolvla",
+   "n": 575,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "ring_insert/smolvla/eval_debug_task_cell_1_11h01m_24-jun-2026/ep000009",
+   "idx": 245,
+   "task": "ring_insert",
+   "policy": "smolvla",
+   "n": 220,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000001",
+   "idx": 248,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 393,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000002",
+   "idx": 249,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 397,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000004",
+   "idx": 250,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 406,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000006",
+   "idx": 251,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 400,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000009",
+   "idx": 252,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 408,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000011",
+   "idx": 253,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 398,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000012",
+   "idx": 254,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 333,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000013",
+   "idx": 255,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 401,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000014",
+   "idx": 256,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 399,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000015",
+   "idx": 257,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 396,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000016",
+   "idx": 258,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 312,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000017",
+   "idx": 259,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 350,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000019",
+   "idx": 260,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 304,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000020",
+   "idx": 261,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 316,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000021",
+   "idx": 262,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 417,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000024",
+   "idx": 263,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 413,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000026",
+   "idx": 264,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 403,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000027",
+   "idx": 265,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 410,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000029",
+   "idx": 266,
+   "task": "tool_insert",
+   "policy": "diffusion",
+   "n": 377,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000000",
+   "idx": 275,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 476,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000001",
+   "idx": 276,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 654,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000002",
+   "idx": 277,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 260,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000003",
+   "idx": 278,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 300,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000004",
+   "idx": 279,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 324,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000005",
+   "idx": 280,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 660,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000008",
+   "idx": 281,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 657,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000009",
+   "idx": 282,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 365,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000013",
+   "idx": 283,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 330,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000014",
+   "idx": 284,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 288,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000015",
+   "idx": 285,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 634,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000017",
+   "idx": 286,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 338,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000020",
+   "idx": 287,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 635,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000021",
+   "idx": 288,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 331,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000022",
+   "idx": 289,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 296,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000024",
+   "idx": 290,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 644,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000025",
+   "idx": 291,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 368,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000026",
+   "idx": 292,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 350,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000027",
+   "idx": 293,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 332,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000029",
+   "idx": 294,
+   "task": "tool_insert",
+   "policy": "pi0",
+   "n": 650,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000000",
+   "idx": 306,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 497,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000001",
+   "idx": 307,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 400,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000003",
+   "idx": 308,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 514,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000005",
+   "idx": 309,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 356,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000009",
+   "idx": 310,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 510,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000011",
+   "idx": 311,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 543,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000012",
+   "idx": 312,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 250,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000016",
+   "idx": 313,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 260,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000017",
+   "idx": 314,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 520,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000021",
+   "idx": 315,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 530,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000023",
+   "idx": 316,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 520,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000026",
+   "idx": 317,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 250,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_removal/molmoact2/eval_debug_task_cell_1_12h08m_27-jun-2026/ep000028",
+   "idx": 318,
+   "task": "tool_removal",
+   "policy": "molmoact2",
+   "n": 521,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026/ep000000",
+   "idx": 320,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 640,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026/ep000001",
+   "idx": 321,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 628,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026/ep000004",
+   "idx": 322,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 637,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026/ep000005",
+   "idx": 323,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 666,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_07h52m_30-jun-2026/ep000014",
+   "idx": 324,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 200,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026/ep000001",
+   "idx": 325,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 654,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026/ep000004",
+   "idx": 326,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 656,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026/ep000007",
+   "idx": 327,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 653,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026/ep000013",
+   "idx": 328,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 662,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026/ep000014",
+   "idx": 329,
+   "task": "tool_removal",
+   "policy": "pi0.5",
+   "n": 652,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000000",
+   "idx": 332,
+   "task": "tool_removal",
+   "policy": "smolvla",
+   "n": 735,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000001",
+   "idx": 333,
+   "task": "tool_removal",
+   "policy": "smolvla",
+   "n": 216,
+   "y": 1,
+   "scores": {
+    "RoboJev-27B": 1,
+    "open/robometer-4b": 1
+   }
+  },
+  {
+   "key": "tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000004",
+   "idx": 334,
+   "task": "tool_removal",
+   "policy": "smolvla",
+   "n": 726,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000012",
+   "idx": 335,
+   "task": "tool_removal",
+   "policy": "smolvla",
+   "n": 735,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000016",
+   "idx": 336,
+   "task": "tool_removal",
+   "policy": "smolvla",
+   "n": 702,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000022",
+   "idx": 337,
+   "task": "tool_removal",
+   "policy": "smolvla",
+   "n": 733,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000024",
+   "idx": 338,
+   "task": "tool_removal",
+   "policy": "smolvla",
+   "n": 761,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  },
+  {
+   "key": "tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000027",
+   "idx": 339,
+   "task": "tool_removal",
+   "policy": "smolvla",
+   "n": 733,
+   "y": 0,
+   "scores": {
+    "RoboJev-27B": -1,
+    "open/robometer-4b": -1
+   }
+  }
+ ]
+}

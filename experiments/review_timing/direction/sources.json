@@ -1,0 +1,194 @@
+{
+  "usc_koch/metadata.parquet": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/metadata.parquet",
+    "size": 12913,
+    "lfs": "888065eacd10c604d9be5af23e78681ede5be68273b07bc1ca10ddaf58ae69b9",
+    "git": "b66136d55fdfd942aa6c2891bfeca7d2b7092ae0"
+  },
+  "benchmark.jsonl": {
+    "url": "https://huggingface.co/datasets/josefchen/RoboJev-evals/resolve/5605d71129e4407c85381d2cefbc3c71ed8eeb71/benchmark.jsonl",
+    "size": 1214052,
+    "lfs": null,
+    "git": "6c0d98a87bda37fa801cbd0446bd123782eff8ed"
+  },
+  "usc_koch/video_000000.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000000.mp4",
+    "size": 48401,
+    "lfs": "aadd61dadee3f6f1c3d46da1790945f1fe02909d77fc90463bb610bf19b7f5a1",
+    "git": "82f92269a25dfcb451409267a90c62ec822f089c"
+  },
+  "usc_koch/video_000001.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000001.mp4",
+    "size": 56065,
+    "lfs": "e539d046a6d3089883fc852319a286287b082880332f371a47c99cfeec92145a",
+    "git": "8fc94bd35e352ab54ef0dfb110c295576d63c58c"
+  },
+  "usc_koch/video_000002.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000002.mp4",
+    "size": 48129,
+    "lfs": "0a008df3bdb5751e6d1b39232e210332a697449957050bdbdf483dd4812dc38c",
+    "git": "7ce18382d95fa83d7f2df8bee5a88cad8c8c6721"
+  },
+  "usc_koch/video_000003.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000003.mp4",
+    "size": 47988,
+    "lfs": "d319f56706d5f687cc3e13f7b8844b83ea9e38bde6a8f437b1086f4a705d5d9a",
+    "git": "9579ee69425451e4fe182f01fc8837795345b630"
+  },
+  "usc_koch/video_000004.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000004.mp4",
+    "size": 48237,
+    "lfs": "92d55fe186c736f4e935e9236f43dcecadc63040f49fc29f713e8f7a5fb20e50",
+    "git": "144732cf3bb3285a558893e890fdd0b81df2edcf"
+  },
+  "usc_koch/video_000005.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000005.mp4",
+    "size": 16733,
+    "lfs": "00f490892621e59be43fed0b360ee1d6f6d7e03f796501ba921b3fdb08f7fc76",
+    "git": "0fde1a20e5b171b89eb7058eed5a3ebfe18a0399"
+  },
+  "usc_koch/video_000006.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000006.mp4",
+    "size": 50691,
+    "lfs": "6256c96f60195bc0d17f5abf52b96a7806c4680af763e9734296f1ada80658b5",
+    "git": "bf52d1d37848b652c9adffbcc1dfa3d8be08ad59"
+  },
+  "usc_koch/video_000007.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000007.mp4",
+    "size": 47149,
+    "lfs": "3427136fafbefdddd8748b01a35d5e8e8aac27459502c665b7e8798d0b4b8aca",
+    "git": "e394e5a535dc9b294d2bc02c77dff46ac58fd88e"
+  },
+  "usc_koch/video_000008.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000008.mp4",
+    "size": 50399,
+    "lfs": "774de4523c7e0b2ab9c42dc75a26493e007fe5e4a63cc0bcd4994714a1c53289",
+    "git": "10a236fbe69a31dc27b19b8eb669a2220a2fa029"
+  },
+  "usc_koch/video_000009.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000009.mp4",
+    "size": 41570,
+    "lfs": "21075a9cf308415285685c4f43729dd6a46977f165c83d04ac640498089b0326",
+    "git": "81342cad8e3ac0fdbd16a4fb02d8860de0e6886b"
+  },
+  "usc_koch/video_000050.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000050.mp4",
+    "size": 47728,
+    "lfs": "0956462da3a8deee366a0fbee25309ecc46b9e95ba3ec0c9b6d8679edb9fef34",
+    "git": "abf2bba78439deb112f3edfdf24e3a32f37ef8f6"
+  },
+  "usc_koch/video_000051.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000051.mp4",
+    "size": 43866,
+    "lfs": "361ec073714e8a52a48dc6a986525635260104b3a9bdf8774a045dd4b65f7fc1",
+    "git": "0a1dd71fa583b9c59c19dbc210f6a2c52e79a954"
+  },
+  "usc_koch/video_000052.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000052.mp4",
+    "size": 47558,
+    "lfs": "7bc219471d970b672f96d63712514797c4872c172117262203874c56dff879ed",
+    "git": "ae0d5d564c322dc5083b73cf62c83a91631d4470"
+  },
+  "usc_koch/video_000053.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000053.mp4",
+    "size": 48380,
+    "lfs": "50a5c1674d4331d9ddc8a9b4384d0ecfd1e771a0d0f62519704e0dc46c2ed254",
+    "git": "db85be7238837afbe296b9225a4659892216fb15"
+  },
+  "usc_koch/video_000054.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000054.mp4",
+    "size": 46779,
+    "lfs": "fc64ee303784fc1ba340ad6eb1214586b5a0556bd5f436ef2e05670d0e482c29",
+    "git": "ae59cc7d5b586368505cda034697f90c0ef2a0d7"
+  },
+  "usc_koch/video_000055.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000055.mp4",
+    "size": 50257,
+    "lfs": "c131a61907d66872389aa6077dbb2aa6ec6fc0a69236c2d4a92e96f7a15b5e14",
+    "git": "59f12c7e3403d053c39d0150ebed5675e26ceac3"
+  },
+  "usc_koch/video_000056.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000056.mp4",
+    "size": 48460,
+    "lfs": "2eca56fc9e349a0e5e0af584a4e2a1066462a4de69f1dd0960fcfb2989678622",
+    "git": "4a46f866e750ee4546667d79c899c2c81c69558b"
+  },
+  "usc_koch/video_000057.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000057.mp4",
+    "size": 49405,
+    "lfs": "08472d3702906321d46f372877784ade7cc91a64df580fad790a47af590bfcc8",
+    "git": "13326048549e0835260f824db71a944d150d41be"
+  },
+  "usc_koch/video_000058.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000058.mp4",
+    "size": 51729,
+    "lfs": "36547d6e5fe1b18d5eb9b5072f10d611e00bd118c916817e330718ce9d12f026",
+    "git": "3f899e3c750e8e89df51fbd1c9623d6897a1524c"
+  },
+  "usc_koch/video_000059.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000059.mp4",
+    "size": 50180,
+    "lfs": "27a83fae7cee812682e800ae300c43d346f3c8b5367eb694bfe9be03a009ff7f",
+    "git": "e46cd6a89d04898e9b6c20e099411d8f09581688"
+  },
+  "usc_koch/video_000090.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000090.mp4",
+    "size": 54014,
+    "lfs": "f9512fa4efe1e3e4bab8ca11804332596b93c5049375a35e7eb3c15509105947",
+    "git": "61928fc80d4003d239d18dae70af754b7a9fd346"
+  },
+  "usc_koch/video_000091.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000091.mp4",
+    "size": 47825,
+    "lfs": "2e60e814ed70a5a801c0f37784d8653533add2d3fcf380d84900b78a7d430701",
+    "git": "80bb00a30fb5b3aa35455fa1f901d096c80ab9e1"
+  },
+  "usc_koch/video_000092.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000092.mp4",
+    "size": 53386,
+    "lfs": "e85774f4fe48bd9df7bda65fe66f13cc476a59beb54997c1c6201ccac4bf6c21",
+    "git": "aeb73e706cf615542ecaaee8b4cb38be8c40bd8f"
+  },
+  "usc_koch/video_000093.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000093.mp4",
+    "size": 49329,
+    "lfs": "c7957a71cdff9469a1dabf414c928a2c66dbfdc020c63fd1601bccab0db0b22c",
+    "git": "2fdb5538d827b3f85349618770edc35241810b0b"
+  },
+  "usc_koch/video_000094.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000094.mp4",
+    "size": 51950,
+    "lfs": "c4e91d7a6e7e5b4a5b0051900a01478a72806022a70e9c49f5f343c881cdfc54",
+    "git": "6a2376ac2c91cb73baffb2fae6d57690d48b32a4"
+  },
+  "usc_koch/video_000095.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000095.mp4",
+    "size": 52938,
+    "lfs": "b823a055cc8818aa6f9b9d632c210a5e9d5be714053b0ec9e817a4bd8ebbeaa5",
+    "git": "5480c983978065bb09ead4da99c60d9a6a77ff1a"
+  },
+  "usc_koch/video_000096.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000096.mp4",
+    "size": 51239,
+    "lfs": "1bc2b261e6351db0ede5386fef0baf406c99adfcfacb430e605d35c4c908c834",
+    "git": "c0bee8d880eb35701ffe03bcaa0218f7b14b642a"
+  },
+  "usc_koch/video_000097.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000097.mp4",
+    "size": 51836,
+    "lfs": "5286d42cab3e7c4dcaf465ca20b2d99a5d9dc391036a66f4f5a4879772297b29",
+    "git": "023e8cc0a854861676675f9a7414a2e70b4e24a5"
+  },
+  "usc_koch/video_000098.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000098.mp4",
+    "size": 59537,
+    "lfs": "a1dd42fabb99a26aa24b6bd33c7875117d98785e1d9f1c6438defaf49ce833ae",
+    "git": "4c9cb0970ad2c1bf15e48da09318883355ae6501"
+  },
+  "usc_koch/video_000099.mp4": {
+    "url": "https://huggingface.co/datasets/robometer/rbm-1m-ood/resolve/3f3ee69ecc0ee0db627684da7d599ec26d08175c/usc_koch/video_000099.mp4",
+    "size": 58588,
+    "lfs": "be94e673ac6857989f892ed1d8d09b195c7842a44f66d86d1a7be9c8a4b4ca77",
+    "git": "f2af113d6c32db942671e8d3101ada50b067d0ad"
+  }
+}

@@ -1,0 +1,26 @@
+# Real recordings • exploratory comparison
+
+Written before scoring the main image pipelines. We had seen source documentation, group sizes and some labels, one bowl example (#0), several pen examples, preliminary pen length information, and the publisher's strong saved bowl benchmark. This plan was not preregistered.
+
+**Question.** Can we help a builder decide which recordings deserve another look? Outcome labels and instruction agreement are different. The first test uses recorded outcomes as a proxy for triage, not a count of actual errors in a dataset. Test direction separately. No tuning on the test panels, new robot trials, training of a policy or automatic corrections.
+
+* For ArmNet, join to the 268 published RoboJev SO-101 examples. Require six different-session references of each class per task, selected by a fixed hash. Keep other cases outside the local comparison. Only the front view. Report results by task.
+* For blue-in-pink, use the 67 placement attempts and leave out a whole controller family at a time. Use all other families as references, checking sessions. Repeat without corrected examples 29 and 30, and separately using the frame one second earlier for both reference and query. The two excluded pickup tasks are different. The color rule used #0 for palette inspection so also remove it in a sensitivity run. Use the end before a marked reset. This can require extra metadata.
+* For pens, use autonomous pen attempts only and train the class averages on files 0–5, test on later files. File order is a proxy split. Do not assume independent sessions.
+* For each, compare end picture against the mean reference of each class with cosine similarity. Use 24×24 RGB as a cheap baseline and frozen TinyCLIP, MobileNetV3 Small, DINOv2 Small as image encoders. Examine start-only and end-minus-start controls. Report frame count as a separate suspect shortcut using class medians. On bowls add a direct color visibility/position rule and a zero-shot TinyCLIP prompt. No changes to the recordings.
+* Primary combination requires both RGB and DINOv2 to call failure for a review flag. Also try color and DINOv2 on the bowls. Count false flags on successful attempts and missed failures, agreement, and errors among agreements. A disagreement is unresolved. Compare DINOv2 alone and RGB alone at the same number of flags within task, ranking least likely successes first. Separately limit to the top fifth per task, rounded up, using averaged ranks for combinations. Resolve ties deterministically. Test for length shortcuts with within-task and controller matching within 5% on ArmNet where possible.
+* Keep experimental unless the combination has fewer false alarms at matched workload than both components across at least two recording sources and handles reversal or direction hard cases. Even a win needs an independent label-error test before Inspect can warn by default. Treat other comparisons and robustness analyses as descriptive.
+
+## Follow-up decisions after seeing the bowl and pen scores
+
+We swapped early and late pen files for a sensitivity check. To measure how many examples are needed, repeat the original forward test with 1, 3, 6 and 12 examples of each outcome, sampled without replacement 100 times from the original 44 references using a fixed seed. Reuse the same test outcomes. These repetitions measure sensitivity to which examples are shown. They do not create independent trials. On the historical bowl labels recreate the old reference pool too, treating both subsequently corrected placements as successes for fitting only. Check whether reviewing the first 5 of the 46 previously successful clips would recover both corrections. Direction and primary outcome tests stay unchanged.
+
+After the cup endpoint results, try the same color mask on the full video. Take median coordinates and areas within the first and last quarter, requiring at least three detections and at least 25% coverage in each quarter. Keep the same movement and size conditions. Also replace the whole video with copies of its opening image as an explicit no-motion control. No synthetic sequence is an extra robot trial.
+
+## Follow-up on timing
+
+The four color-rule mistakes at the last nominal frame all occurred on clips with marked resets. The one-second-earlier control left one mistake. This prompted a post hoc check without reset marks. Use the untrimmed last image, one second before it and the last four seconds sampled five times a second. In the latter window require three consecutive positive observations (0.4 seconds from first to last), compared with accepting a single positive anywhere. Use the original color thresholds. Include the last instant in the grid. Count errors on all outcomes and on the two historical corrections. A sustained appearance may miss a later fall. This is an exploratory check on the same 67 recordings, not a new validation set.
+
+## Additional control after the timing comparison
+
+Check the two ends of the four-second window without the 19 intermediate views. Score the attempt as positive if either view is positive. Compare decisions by episode and count how many improvements have marked resets. This is a retrospective comparison on the same 67 clips.
