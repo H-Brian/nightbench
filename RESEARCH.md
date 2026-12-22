@@ -14,8 +14,11 @@
 
 [Review timing](experiments/review_timing/) showed that an operator resetting a scene can make a successful placement look like a failure. Two pictures four seconds apart matched a denser check on all 67 attempts. Requiring a small vision model to agree with the color check hid both known label errors. These results support showing people the relevant pictures for review. Inspect still leaves outcome decisions to the builder.
 
+[Comparing two stopping points](experiments/review_endpoints/) revealed a different problem. In 67 of 100 public Mulligan attempts the recording contained valid readings beyond the reviewed stop. Including them changed six gripper flags in marker insertion and none in nut placement. We [proposed a check upstream](https://github.com/ankile/mulligan/pull/1) for exports that lack the original results file.
+
 **Next steps**
 
+- Test on another lab’s recordings with a separate marker for when a person starts resetting the scene. Decide which pictures to use before seeing the outcomes. Compare AI judgments against a simple sensor check and count both missed successes and accepted failures. Keep the final decision with the reviewer.
 - Hold the timing rule fixed on another setup. Include attempts where the robot briefly gets the object into place and then drops it. Compare false alarms with missed failures at the same review workload. Keep it experimental if temporary success can conceal failure.
 
 1. Seek independent reproduction of the reported camera ranges. Check whether builders can keep unaffected views and verify a working batch. For mislabeled tasks, compare a small local vision model against a simple movement check and the publisher’s mapping. Count wrong warnings on unchanged examples.

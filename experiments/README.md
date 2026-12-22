@@ -6,6 +6,8 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 ## Where to start
 
+- **Did the gripper reopen during the attempt?** [Compare the task stop with the end of the recording](review_endpoints/). Check exported evaluation data against the original and see how the last picture affects AI judgments.
+
 - **Did the robot succeed before the scene was reset?** [Compare the last picture with a short window](review_timing/). Includes a small-model comparison, two historical label corrections and a check for misleading shortcuts.
 
 - **Before training**, [try Inspect](../INSPECT.md), [compare three tools on eight recordings](inspect_comparison/) or [see how a one-frame shift changed commands](camera_slots/LAG.md).

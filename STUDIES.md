@@ -2,6 +2,12 @@
 
 [Run Inspect](INSPECT.md) · [Experiments](experiments/) · [Research agenda](RESEARCH.md) · [Back to the toolkit](README.md)
 
+## When does a robot’s attempt end?
+
+[We traced 100 exported attempts back to their original evaluations](experiments/review_endpoints/). Frame numbers and gripper readings matched, yet including the time after the reviewed stop changed six gripper flags in 50 marker attempts. None changed in 50 nut placements. Keep the reviewed stopping point with each attempt when exporting data.
+
+An AI-generated checklist and a short task description each matched 64 of 70 operator labels. In a separate exploratory test using a written definition, the AI majority matched 54 when the final picture came from the task stop and 70 when it came from the last valid frame. Later pictures may reveal the human reset. The same two tasks were reused and 30 timeouts were set aside.
+
 ## Can the last picture hide a successful attempt?
 
 In [67 physical SO-101 placements recorded by Shisso Robotics](experiments/review_timing/), every false alarm from the last picture came from a clip with a marked operator reset. Checking the start and end of the final four seconds cut false alarms from 10 to 3. It flagged all 23 recorded failures, but none of them ever looked successful to the check. A later drop remains an open test. These are new measurements on public videos.

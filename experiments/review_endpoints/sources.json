@@ -1,0 +1,422 @@
+{
+  "marker/.outcome_edit_progress.json": [
+    "https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval/resolve/7a36afcd5632076a7a007fe3978d28dffb38e979/.outcome_edit_progress.json",
+    "f230b4d7cea97a6d682547122842f09d5d7d7652f9408ee1cbf70e801543ccab"
+  ],
+  "marker/data/chunk-000/file-000.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval-b01-baseline-dp-policy-rollouts/resolve/4db234d3967a3b285a3018c1e634d3a586b4a331/data/chunk-000/file-000.parquet",
+    "d4b8bef781cc5aca3db767e3f5a1cd17f2027cc529d0e240c2c0554fc6b222f4"
+  ],
+  "marker/meta/real_eval_policy_split_manifest.jsonl": [
+    "https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval-b01-baseline-dp-policy-rollouts/resolve/4db234d3967a3b285a3018c1e634d3a586b4a331/meta/real_eval_policy_split_manifest.jsonl",
+    "308f28f40b212fa7cede9d22e5da8eb4552a8735dfc2fa08b10d8b787a6269fe"
+  ],
+  "marker/parent/data/chunk-000/file-000.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval/resolve/7a36afcd5632076a7a007fe3978d28dffb38e979/data/chunk-000/file-000.parquet",
+    "75dc41ca4c868cadb62bb36bfd505daf2a80b1e2cff3e79f52c2c1981d491175"
+  ],
+  "marker/parent/data/chunk-000/file-001.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval/resolve/7a36afcd5632076a7a007fe3978d28dffb38e979/data/chunk-000/file-001.parquet",
+    "236f47231007d9ae18d130eca41f745592595e142ef21b820d6bd1c28d2bdcbf"
+  ],
+  "marker/parent/data/chunk-000/file-002.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval/resolve/7a36afcd5632076a7a007fe3978d28dffb38e979/data/chunk-000/file-002.parquet",
+    "89a3f6ef78f550d222885b69cd413f30d02abf51ce0a9688a6bd9fc2d74fbe75"
+  ],
+  "marker/parent/data/chunk-000/file-003.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval/resolve/7a36afcd5632076a7a007fe3978d28dffb38e979/data/chunk-000/file-003.parquet",
+    "e528a2ad644a441b7133f34dda5f489859537092759c5c8299be2ca9bc458da0"
+  ],
+  "marker/results.json": [
+    "https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval/resolve/7a36afcd5632076a7a007fe3978d28dffb38e979/results.json",
+    "b7d9d19040ed2fce3d5ae5a6d4e6989c0c7bf536d9eb2e4ad6b740afd77dd129"
+  ],
+  "nut/.outcome_edit_progress.json": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/.outcome_edit_progress.json",
+    "b6c97e1128f7ba6f03ae03d0eb70a067f9239a4ad2b804489368e83f7fa481ab"
+  ],
+  "nut/data/chunk-000/file-000.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-000.parquet",
+    "323c94101c6578c86a4a852ca63da8480cd6ae1acb7c40ee126f014f004f7f2b"
+  ],
+  "nut/data/chunk-000/file-004.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-004.parquet",
+    "91b0ef0331570dc0e800aa464005be91a797cd790e374e4069784d4b9ef33d72"
+  ],
+  "nut/data/chunk-000/file-006.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-006.parquet",
+    "81152b19698fd7bd271f936c34ee094872d835d289d1baf5137f054f0c638844"
+  ],
+  "nut/data/chunk-000/file-011.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-011.parquet",
+    "2fbf1d353df969450e704ba06ad90b8de7198c1666272c5af03f842e4ddd02d1"
+  ],
+  "nut/data/chunk-000/file-013.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-013.parquet",
+    "dde9dd0b33d58daa46ca8a53d1d1a367236f33cb6a1b3430d26089bca118e746"
+  ],
+  "nut/data/chunk-000/file-015.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-015.parquet",
+    "a784fae7cdb70127cbcd16bb522c7e4c5f1d90e0fd4860185458b157a21bdf09"
+  ],
+  "nut/data/chunk-000/file-019.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-019.parquet",
+    "46a2c64697176bd774f9c186b9170c7ba12a5ead7305e9cb5c33e8f6f2f34206"
+  ],
+  "nut/data/chunk-000/file-023.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-023.parquet",
+    "46f6563185f5e247164598da6d08cbf6ee00666911a82562b8024e5a6ba1dae4"
+  ],
+  "nut/data/chunk-000/file-024.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-024.parquet",
+    "2c92d67350491bae3de530c02f52e787f4a0cae85fb88426af63a07d07688d15"
+  ],
+  "nut/data/chunk-000/file-027.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-027.parquet",
+    "1c7d95131855ef970826931aa0760e735bac039c9c810a13e7fccdd16a072381"
+  ],
+  "nut/data/chunk-000/file-031.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-031.parquet",
+    "f79222e850bbdddb1eb3ac7432df349ca9d80bdd8c9ecb1edfaf2746ecb28687"
+  ],
+  "nut/data/chunk-000/file-035.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-035.parquet",
+    "774b7d24f13b6af0f7047f88e20b3a7b87a330054b9cce0e24394effecb0c7d3"
+  ],
+  "nut/data/chunk-000/file-037.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-037.parquet",
+    "af71166c88f5b7ff218ee70532ee33344e2736a46c8564bcb540561178e28cdd"
+  ],
+  "nut/data/chunk-000/file-039.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-039.parquet",
+    "40e3f1ece1d66387e59eec9d2fc0bed510674ef008d0dc8721c2fe3e17b15cbf"
+  ],
+  "nut/data/chunk-000/file-043.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-043.parquet",
+    "5a511c8aad5ed8e92dd0f95fec4fec414a5731ae7c00b55e6b1f14e89d380dc0"
+  ],
+  "nut/data/chunk-000/file-047.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-047.parquet",
+    "01d78e75090bd2f5611df6464efe561c952658a07dbb6887dda6feb0f76dd0cd"
+  ],
+  "nut/data/chunk-000/file-048.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-048.parquet",
+    "000a0eb89b9e8571a897f04fc6f4fc450c610a6582160bab14b90635d82b24a0"
+  ],
+  "nut/data/chunk-000/file-052.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-052.parquet",
+    "5fc54b628f3a30024e482222b59c7166371189508a2406bd27806fdd1bb26033"
+  ],
+  "nut/data/chunk-000/file-056.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-056.parquet",
+    "d23c4ee6db5fe08d191fc07e97b892b472003fe08d0b7ded4a6fa1a17758459d"
+  ],
+  "nut/data/chunk-000/file-058.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-058.parquet",
+    "675e4c48995f0d6964f8fa3e7ec07c39cb5530d619f86072e6befaaa6c8c0bd9"
+  ],
+  "nut/data/chunk-000/file-060.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-060.parquet",
+    "33fd41d13ddf6aadcb06691d2ea6044a899407bee6ecfac2deb1050e26c6d3a5"
+  ],
+  "nut/data/chunk-000/file-061.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-061.parquet",
+    "d2e94e18a657831f8719d1230072e8496674c8e431cc46ac2069aab2027b2398"
+  ],
+  "nut/data/chunk-000/file-062.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-062.parquet",
+    "6a65720e3a3e8c9864fde7a049433faa2349ee81709727093485f2d618b0be6f"
+  ],
+  "nut/data/chunk-000/file-063.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-063.parquet",
+    "5434b81609516e4024c2c77bf3e05b3dc5475a50c019cc350f10c0450602ca21"
+  ],
+  "nut/data/chunk-000/file-064.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-064.parquet",
+    "cb4c1358a8fae316bb3fa707fc9800fc21f0bc8f22896d4135c57c7b5c04cd59"
+  ],
+  "nut/data/chunk-000/file-065.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-065.parquet",
+    "30b0de5a92649a077cae59cca8d8f0180ee9e3ee789fb0941f8bd6ab3818aefe"
+  ],
+  "nut/data/chunk-000/file-066.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/data/chunk-000/file-066.parquet",
+    "3819ec4f20fd6a4cdd41fed73d0f9008a7ebaa9f3a3a471ef0572a1f6990d1f8"
+  ],
+  "nut/meta/real_eval_policy_split_manifest.jsonl": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/resolve/3aa8b9644afb4468be7c0d67feb06f2895e445b4/meta/real_eval_policy_split_manifest.jsonl",
+    "b7e666df6a8c7a23151276685fc8c633ee0d11c5a9b0fce4507eebdb4e552687"
+  ],
+  "nut/parent/data/chunk-000/file-000.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-000.parquet",
+    "c98df17c08251968e8c4c3501040738aaf66861321c70e4571c4a4c63d390ddc"
+  ],
+  "nut/parent/data/chunk-000/file-001.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-001.parquet",
+    "6fe8897291a0774233117da9fe3e3812c751ee912d5be432eeb2d5dc1351519f"
+  ],
+  "nut/parent/data/chunk-000/file-002.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-002.parquet",
+    "a4b99dd9888e6618c039f5748264fe30d370c1121f5e8b4082de5c35d5870a78"
+  ],
+  "nut/parent/data/chunk-000/file-003.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-003.parquet",
+    "b60587dd4f658e80971f1591ccc66b511325b8c4319792485c3500a86d1debda"
+  ],
+  "nut/parent/data/chunk-000/file-004.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-004.parquet",
+    "857abf6b36129c2645ef3b0c6789b7fd101dbacaa9fa27a2968702cf71af4fce"
+  ],
+  "nut/parent/data/chunk-000/file-005.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-005.parquet",
+    "e39c96e1f9e3fe8d45a816661d3e1dfbdfa8a6a7dc5397e8833e79da9ea73528"
+  ],
+  "nut/parent/data/chunk-000/file-006.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-006.parquet",
+    "e1e97d91da918b8546cf7e2494cfdc1f4a1068f132d3b9d52a38ce414b514a63"
+  ],
+  "nut/parent/data/chunk-000/file-007.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-007.parquet",
+    "806e062e76623151c88cf1a3050b95d520ffde68da9781754cba5fedb93d8b22"
+  ],
+  "nut/parent/data/chunk-000/file-008.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-008.parquet",
+    "8becdb00c03867d63036df7ee66ed8dab70b21b27841f9c2c090cff120e4df94"
+  ],
+  "nut/parent/data/chunk-000/file-009.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-009.parquet",
+    "df1c8bda2a03e256ea005d2e0f0b08c85c93c631f3b0f79a89da6a89062e68de"
+  ],
+  "nut/parent/data/chunk-000/file-010.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-010.parquet",
+    "5ea53b28c8360e4393513bdf99f103ea4596f8cf9d525718868f2f6c4302945d"
+  ],
+  "nut/parent/data/chunk-000/file-011.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-011.parquet",
+    "fce0810c117e2c74069326744ff9dda4da2c435724864be3d5bbfcb833f2c84e"
+  ],
+  "nut/parent/data/chunk-000/file-012.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-012.parquet",
+    "194688193cf735bbb8833c44aa88ac14804c9d0b58efa4c761a6557dcf4c8d73"
+  ],
+  "nut/parent/data/chunk-000/file-013.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-013.parquet",
+    "20bbb0da62aa4da5081dcaf97162a34dd9835f5878dc133dfcb88ae02d00da57"
+  ],
+  "nut/parent/data/chunk-000/file-014.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-014.parquet",
+    "bf6fe481e1496dbe06b51297c0f809c27875b1eb38f154247b788db96b8009c3"
+  ],
+  "nut/parent/data/chunk-000/file-015.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-015.parquet",
+    "9e1e2d13e4fcf99c483725da205e503bbce13eafd4c5602d53be63f8605b4a35"
+  ],
+  "nut/parent/data/chunk-000/file-016.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-016.parquet",
+    "5f8f4d75d0bcf5cbd12623569ab4b94815ffb9dc60667ff4f296d741a1d30958"
+  ],
+  "nut/parent/data/chunk-000/file-017.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-017.parquet",
+    "8d2ff35cbe62edcc5827b7f174aaaecc1631fabad637261a1d83d7cc5e5c092a"
+  ],
+  "nut/parent/data/chunk-000/file-018.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-018.parquet",
+    "b8dac5cb34830e8548f1a4bb743a25c3cde302d8cb860b99266ab5d805412c3e"
+  ],
+  "nut/parent/data/chunk-000/file-019.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-019.parquet",
+    "8fb064887e530533fd1ad23c8d3e8f510ca28e980ec57653271b28bab6870970"
+  ],
+  "nut/parent/data/chunk-000/file-020.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-020.parquet",
+    "1dae899d62e8b1fc42639f88c91296676e0a001c1472b6d6206b9f28893709ea"
+  ],
+  "nut/parent/data/chunk-000/file-021.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-021.parquet",
+    "96afcf0a9751ec5b04427754b01047edfc1e2e04b7615a2323427073178a0ab9"
+  ],
+  "nut/parent/data/chunk-000/file-022.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-022.parquet",
+    "8244083e7fb2071c3541dbbfd1c01dcde4763fbca2ac29b54d7e97a1a129d70b"
+  ],
+  "nut/parent/data/chunk-000/file-023.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-023.parquet",
+    "20a27e3f9cfe69e6bcb5334cb1b62cb6e96ebae1ea5a21b2e3e377dad15f607d"
+  ],
+  "nut/parent/data/chunk-000/file-024.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-024.parquet",
+    "2d8671b763a365b3bdc34e20621880d6d6d97557df8da9adfa1f769eb575c4a2"
+  ],
+  "nut/parent/data/chunk-000/file-025.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-025.parquet",
+    "be556bf1294e338b8f9d1ef81da539aaa15ff9b5e99941fe10829eabbb44c272"
+  ],
+  "nut/parent/data/chunk-000/file-026.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-026.parquet",
+    "bf153be8bf5dfc63fc5c8f665d3e3deb5920074b907c720f7853409c2732a70c"
+  ],
+  "nut/parent/data/chunk-000/file-027.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-027.parquet",
+    "6a23e32c93fd318543e446b61274fb9c09fd4b407e3be74bbdaa06839add1884"
+  ],
+  "nut/parent/data/chunk-000/file-028.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-028.parquet",
+    "fa9640d512ae6bfdeb0dc1ade32081651accd3cce2d8f335e9f19552a5bee76c"
+  ],
+  "nut/parent/data/chunk-000/file-029.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-029.parquet",
+    "94c5e16ac48ac4aa467350227a9c6616fcd1ba246a9ef551e4a1b3bcbdfdb055"
+  ],
+  "nut/parent/data/chunk-000/file-030.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-030.parquet",
+    "df3ca997b5e32a1558e0249e957ead29bea7062aed431305a1c485042f3a2365"
+  ],
+  "nut/parent/data/chunk-000/file-031.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-031.parquet",
+    "ddd827c27b521e897e72b355da92a3843668574ecd19e76f71025ea882d49cce"
+  ],
+  "nut/parent/data/chunk-000/file-032.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-032.parquet",
+    "d8aa65484895cfffee0c3599b5fe95c50d7530c6fd3d3aeac71dd2c4ed9275fb"
+  ],
+  "nut/parent/data/chunk-000/file-033.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-033.parquet",
+    "d8790913e5f1b618e0709993fbf572360657f5395a19fdd1f648aca96f44b072"
+  ],
+  "nut/parent/data/chunk-000/file-034.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-034.parquet",
+    "8422c2430e0400ac93cd0a74dd1342ae951dcbe0a4ad765e976515e48ae31c9c"
+  ],
+  "nut/parent/data/chunk-000/file-035.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-035.parquet",
+    "0d4e6cf8baea91241e93d20d2f7fc093a25b82bb7d6ee8711304e579d4156d0b"
+  ],
+  "nut/parent/data/chunk-000/file-036.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-036.parquet",
+    "b180a2802b1baca5d9b176fdea53d7d42d4716886d2b9cdb57fd06a93fa70edc"
+  ],
+  "nut/parent/data/chunk-000/file-037.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-037.parquet",
+    "9fb62bfc3a6ffc69c23761904eab2f3aa2cca0a8f8ab3ecfb5e5f918b956d56e"
+  ],
+  "nut/parent/data/chunk-000/file-038.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-038.parquet",
+    "61a10bd767b4a150641380bbe3226026b6f4ea3abdeb49b5b5d97899ecb6cf91"
+  ],
+  "nut/parent/data/chunk-000/file-039.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-039.parquet",
+    "e1b970a2987a07115c0ca69b1c6e1ed4215786825f9f9acc90dbda859e31575f"
+  ],
+  "nut/parent/data/chunk-000/file-040.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-040.parquet",
+    "dd595ccbde2cfffcef196a6b64f0c9582595909d43109f09ead450eb4170f363"
+  ],
+  "nut/parent/data/chunk-000/file-041.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-041.parquet",
+    "e9ae99c1d4f1bfffdcd70e0b6710b9043355441652b64785233acd5a0cecbd5c"
+  ],
+  "nut/parent/data/chunk-000/file-042.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-042.parquet",
+    "b84c15af63c550262fcee6209a1fc2e4d38333a1c28e8071e99bffb0408c3747"
+  ],
+  "nut/parent/data/chunk-000/file-043.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-043.parquet",
+    "9b078fb683809513e47c764843ee3a66a323d09a261c43e08c0690ffa644d324"
+  ],
+  "nut/parent/data/chunk-000/file-044.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-044.parquet",
+    "07a09a912ac49e0d30c7cb7a976a715c9436f90352ae8413f7e8c0f90baf86a4"
+  ],
+  "nut/parent/data/chunk-000/file-045.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-045.parquet",
+    "613ddfd0b596914b07bc9f476f83c4e5b086d5fdc57e880002c89c3545743bc0"
+  ],
+  "nut/parent/data/chunk-000/file-046.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-046.parquet",
+    "278fcc969f9e8b59b6b652ac2c3fa4d10f5eed4af369cf1898b851805b95b74f"
+  ],
+  "nut/parent/data/chunk-000/file-047.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-047.parquet",
+    "6f56ec2fef514588eee76dce70ddfb4d6bb64636bd3a35b915b057093e00d825"
+  ],
+  "nut/parent/data/chunk-000/file-048.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-048.parquet",
+    "07532d563bbff9e41bafe74847a16625415250eeb625e458fd4fc09e861e3772"
+  ],
+  "nut/parent/data/chunk-000/file-049.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-049.parquet",
+    "a84dd22f82bc095a6d487383d47070df851fc47ee001731c41951042265c4b70"
+  ],
+  "nut/parent/data/chunk-000/file-050.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-050.parquet",
+    "7787f73ca85fe1b7ed26c088275648a18834a14d834e0e74fd364ecde8a52a8d"
+  ],
+  "nut/parent/data/chunk-000/file-051.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-051.parquet",
+    "867846c687743a3570b9b9f40a0cf4d670ba6613343ac557a58984b26c6df136"
+  ],
+  "nut/parent/data/chunk-000/file-052.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-052.parquet",
+    "b5ba6922e336ed23959181cf9f3db3f444798fc127db87e628beadc778bc9e86"
+  ],
+  "nut/parent/data/chunk-000/file-053.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-053.parquet",
+    "98996e78cb5c7a8c8ed145b49b7112b1a0ded0ef8dd3948bcb6ebaf691ea994e"
+  ],
+  "nut/parent/data/chunk-000/file-054.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-054.parquet",
+    "234a1fde1cb90d3849a73927accb77b35e300196f92b291621952a37066f4731"
+  ],
+  "nut/parent/data/chunk-000/file-055.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-055.parquet",
+    "fc31da3b3e523f633ada0346ab389dee5442bb33ebfd597d016452ac57502d1a"
+  ],
+  "nut/parent/data/chunk-000/file-056.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-056.parquet",
+    "a3481b3cf6bd05cdc32fc07409008959b9871e005527b4021b032ad0c6ca6164"
+  ],
+  "nut/parent/data/chunk-000/file-057.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-057.parquet",
+    "a9630931e5ab4d05fc524b87b4ed65998b67c71356aa554218f7f498bc16ed24"
+  ],
+  "nut/parent/data/chunk-000/file-058.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-058.parquet",
+    "31fc89673128f4d49bf5ed5b8c8cf9a079c15dc956d549bdeb2dade26c48641f"
+  ],
+  "nut/parent/data/chunk-000/file-059.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-059.parquet",
+    "f2652b57b23dfd9c418240e5cb18ae8ba5e4862931ebfb3bf44b7affd60fb104"
+  ],
+  "nut/parent/data/chunk-000/file-060.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-060.parquet",
+    "2e03d513c8e35b75eded86bcff8081f373a92dd673e1492aaffea998068afe05"
+  ],
+  "nut/parent/data/chunk-000/file-061.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-061.parquet",
+    "8440f48120861aff8045102819e207b115af6bf9357bab07a0bc96066ca1e354"
+  ],
+  "nut/parent/data/chunk-000/file-062.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-062.parquet",
+    "1ddb0b456b943ac6373e27471409426154a897e8e5383aa46a38fdf8e55689b2"
+  ],
+  "nut/parent/data/chunk-000/file-063.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-063.parquet",
+    "afd64a0ef7a78f577766302bda87ca4e36f3cea82c4923cef5b469f3c86990e6"
+  ],
+  "nut/parent/data/chunk-000/file-064.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-064.parquet",
+    "d9bfad683f19f8a06235d808bc3e03c62a328350aa248cc50790719d3203d5b9"
+  ],
+  "nut/parent/data/chunk-000/file-065.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-065.parquet",
+    "b56048e9afad2eb0b7fe7f92d0bdbaa207da8a2528b9e03481870b49df346524"
+  ],
+  "nut/parent/data/chunk-000/file-066.parquet": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/data/chunk-000/file-066.parquet",
+    "a8398d70776051f81b3038f35802b87144f5a397ac0465dd9bfd7deedc00630f"
+  ],
+  "nut/results.json": [
+    "https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/resolve/1bff2e537f531447b67565fee11e386521d511a1/results.json",
+    "9aef2d633adac54dae89fca24b37a567feeb6e5ff65b539c293a8ec8c435f244"
+  ]
+}

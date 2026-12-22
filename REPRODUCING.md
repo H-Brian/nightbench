@@ -2,6 +2,14 @@
 
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
 
+## Compare the reviewed task stop with the last valid frame
+
+```sh
+(cd experiments/review_endpoints && python recount.py && python -m unittest -v)
+```
+
+This recounts saved gripper flags and AI votes. [Verify the flags from the original and exported recordings](experiments/review_endpoints/#reproduction-and-credit) with the pinned public inputs. That check does not rerun the AI.
+
 ## Check the last four seconds
 
 ```sh
