@@ -2,6 +2,23 @@
 
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
 
+## Check simulated pickups after a change of control
+
+Run from a separate Python 3.12 environment. Recount the main comparison and two extensions from the saved results with NumPy alone.
+
+```sh
+python -m pip install numpy==2.3.5
+(
+  set -e
+  cd experiments/pickup_handoffs
+  python verify.py
+  python recount_extra.py | cmp - extra-summary.json
+  python recount_fresh.py | cmp - fresh-summary.json
+)
+```
+
+[Repeat the MuJoCo runs from the pinned source](experiments/pickup_handoffs/#reproduction) to test the physics again.
+
 ## Check human corrections in training examples
 
 ```sh

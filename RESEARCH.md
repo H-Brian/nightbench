@@ -2,7 +2,7 @@
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](README.md) to make our checks repeatable. The lab maintains several connected investigations, with data and observation verification as its near-term focus. We also investigate software bugs as they arise and keep a short list of questions for future experiments.
 
-[Research on the web](https://rumirobotics.com/research/) · [Search the research library](https://rumirobotics.com/library/) · [Browse the experiments](experiments/)
+[Research on the web](https://rumirobotics.com/research/) · [Search the Lab Journal](https://rumirobotics.com/library/) · [Browse the experiments](experiments/)
 
 ## Active research
 
@@ -32,7 +32,11 @@ Small local AI models, simulator reliability and independent bug investigations 
 
 **Which examples help an arm learn, and how can a builder tell whether it improved?**
 
-In [49 successful SO-101 recordings](experiments/training_targets/), a model could learn human corrections even when the first command in each training example came from software. Excluding later corrections changed prediction error little in the matched output-layer test and more when we concentrated on handoffs. Next, compare assisted and unassisted outcomes from the same starting positions. Keep the checker read-only while the value of excluding corrections is unresolved.
+In [49 successful SO-101 recordings](experiments/training_targets/), a model could learn human corrections even when the first command in each training example came from software. Excluding later corrections changed prediction error little in the matched output-layer test and more when we concentrated on handoffs. We measured how closely the model predicted commands. We did not run the pen policy on a robot.
+
+In a [separate SO-101 cube simulation](experiments/pickup_handoffs/), we tested whether students could finish a pickup alone. Keeping corrections from a second program just before the grasp yielded 406 sustained pickups in 512 matched starts, compared with 364 when we ignored those commands. With an earlier switch the difference was only five pickups. On fresh starts, restoring whole grasp examples skipped by an early handoff rule added 22 pickups in 512. The simulation supplied the cube position directly.
+
+Next, test whether the result survives when the robot must locate the object from images. Hold the task and test starts fixed, score unassisted pickups and track both gains and losses. Keep the recording check read-only.
 
 In a [simulated pickup study](experiments/so101-next/), four evenly spaced demonstrations came within 0.1 percentage point of four chosen by a planner. The controller already knew the cube’s coordinates. We would repeat the comparison with a camera model that has to locate the cube, using equal training budgets and the same unseen starting positions.
 

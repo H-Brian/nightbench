@@ -1,0 +1,591 @@
+{
+  "blocks": 16,
+  "bootstrap": {
+    "seed": 470611,
+    "resamples": 20000,
+    "unit": "block",
+    "interval": "95% percentile"
+  },
+  "test": {
+    "136": {
+      "sustained": {
+        "methods": {
+          "keep": {
+            "n": 512,
+            "success": 406,
+            "pct": 79.296875
+          },
+          "mask": {
+            "n": 512,
+            "success": 364,
+            "pct": 71.09375
+          },
+          "placebo": {
+            "n": 512,
+            "success": 405,
+            "pct": 79.1015625
+          },
+          "sham": {
+            "n": 512,
+            "success": 368,
+            "pct": 71.875
+          }
+        },
+        "contrasts": {
+          "keep-mask": {
+            "n": 512,
+            "wins": 51,
+            "losses": 9,
+            "both": 355,
+            "neither": 97,
+            "delta_pp": 8.203125,
+            "ci95_pp": [
+              3.7109375,
+              13.0859375
+            ]
+          },
+          "keep-placebo": {
+            "n": 512,
+            "wins": 17,
+            "losses": 16,
+            "both": 389,
+            "neither": 90,
+            "delta_pp": 0.1953125,
+            "ci95_pp": [
+              -3.3203125,
+              4.1015625
+            ]
+          },
+          "keep-sham": {
+            "n": 512,
+            "wins": 47,
+            "losses": 9,
+            "both": 359,
+            "neither": 97,
+            "delta_pp": 7.421875,
+            "ci95_pp": [
+              2.734375,
+              12.5
+            ]
+          },
+          "mask-placebo": {
+            "n": 512,
+            "wins": 17,
+            "losses": 58,
+            "both": 347,
+            "neither": 90,
+            "delta_pp": -8.0078125,
+            "ci95_pp": [
+              -13.0859375,
+              -3.515625
+            ]
+          },
+          "mask-sham": {
+            "n": 512,
+            "wins": 6,
+            "losses": 10,
+            "both": 358,
+            "neither": 138,
+            "delta_pp": -0.78125,
+            "ci95_pp": [
+              -2.5390625,
+              0.5859375
+            ]
+          },
+          "placebo-sham": {
+            "n": 512,
+            "wins": 55,
+            "losses": 18,
+            "both": 350,
+            "neither": 89,
+            "delta_pp": 7.2265625,
+            "ci95_pp": [
+              2.5390625,
+              12.5
+            ]
+          }
+        }
+      },
+      "any": {
+        "methods": {
+          "keep": {
+            "n": 512,
+            "success": 413,
+            "pct": 80.6640625
+          },
+          "mask": {
+            "n": 512,
+            "success": 367,
+            "pct": 71.6796875
+          },
+          "placebo": {
+            "n": 512,
+            "success": 407,
+            "pct": 79.4921875
+          },
+          "sham": {
+            "n": 512,
+            "success": 374,
+            "pct": 73.046875
+          }
+        },
+        "contrasts": {
+          "keep-mask": {
+            "n": 512,
+            "wins": 52,
+            "losses": 6,
+            "both": 361,
+            "neither": 93,
+            "delta_pp": 8.984375,
+            "ci95_pp": [
+              4.296875,
+              13.8671875
+            ]
+          },
+          "keep-placebo": {
+            "n": 512,
+            "wins": 19,
+            "losses": 13,
+            "both": 394,
+            "neither": 86,
+            "delta_pp": 1.171875,
+            "ci95_pp": [
+              -2.34375,
+              5.078125
+            ]
+          },
+          "keep-sham": {
+            "n": 512,
+            "wins": 47,
+            "losses": 8,
+            "both": 366,
+            "neither": 91,
+            "delta_pp": 7.6171875,
+            "ci95_pp": [
+              3.125,
+              12.5
+            ]
+          },
+          "mask-placebo": {
+            "n": 512,
+            "wins": 17,
+            "losses": 57,
+            "both": 350,
+            "neither": 88,
+            "delta_pp": -7.8125,
+            "ci95_pp": [
+              -12.6953125,
+              -3.3203125
+            ]
+          },
+          "mask-sham": {
+            "n": 512,
+            "wins": 4,
+            "losses": 11,
+            "both": 363,
+            "neither": 134,
+            "delta_pp": -1.3671875,
+            "ci95_pp": [
+              -3.3203125,
+              0.0
+            ]
+          },
+          "placebo-sham": {
+            "n": 512,
+            "wins": 52,
+            "losses": 19,
+            "both": 355,
+            "neither": 86,
+            "delta_pp": 6.4453125,
+            "ci95_pp": [
+              2.34375,
+              11.328125
+            ]
+          }
+        }
+      }
+    },
+    "96": {
+      "sustained": {
+        "methods": {
+          "keep": {
+            "n": 512,
+            "success": 367,
+            "pct": 71.6796875
+          },
+          "mask": {
+            "n": 512,
+            "success": 362,
+            "pct": 70.703125
+          },
+          "placebo": {
+            "n": 512,
+            "success": 363,
+            "pct": 70.8984375
+          },
+          "sham": {
+            "n": 512,
+            "success": 361,
+            "pct": 70.5078125
+          }
+        },
+        "contrasts": {
+          "keep-mask": {
+            "n": 512,
+            "wins": 18,
+            "losses": 13,
+            "both": 349,
+            "neither": 132,
+            "delta_pp": 0.9765625,
+            "ci95_pp": [
+              -1.7578125,
+              3.515625
+            ]
+          },
+          "keep-placebo": {
+            "n": 512,
+            "wins": 19,
+            "losses": 15,
+            "both": 348,
+            "neither": 130,
+            "delta_pp": 0.78125,
+            "ci95_pp": [
+              -1.3671875,
+              2.734375
+            ]
+          },
+          "keep-sham": {
+            "n": 512,
+            "wins": 22,
+            "losses": 16,
+            "both": 345,
+            "neither": 129,
+            "delta_pp": 1.171875,
+            "ci95_pp": [
+              -1.7578125,
+              4.1015625
+            ]
+          },
+          "mask-placebo": {
+            "n": 512,
+            "wins": 22,
+            "losses": 23,
+            "both": 340,
+            "neither": 127,
+            "delta_pp": -0.1953125,
+            "ci95_pp": [
+              -3.125,
+              2.9296875
+            ]
+          },
+          "mask-sham": {
+            "n": 512,
+            "wins": 17,
+            "losses": 16,
+            "both": 345,
+            "neither": 134,
+            "delta_pp": 0.1953125,
+            "ci95_pp": [
+              -2.734375,
+              3.3203125
+            ]
+          },
+          "placebo-sham": {
+            "n": 512,
+            "wins": 27,
+            "losses": 25,
+            "both": 336,
+            "neither": 124,
+            "delta_pp": 0.390625,
+            "ci95_pp": [
+              -2.1484375,
+              2.9296875
+            ]
+          }
+        }
+      },
+      "any": {
+        "methods": {
+          "keep": {
+            "n": 512,
+            "success": 372,
+            "pct": 72.65625
+          },
+          "mask": {
+            "n": 512,
+            "success": 364,
+            "pct": 71.09375
+          },
+          "placebo": {
+            "n": 512,
+            "success": 366,
+            "pct": 71.484375
+          },
+          "sham": {
+            "n": 512,
+            "success": 365,
+            "pct": 71.2890625
+          }
+        },
+        "contrasts": {
+          "keep-mask": {
+            "n": 512,
+            "wins": 21,
+            "losses": 13,
+            "both": 351,
+            "neither": 127,
+            "delta_pp": 1.5625,
+            "ci95_pp": [
+              -1.3671875,
+              4.296875
+            ]
+          },
+          "keep-placebo": {
+            "n": 512,
+            "wins": 21,
+            "losses": 15,
+            "both": 351,
+            "neither": 125,
+            "delta_pp": 1.171875,
+            "ci95_pp": [
+              -0.9765625,
+              3.125
+            ]
+          },
+          "keep-sham": {
+            "n": 512,
+            "wins": 22,
+            "losses": 15,
+            "both": 350,
+            "neither": 125,
+            "delta_pp": 1.3671875,
+            "ci95_pp": [
+              -1.3671875,
+              4.1015625
+            ]
+          },
+          "mask-placebo": {
+            "n": 512,
+            "wins": 21,
+            "losses": 23,
+            "both": 343,
+            "neither": 125,
+            "delta_pp": -0.390625,
+            "ci95_pp": [
+              -3.125,
+              2.734375
+            ]
+          },
+          "mask-sham": {
+            "n": 512,
+            "wins": 16,
+            "losses": 17,
+            "both": 348,
+            "neither": 131,
+            "delta_pp": -0.1953125,
+            "ci95_pp": [
+              -2.9296875,
+              2.734375
+            ]
+          },
+          "placebo-sham": {
+            "n": 512,
+            "wins": 25,
+            "losses": 24,
+            "both": 341,
+            "neither": 122,
+            "delta_pp": 0.1953125,
+            "ci95_pp": [
+              -2.1484375,
+              2.5390625
+            ]
+          }
+        }
+      }
+    }
+  },
+  "audit": {
+    "136": {
+      "sustained": {
+        "methods": {
+          "keep": {
+            "n": 96,
+            "success": 60,
+            "pct": 62.5
+          },
+          "sham": {
+            "n": 96,
+            "success": 41,
+            "pct": 42.708333333333336
+          }
+        },
+        "contrasts": {
+          "keep-sham": {
+            "n": 96,
+            "wins": 22,
+            "losses": 3,
+            "both": 38,
+            "neither": 33,
+            "delta_pp": 19.791666666666668,
+            "ci95_pp": [
+              8.333333333333334,
+              32.29166666666667
+            ]
+          }
+        },
+        "rescues": 22,
+        "reversals": 3
+      },
+      "any": {
+        "methods": {
+          "keep": {
+            "n": 96,
+            "success": 61,
+            "pct": 63.541666666666664
+          },
+          "sham": {
+            "n": 96,
+            "success": 44,
+            "pct": 45.833333333333336
+          }
+        },
+        "contrasts": {
+          "keep-sham": {
+            "n": 96,
+            "wins": 19,
+            "losses": 2,
+            "both": 42,
+            "neither": 33,
+            "delta_pp": 17.708333333333332,
+            "ci95_pp": [
+              7.291666666666667,
+              29.166666666666668
+            ]
+          }
+        },
+        "rescues": 19,
+        "reversals": 2
+      }
+    },
+    "96": {
+      "sustained": {
+        "methods": {
+          "keep": {
+            "n": 96,
+            "success": 74,
+            "pct": 77.08333333333333
+          },
+          "sham": {
+            "n": 96,
+            "success": 41,
+            "pct": 42.708333333333336
+          }
+        },
+        "contrasts": {
+          "keep-sham": {
+            "n": 96,
+            "wins": 36,
+            "losses": 3,
+            "both": 38,
+            "neither": 19,
+            "delta_pp": 34.375,
+            "ci95_pp": [
+              18.75,
+              50.0
+            ]
+          }
+        },
+        "rescues": 36,
+        "reversals": 3
+      },
+      "any": {
+        "methods": {
+          "keep": {
+            "n": 96,
+            "success": 74,
+            "pct": 77.08333333333333
+          },
+          "sham": {
+            "n": 96,
+            "success": 44,
+            "pct": 45.833333333333336
+          }
+        },
+        "contrasts": {
+          "keep-sham": {
+            "n": 96,
+            "wins": 33,
+            "losses": 3,
+            "both": 41,
+            "neither": 19,
+            "delta_pp": 31.25,
+            "ci95_pp": [
+              15.625000000000002,
+              47.91666666666667
+            ]
+          }
+        },
+        "rescues": 33,
+        "reversals": 3
+      }
+    }
+  },
+  "probe": {
+    "sustained": {
+      "methods": {
+        "live": {
+          "n": 128,
+          "success": 98,
+          "pct": 76.5625
+        },
+        "frozen": {
+          "n": 128,
+          "success": 6,
+          "pct": 4.6875
+        }
+      },
+      "contrasts": {
+        "live-frozen": {
+          "n": 128,
+          "wins": 94,
+          "losses": 2,
+          "both": 4,
+          "neither": 28,
+          "delta_pp": 71.875,
+          "ci95_pp": [
+            59.375,
+            83.59375
+          ]
+        }
+      }
+    },
+    "any": {
+      "methods": {
+        "live": {
+          "n": 128,
+          "success": 99,
+          "pct": 77.34375
+        },
+        "frozen": {
+          "n": 128,
+          "success": 7,
+          "pct": 5.46875
+        }
+      },
+      "contrasts": {
+        "live-frozen": {
+          "n": 128,
+          "wins": 94,
+          "losses": 2,
+          "both": 5,
+          "neither": 27,
+          "delta_pp": 71.875,
+          "ci95_pp": [
+            58.59375,
+            83.59375
+          ]
+        }
+      }
+    }
+  }
+}

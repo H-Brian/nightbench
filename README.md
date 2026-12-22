@@ -6,6 +6,8 @@ An open-source toolkit for inspecting robot training data, testing AI models and
 
 [Try the interactive example](https://rumirobotics.com/inspect/) · [Browser tools](https://huggingface.co/spaces/H-Brian/nightbench) · [New to robot training?](https://rumirobotics.com/primer/)
 
+**When should a robot learn from a correction?** A simulated arm kept hold of a cube in 406 of 512 trials after learning from late software takeovers, compared with 364 when we excluded those commands. An earlier switch gave a much smaller, uncertain difference. The arm knew the cube’s position. [Compare the trials](https://rumirobotics.com/pickup-handoffs/) or [run the simulation](experiments/pickup_handoffs/).
+
 **Can your training code read the wrist camera?** A public video opened at the start, yet two readers failed on the same 2,498 requests across four demonstrations. Both read the next 911. [Check specific commands locally](INSPECT.md#check-the-pictures-for-specific-commands) or [see the evidence and the correction to our overlap rule](experiments/camera_reads/).
 
 **When is a robot task finished?** A gripper can open after a robot stops trying. Counting those later frames changed the release signal in 6 of 50 marker attempts and none of 50 nut placements. [Compare the stopping points](experiments/review_endpoints/) or [try the interactive example](https://rumirobotics.com/data-verification/#review-endpoints).
@@ -48,7 +50,7 @@ nightbench inspect ./my-dataset --video
 
 ## Research and Field Notes
 
-**Who gave the commands?** In 49 successful SO-101 pickups, 495 training examples started under software control and included human corrections later. Ignoring those corrections lowered command prediction error by only 0.03% in a matched output-layer test. Pickup success remains untested. [Check your own recordings](experiments/training_targets/) or [explore a handoff](https://rumirobotics.com/data-verification/#training-targets).
+**Who gave the commands?** In 49 successful SO-101 pickups, 495 training examples started under software control and included human corrections later. Ignoring those corrections lowered command prediction error by only 0.03% in a matched output-layer test. We didn’t measure pickup success on this pen task. [Check your own recordings](experiments/training_targets/) or [explore a handoff](https://rumirobotics.com/data-verification/#training-targets).
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent lab for builders of affordable robots. We run software checks, replay published models on recordings and test ideas in simulation. We haven’t run our own physical arm trials.
 

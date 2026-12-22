@@ -1,0 +1,7 @@
+# Counting overlapping windows
+
+Clarification during execution, before reading any pickup results. The written plan incorrectly says no earlier example crosses the switch at 136. The 76–175 example includes 40 such positions, even though its predictions after 125 are replaced by the next observation at evaluation. The implementation already includes all windows. The 126–225 example contributes another 90. Six interventions therefore give 780 target appearances per block, from 540 distinct commands. Predictions at unused offsets cannot influence the executed commands of this particular independent-output learner.
+
+The earlier switch at 96 leaves 4 such positions in 0–99, 30 in 26–125 and 80 in 76–175. The 126–225 example is excluded entirely in these six recordings because its first command is supervised. This totals 684 positions from 480 distinct commands. Only steps 96–125 are executed downstream of mixed windows in that comparison. At 126, both learners query the autonomous examples. Earlier and later switches test different parts of the task and different amounts of data.
+
+The first execution stopped at a count assertion with no completed blocks. The original placebo erroneously removed extra labels in the early condition at anchor 126, where no comparable takeover example was eligible. A separate unit test caught the same error. The fixed placebo removes labels only inside windows that start before a switch and cross it. Recomputed all blocks from scratch with the planned same-offset comparison and retained the assertion and regression test.
