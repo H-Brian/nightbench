@@ -6,6 +6,8 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 ## Where to start
 
+- **Do timing repairs improve task completion?** [Run the closed-loop cube push](demo_budget/CLOSED.md) with matched starts.
+
 - **Does fixing a timing shift help learning?** [Compare original, shifted and corrected training commands](motion_index/LEARNING.md) on untouched SO-101 recordings.
 
 - **Which stream slipped?** [Estimate timing shifts from camera, joint and command motion](motion_index/SYNC.md).
