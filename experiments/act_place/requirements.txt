@@ -1,0 +1,9 @@
+# Install torch 2.8.0 CPU separately as described in README.md.
+numpy==2.3.5
+scipy==1.17.0
+duckdb==2.0.1
+mujoco==3.17.0
+so101-nexus==0.9.1
+trimesh==4.12.2
+gymnasium==1.4.0
+einops==0.8.2

@@ -1,0 +1,12 @@
+*.pt
+*.npz
+*.parquet
+*.log
+*.csv
+!trials.csv
+modeling_act.py
+__pycache__/
+no_clock/
+!without_clock.csv
+*.npy
+!magnitude.csv

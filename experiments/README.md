@@ -6,6 +6,8 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 ## Where to start
 
+- **Can an SO-101 learn to place a cube from demonstrations with timing errors?** [Compare an ACT policy before and after correction](act_place/).
+
 - **Do timing repairs improve task completion?** [Run the closed-loop cube push](demo_budget/CLOSED.md) with matched starts.
 
 - **Does fixing a timing shift help learning?** [Compare original, shifted and corrected training commands](motion_index/LEARNING.md) on untouched SO-101 recordings.
