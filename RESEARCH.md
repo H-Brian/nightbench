@@ -2,6 +2,10 @@
 
 [Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](README.md) to make our checks repeatable. The lab maintains several connected investigations, with data and observation verification as its near-term focus. We also investigate software bugs as they arise and keep a short list of questions for future experiments.
 
+## Priority · Testing the success detector
+
+A false success can end a trial early. Compare matched releases in two 3D engines with the same judge, sensor errors and stopping rule. Then compare first signals against independently reviewed video. Report missed completions separately from premature stops. [Study and code](experiments/success_judge/)
+
 [Research on the web](https://rumirobotics.com/research/) · [Search the Lab Journal](https://rumirobotics.com/library/) · [Browse the experiments](experiments/)
 
 ## Active research

@@ -2,6 +2,8 @@
 
 [Ongoing investigations](https://rumirobotics.com/field-notes/) from Rumi Robotics. Each starts with a problem a builder can check. The links to LeRobot discussions lead to our own reports under H-Brian.
 
+**Try stopping just above the target.** Compare the score before and after release. Our horizontal-only judge gave identical scores in all 500 scripted pairs. Check what your sensors can actually distinguish. [Study and code](experiments/success_judge/)
+
 ## The video opens but the training example fails
 
 [Inspect can now request each picture for selected episodes](INSPECT.md#check-the-pictures-for-specific-commands). Both readers failed on four left-wrist clips and loaded the next two. [See the exact command ranges and controls](experiments/camera_reads/).

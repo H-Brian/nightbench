@@ -2,6 +2,8 @@
 
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
 
+**Success detector simulations.** In experiments/success_judge, install the separate requirements, run `python physics.py`, then `python verify.py`. This regenerates 2,000 scripted examples and 1,000 drops on CPU. [Study and code](experiments/success_judge/)
+
 ## Check concept tags against recorded outcomes
 
 ```sh

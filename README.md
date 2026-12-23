@@ -2,6 +2,8 @@
 
 An open-source toolkit for inspecting robot training data, testing AI models and evaluating robot learning.
 
+**Can a robot tell when it’s done?** A model accepted 24 of 172 near misses in a 2D drop test. In a separate scripted test, a model using horizontal position alone gave identical scores to a cube held over the target and one resting on it. [Study and code](experiments/success_judge/)
+
 **Check a robot recording before you train on it.** Nightbench Inspect reviews local LeRobot datasets for missing pictures, questionable camera labels and sensor statistics that disagree with the readings. It runs on a CPU and leaves your files untouched.
 
 [Try the interactive example](https://rumirobotics.com/inspect/) · [Browser tools](https://huggingface.co/spaces/H-Brian/nightbench) · [New to robot training?](https://rumirobotics.com/primer/)
