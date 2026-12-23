@@ -1,5 +1,7 @@
 # Nightbench by [Rumi Robotics](https://rumirobotics.com/)
 
+**How much of a grasp can we leave out?** Keeping one in four evenly spaced samples preserved most performance in a simulated pickup and a separate wrist-camera prediction test. [Compare the two tests](experiments/compress_pick/)
+
 **Can two frames teach a push?** In a fresh simulation test, training with two random marker images per demonstration produced 172 successful pushes in 384 trials. All 40 images produced 137 successes and endpoints alone produced 57. [See the training experiment](experiments/demo_budget/)
 
 **Which moments should a robot reviewer keep?** At eight samples per second, evenly spaced views captured the settling time more reliably than the biggest movements in two simulations. [Compare four sampling rules](experiments/frame_budget/) · [Timing baseline](experiments/event_timing/)

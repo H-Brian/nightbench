@@ -1,5 +1,7 @@
 # Can two frames teach a push?
 
+[Follow-up with SO-101 pickups and real wrist images](../compress_pick/) found that extreme random thinning was unreliable across selections.
+
 **Keep different moments across demonstrations.** In this simulated push, training on just two randomly chosen frames per demonstration beat training on all 40 in two batches. The first and last frame together performed poorly. Before collecting fewer images, try thinning a copy of your training set and test the resulting policy on fresh starts.
 
 We trained policies to push a cube to within 20 mm of a target in two seconds. Each training set had 128 demonstrations. A frame was a synthetic overhead map with three colored dots for pusher, cube and target. Every policy saw all 40 observations during testing. This measures training selection on a simple state representation. It does not establish that a camera-based arm can discard its live history.
