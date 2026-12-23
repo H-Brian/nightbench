@@ -1,5 +1,7 @@
 # What each Nightbench check repeats
 
+**ACT sampling.** Run `python report.py` with NumPy and `python count_windows.py` in [act_budget](experiments/act_budget/) to check published scores and command coverage.
+
 **Training frame budgets.** Run `python report.py` and `python report.py --repeat` in [demo_budget](experiments/demo_budget/) with NumPy to recount the saved trials.
 
 **Video timing and sampling.** Recount [sample choices](experiments/frame_budget/) with Python alone or regenerate them using the same physics environment as the [timing baseline](experiments/event_timing/).

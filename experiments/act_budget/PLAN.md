@@ -1,0 +1,5 @@
+# ACT training budget plan
+
+Use the previous pen split (48/12/28 autonomous episodes in order). Each complete sequence starts at a real wrist image and contains 10 consecutive commanded positions relative to the current joint readings. Never cross episodes. Use the pinned LeRobot ACT core with a compact 8x8 RGB feature token and state, no VAE, 32 hidden units and one encoder and decoder layer. CPU only.
+
+Compare all starts, every fourth start, and a rotating fourth starting at a different offset per episode. Add a full state-only control by zeroing RGB. Train for four passes with three matched seeds. Also continue the every-fourth rule to the full optimizer update count. Evaluate at fixed checkpoints with no test-based tuning. Report per-episode mean absolute error normalized by full training target scale, jaw error, time inside training and process peak memory. Record cache size separately. Consider a limited sampling option if time halves with no more than 5% relative error increase. Do not infer task success or delete recordings.

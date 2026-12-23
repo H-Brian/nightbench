@@ -1,5 +1,7 @@
 # How much of a grasp can we leave out?
 
+[Follow-up with a compact ACT model](../act_budget/) compares training time, memory and command coverage with shorter full-data training.
+
 **Try keeping one in four evenly spaced samples on a copy of your data. Keep the original.** The advantage of extreme random thinning in our [earlier push experiment](../demo_budget/) did not carry over reliably. We tested a simulated cube pickup and a separate prediction task using real wrist images.
 
 | Approximate share kept | Aligned commands per pickup | Simulated holds out of 128 | Wrist training pairs | Wrist prediction error ↓ |

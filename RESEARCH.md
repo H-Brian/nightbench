@@ -28,6 +28,8 @@ Across several sprints, aim for roughly 50% core verification and evaluation, 30
 
 **Compression update · [SO-101 follow-up](experiments/compress_pick/).** Extreme random thinning was sensitive to which commands survived. Use one-in-four spacing as a comparison for future camera policies. Keep original demonstrations and distinguish offline command prediction from actual pickup success.
 
+**ACT follow-up · [Training budgets](experiments/act_budget/).** At equal optimizer steps, reducing starts gave little time benefit. Keep a read-only command coverage check experimental. Defer destructive compression and test full-resolution camera policies against early stopping before promoting a feature.
+
 ### First candidate · When did the gripper let go?
 
 Assess [GAM (Ground Any Moment)](https://arxiv.org/abs/2612.09057) alongside the LeRobot detector study. Confirm usable weights and feasible inference first. On the same continuous recordings, compare predicted grasp, release and stable placement times with independent annotations and a simple object-motion baseline. Include attempts with no release or no successful placement. Report timing error, missed events, false detections and compute cost. A model that sees future frames can help review recordings. Test with frames available so far before making any claim about live stopping. If access, labels or compute prevent a fair test, document the gap and move on.

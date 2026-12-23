@@ -1,5 +1,7 @@
 # Nightbench by [Rumi Robotics](https://rumirobotics.com/)
 
+**Can ACT train faster on fewer images?** Using every fourth starting image saved time over four full passes. One full pass was faster still. [Compare compute budgets and check command coverage](experiments/act_budget/)
+
 **How much of a grasp can we leave out?** Keeping one in four evenly spaced samples preserved most performance in a simulated pickup and a separate wrist-camera prediction test. [Compare the two tests](experiments/compress_pick/)
 
 **Can two frames teach a push?** In a fresh simulation test, training with two random marker images per demonstration produced 172 successful pushes in 384 trials. All 40 images produced 137 successes and endpoints alone produced 57. [See the training experiment](experiments/demo_budget/)
