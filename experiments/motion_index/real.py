@@ -88,21 +88,22 @@ def compare(k,test,query,bank,owners,truth,exclude=None):
         assert np.array_equal(codes,recovered)
         evaluate('uniform' if seed<0 else f'rot{seed}',(levels[recovered]@rot.T).astype('float32'))
 
-print('dataset,test,method,n,first,five,correct_first_at_095,wrong_when_target_removed_at_095,ratio_correct,ratio_wrong,ratio_absent_accept')
-for k in (4,5,10):
-    clips,pairs=load(k)
-    for w,stride in [(32,4),(8,2)]:
-        bank,owners,queries,truth=[],[],[],[]
-        for i,c in enumerate(clips):
-            for j in range(0,len(c)-w+1,stride):
-                bank.append(c[j:j+w].flatten())
-                owners.append(i)
-            if len(c)>=w+stride:
-                j=((len(c)-w-stride)//(2*stride))*stride+stride//2
-                queries.append(c[j:j+w].flatten())
-                truth.append(i)
-        compare(k,f'crop{w}',queries,bank,owners,np.array(truth))
-    src,dst=pairs.T
-    for w in (1,8):
-        compare(k,f'next{w}',[clips[i][-w:].flatten() for i in src],
-                [c[:w].flatten() for c in clips],np.arange(len(clips)),dst,src)
+if __name__ == "__main__":
+    print('dataset,test,method,n,first,five,correct_first_at_095,wrong_when_target_removed_at_095,ratio_correct,ratio_wrong,ratio_absent_accept')
+    for k in (4,5,10):
+        clips,pairs=load(k)
+        for w,stride in [(32,4),(8,2)]:
+            bank,owners,queries,truth=[],[],[],[]
+            for i,c in enumerate(clips):
+                for j in range(0,len(c)-w+1,stride):
+                    bank.append(c[j:j+w].flatten())
+                    owners.append(i)
+                if len(c)>=w+stride:
+                    j=((len(c)-w-stride)//(2*stride))*stride+stride//2
+                    queries.append(c[j:j+w].flatten())
+                    truth.append(i)
+            compare(k,f'crop{w}',queries,bank,owners,np.array(truth))
+        src,dst=pairs.T
+        for w in (1,8):
+            compare(k,f'next{w}',[clips[i][-w:].flatten() for i in src],
+                    [c[:w].flatten() for c in clips],np.arange(len(clips)),dst,src)

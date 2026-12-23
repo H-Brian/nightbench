@@ -1,5 +1,7 @@
 # Can a tiny motion index find a clip’s source?
 
+**[Visual fingerprint follow-up](VISION.md)** · Adding a camera reduced false links on the mug task. Calibration changed the size of the gain.
+
 **[Real SO-101 follow-up](SO101.md)** · Compressed search retrieved all 237 long crops in five guesses. It also missed true successors. Keep automatic leakage flags disabled.
 
 **Decision — shortlist for human review only.** On [PushT](https://huggingface.co/datasets/lerobot/pusht/tree/7628202a2180972f291ba1bc6723834921e72c19), a 32-byte signature retained most of the five-candidate retrieval performance of a 512-byte vector. Do not infer leakage from similarity alone.
