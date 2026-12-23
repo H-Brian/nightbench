@@ -6,6 +6,8 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 ## Where to start
 
+- **Which stream slipped?** [Estimate timing shifts from camera, joint and command motion](motion_index/SYNC.md).
+
 - **Frozen command or deliberate hold?** [Test command faults](command_faults/) with paired pauses and delays already present at the start of the recording window.
 
 - **Can a tag tell you the robot picked up a pen?** [Compare tiny pictures, image vectors and named concepts](concept_tags/) on the same 44 recorded attempts. Includes a separate test of sorting written failure explanations.
