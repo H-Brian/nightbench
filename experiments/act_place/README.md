@@ -27,6 +27,10 @@ Each of three model seeds used 32 fresh starts. Every condition within that seed
 
 [Methods and reproduction](METHODS.md) · [Clocked trials](trials.csv) · [Without a clock](without_clock.csv) · [Large delays](magnitude.csv)
 
+## Follow-up without a clock
+
+Adding recent joint movement raised clean placement from 0 to 81 out of 96. Adding a camera tracker alongside movement produced 78 placements. [See the matched comparison, fresh starts and timing tests](feedback/).
+
 ## A closer look at scene 7006
 
 ![SO-101 trajectory comparisons with and without a clock](replay.svg)

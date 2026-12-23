@@ -1,0 +1,3 @@
+# Clock-free placement follow-up
+
+Keep the prior state, target, model, seeds and scoring. Replace the 13 elapsed-time values with measured signals. Compare recent movement, a side-camera color tracker and both, against prior controls. Evaluate on the same 96 paired scenes. Treat 80/96 clean placements and at least 24/32 on each seed as a minimum to recommend more validation. Repeat the timing comparison with both inputs for +100 ms, +240 ms and the original mixture, before and after repair. If clean control fails, treat timing results as exploratory and report failures by stage. No controller or dataset edits outside this experiment.
