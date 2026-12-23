@@ -1,5 +1,7 @@
 # Can a tiny motion index find a clip’s source?
 
+**[Real SO-101 follow-up](SO101.md)** · Compressed search retrieved all 237 long crops in five guesses. It also missed true successors. Keep automatic leakage flags disabled.
+
 **Decision — shortlist for human review only.** On [PushT](https://huggingface.co/datasets/lerobot/pusht/tree/7628202a2180972f291ba1bc6723834921e72c19), a 32-byte signature retained most of the five-candidate retrieval performance of a 512-byte vector. Do not infer leakage from similarity alone.
 
 We adapted the rotation and scalar compression idea from [TurboQuant](https://arxiv.org/abs/2504.19874) to robot motion search. This independent NumPy implementation uses four approximate Gaussian Lloyd-Max levels and a shared random orthogonal matrix. It omits residual correction and uses decoded cosine ranking. No upstream code or weights required. This is an exploratory adaptation, with no novelty or full algorithm reproduction claim.
