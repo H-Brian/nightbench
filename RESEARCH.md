@@ -24,6 +24,8 @@ Across several sprints, aim for roughly 50% core verification and evaluation, 30
 
 **Completed pilot · [Choosing moments for video review](experiments/frame_budget/).** A TimeTD-inspired novelty proxy helped at some budgets. Keep uniform sampling as a control, report large timing gaps alongside averages and use complete recordings. [GAM preparation](experiments/event_timing/) found that 40 of 44 successful bowl attempts already had a positive cue at the start of the final four seconds. GAM inference remains pending.
 
+**Training follow-up · [Can two frames teach a push?](experiments/demo_budget/)** Randomly keeping 5% of synthetic marker observations beat the full-data baseline in two batches. Test stronger baselines and real camera features before recommending data deletion.
+
 ### First candidate · When did the gripper let go?
 
 Assess [GAM (Ground Any Moment)](https://arxiv.org/abs/2612.09057) alongside the LeRobot detector study. Confirm usable weights and feasible inference first. On the same continuous recordings, compare predicted grasp, release and stable placement times with independent annotations and a simple object-motion baseline. Include attempts with no release or no successful placement. Report timing error, missed events, false detections and compute cost. A model that sees future frames can help review recordings. Test with frames available so far before making any claim about live stopping. If access, labels or compute prevent a fair test, document the gap and move on.
