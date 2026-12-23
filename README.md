@@ -1,5 +1,7 @@
 # Nightbench by [Rumi Robotics](https://rumirobotics.com/)
 
+**Which moments should a robot reviewer keep?** At eight samples per second, evenly spaced views captured the settling time more reliably than the biggest movements in two simulations. [Compare four sampling rules](experiments/frame_budget/) · [Timing baseline](experiments/event_timing/)
+
 **Is the cube still falling?** A position check fired before floor proximity on 83 of 86 triggered MuJoCo drops. [Compare two scoring rules in two engines](experiments/bin_checks/) · [Research priorities](RESEARCH.md)
 
 An open-source toolkit for inspecting robot training data, testing AI models and evaluating robot learning.

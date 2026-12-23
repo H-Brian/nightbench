@@ -1,5 +1,7 @@
 # What each Nightbench check repeats
 
+**Video timing and sampling.** Recount [sample choices](experiments/frame_budget/) with Python alone or regenerate them using the same physics environment as the [timing baseline](experiments/event_timing/).
+
 **Matched bin drops.** Run `python check.py` in [experiments/bin_checks](experiments/bin_checks/) to recount the saved rows. Use a separate Python 3.11 environment for the full physics run.
 
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
