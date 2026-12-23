@@ -9,7 +9,22 @@
 3. **Measure premature stops separately.** Compare first trigger, six consecutive samples at 60 Hz or an equivalent time window, and final score. Report false stops on failures, triggers before verified completion, missed completions and delay. Keep automatic stops disabled during collection. Use matched physical SO-101 examples as available.
 4. **Keep checking data provenance.** Continue recording continuity, leakage, camera alignment and export checks when they affect a training or evaluation decision. Maintain Inspect and contribute small upstream fixes.
 
-Before each sprint, check this list and the [reuse audit](experiments/bin_checks/AUDIT.md). Reuse public tasks and existing tools. Defer generic simulator rankings, new simulation infrastructure and broad reward leaderboards. Expand only if paired evidence changes a decision beyond a simple control. If errors disappear at realistic tolerances, document that result before pursuing a bug. The exploratory sections below are a backlog.
+Before each sprint, check this list and the [reuse audit](experiments/bin_checks/AUDIT.md). Reuse public tasks and existing tools. Defer generic simulator rankings, new simulation infrastructure and broad reward leaderboards. Expand only if paired evidence changes a decision beyond a simple control. If errors disappear at realistic tolerances, document that result before pursuing a bug. The longer-term proposals below remain a backlog. The following track runs alongside the core work.
+
+## Emerging Technology Experiments
+
+Rumi Robotics explores ideas from outside robotics. Nightbench is the open-source toolkit where repeatable checks can become useful to other builders. A promising experiment can start without a planned product feature.
+
+Across several sprints, aim for roughly 50% core verification and evaluation, 30% emerging technology experiments and 20% independent investigations, upstream contributions and unexpected findings. Adjust the mix when a release creates a timely opportunity.
+
+1. Scout new work in video, small models, AI agents, mathematics, automated reasoning, software testing and memory compression. Ask what a low-cost robot builder could do differently.
+2. Check prior robotics applications, code, weights, license and compute. Credit the original method and describe the adaptation.
+3. Prefer a one- or two-evening pilot. Define an independent outcome, simple baseline, cost and reason to stop before running it.
+4. Record informative failures and limits. Promote a check into Nightbench when others can repeat it and it changes a practical decision.
+
+### First candidate · When did the gripper let go?
+
+Assess [GAM (Ground Any Moment)](https://arxiv.org/abs/2612.09057) alongside the LeRobot detector study. Confirm usable weights and feasible inference first. On the same continuous recordings, compare predicted grasp, release and stable placement times with independent annotations and a simple object-motion baseline. Include attempts with no release or no successful placement. Report timing error, missed events, false detections and compute cost. A model that sees future frames can help review recordings. Test with frames available so far before making any claim about live stopping. If access, labels or compute prevent a fair test, document the gap and move on.
 
 [Research on the web](https://rumirobotics.com/research/) · [Search the Lab Journal](https://rumirobotics.com/library/) · [Browse the experiments](experiments/)
 
