@@ -1,11 +1,15 @@
 # Nightbench by [Rumi Robotics](https://rumirobotics.com/)
 
+[![Tests](https://github.com/H-Brian/nightbench/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/H-Brian/nightbench/actions/workflows/test.yml) ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue) [![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 Check robot demonstrations before training. Nightbench helps you find missing camera images, repeated recordings and unexpected sensor statistics in LeRobot datasets.
 
 | Where are your recordings? | Start here |
 |---|---|
 | Public on Hugging Face | [Run the free browser diagnostic](https://rumirobotics.com/diagnose/). Paste a dataset URL or open the saved PushT example. No sign-in required. |
 | On your computer | [Use Nightbench Inspect](INSPECT.md). Check local files and request specific camera images without changing your recordings. |
+
+[![Saved PushT report showing 206 episodes, 25,650 frames, five checks and one unverified item](docs/pusht.svg)](https://rumirobotics.com/diagnose/)
 
 The browser checks motion data and camera declarations. Use Inspect to test video reads. A clean report cannot establish that a demonstration succeeded or that every image matches its command. [Browser limits](web/diagnose/README.md) · [Other tools](TOOLS.md)
 
@@ -18,6 +22,26 @@ python -m pip install 'nightbench-split-check[video] @ git+https://github.com/H-
 nightbench inspect --demo
 nightbench inspect ./my-dataset --video
 ```
+
+<details>
+<summary>See the first ten lines of the synthetic Inspect demo</summary>
+
+```text
+Nightbench Inspect  |  2 episodes  ·  80 rows  ·  Synthetic demo
+REVIEW    Video duration  ·  Short video spans in 1 of 2 episodes. A command could get the wrong picture. Inspect the whole recording.
+          Episode 0 · observation.images.front · 39 frames for 40 rows (neighbor_at_risk)
+REVIEW    Constant channels  ·  Positive saved standard deviation on 1 of 1 constant channels. Check how the statistics were computed.
+          observation.state[1] · saved spread 1e-06
+SKIPPED   Wrist camera  ·  Add --video to inspect sampled pictures.
+SKIPPED   Repeated pictures  ·  Add --video to inspect sampled pictures.
+REVIEW    Repeated movements  ·  1 of 2 episodes repeat an entire movement. Check labels and sampling weights before removing anything.
+          Example episode IDs · [[0, 1]]
+CLEAR     Shared video intervals  ·  No shared intervals in the same camera file.
+```
+
+</details>
+
+[Documentation index](docs/README.md)
 
 ## Three checks worth running
 
