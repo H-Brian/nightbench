@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Does ACT need every image? · Nightbench by Rumi Robotics</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:24px 5vw 70px;max-width:960px;background:#080b0e;color:#ecf1ef;font:17px/1.55 system-ui}nav,.row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}nav{margin-bottom:60px}a,small,strong,output{color:#8aead1}h1{font-size:clamp(40px,6vw,70px);line-height:1.03;letter-spacing:-.055em;margin:16px 0 24px}h2{margin:42px 0 10px;line-height:1.2}small{letter-spacing:.08em}p{max-width:70ch}section{padding:clamp(16px,3vw,32px);background:#10181d;border:1px solid #35514f;border-radius:18px;margin:28px 0}section h2{margin-top:0}label{flex:1;min-width:115px}textarea,input,button{font:inherit;border-radius:7px;border:1px solid #52716e;color:inherit;background:#081113;padding:7px;width:100%;margin:6px 0 14px}textarea{resize:vertical;font:14px/1.45 monospace}button{width:auto;cursor:pointer;background:#8aead1;color:#092322;font-size:14px;padding:7px 14px}output{display:block;font-weight:650}progress{width:100%;height:20px;accent-color:#8aead1}table{width:100%;font-size:clamp(12px,2vw,16px);border-collapse:collapse}td,th{padding:10px 3px;border-bottom:1px solid #34424c;text-align:right}td:first-child,th:first-child{text-align:left}td:first-child{width:42%}aside{color:#c2cfd4;font-size:15px}summary{cursor:pointer}a{overflow-wrap:anywhere}
+</style></head><body>
+<nav><a href="https://rumirobotics.com/">Rumi Robotics</a><a href="https://github.com/H-Brian/nightbench/tree/main/experiments/act_budget/">Nightbench · Code and data ↗</a></nav>
+<main><small>TRAINING EXPERIMENT　/　SO-101</small>
+<h1>Does a robot need every image to learn a move?</h1>
+<p>A robot learning to pick up a pen can use one wrist image to predict ten commands in a row. The next image teaches nine of those same commands again. What happens if we start a lesson only every fourth image?</p>
+<section><h2>Count the commands you keep</h2>
+<p>Start with our 48 training recordings or enter your own lengths. The calculator runs in your browser. It never changes a recording.</p>
+<label for="lengths">Frames per recording, separated by commas</label>
+<textarea id="lengths" rows="3">449,552,316,568,324,395,244,536,557,274,565,244,565,167,348,566,221,382,399,565,443,566,188,568,569,565,253,564,564,287,181,566,563,558,565,565,202,561,566,378,287,566,358,567,447,564,164,343</textarea>
+<div class="row"><label>Commands per image<input id="horizon" type="number" min="1" max="1000000" value="10"></label><label>Start every N frames<input id="stride" type="number" min="1" max="1000000" value="4"></label></div>
+<button id="reset">Restore SO-101 example</button>
+<div aria-live="polite"><output id="starts"></output><progress max="1" aria-label="Fraction of training starts retained"></progress>
+<output id="commands"></output><progress max="1" aria-label="Fraction of commands covered"></progress><aside id="note"></aside></div>
+</section>
+<h2>Try a shorter run first</h2>
+<p>Four passes over a quarter of the starting images took 71% less training time than four passes over all of them. <strong>One pass over all images finished faster still.</strong> At the same update count, the smaller selection had slightly lower average prediction error.</p>
+<table><thead><tr><th>Starting images</th><th>Updates</th><th>Time</th><th>Peak MiB</th><th>Error ↓</th></tr></thead><tbody>
+<tr><td>All · 4 passes</td><td>640</td><td>12.52 s</td><td>296</td><td>0.613</td></tr>
+<tr><td>Every fourth · 4 passes</td><td>160</td><td>3.67 s</td><td>280</td><td>0.597</td></tr>
+<tr><td>All · 1 pass</td><td>160</td><td>2.77 s</td><td>295</td><td>0.604</td></tr>
+<tr><td>Every fourth · 16 passes</td><td>640</td><td>12.31 s</td><td>280</td><td>0.617</td></tr></tbody></table>
+<p>The training array shrank from 20.1 to 5.0 MiB. Peak process memory fell by just 5.4%. Keeping the same number of updates largely erased the time savings.</p>
+<details><summary>What the measurements cover</summary><p>We trained a compact Action Chunking Transformer (ACT) with 8 × 8 wrist images and joint readings. The 88 attempts included failures. We used 48 for training, 12 for validation and 28 for testing. Error is average normalized absolute command error on held-out recordings. No physical arm ran these policies.</p>
+<p>Times and peak process memory are medians over three seeds on one CPU thread. Decoding the recordings took about 28 seconds separately. The calculator counts complete sequences from frame zero in each recording. It cannot predict performance or savings for another task.</p></details>
+<h2>What else did we try?</h2>
+<p><a href="https://github.com/H-Brian/nightbench/tree/main/experiments/demo_budget/">Simulated pushing</a> favored two random frames over the first and last. That advantage proved unreliable in <a href="https://github.com/H-Brian/nightbench/tree/main/experiments/compress_pick/">simulated cube pickups</a>. Keep your original recordings and test a smaller selection before discarding anything.</p>
+<p><a href="https://github.com/H-Brian/nightbench/tree/main/experiments/frame_budget/">Choosing review frames</a> answers a different question. A sample can cover many commands while missing the instant a cube settles. <a href="https://github.com/H-Brian/nightbench/tree/main/experiments/bin_checks/">Compare how two simulators score a landing</a>.</p></main>
+<script>
+const el=id=>document.getElementById(id), bars=document.querySelectorAll('progress'),fmt=n=>n.toLocaleString('en-US');
+function calc(){
+const ns=el('lengths').value.trim().split(/[,\s]+/).map(Number), h=+el('horizon').value,s=+el('stride').value;
+let all=0,kept=0,covered=0,total=0,short=0;
+if(ns.length>10000||![h,s,...ns].every(n=>Number.isInteger(n)&&n>=1&&n<=1000000)){
+el('starts').textContent='Use whole numbers from 1 to 1,000,000 and at most 10,000 recordings.';el('commands').textContent=el('note').textContent='';bars.forEach(b=>b.value=0);return}
+for(const n of ns){let a=Math.max(0,n-h+1),k=Math.ceil(a/s);all+=a;kept+=k;total+=n;covered+=k?h+(k-1)*Math.min(h,s):0;if(!k)short++}
+bars[0].value=all?kept/all:0;bars[1].value=covered/total;
+el('starts').textContent=fmt(kept)+' of '+fmt(all)+' training starts kept';
+el('commands').textContent=fmt(covered)+' of '+fmt(total)+' commands covered ('+(100*covered/total).toFixed(2)+'%)';
+el('note').textContent=fmt(total-covered)+' commands fall outside the selected sequences. '+(short?short+' recordings are too short for a full sequence. ':'')+'Coverage counts each command position once, even when sequences overlap.'}
+document.addEventListener('input',calc);el('reset').onclick=()=>{for(const id of ['lengths','stride','horizon'])el(id).value=el(id).defaultValue;calc()};calc()
+</script></body></html>
