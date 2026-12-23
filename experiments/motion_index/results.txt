@@ -1,0 +1,17 @@
+windows 4890 queries 206
+method,top1,top5,wrong_source_at_095,correct_at_095,incorrect_at_095
+float32,54,137,160,43,121
+absolute32,131,202,196,128,73
+uniform2,34,119,37,7,31
+scalar2,37,115,37,9,28
+rotation2_0,59,150,1,0,1
+rotation2_1,57,138,1,1,1
+rotation2_2,56,127,1,1,0
+rotation2_3,48,139,0,0,0
+rotation2_4,54,137,0,0,0
+absolute_uniform2,54,137,141,34,114
+absolute_rotation2_0,142,203,1,1,0
+absolute_rotation2_1,147,202,3,1,2
+absolute_rotation2_2,138,203,0,1,0
+absolute_rotation2_3,138,200,0,1,0
+absolute_rotation2_4,134,200,2,9,0
