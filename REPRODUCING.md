@@ -1,5 +1,7 @@
 # What each Nightbench check repeats
 
+**Matched bin drops.** Run `python check.py` in [experiments/bin_checks](experiments/bin_checks/) to recount the saved rows. Use a separate Python 3.11 environment for the full physics run.
+
 Run these commands from the repository root in a fresh Python 3.12 environment. They use a CPU. Use a normal Python interpreter with assertions enabled. The shell examples use Bash.
 
 **Success detector simulations.** In experiments/success_judge, install the separate requirements, run `python physics.py`, then `python verify.py`. This regenerates 2,000 scripted examples and 1,000 drops on CPU. [Study and code](experiments/success_judge/)

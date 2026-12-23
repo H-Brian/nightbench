@@ -1,6 +1,8 @@
 # Nightbench | Can the judge tell when to stop?
 Research priority • 22 December 2026
 
+See [related work and scope](../bin_checks/AUDIT.md) and the [paired 3D follow-up](../bin_checks/). The follow-up tests scoring rules, not the classifiers below.
+
 A cube held above its destination can look identical from overhead to a completed placement. In all 500 matched pairs the horizontal-only classifier gave exactly the same score to both. Changing its threshold cannot separate these pairs. Test release and placement separately before trusting a stop signal.
 
 ## Two different kinds of evidence

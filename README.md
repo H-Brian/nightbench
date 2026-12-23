@@ -1,5 +1,7 @@
 # Nightbench by [Rumi Robotics](https://rumirobotics.com/)
 
+**Is the cube still falling?** A position check fired before floor proximity on 83 of 86 triggered MuJoCo drops. [Compare two scoring rules in two engines](experiments/bin_checks/) · [Research priorities](RESEARCH.md)
+
 An open-source toolkit for inspecting robot training data, testing AI models and evaluating robot learning.
 
 **Can a robot tell when it’s done?** A model accepted 24 of 172 near misses in a 2D drop test. In a separate scripted test, a model using horizontal position alone gave identical scores to a cube held over the target and one resting on it. [Study and code](experiments/success_judge/)

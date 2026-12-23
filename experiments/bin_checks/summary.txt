@@ -1,0 +1,64 @@
+Hz 480
+MJ reference passes 90
+Afirst 86 0 4.0 83
+Asix 84 0 6.0 0
+Aend 83 0 7.0 -
+Bfirst 90 0 0.0 0
+Bsix 90 0 0.0 0
+Bend 90 0 0.0 -
+A only / B only final 0 7
+PB reference passes 85
+Afirst 81 4 8.0 78
+Asix 79 4 10.0 0
+Aend 78 4 11.0 -
+Bfirst 90 5 0.0 0
+Bsix 90 5 0.0 0
+Bend 90 5 0.0 -
+A only / B only final 0 12
+ref MJ only / PB only 5 0
+Aend MJ only / PB only 6 1
+Bend MJ only / PB only 0 0
+Afirst MJ only / PB only 5 0
+Bfirst MJ only / PB only 0 0
+Asix MJ only / PB only 5 0
+Bsix MJ only / PB only 0 0
+allowance mm 0 flips 5
+allowance mm 0.01 flips 3
+allowance mm 0.05 flips 0
+allowance mm 0.1 flips 0
+MJ A hits without floor sample 0
+B-only strict failures []
+PB A hits without floor sample 0
+B-only strict failures [(44, 1.3), (52, 9.83), (77, 17.82), (89, 10.37), (107, 19.35)]
+Hz 960
+MJ reference passes 90
+Afirst 84 0 6.0 81
+Asix 82 0 8.0 0
+Aend 80 0 10.0 -
+Bfirst 90 0 0.0 2
+Bsix 90 0 0.0 0
+Bend 90 0 0.0 -
+A only / B only final 0 10
+PB reference passes 86
+Afirst 81 4 9.0 76
+Asix 79 4 11.0 0
+Aend 75 3 14.0 -
+Bfirst 90 4 0.0 0
+Bsix 90 4 0.0 0
+Bend 90 4 0.0 -
+A only / B only final 0 15
+ref MJ only / PB only 4 0
+Aend MJ only / PB only 7 2
+Bend MJ only / PB only 0 0
+Afirst MJ only / PB only 3 0
+Bfirst MJ only / PB only 0 0
+Asix MJ only / PB only 4 1
+Bsix MJ only / PB only 0 0
+allowance mm 0 flips 4
+allowance mm 0.01 flips 2
+allowance mm 0.05 flips 0
+allowance mm 0.1 flips 0
+MJ A hits without floor sample 0
+B-only strict failures []
+PB A hits without floor sample 0
+B-only strict failures [(52, 9.92), (77, 11.09), (107, 9.97), (108, 12.67)]

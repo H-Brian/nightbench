@@ -1,16 +1,21 @@
 # Rumi Robotics research agenda
 
-[Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](README.md) to make our checks repeatable. The lab maintains several connected investigations, with data and observation verification as its near-term focus. We also investigate software bugs as they arise and keep a short list of questions for future experiments.
+[Rumi Robotics](https://rumirobotics.com/) is an independent robotics research lab. We use [Nightbench](README.md) to make our checks repeatable. Our focus is independent testing for builders of affordable robots. We ask whether the evidence behind a reported success is good enough to choose a model, keep a demonstration or stop an attempt.
 
-## Priority · Testing the success detector
+## Current priorities · 22 December 2026
 
-A false success can end a trial early. Compare matched releases in two 3D engines with the same judge, sensor errors and stopping rule. Then compare first signals against independently reviewed video. Report missed completions separately from premature stops. [Study and code](experiments/success_judge/)
+1. **Separate changes in physics from changes in scoring.** Score the same attempts under multiple rules, then hold each rule fixed across engines. Our [128 paired drops](experiments/bin_checks/) produced seven cross-engine disagreements under one rule and zero under another at 480 Hz. Report tolerances and paired cases before recommending a simulator.
+2. **Test a builder’s success detector.** Next, freeze a public LeRobot checkpoint, camera mapping, threshold and sampling rate. Use continuous recordings with independently verified successes, failed pickups, hovering and near misses. Check observation alignment and training overlap first. If evidence is ambiguous, mark it unresolved and publish the gap.
+3. **Measure premature stops separately.** Compare first trigger, six consecutive samples at 60 Hz or an equivalent time window, and final score. Report false stops on failures, triggers before verified completion, missed completions and delay. Keep automatic stops disabled during collection. Use matched physical SO-101 examples as available.
+4. **Keep checking data provenance.** Continue recording continuity, leakage, camera alignment and export checks when they affect a training or evaluation decision. Maintain Inspect and contribute small upstream fixes.
+
+Before each sprint, check this list and the [reuse audit](experiments/bin_checks/AUDIT.md). Reuse public tasks and existing tools. Defer generic simulator rankings, new simulation infrastructure and broad reward leaderboards. Expand only if paired evidence changes a decision beyond a simple control. If errors disappear at realistic tolerances, document that result before pursuing a bug. The exploratory sections below are a backlog.
 
 [Research on the web](https://rumirobotics.com/research/) · [Search the Lab Journal](https://rumirobotics.com/library/) · [Browse the experiments](experiments/)
 
 ## Active research
 
-### Data and observation verification across frameworks — near-term priority
+### Data and observation verification across frameworks
 
 **Can we establish which picture, command and recording belong together before training or accepting an agent's claim of success?** This is a narrow, practical direction for the lab, connecting our recording checks and robot-agent verification. It does not replace models, training or physical safety systems.
 
@@ -95,7 +100,7 @@ These are ideas for future tests. The links give background on what prompted eac
 
 Better robot AI does not eliminate the need to test the software around it. A policy (a model or program that chooses a robot's actions) can produce a perfectly sensible command that is misinterpreted by an adapter, controller or simulator. Likewise, an AI-written skill can report completion without accomplishing its task. The same independent testing approach that we use for recordings can investigate these boundaries. Our initial focus remains affordable robots, public artifacts and CPU-friendly, reproducible checks. We are not committing to a new standalone product or replacing our existing Inspect work.
 
-### 1. Robot-command compatibility — first investigation
+### 1. Robot-command compatibility
 
 **Question:** Does the command the model intended retain its meaning all the way to the robot? Joint ordering, angles in degrees versus radians, relative versus absolute movement, gripper direction and coordinate frames can all cause valid-looking commands to behave incorrectly.
 
@@ -114,7 +119,7 @@ Better robot AI does not eliminate the need to test the software around it. A po
 
 Start with accessible, frozen programs or public examples. In simulation, vary starting poses, object positions, stale observations, missed grasps and interrupted commands. Measure verified task completion, false completion claims, recovery attempts and resource use. Include unmodified controls, simple scripted or keyword baselines and held-out variations. Later, compare small local models against larger ones under the same task and timing budget. Credit existing benchmarks and recovery tests; do not create a new benchmark unless a practical gap remains. No hardware or fresh large-model experiment is required to begin investigating frozen code.
 
-### 2a. Deterministic controls for robot agents — next exploratory sprint
+### 2a. Deterministic controls for robot agents
 
 **Question:** Can an independent rule engine stop an agent from executing the wrong sequence of otherwise permissible robot actions, without blocking useful behavior or relying on another language model to judge every decision?
 
@@ -122,7 +127,7 @@ This is inspired by [AWS Greenlight for Agents](https://docs.aws.amazon.com/gree
 
 There is close prior work. [RoboGuard](https://github.com/KumarRobotics/RoboGuard) combines language-model grounding with formal specifications and plan synthesis; [SafeGate](https://arxiv.org/abs/2604.05427) proposes deterministic execution gates and task safety contracts; [ROSMonitoring](https://autonomy-and-verification.github.io/tools/ros-mon) checks robot software at runtime; [SafeOrchestrate](https://arxiv.org/abs/2611.09364) applies runtime constraints to agent-directed physical systems. Existing projects including [ros2_control](https://control.ros.org/) and the command-interface tools above already enforce various motion bounds and validate commands. The proposed niche is a small, offline-testable task-level checker for affordable robot builders, ideally a contribution or plugin to existing software rather than a new controller. Whether it is needed has not yet been established.
 
-#### Sprint plan: robot-agent controls
+#### Backlog for robot-agent controls
 
 **Scope:** One private, CPU-first experimental sprint; no physical actuation, model training, paid APIs or requirement to deploy a new product. The deliverable is evidence and runnable tests, not a safety certification.
 
@@ -164,7 +169,7 @@ Look for documented, consequential reports, reproduce the smallest useful case, 
 | Virtual robot model validation | High | High |
 | Independent bug investigations | High | High |
 
-These are working judgments, not market validation. The next exploratory sprint prioritizes observation provenance, verified export, and small upstream regression contributions; command compatibility and deterministic task controls remain connected directions. The common research theme is verifying whether intentions become correct actions and outcomes as robotics software changes, while leaving room for data integrity, low-cost models, simulation and unrelated field investigations. Prioritize results that change a builder's decision. Stop or pivot if existing tests suffice, realistic failures cannot be reproduced, or the proposed improvement cannot beat a simple control. Record null results too.
+These are working judgments, not market validation. The current priorities above govern sprint selection. The common research theme is verifying whether intentions become correct actions and outcomes as robotics software changes, while leaving room for data integrity, low-cost models, simulation and unrelated field investigations. Prioritize results that change a builder's decision. Stop or pivot if existing tests suffice, realistic failures cannot be reproduced, or the proposed improvement cannot beat a simple control. Record null results too.
 
 ## How we evaluate a result
 
