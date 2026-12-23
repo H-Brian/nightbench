@@ -1,0 +1,6 @@
+aeon==1.6.0
+numpy==2.3.5
+pyarrow==25.0.1
+scipy==1.17.0
+scikit-learn==1.8.0
+numba==0.63.1
