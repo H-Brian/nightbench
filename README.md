@@ -1,5 +1,7 @@
 # Nightbench by [Rumi Robotics](https://rumirobotics.com/)
 
+**[Run the free dataset diagnostic](https://rumirobotics.com/diagnose/)** · Paste a public Hugging Face LeRobot URL to check motion tables, camera declarations, split overlap and command coverage. [Scope and limits](web/diagnose/README.md)
+
 **Can ACT train faster on fewer images?** Using every fourth starting image saved time over four full passes. One full pass was faster still. [Compare compute budgets and check command coverage](experiments/act_budget/)
 
 **How much of a grasp can we leave out?** Keeping one in four evenly spaced samples preserved most performance in a simulated pickup and a separate wrist-camera prediction test. [Compare the two tests](experiments/compress_pick/)

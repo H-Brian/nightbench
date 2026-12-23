@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightbench · Free LeRobot dataset diagnostic</title>
+<link rel="stylesheet" href="style.css">
+<header><a href="/">Rumi Robotics</a><a href="/inspect/">Local Inspector ↗</a></header>
+<main><section id="start"><small>NIGHTBENCH &nbsp; / &nbsp; FREE DATASET DIAGNOSTIC</small>
+<h1>Check your robot data<span>.</span></h1>
+<p>Spot recording errors, repeated demonstrations and potential train/test leaks before you train.</p>
+<form><label for="url">Public LeRobot dataset on Hugging Face</label>
+<div class="row"><input id="url" required maxlength="600" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://huggingface.co/datasets/lerobot/pusht"><button id="run">Run diagnostic →</button></div></form>
+<div class="row"><button class="link" id="example">View saved PushT report</button><button class="link" id="sample">Use PushT URL</button><button id="stop" hidden>Cancel</button></div>
+<p id="status" role="status"></p>
+<details><summary>What gets checked? · Runs in your browser</summary>
+<p>Your browser contacts Hugging Face directly for public metadata and data tables. No sign-in, token or video file download. Tables may contain embedded images. The tool reads motion columns only.</p>
+<p>Beyond 48 tables, 32 MiB, 350,000 frames, 5,000 episodes or memory limits, expect a partial report. Private or gated datasets? <a href="/inspect/">Check locally</a>.</p></details></section>
+<section id="report" hidden><small id="kind"></small><h2 tabindex="-1" id="name"></h2><a id="revision"></a>
+<p id="stats"></p><h3 id="summary"></h3><p>Checks cover declarations and motion data. Video alignment, task success and model quality remain unverified.</p>
+<div class="row actions"><button id="save">Download JSON</button><button class="link" id="print">Print / save PDF</button></div>
+<div id="cards"></div>
+<article id="budget"><small>TRAINING BUDGET</small><h3>How many commands stay in training?</h3>
+<p>Assume each training example predicts a full block of commands. Start at frame zero in every episode and skip incomplete blocks.</p>
+<div class="row"><label>Commands per block <input type="number" id="h" min="1" max="350000" value="10"></label><label>Start every N frames <input type="number" id="s" min="1" max="350000" value="4"></label></div>
+<h3 id="result" aria-live="polite"></h3><p id="explain"></p><a href="/training-budget/">Explore training budgets →</a></article>
+<details id="feedback"><summary>Did the report help?</summary><p>Copy your comments to share manually. No dataset ID is included automatically.</p>
+<label>Were the findings clear? <select id="clear"><option>Unsure</option><option>Yes</option><option>No</option></select></label>
+<label>What did you do next?<input id="action"></label><label>Which unanswered question would you pay to resolve?<textarea id="question"></textarea></label>
+<button id="copy">Copy feedback</button><p id="message" role="status"></p></details></section>
+<footer><a href="https://github.com/H-Brian/nightbench">Source on GitHub ↗</a> · <a href="NOTICE.txt">Licenses</a></footer></main>
+<script type="module" src="app.js"></script></html>
