@@ -6,6 +6,8 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 ## Where to start
 
+- **Does fixing a timing shift help learning?** [Compare original, shifted and corrected training commands](motion_index/LEARNING.md) on untouched SO-101 recordings.
+
 - **Which stream slipped?** [Estimate timing shifts from camera, joint and command motion](motion_index/SYNC.md).
 
 - **Frozen command or deliberate hold?** [Test command faults](command_faults/) with paired pauses and delays already present at the start of the recording window.
