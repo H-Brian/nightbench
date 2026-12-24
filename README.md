@@ -53,12 +53,12 @@ CLEAR     Shared video intervals  ·  No shared intervals in the same camera fil
 
 Make reports easier to act on, verify findings on published recordings and reproduce problems with upstream maintainers. [Toolkit roadmap](RESEARCH.md) · [Field Notes](FIELD_NOTES.md)
 
-Rumi Robotics publishes its [research agenda and emerging technology experiments](https://github.com/H-Brian/rumi-research) separately. [Earlier studies](STUDIES.md) · [Experiment archive](experiments/) · [Reproduction guide](REPRODUCING.md)
+Rumi Robotics publishes its [research agenda and emerging technology experiments](https://github.com/H-Brian/rumi-research) separately. Recent research: [A recording-length baseline and causal replay of an endpoint judge on ArmnetBench](https://github.com/H-Brian/rumi-research/tree/main/studies/robot-judge-audit). This is an exploratory evaluation study, not a diagnostic feature. [Earlier studies](STUDIES.md) · [Experiment archive](experiments/) · [Reproduction guide](REPRODUCING.md)
 
 ## Did a check change your decision?
 
 [Share an Inspect field report](https://github.com/H-Brian/nightbench/issues/new?template=inspect.md). A false alarm or a missed problem is useful too. You can report a recording check on its own or include existing simulator or physical trial counts separately.
 
-Contact Rumi Robotics at [hbriandev@proton.me](mailto:hbriandev@proton.me) or [share one public example](https://github.com/H-Brian/nightbench/issues/new). Include what you expected, what happened, the exact dataset or model revision and the decision it affects. Omit private recordings, credentials and personal file paths.
+Contact Rumi Robotics at [hbrian@rumirobotics.com](mailto:hbrian@rumirobotics.com) or [share one public example](https://github.com/H-Brian/nightbench/issues/new). Include what you expected, what happened, the exact dataset or model revision and the decision it affects. Omit private recordings, credentials and personal file paths.
 
 [Contributing](TOOLS.md#contributing) · [MIT license](LICENSE)
