@@ -1,0 +1,555 @@
+{
+  "research_commit": "809bc8b5d75a43cfa059f644bb23d70e80d2a0ff",
+  "maniskill_duplicate": {
+    "revision": "d674485bbffdd533914e52d272fdda34c0515608",
+    "slices": [
+      {
+        "task": "PegInsertionSide-v1",
+        "mode": "motionplanning/trajectory",
+        "n": 1000,
+        "distinct_seeds": 688,
+        "same_seed_pairs": 312,
+        "action_exact_pairs": {
+          "tp": 312,
+          "fp": 0,
+          "fn": 0,
+          "pred": 312
+        },
+        "scene_full": {
+          "0": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "scene_robot": {
+          "0": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 312,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      },
+      {
+        "task": "PegInsertionSide-v1",
+        "mode": "rl/trajectory",
+        "n": 1000,
+        "distinct_seeds": 1000,
+        "same_seed_pairs": 0,
+        "action_exact_pairs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "pred": 0
+        },
+        "scene_full": {
+          "0": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "scene_robot": {
+          "0": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      },
+      {
+        "task": "PickCube-v1",
+        "mode": "motionplanning/trajectory",
+        "n": 1000,
+        "distinct_seeds": 1000,
+        "same_seed_pairs": 0,
+        "action_exact_pairs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "pred": 0
+        },
+        "scene_full": {
+          "0": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "scene_robot": {
+          "0": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      },
+      {
+        "task": "PickCube-v1",
+        "mode": "rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+        "n": 997,
+        "distinct_seeds": 997,
+        "same_seed_pairs": 0,
+        "action_exact_pairs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "pred": 0
+        },
+        "scene_full": {
+          "0": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "scene_robot": {
+          "0": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      },
+      {
+        "task": "LiftPegUpright-v1",
+        "mode": "rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+        "n": 993,
+        "distinct_seeds": 993,
+        "same_seed_pairs": 0,
+        "action_exact_pairs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "pred": 0
+        },
+        "scene_full": {
+          "0": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "scene_robot": {
+          "0": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-12": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-07": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "1e-06": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "0.0001": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        }
+      }
+    ]
+  },
+  "recorded": {
+    "revision": "d674485bbffdd533914e52d272fdda34c0515608",
+    "slices": [
+      {
+        "task": "LiftPegUpright-v1",
+        "mode": "rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+        "counts": {
+          "episodes": 993,
+          "frames": 40671,
+          "terminal_label_positive": 993,
+          "any_label_positive": 993,
+          "meta_terminal_disagreements": 0,
+          "label_reversed_after_first": 868,
+          "terminal_geometry_positive": 687,
+          "terminal_stable_positive": 7,
+          "terminal_label_geometry_conflict": 306,
+          "positive_frames_geometry_conflict": 3039,
+          "positive_frames": 12520,
+          "source_euler_label_disagreements": 0,
+          "terminal_label_tilt_over_10": 61,
+          "terminal_label_tilt_over_15": 15,
+          "terminal_label_tilt_over_30": 2
+        }
+      },
+      {
+        "task": "LiftPegUpright-v1",
+        "mode": "rl/trajectory.none.pd_ee_delta_pose.physx_cuda",
+        "counts": {
+          "episodes": 1015,
+          "frames": 42529,
+          "terminal_label_positive": 1015,
+          "any_label_positive": 1015,
+          "meta_terminal_disagreements": 0,
+          "label_reversed_after_first": 715,
+          "terminal_geometry_positive": 594,
+          "terminal_stable_positive": 135,
+          "terminal_label_geometry_conflict": 421,
+          "positive_frames_geometry_conflict": 7227,
+          "positive_frames": 28864,
+          "source_euler_label_disagreements": 0,
+          "terminal_label_tilt_over_10": 187,
+          "terminal_label_tilt_over_15": 68,
+          "terminal_label_tilt_over_30": 1
+        }
+      },
+      {
+        "task": "PickCube-v1",
+        "mode": "rl/trajectory.none.pd_joint_delta_pos.physx_cuda",
+        "counts": {
+          "episodes": 997,
+          "frames": 49539,
+          "terminal_label_positive": 997,
+          "any_label_positive": 997,
+          "meta_terminal_disagreements": 0,
+          "label_reversed_after_first": 16,
+          "terminal_geometry_positive": 997,
+          "terminal_stable_positive": 32,
+          "terminal_label_geometry_conflict": 0,
+          "positive_frames_geometry_conflict": 0,
+          "positive_frames": 30707
+        }
+      },
+      {
+        "task": "PickCube-v1",
+        "mode": "rl/trajectory.none.pd_ee_delta_pose.physx_cuda",
+        "counts": {
+          "episodes": 1013,
+          "frames": 50360,
+          "terminal_label_positive": 1013,
+          "any_label_positive": 1013,
+          "meta_terminal_disagreements": 0,
+          "label_reversed_after_first": 29,
+          "terminal_geometry_positive": 1013,
+          "terminal_stable_positive": 324,
+          "terminal_label_geometry_conflict": 0,
+          "positive_frames_geometry_conflict": 0,
+          "positive_frames": 36525
+        }
+      },
+      {
+        "task": "PickCube-v1",
+        "mode": "rl/trajectory.none.pd_ee_delta_pos.physx_cuda",
+        "counts": {
+          "episodes": 1022,
+          "frames": 51001,
+          "terminal_label_positive": 1022,
+          "any_label_positive": 1022,
+          "meta_terminal_disagreements": 0,
+          "label_reversed_after_first": 0,
+          "terminal_geometry_positive": 1022,
+          "terminal_stable_positive": 351,
+          "terminal_label_geometry_conflict": 0,
+          "positive_frames_geometry_conflict": 0,
+          "positive_frames": 40968
+        }
+      },
+      {
+        "task": "PickCube-v1",
+        "mode": "motionplanning/trajectory",
+        "counts": {
+          "episodes": 1000,
+          "frames": 77976,
+          "terminal_label_positive": 1000,
+          "any_label_positive": 1000,
+          "meta_terminal_disagreements": 0,
+          "label_reversed_after_first": 3,
+          "terminal_geometry_positive": 1000,
+          "terminal_stable_positive": 835,
+          "terminal_label_geometry_conflict": 0,
+          "positive_frames_geometry_conflict": 0,
+          "positive_frames": 5046
+        }
+      },
+      {
+        "task": "PickCube-v1",
+        "mode": "teleop/trajectory",
+        "counts": {
+          "episodes": 10,
+          "frames": 1058,
+          "terminal_label_positive": 10,
+          "any_label_positive": 10,
+          "meta_terminal_disagreements": 0,
+          "label_reversed_after_first": 3,
+          "terminal_geometry_positive": 10,
+          "terminal_stable_positive": 4,
+          "terminal_label_geometry_conflict": 0,
+          "positive_frames_geometry_conflict": 0,
+          "positive_frames": 169
+        }
+      },
+      {
+        "task": "PegInsertionSide-v1",
+        "mode": "rl/trajectory",
+        "counts": {
+          "episodes": 1000,
+          "frames": 50000,
+          "terminal_label_positive": 975,
+          "any_label_positive": 975,
+          "meta_terminal_disagreements": 0,
+          "label_reversed_after_first": 4
+        }
+      },
+      {
+        "task": "PegInsertionSide-v1",
+        "mode": "motionplanning/trajectory",
+        "counts": {
+          "episodes": 688,
+          "frames": 102758,
+          "terminal_label_positive": 688,
+          "any_label_positive": 688,
+          "meta_terminal_disagreements": 0,
+          "label_reversed_after_first": 0,
+          "repeat_seed_excluded": 312
+        }
+      }
+    ]
+  },
+  "exylos": {
+    "revision": "c28315b295edc0cc2a61bf1b39b72eed4a88a849",
+    "frames": 21412,
+    "episodes": 50,
+    "disagreements": [
+      {
+        "id": "episode_000025",
+        "success": false,
+        "end_success": true,
+        "reason": "slip_drop",
+        "place_phases": [
+          {
+            "range": [
+              334,
+              335
+            ],
+            "quality": "drop_from_height",
+            "alignment": "correct"
+          }
+        ]
+      },
+      {
+        "id": "episode_000042",
+        "success": false,
+        "end_success": true,
+        "reason": "slip_drop",
+        "place_phases": [
+          {
+            "range": [
+              270,
+              271
+            ],
+            "quality": "drop_from_height",
+            "alignment": "correct"
+          }
+        ]
+      },
+      {
+        "id": "episode_000043",
+        "success": false,
+        "end_success": true,
+        "reason": "slip_drop",
+        "place_phases": [
+          {
+            "range": [
+              304,
+              305
+            ],
+            "quality": "drop_from_height",
+            "alignment": "correct"
+          }
+        ]
+      }
+    ]
+  }
+}

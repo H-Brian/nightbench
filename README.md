@@ -53,7 +53,7 @@ CLEAR     Shared video intervals  ·  No shared intervals in the same camera fil
 
 Make reports easier to act on, verify findings on published recordings and reproduce problems with upstream maintainers. [Toolkit roadmap](RESEARCH.md) · [Field Notes](FIELD_NOTES.md)
 
-Rumi Robotics publishes its [research agenda and emerging technology experiments](https://github.com/H-Brian/rumi-research) separately. Recent research: [A recording-length baseline and causal replay of an endpoint judge on ArmnetBench](https://github.com/H-Brian/rumi-research/tree/main/studies/robot-judge-audit). This is an exploratory evaluation study, not a diagnostic feature. [Earlier studies](STUDIES.md) · [Experiment archive](experiments/) · [Reproduction guide](REPRODUCING.md)
+Rumi Robotics publishes its [research agenda and emerging technology experiments](https://github.com/H-Brian/rumi-research) separately. Recent research: [Completion, release and stability audit](https://github.com/H-Brian/rumi-research/tree/809bc8b5d75a43cfa059f644bb23d70e80d2a0ff/studies/completion-audit) (December 25; simulation and virtual recordings; review-only), and [A recording-length baseline and causal replay of an endpoint judge on ArmnetBench](https://github.com/H-Brian/rumi-research/tree/main/studies/robot-judge-audit). These are exploratory evaluation studies, not diagnostic features. [Earlier studies](STUDIES.md) · [Experiment archive](experiments/) · [Reproduction guide](REPRODUCING.md)
 
 ## Did a check change your decision?
 

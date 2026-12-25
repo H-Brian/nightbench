@@ -46,6 +46,16 @@ Research can suggest a practical comparison. [DataMIL](https://arxiv.org/abs/250
 
 The [Stanford Can Paired check](sources/README.md#paired-can-attempts) uses a dataset outside the LeRobot format. Next we want to compare training on all examples, the highest-scoring quarter, a random quarter and a quarter matched by the stage at which the examples were collected, if that information can be verified. [Robomimic Lift](https://robomimic.github.io/docs/v0.3/datasets/robomimic_v0.1.html) would change the task from pushing to grasping and lifting. Keep the training budget equal and measure actual lifts on the same fresh simulated starts. That training comparison is still open.
 
+## Can we trust a completion signal?
+
+| Finding | What happened | What to try |
+| --- | --- | --- |
+| [NB-011 · Explicit starting seeds](completion/README.md) | Exact first-state matching found 312 same-seed action-identical pairs in a separate ManiSkill comparison. | Keep related starts grouped; do not generalize the tolerance across formats. |
+| [NB-012 · Peg upright](completion/README.md) | 727 of 2,008 terminal-positive lift recordings fell outside the alternative direct-axis definition. | Compare the task success rule with the intended geometry and observed follow-up. |
+| [NB-013 · Release quality](completion/README.md) | Three Exylos episodes with positive terminal flags have negative episode annotations and a drop-from-height annotation. | Specify both terminal placement and intended release quality. |
+
+[Full exploratory study](https://github.com/H-Brian/rumi-research/tree/809bc8b5d75a43cfa059f644bb23d70e80d2a0ff/studies/completion-audit) includes an engineered release test and a negative near-copy comparison. It does not establish safe real-world stopping.
+
 ## Check the records
 
 Run these commands inside `evidence`. The first four work offline using Python 3.11 or newer and the standard library.
@@ -57,9 +67,9 @@ python registry/registry.py check
 python verify_all.py --standard-only
 ```
 
-For the xArm uncertainty estimates, install NumPy 2.3.5 in a fresh Python 3.12 environment and run `python verify_all.py`. Run `python sources/watch.py --live` to check ten public model and dataset revisions. The [watcher](sources/README.md#check-upstream-revisions) identifies what needs review. A changed file alone cannot overturn a result.
+For the xArm uncertainty estimates, install NumPy 2.3.5 in a fresh Python 3.12 environment and run `python verify_all.py`. Run `python sources/watch.py --live` to check twelve public model and dataset revisions. The [watcher](sources/README.md#check-upstream-revisions) identifies what needs review. A changed file alone cannot overturn a result.
 
-The [CSV](registry/findings.csv), [JSON](registry/findings.json) and [SQLite database](registry/registry.sqlite3) contain the same findings. The [registry guide](registry/README.md) explains how to add a record and preserve corrections. NB-001 checks settings, NB-002 recounts published results, and NB-005 and NB-010 inspect source data. The other records describe model training or simulation. Recounting saved outcomes is a quick check. Repeating the underlying experiment requires the individual study instructions.
+The [CSV](registry/findings.csv), [JSON](registry/findings.json) and [SQLite database](registry/registry.sqlite3) contain the same findings. The [registry guide](registry/README.md) explains how to add a record and preserve corrections. NB-001 checks settings, NB-002 recounts published results, and NB-005 and NB-010–NB-013 inspect source data. The other records describe model training or simulation. Recounting saved outcomes is a quick check. Repeating the underlying experiment requires the individual study instructions.
 
 All studies here use recordings or simulation. None establishes physical robot performance. Raw datasets and pretrained vision weights stay with their publishers.
 

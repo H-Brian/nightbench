@@ -68,5 +68,19 @@
     "repo": "lerobot/fastwam_libero_uncond_2cam224",
     "head": "53983e1249b4eb4d89ab42b40b8678a882d331ad",
     "date": "2026-06-23T09:54:34.000Z"
+  },
+  {
+    "id": "maniskill-demonstrations",
+    "kind": "datasets",
+    "repo": "haosulab/ManiSkill_Demonstrations",
+    "head": "d674485bbffdd533914e52d272fdda34c0515608",
+    "date": "2025-07-06T18:30:34.000Z"
+  },
+  {
+    "id": "exylos-pick-place",
+    "kind": "datasets",
+    "repo": "ExylosAi/pick_and_place_sample",
+    "head": "c28315b295edc0cc2a61bf1b39b72eed4a88a849",
+    "date": "2026-05-05T13:50:08.000Z"
   }
 ]

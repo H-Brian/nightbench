@@ -12,4 +12,6 @@
 
 The [lab agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md) covers robot learning, simulation, evaluation and emerging technology. New exploratory experiments belong in [H-Brian/rumi-research](https://github.com/H-Brian/rumi-research). Nightbench adopts a check when builders can reproduce it, understand its limitations and use it to make a decision about their data.
 
+**December 25:** The [completion audit](https://github.com/H-Brian/rumi-research/tree/809bc8b5d75a43cfa059f644bb23d70e80d2a0ff/studies/completion-audit) compared direct geometric criteria, release and later outcome evidence. Keep this as a research-only, revocable review status until independent recordings validate object identity, release quality and stable completion. The [evidence registry](evidence/README.md#can-we-trust-a-completion-signal) includes narrow pinned observations, not a new automatic stop feature.
+
 [Earlier studies](STUDIES.md) · [Archived experiments](experiments/) · [Field Notes](FIELD_NOTES.md)

@@ -434,5 +434,100 @@
       "other_pairs_linked": 0,
       "crossing": 0
     }
+  },
+  {
+    "id": "NB-011",
+    "claim": "Can explicit episode seeds independently check starting-state matching?",
+    "scope": "Five pinned ManiSkill motion-planning and RL trajectory slices for peg insertion, cube pickup and upright peg placement; 4,990 recordings.",
+    "evidence_type": "recorded initial-state comparison",
+    "verdict": "exact match on these slices",
+    "observation": "Exact first-state equality recovered all 312 same-seed pairs in motion-planned PegInsertionSide, with no different-seed matches across the five slices. Each pair also had identical action arrays. A tolerance of 1e-12 added none.",
+    "interpretation": "Use recorded seeds to group related starts where available. The exact-state match worked here; it does not negate the tolerance result on Can Paired.",
+    "caveat": "The insertion duplicates were previously reported by ManiSkill users. Same seed alone does not guarantee identical recordings; this checks these specific archives, not official splits, leakage prevalence or policy performance.",
+    "checked": "2026-12-25",
+    "inputs": [
+      {
+        "id": "maniskill-demonstrations",
+        "ref": "d674485bbffdd533914e52d272fdda34c0515608",
+        "url": "https://huggingface.co/datasets/haosulab/ManiSkill_Demonstrations/tree/d674485bbffdd533914e52d272fdda34c0515608/demos"
+      }
+    ],
+    "evidence": [
+      "completion/summary.json",
+      "completion/README.md"
+    ],
+    "counts": {
+      "episodes": 4990,
+      "same_seed_pairs": 312,
+      "exact_pairs": 312,
+      "tolerance_pairs": 312,
+      "different_seed_matches": 0
+    }
+  },
+  {
+    "id": "NB-012",
+    "claim": "Does the upright peg success flag always imply direct vertical alignment?",
+    "scope": "ManiSkill LiftPegUpright joint-delta and end-effector pose RL slices, 2,008 recordings with 987 shared seeds; pinned dataset and environment source.",
+    "evidence_type": "recorded success definition comparison",
+    "verdict": "different definitions",
+    "observation": "All 83,200 lift frame flags matched a reconstruction of the source Euler-angle and height rule. At terminal positive flags, 306/993 joint-delta and 421/1,015 end-effector recordings exceeded a direct 0.08-radian long-axis vertical tolerance. All 4,042 terminal-positive cube controls met recorded goal-distance geometry.",
+    "interpretation": "Record exactly which completion condition is required; review direct geometry and follow-up separately.",
+    "caveat": "The direct criterion is an alternative using the source reward direction and numeric tolerance, not independent physical failure evidence. Controllers share starting seeds and simulator. No release, physical stop, or policy performance was established.",
+    "checked": "2026-12-25",
+    "inputs": [
+      {
+        "id": "maniskill-demonstrations",
+        "ref": "d674485bbffdd533914e52d272fdda34c0515608",
+        "url": "https://huggingface.co/datasets/haosulab/ManiSkill_Demonstrations/tree/d674485bbffdd533914e52d272fdda34c0515608/demos"
+      },
+      {
+        "id": "maniskill-lift-task",
+        "ref": "baab60ede2e89167c1b7aaed41a9aa8e690a9d1e",
+        "url": "https://github.com/mani-skill/ManiSkill/blob/baab60ede2e89167c1b7aaed41a9aa8e690a9d1e/mani_skill/envs/tasks/tabletop/lift_peg_upright.py#L89-L139"
+      }
+    ],
+    "evidence": [
+      "completion/summary.json",
+      "completion/README.md"
+    ],
+    "counts": {
+      "lift_recordings": 2008,
+      "frame_labels_reconstructed": 83200,
+      "frame_label_disagreements": 0,
+      "joint_recordings": 993,
+      "joint_geometry_conflicts": 306,
+      "ee_recordings": 1015,
+      "ee_geometry_conflicts": 421,
+      "cube_recordings": 4042,
+      "cube_terminal_geometry_conflicts": 0
+    }
+  },
+  {
+    "id": "NB-013",
+    "claim": "Do terminal flags and episode success annotations agree on a virtual pick-and-place dataset?",
+    "scope": "Exylos pinned human-in-VR seeded and procedurally varied virtual Panda sample, 50 episodes and 21,412 rows.",
+    "evidence_type": "recorded annotation comparison",
+    "verdict": "different label levels",
+    "observation": "Forty-seven of 50 terminal next.success values matched episode success. Episodes 25, 42 and 43 have positive terminal flags and negative episode annotations; all three have slip_drop and drop_from_height annotations.",
+    "interpretation": "Choose the intended label definition and evaluate release quality separately from terminal placement.",
+    "caveat": "Publisher annotations may encode different criteria. This is not evidence that either label is incorrect, independent human adjudication, or real-robot outcome.",
+    "checked": "2026-12-25",
+    "inputs": [
+      {
+        "id": "exylos-pick-place",
+        "ref": "c28315b295edc0cc2a61bf1b39b72eed4a88a849",
+        "url": "https://huggingface.co/datasets/ExylosAi/pick_and_place_sample/tree/c28315b295edc0cc2a61bf1b39b72eed4a88a849"
+      }
+    ],
+    "evidence": [
+      "completion/summary.json",
+      "completion/README.md"
+    ],
+    "counts": {
+      "episodes": 50,
+      "frames": 21412,
+      "terminal_episode_agreements": 47,
+      "terminal_episode_disagreements": 3
+    }
   }
 ]
