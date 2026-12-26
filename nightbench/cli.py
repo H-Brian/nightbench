@@ -15,6 +15,12 @@ from .inspector import TITLES
 
 def main(argv=None):
     cli = argparse.ArgumentParser(prog="nightbench", description=__doc__)
+    from importlib.metadata import version, PackageNotFoundError
+    try:
+        release = version("nightbench")
+    except PackageNotFoundError:
+        release = "0.6.0 (source checkout)"
+    cli.add_argument("--version", action="version", version=f"%(prog)s {release}")
     subs = cli.add_subparsers(dest="command", required=True)
     inspection = subs.add_parser(
         "inspect", help="Run a local LeRobot v3 review before training"

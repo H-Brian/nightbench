@@ -1,7 +1,20 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nightbench · Free LeRobot dataset diagnostic</title>
+<link rel="icon" href="/assets/rumi.svg" type="image/svg+xml">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:alt" content="Nightbench by Rumi Robotics with an image from a simulated cube placement trial">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:image" content="https://rumirobotics.com/assets/nightbench-social.png">
+<meta property="og:site_name" content="Rumi Robotics">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rumirobotics.com/diagnose/">
+<meta property="og:description" content="Free LeRobot dataset diagnostic: check recording metadata, frame order, repeated motions and possible split overlap before training.">
+<meta property="og:title" content="Nightbench · Free LeRobot dataset diagnostic">
+<meta name="description" content="Free LeRobot dataset diagnostic: check recording metadata, frame order, repeated motions and possible split overlap before training.">
+<link rel="canonical" href="https://rumirobotics.com/diagnose/">
 <link rel="stylesheet" href="style.css">
-<header><a href="/">Rumi Robotics</a><a href="/inspect/">Local Inspector ↗</a></header>
+<header><a href="/">Rumi Robotics</a><a href="/inspect/">Local Inspector ↗</a><nav aria-label="Explore Rumi Robotics" style="display:flex;flex-wrap:wrap;gap:.9rem;padding:.75rem 0"><a href="/">Home</a><a href="/diagnose/">Nightbench</a><a href="/research/highlights/">Studies</a><a href="/workshop/">Workshop</a><a href="/library/">Journal</a></nav></header>
 <main><section id="start"><small>NIGHTBENCH &nbsp; / &nbsp; FREE DATASET DIAGNOSTIC</small>
 <h1>Check your robot data<span>.</span></h1>
 <p>Spot recording errors, repeated demonstrations and potential train/test leaks before you train.</p>
@@ -11,16 +24,16 @@
 <p id="status" role="status"></p>
 <details><summary>What gets checked? · Runs in your browser</summary>
 <p>Your browser contacts Hugging Face directly for public metadata and data tables. No sign-in, token or video file download. Tables may contain embedded images. The tool reads motion columns only.</p>
-<p>Beyond 48 tables, 32 MiB, 350,000 frames, 5,000 episodes or memory limits, expect a partial report. Private or gated datasets? <a href="/inspect/">Check locally</a>.</p></details></section>
+<p>Large datasets get a bounded sample of eligible motion tables when a full check exceeds browser limits. Coverage is explicit; dataset-wide duplicate and training-coverage checks remain unverified. Private or gated datasets? <a href="/inspect/">Check locally</a>.</p></details><details><summary>Try Nightbench in 60 seconds</summary><ol><li>Open the saved PushT report to see the declared cameras and motion checks.</li><li>Read a Review or Unverified item and its suggested next check.</li><li>Run a live scan of your own public dataset, then copy a pinned link to share it.</li></ol><p><a href="?example=pusht">Start with PushT →</a> A clean report cannot verify video alignment or task success.</p></details></section>
 <section id="report" hidden><small id="kind"></small><h2 tabindex="-1" id="name"></h2><a id="revision"></a>
-<p id="stats"></p><h3 id="summary"></h3><p>Checks cover declarations and motion data. Video alignment, task success and model quality remain unverified.</p>
-<div class="row actions"><button id="save">Download JSON</button><button class="link" id="print">Print / save PDF</button></div>
+<p id="stats"></p><p id="sample-coverage" hidden role="status"></p><h3 id="summary"></h3><p>Checks cover declarations and motion data. Video alignment, task success and model quality remain unverified.</p>
+<div class="row actions"><button id="save">Download JSON</button><button id="share">Copy shareable link</button><button class="link" id="print">Print / save PDF</button></div><p id="share-status" role="status"></p>
 <div id="cards"></div>
 <article id="budget"><small>TRAINING BUDGET</small><h3>How many commands stay in training?</h3>
 <p>Assume each training example predicts a full block of commands. Start at frame zero in every episode and skip incomplete blocks.</p>
 <div class="row"><label>Commands per block <input type="number" id="h" min="1" max="350000" value="10"></label><label>Start every N frames <input type="number" id="s" min="1" max="350000" value="4"></label></div>
 <h3 id="result" aria-live="polite"></h3><p id="explain"></p><a href="/training-budget/">Explore training budgets →</a></article>
-<details id="feedback"><summary>Did the report help?</summary><p>Copy your comments to share manually. No dataset ID is included automatically.</p>
+<details id="feedback"><summary>Did the report help?</summary><p>Copy your comments to share manually. Paste them in a <a href="https://github.com/H-Brian/nightbench/issues/new?template=inspect.md" target="_blank" rel="noopener noreferrer">GitHub field report</a> or email <a href="mailto:hbrian@rumirobotics.com">hbrian@rumirobotics.com</a>. No dataset ID is included automatically.</p>
 <label>Were the findings clear? <select id="clear"><option>Unsure</option><option>Yes</option><option>No</option></select></label>
 <label>What did you do next?<input id="action"></label><label>Which unanswered question would you pay to resolve?<textarea id="question"></textarea></label>
 <button id="copy">Copy feedback</button><p id="message" role="status"></p></details></section>

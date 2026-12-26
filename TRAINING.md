@@ -69,4 +69,4 @@ The later recordings generally had better scores. Almost 95% of the top attempts
 
 These numbers cover ten training runs per group on the same 80 layouts, all in simulation. A hit means the cube got within 5 cm of the target after any of 25 moves. The best group reached the target more often even though it copied the recorded commands less accurately. [See the xArm results, controls and uncertainty](evidence/xarm/README.md).
 
-[Choose a check](README.md#which-tool-should-i-use) · [Try the three-clip demo](TOOLS.md#try-it-with-three-synthetic-clips)
+[Choose a check](README.md#three-checks-worth-running) · [Try the three-clip demo](TOOLS.md#try-it-with-three-synthetic-clips)

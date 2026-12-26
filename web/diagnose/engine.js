@@ -28,6 +28,66 @@ export function splits(obj,n){
  }
  return {sets,issues}
 }
+// Sort paths and spread candidate selection across the export; deterministic, not a random sample.
+export function sampleTables(files,limit=8,bytes=24*MiB){
+ const eligible=files.filter(f=>Number.isSafeInteger(f.size)&&f.size>0&&f.size<=bytes).sort((a,b)=>a.rfilename.localeCompare(b.rfilename))
+ const n=Math.min(limit,eligible.length), picked=[]
+ let remaining=bytes
+ for(let i=0;i<n;i++){
+  const f=eligible[Math.floor((i+.5)*eligible.length/n)]
+  if(f.size<=remaining){picked.push(f);remaining-=f.size}
+ }
+ return picked
+}
+async function sampleMotion(r,data,base,widths,fps,progress,add){
+ const selected=sampleTables(data)
+ const scope=r.sample={selectedTables:selected.map(f=>f.rfilename),checkedTables:0,rows:0,episodes:0,skipped:[],bytes:0}
+ const seen=new Set(),problems=[],times=[],missing=[]
+ let remaining=24*MiB
+ for(const f of selected){
+  progress('Sample: checking '+(scope.checkedTables+1)+' of '+selected.length+' selected tables…')
+  try{
+   need(f.rfilename.split('/').every(p=>p&&p!=='.'&&p!=='..'),'Invalid table path.')
+   const buffer=await download(base+f.rfilename.split('/').map(encodeURIComponent).join('/'),remaining)
+   remaining-=buffer.byteLength;scope.bytes+=buffer.byteLength
+   need(buffer.byteLength===f.size&&(!f.lfs?.sha256||await digest(buffer)===f.lfs.sha256),'Size or hash mismatch.')
+   const meta=parquetMetadata(buffer),num=Number(meta.num_rows)
+   need(Number.isSafeInteger(num)&&num>0&&scope.rows+num<=50000&&num*(widths[0]+widths[1])<=4000000,'Sample row limit reached.')
+   const names=parquetSchema(meta).children.map(x=>x.element.name)
+   const columns=['episode_index','frame_index',...vectors]
+   need(columns.every(k=>names.includes(k)),'Required motion columns missing.')
+   if(names.includes('timestamp'))columns.push('timestamp')
+   let expanded=0
+   for(const g of meta.row_groups)for(const c of g.columns)if(columns.includes(c.meta_data.path_in_schema[0])){
+    expanded+=Number(c.meta_data.total_uncompressed_size)
+    need(expanded<=48*MiB&&Number(c.meta_data.num_values)<=4000000,'Decoded sample exceeds memory limit.')
+   }
+   const rows=await read(buffer,columns,meta)
+   need(rows.length===num,'Incomplete table read.')
+   let previous=null
+   for(const row of rows){
+    const id=Number(row.episode_index),frame=Number(row.frame_index)
+    if(row.episode_index==null||!Number.isSafeInteger(id)||id<0||id>=r.count||row.frame_index==null||!Number.isSafeInteger(frame)||frame<0){problems.push(f.rfilename+' has an invalid episode/frame ID');previous=null;continue}
+    seen.add(id)
+    if(!vectors.every((k,j)=>Array.isArray(row[k])&&row[k].length===widths[j]&&row[k].every(Number.isFinite)))problems.push('Episode '+id+' has invalid or unexpected motion values')
+    if(previous&&previous.id===id&&frame!==previous.frame+1)problems.push('Episode '+id+' has nonconsecutive frame IDs in one sampled table')
+    if(row.timestamp==null||!Number.isFinite(row.timestamp))missing.push(id)
+    else if(previous&&previous.id===id&&frame===previous.frame+1&&Number.isFinite(previous.time)&&Number.isFinite(fps)&&fps>0&&(row.timestamp<=previous.time||Math.abs((row.timestamp-previous.time)*fps-1)>.1))times.push(id)
+    previous={id,frame,time:row.timestamp}
+   }
+   scope.rows+=num;scope.checkedTables++
+  }catch(err){scope.skipped.push({path:f.rfilename,reason:String(err.message).slice(0,140)})}
+ }
+ scope.episodes=seen.size
+ const coverage=scope.rows+' of '+r.frames+' declared rows; '+scope.checkedTables+' of '+data.length+' tables. Some episodes may be incomplete.'
+ add('unknown','Dataset-wide motion checks unverified',coverage,'Use the local Inspector for full-episode order, duplicates, split overlap and training coverage. Sample selection is deterministic by table path, not statistically representative.')
+ if(scope.rows){
+  const brief=xs=>[...new Set(xs)].slice(0,6).join(' · ')
+  add(problems.length?'review':'ok','Sampled table row integrity',coverage+' '+(problems.length?brief(problems):'No invalid IDs, consecutive-frame gaps or nonfinite motion values detected within checked tables.'),'Inspect the sampled paths and check the entire local export. Table boundaries were not adjudicated.')
+  add(times.length?'review':missing.length||!Number.isFinite(fps)||fps<=0?'unknown':'ok','Sampled adjacent timestamps',times.length?'Irregular adjacent times in episodes '+brief(times):missing.length?'Missing or invalid timestamps in sampled rows.':!Number.isFinite(fps)||fps<=0?'No valid declared frame rate for timestamp comparison.':'No irregular adjacent intervals detected in the sampled tables with valid timestamps.','Check actual video timestamps locally; sample results do not establish synchronization.','/video-boundary/')
+ }
+ return r
+}
 export async function inspect(input,progress){
  const {repo,revision}=parse(input)
  progress('Pinning the public revision…')
@@ -68,7 +128,8 @@ export async function inspect(input,progress){
   return r
  }
  if(data.length>48||r.bytes>32*MiB||n>350000||e>5000||widths.reduce((a,b)=>a+b)*n>16000000){
-  add('unknown','Motion tables exceed browser limits',data.length+' tables · '+n+' declared frames.','Run the local Inspector for frame and timestamp checks. No row, duplicate or coverage results here.')
+  if(sampleTables(data).length)return sampleMotion(r,data,base,widths,fps,progress,add)
+  add('unknown','Motion tables exceed browser limits',data.length+' tables · '+n+' declared frames. No individually eligible table for sampling.','Run the local Inspector for frame and timestamp checks. No row, duplicate or coverage results here.')
   return r
  }
  let budget=32*MiB,count=0

@@ -24,7 +24,7 @@ jobs:
           python-version: '3.12'
       - name: Install Nightbench 0.5.0 and verify the baseline
         run: |
-          python -m pip install 'nightbench-split-check @ https://github.com/H-Brian/nightbench/archive/dc41db9e0f25b6d106eea588969554c49f373b62.zip'
+          python -m pip install 'nightbench @ https://github.com/H-Brian/nightbench/archive/refs/heads/main.zip'
           nightbench inspect --demo --case baseline --require timing duplicates
       - name: Inspect recordings
         run: |

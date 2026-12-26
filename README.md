@@ -13,12 +13,22 @@ Check robot demonstrations before training. Nightbench helps you find missing ca
 
 The browser checks motion data and camera declarations. Use Inspect to test video reads. A clean report cannot establish that a demonstration succeeded or that every image matches its command. [Browser limits](web/diagnose/README.md) · [Other tools](TOOLS.md)
 
+## Try Nightbench in 60 seconds
+
+[Open the saved PushT report](https://rumirobotics.com/diagnose/?example=pusht), read the evidence and suggested next check, then run the diagnostic on your own public dataset. Copy a pinned link to reproduce the check; a large export may return a bounded, explicitly partial motion sample.
+
+## Independent reproduction
+
+On December 21, contributor **gangj277** independently reproduced Nightbench’s dropped-frame case through LeRobotDataset and PyTorch DataLoader. A window for the first synthetic episode received the next episode’s first image without padding. [Independent reproduction on LeRobot PR #4989](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7902006929) · [Our follow-up and limitations](FIELD_NOTES.md). This supports the specific synthetic failure mode; it does not establish prevalence or an upstream fix.
+
+We also opened a [public dataset discussion](https://huggingface.co/datasets/arash2060/so101-generalist-pretrain-v1/discussions/2) about recording checks. It is an outreach thread, not independent validation.
+
 ## Try a recording failure
 
 Use Python 3.10+ in a virtual environment. The example creates temporary local data. It does not download a robot dataset.
 
 ```sh
-python -m pip install 'nightbench-split-check @ https://github.com/H-Brian/nightbench/archive/dc41db9e0f25b6d106eea588969554c49f373b62.zip'
+python -m pip install 'nightbench @ https://github.com/H-Brian/nightbench/archive/refs/heads/main.zip'
 nightbench inspect --demo --case short-video
 ```
 
@@ -74,4 +84,4 @@ Rumi Robotics publishes its [research agenda and emerging technology experiments
 
 Contact Rumi Robotics at [hbrian@rumirobotics.com](mailto:hbrian@rumirobotics.com) or [share one public example](https://github.com/H-Brian/nightbench/issues/new). Include what you expected, what happened, the exact dataset or model revision and the decision it affects. Omit private recordings, credentials and personal file paths.
 
-[Contributing](TOOLS.md#contributing) · [MIT license](LICENSE)
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Citation](CITATION.cff) · [MIT license](LICENSE)

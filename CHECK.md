@@ -4,10 +4,10 @@ Try four tiny LeRobot v3 examples, then require the checks that matter for your 
 
 ## Install
 
-Use Python 3.10 or newer in an active virtual environment. This command installs Nightbench 0.5.0 from a pinned GitHub source archive. Git is optional.
+Use Python 3.10 or newer in an active virtual environment. This command installs the current main branch from GitHub. For reproducible CI, replace refs/heads/main.zip with a verified commit SHA followed by .zip. Git is optional.
 
 ```sh
-python -m pip install 'nightbench-split-check @ https://github.com/H-Brian/nightbench/archive/dc41db9e0f25b6d106eea588969554c49f373b62.zip'
+python -m pip install 'nightbench @ https://github.com/H-Brian/nightbench/archive/refs/heads/main.zip'
 nightbench inspect --demo --case baseline
 ```
 

@@ -11,7 +11,7 @@
 Use a Python 3.10+ virtual environment. From an existing checkout you can install with `python -m pip install '.[video]'`. Otherwise run the first line below. The second line uses temporary synthetic data and has no camera files.
 
 ```sh
-python -m pip install 'nightbench-split-check[video] @ https://github.com/H-Brian/nightbench/archive/dc41db9e0f25b6d106eea588969554c49f373b62.zip'
+python -m pip install 'nightbench[video] @ https://github.com/H-Brian/nightbench/archive/refs/heads/main.zip'
 nightbench inspect --demo
 ```
 

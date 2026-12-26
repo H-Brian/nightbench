@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Nightbench in research, please cite the software version and exact input revision."
+title: Nightbench
+type: software
+authors:
+  - name: Rumi Robotics
+version: 0.6.0
+date-released: 2026-12-26
+repository-code: https://github.com/H-Brian/nightbench
+url: https://rumirobotics.com/diagnose/
+license: MIT

@@ -15,6 +15,11 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
-      - run: python -m pip install .
+      - run: python -m pip install ".[video,processor,hub]"
       - run: python -m unittest discover -s tests -v
       - run: nightbench demo
+      - run: nightbench --version
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node --test web/diagnose/test.mjs
