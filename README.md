@@ -13,18 +13,29 @@ Check robot demonstrations before training. Nightbench helps you find missing ca
 
 The browser checks motion data and camera declarations. Use Inspect to test video reads. A clean report cannot establish that a demonstration succeeded or that every image matches its command. [Browser limits](web/diagnose/README.md) · [Other tools](TOOLS.md)
 
-## Run Nightbench Inspect
+## Try a recording failure
 
-Use Python 3.10 or newer and Git. The demo creates a temporary example with known problems. Replace `./my-dataset` with the local LeRobot v3 folder that contains `meta/info.json`.
+Use Python 3.10+ in a virtual environment. The example creates temporary local data. It does not download a robot dataset.
 
 ```sh
-python -m pip install 'nightbench-split-check[video] @ git+https://github.com/H-Brian/nightbench.git@main'
-nightbench inspect --demo
-nightbench inspect ./my-dataset --video
+python -m pip install 'nightbench-split-check @ https://github.com/H-Brian/nightbench/archive/dc41db9e0f25b6d106eea588969554c49f373b62.zip'
+nightbench inspect --demo --case short-video
 ```
 
+The first episode has 40 commands and a video span of just 39 frames. Inspect flags the boundary and explains why the train/test split is uncertain. Try `--case baseline` for comparison or omit `--case` to see all three problems together.
+
+## Run on your recordings
+
+Use the local LeRobot v3 folder containing `meta/info.json`. This command saves the report and returns a nonzero status if timing or duplicate detection cannot clear.
+
+```sh
+nightbench inspect ./my-dataset --format json --require timing duplicates > review.json
+```
+
+[All four examples and exit codes](CHECK.md) · [GitHub Actions template](examples/nightbench.yml) · [Install video support](INSPECT.md) · [Changes](CHANGELOG.md)
+
 <details>
-<summary>See the first ten lines of the synthetic Inspect demo</summary>
+<summary>See the first ten lines of the combined Inspect demo</summary>
 
 ```text
 Nightbench Inspect  |  2 episodes  ·  80 rows  ·  Synthetic demo

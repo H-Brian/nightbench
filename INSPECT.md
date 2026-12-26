@@ -4,6 +4,8 @@
 
 [Try the numbered pictures](https://rumirobotics.com/inspect/) · [See the three-tool comparison](experiments/inspect_comparison/) · [More Nightbench tools](TOOLS.md)
 
+[Try one problem at a time, require check coverage or set up GitHub Actions](CHECK.md)
+
 ## Run the check
 
 Use a Python 3.10+ environment with Git. From an existing checkout you can install with `python -m pip install '.[video]'`. Otherwise run the first line below. The second line uses temporary synthetic data and has no camera files.

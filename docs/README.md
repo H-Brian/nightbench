@@ -2,6 +2,7 @@
 
 ## Check recordings
 
+- [Install, try failure examples and set up CI](../CHECK.md)
 - [Inspect local LeRobot datasets](../INSPECT.md)
 - [Browser diagnostic coverage and limits](../web/diagnose/README.md)
 - [Compare training mixtures](../MIX.md)
