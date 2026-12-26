@@ -9,6 +9,8 @@ import duckdb
 
 from .checks import check, propose, scan
 from .demo import demo
+from .inspect_demo import CASES
+from .inspector import TITLES
 
 
 def main(argv=None):
@@ -57,6 +59,18 @@ def main(argv=None):
         nargs="+",
         metavar="CAMERA",
         help="Limit --verify-reads to named video views (default all)",
+    )
+    inspection.add_argument(
+        "--case", choices=CASES, help="Select a synthetic fixture with --demo"
+    )
+    inspection.add_argument(
+        "--require",
+        action="extend",
+        nargs="+",
+        choices=list(TITLES),
+        metavar="CHECK",
+        help="Exit nonzero unless each named check is clear. Put the dataset first. "
+        "Choices: " + ", ".join(TITLES),
     )
     inspection.add_argument("--format", choices=["text", "json"], default="text")
     inspection.add_argument(
@@ -154,6 +168,8 @@ def main(argv=None):
         if args.command == "inspect":
             from .inspector import inspect_dataset, describe
 
+            if args.case and not args.demo:
+                cli.error("--case requires --demo")
             if (args.views or args.sample is not None) and not args.video:
                 cli.error("--views and --sample require --video")
             if args.read_cameras and not args.verify_reads:
@@ -169,7 +185,7 @@ def main(argv=None):
                     cli.error("--demo uses its own split and has no video or model")
                 from .inspect_demo import synthetic
 
-                report = synthetic()
+                report = synthetic(args.case or "combined")
             else:
                 report = inspect_dataset(
                     args.root,
@@ -179,14 +195,30 @@ def main(argv=None):
                     views=args.views,
                     sample=3 if args.sample is None else args.sample,
                 )
+            unmet = {}
+            if args.require:
+                required = list(dict.fromkeys(args.require))
+                statuses = {r["id"]: r["status"] for r in report["checks"]}
+                unmet = {
+                    k: statuses.get(k, "absent")
+                    for k in required
+                    if statuses.get(k) != "clear"
+                }
+                report["coverage"] = {"required": required, "unmet": unmet}
             print(
                 describe(report)
                 if args.format == "text"
                 else json.dumps(report, indent=2, allow_nan=False)
             )
+            if unmet and args.format == "text":
+                print("Required checks without a clear result: " + ", ".join(
+                    f"{key} ({value})" for key, value in unmet.items()
+                ))
             counts = report["counts"]
             if counts["error"]:
                 return 2
+            if unmet:
+                return 1
             requested = {"repeated_frames"} if args.video else set()
             if args.verify_reads:
                 requested.add("camera_reads")
