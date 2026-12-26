@@ -8,10 +8,10 @@
 
 ## Run the check
 
-Use a Python 3.10+ environment with Git. From an existing checkout you can install with `python -m pip install '.[video]'`. Otherwise run the first line below. The second line uses temporary synthetic data and has no camera files.
+Use a Python 3.10+ virtual environment. From an existing checkout you can install with `python -m pip install '.[video]'`. Otherwise run the first line below. The second line uses temporary synthetic data and has no camera files.
 
 ```sh
-python -m pip install 'nightbench-split-check[video] @ git+https://github.com/H-Brian/nightbench.git@main'
+python -m pip install 'nightbench-split-check[video] @ https://github.com/H-Brian/nightbench/archive/dc41db9e0f25b6d106eea588969554c49f373b62.zip'
 nightbench inspect --demo
 ```
 
@@ -99,7 +99,7 @@ The JSON report includes one row per check. For example, `repeated_frames.detail
 - With `--video`, PyAV decodes up to three evenly spaced episodes by default. Set `--sample` from 1 to 32. The standard v3 MP4 layout, a common frame rate, timed frames and spans of 2–3,600 frames are required. Scanning numeric rows still covers the whole local dataset. Runtime depends on its size and video resolution.
 - Up to eight camera tracks are sampled. Use `--views WRIST FIXED` to select just two, by full key or without the `observation.images.` prefix. Without it, the motion comparison needs one unambiguous wrist name and one fixed name. It compares changes on a 16 × 12 pixel grid with 3, 5 and 9 pictures per view. It needs at least 10 frames per clip. It never changes camera labels.
 - `--model` reads local configuration only. It supports a single saved rename map in `policy_preprocessor.json`. Multiple maps need manual review. The check cannot see training-time overrides.
-- A completed report exits **0** by default, including when it shows warnings. With `--fail-on-review`, exit **1** means review or uncertainty, or that the requested repeat check with `--video` or camera comparison with `--views` was skipped. Errors exit **2**. Other skipped checks do not fail the run. For automation, also require coverage of the specific check IDs you need in `checks` in the JSON report. Pin a Git revision for repeatable builds.
+- A completed report exits **0** by default, including when it shows warnings. With `--fail-on-review`, exit **1** means review or uncertainty, or that the requested repeat check with `--video` or camera comparison with `--views` was skipped. Errors exit **2**. Other skipped checks are optional by default. Add `--require timing duplicates` to exit **1** unless both checks clear. In JSON, `coverage.unmet` lists required checks that failed to clear, including absent ones. See [the CI guide](CHECK.md) for selecting checks and interpreting the result.
 
 ## Why a warning needs a person
 
