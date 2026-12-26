@@ -72,6 +72,14 @@ CLEAR     Shared video intervals  ·  No shared intervals in the same camera fil
 
 ## Current priorities
 
+Nightbench currently ships [browser dataset diagnostics](https://rumirobotics.com/diagnose/) and local [Inspect](INSPECT.md). The lab is investigating additional capabilities; these are not supported automated products:
+
+| Capability | Status |
+|---|---|
+| Recording integrity and motion checks | Available within documented limits |
+| Demonstration selection and training efficiency | Research-only experiments |
+| Failure diagnosis, adaptive test selection and policy regression testing | Proposed research; no general automated diagnosis or scoring feature |
+
 Make reports easier to act on, verify findings on published recordings and reproduce problems with upstream maintainers. [Toolkit roadmap](RESEARCH.md) · [Field Notes](FIELD_NOTES.md)
 
 **[Explore the cross-simulator evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix)** · Five simulated arms disagreed on 67 of 128 placements. [Inspect each trial](https://rumirobotics.com/research/cross-simulator/#compare) or [run the analysis](https://github.com/H-Brian/rumi-research/tree/main/studies/arm-transfer). This separate study tests how a robot task is scored.

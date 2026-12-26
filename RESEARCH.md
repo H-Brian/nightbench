@@ -8,6 +8,10 @@
 2. Help builders use [Inspect](INSPECT.md) to verify camera reads, timing and statistics locally. Preserve the original files and give specific examples to review.
 3. Collect [voluntary field reports](https://github.com/H-Brian/nightbench/issues/new?template=inspect.md) about missed problems, false alarms and decisions that changed. Share reproducible software issues with upstream maintainers.
 
+## Candidate capabilities (not shipped)
+
+Use existing data viewers and training infrastructure where appropriate. Keep studies of recovery-demonstration utility, test selection and policy regression at Rumi Research. Promote a check only when it beats a simple control, is reproducible and changes a practical builder decision. Any automated recommendation must cite the observed signal, uncertainty and next test rather than assert a cause. No automatic robot stops or destructive data changes.
+
 ## Research at Rumi Robotics
 
 The [lab agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md) covers robot learning, simulation, evaluation and emerging technology. New exploratory experiments belong in [H-Brian/rumi-research](https://github.com/H-Brian/rumi-research). Nightbench adopts a check when builders can reproduce it, understand its limitations and use it to make a decision about their data.
