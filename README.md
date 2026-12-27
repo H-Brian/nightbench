@@ -23,6 +23,8 @@ On December 21, contributor **gangj277** independently reproduced Nightbench’s
 
 We also opened a [public dataset discussion](https://huggingface.co/datasets/arash2060/so101-generalist-pretrain-v1/discussions/2) about recording checks. It is an outreach thread, not independent validation.
 
+**New research · December 27:** [Can AI reject absent robot events?](evidence/gam/README.md) GAM triggered on all 22 absent-event queries in four simulator-footage settings. RGB triggered on two. This is a small research-only test, not a Nightbench feature.
+
 ## Try a recording failure
 
 Use Python 3.10+ in a virtual environment. The example creates temporary local data. It does not download a robot dataset.

@@ -529,5 +529,49 @@
       "terminal_episode_agreements": 47,
       "terminal_episode_disagreements": 3
     }
+  },
+  {
+    "id": "NB-014",
+    "claim": "Can changing GAM sampling and resolution make it reject absent robot events?",
+    "scope": "Twelve authored 8-second MuJoCo fixture videos, 48 paired queries per setting, 26 reference intervals and 22 absent-event queries; four settings; fixed seconds IoU >=0.3.",
+    "evidence_type": "paired model inference on simulated recordings",
+    "verdict": "not supported on this fixture",
+    "observation": "All four GAM configurations triggered on 22/22 absent queries; calibrated RGB triggered on 2/22. GAM matched 8–15 of 26 reference intervals and produced 115–222 extra predicted intervals; RGB matched 24 and produced 16 extras. The authors’ main decoder also triggered on 22/22 absent queries in all settings.",
+    "interpretation": "Do not promote GAM as a robot outcome judge on this evidence. Use lightweight task-specific controls and independently timed negatives. Test fall detection separately.",
+    "caveat": "Twelve engineered clips, one checkpoint, fixed prompts and offline comparison; settings reuse cases. RGB uses calibrated fixture colors and full-rate frames. No independent physical validation, full benchmark replication or general GAM failure claim.",
+    "checked": "2026-12-27",
+    "inputs": [
+      {
+        "id": "gam-code",
+        "ref": "0bac28869306f9cc375c735ee9d4c88fe7ede686",
+        "url": "https://github.com/huzhengyu477/GAM/tree/0bac28869306f9cc375c735ee9d4c88fe7ede686"
+      },
+      {
+        "id": "gam-checkpoint",
+        "ref": "2967c87ab22bcc58cf85ee8d1fd92cd5daed6ef1",
+        "url": "https://huggingface.co/ZhengyuHu/GAM_0.8B_high/tree/2967c87ab22bcc58cf85ee8d1fd92cd5daed6ef1"
+      },
+      {
+        "id": "rumi-gam-fixture",
+        "ref": "d44ffde39a895358dae1e3e6d3c5270c9859e60c",
+        "url": "https://github.com/H-Brian/rumi-research/tree/d44ffde39a895358dae1e3e6d3c5270c9859e60c/studies/gam-robot-timing"
+      }
+    ],
+    "evidence": [
+      "gam/summary.json",
+      "gam/README.md"
+    ],
+    "counts": {
+      "clips": 12,
+      "queries_per_condition": 48,
+      "conditions": 4,
+      "reference_intervals": 26,
+      "absent_queries_per_condition": 22,
+      "gam_absent_alerts_each_condition": 22,
+      "rgb_absent_alerts": 2,
+      "rgb_matched_intervals": 24,
+      "rgb_extra_intervals": 16,
+      "gam_max_matched_intervals": 15
+    }
   }
 ]

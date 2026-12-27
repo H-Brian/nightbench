@@ -2,7 +2,7 @@
 
 Nightbench · 22 December 2026 · Baseline for [Ground Any Moment](https://groundanymoment.github.io/)
 
-GAM inference is pending. The authors listed code and weights as coming by December 26. These are control results only.
+**December 27 update:** GAM inference completed. [NB-014](../../evidence/gam/README.md) and the [full Rumi study](https://github.com/H-Brian/rumi-research/tree/d44ffde39a895358dae1e3e6d3c5270c9859e60c/studies/gam-robot-timing) report the paired follow-up: 22/22 absent-event alerts in every setting; RGB 2/22. Stop this judge experiment under the frozen gate. The December 22 results below are historical controls, not GAM outcomes or independent physical validation.
 
 **Use earlier footage.** In saved [SO-101 bowl scores](../review_timing/) the placement cue was already positive at the first sample of the final four seconds in 40 of 44 recorded successes. Only one turned positive later, three never did, and no recorded failure (23) turned positive. This is a recount of a visual heuristic, not independent event labels. Obtain continuous footage before comparing onset times.
 

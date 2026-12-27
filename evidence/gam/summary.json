@@ -1,0 +1,97 @@
+{
+  "scope": "fixed authored 12 MuJoCo clips, 48 paired queries, 26 reference intervals, 22 absent queries; no physical validation",
+  "source_commit": "0bac28869306f9cc375c735ee9d4c88fe7ede686",
+  "checkpoint_sha256": "850a3c4237220b34223006779b54273a8c385c137d9b617e2f2ce21160823ce5",
+  "source_archive_sha256": "cd46e9b5b4e71a28f7ac87694da97193f07ec36efbe826b6c6f15f4c78228e4a",
+  "rgb": {
+    "queries": 48,
+    "reference_intervals": 26,
+    "tp": 24,
+    "fp": 16,
+    "fn": 2,
+    "precision": 0.6,
+    "recall": 0.9230769230769231,
+    "f1": 0.7272727272727273,
+    "negative_queries": 22,
+    "negative_queries_with_false_prediction": 2,
+    "median_start_error_s": 0.19999999999999996,
+    "median_end_error_s": 0.0
+  },
+  "modes": {
+    "low_dense": {
+      "fixed": {
+        "queries": 48,
+        "reference_intervals": 26,
+        "tp": 11,
+        "fp": 215,
+        "fn": 15,
+        "precision": 0.048672566371681415,
+        "recall": 0.4230769230769231,
+        "f1": 0.0873015873015873,
+        "negative_queries": 22,
+        "negative_queries_with_false_prediction": 22,
+        "median_start_error_s": 0.8500001907348631,
+        "median_end_error_s": 0.6000001907348631
+      },
+      "authors_main_absent_alerts": 22
+    },
+    "native_standard": {
+      "fixed": {
+        "queries": 48,
+        "reference_intervals": 26,
+        "tp": 11,
+        "fp": 136,
+        "fn": 15,
+        "precision": 0.07482993197278912,
+        "recall": 0.4230769230769231,
+        "f1": 0.12716763005780346,
+        "negative_queries": 22,
+        "negative_queries_with_false_prediction": 22,
+        "median_start_error_s": 0.8999999999999999,
+        "median_end_error_s": 0.9500000000000002
+      },
+      "authors_main_absent_alerts": 22
+    },
+    "low_standard": {
+      "fixed": {
+        "queries": 48,
+        "reference_intervals": 26,
+        "tp": 8,
+        "fp": 115,
+        "fn": 18,
+        "precision": 0.06504065040650407,
+        "recall": 0.3076923076923077,
+        "f1": 0.10738255033557047,
+        "negative_queries": 22,
+        "negative_queries_with_false_prediction": 22,
+        "median_start_error_s": 1.7,
+        "median_end_error_s": 0.10000000000000009
+      },
+      "authors_main_absent_alerts": 22
+    },
+    "native_dense": {
+      "fixed": {
+        "queries": 48,
+        "reference_intervals": 26,
+        "tp": 15,
+        "fp": 222,
+        "fn": 11,
+        "precision": 0.06329113924050633,
+        "recall": 0.5769230769230769,
+        "f1": 0.11406844106463879,
+        "negative_queries": 22,
+        "negative_queries_with_false_prediction": 22,
+        "median_start_error_s": 0.3500000000000001,
+        "median_end_error_s": 0.3999999046325682
+      },
+      "authors_main_absent_alerts": 22
+    }
+  },
+  "gate": {
+    "low_dense": false,
+    "native_standard": false,
+    "low_standard": false,
+    "native_dense": false
+  },
+  "research": "https://github.com/H-Brian/rumi-research/tree/d44ffde39a895358dae1e3e6d3c5270c9859e60c/studies/gam-robot-timing"
+}
