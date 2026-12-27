@@ -573,5 +573,39 @@
       "rgb_extra_intervals": 16,
       "gam_max_matched_intervals": 15
     }
+  },
+  {
+    "id": "NB-015",
+    "claim": "Does a causal gripper-relative motion cue reduce false drop alarms while detecting at least 80% of actual fall episodes?",
+    "scope": "24 paired release/retention seeds, 48 episodes each in Godot 4.8 Jolt Physics and GodotPhysics3D backends (96 scored episodes); 120 Hz contact impulse labels and stylized calibrated 20 Hz color projections; four carrier motions and four observation treatments.",
+    "evidence_type": "paired two-physics-backend simulation and pixel-only evaluation",
+    "verdict": "supported on this fixture; research-only",
+    "observation": "Relative motion alerted during 20/24 fall episodes and 0/24 negatives in each backend. Causal speed alerted on 24/24 and 12/24 negatives in each; acceleration 24/24 and 7/24 (Jolt) or 5/24 (Godot Physics) negatives. Both preset gates passed. Same four missed release seeds in distractor/marker occlusion treatment; relative matched 14/24 and 17/28 intervals at IoU 0.3, fewer than acceleration (24/24 and 24/28).",
+    "interpretation": "Advance only to a new missing-marker and object-identity test with explicit UNKNOWN and independently timed footage. Do not use these results as a stop or safety judge.",
+    "caveat": "Same seeds across engines, 24 paired cases per backend; no independent replication or physical trial. Retractable support jaws, not a friction-only SO-101 hand. Stylized marker-dependent rendering; timing errors persist, including positive-episode alerts outside reference intervals (11/24 and 9/24). Zero observed negative alerts is not a guaranteed zero rate.",
+    "checked": "2026-12-27",
+    "inputs": [
+      {
+        "id": "rumi-relative-motion",
+        "ref": "68edf7e64d1293973b4dcc0bf2c089b8c4d79201",
+        "url": "https://github.com/H-Brian/rumi-research/tree/68edf7e64d1293973b4dcc0bf2c089b8c4d79201/studies/gripper-drop-timing"
+      }
+    ],
+    "evidence": [
+      "gripper-drop/summary.json",
+      "gripper-drop/README.md"
+    ],
+    "counts": {
+      "engines": 2,
+      "episodes_per_engine": 48,
+      "positive_episodes_per_engine": 24,
+      "negative_episodes_per_engine": 24,
+      "relative_in_flight_hits_each_engine": 20,
+      "relative_negative_alerts_each_engine": 0,
+      "speed_negative_alerts_each_engine": 12,
+      "accel_jolt_negative_alerts": 7,
+      "accel_godot_negative_alerts": 5,
+      "relative_missed_same_release_seeds": 4
+    }
   }
 ]

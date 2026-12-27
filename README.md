@@ -25,6 +25,8 @@ We also opened a [public dataset discussion](https://huggingface.co/datasets/ara
 
 **New research · December 27:** [Can AI reject absent robot events?](evidence/gam/README.md) GAM triggered on all 22 absent-event queries in four simulator-footage settings. RGB triggered on two. This is a small research-only test, not a Nightbench feature.
 
+**[Fall-detection follow-up (NB-015)](evidence/gripper-drop/README.md):** relative motion caught 20/24 independently labeled simulated fall episodes and alerted on 0/24 negatives in each of two paired Godot physics backends. Marker occlusion and distractors still caused misses. Research only.
+
 ## Try a recording failure
 
 Use Python 3.10+ in a virtual environment. The example creates temporary local data. It does not download a robot dataset.
