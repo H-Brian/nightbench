@@ -25,7 +25,7 @@ We also opened a [public dataset discussion](https://huggingface.co/datasets/ara
 
 **New research · December 27:** [Can AI reject absent robot events?](evidence/gam/README.md) GAM triggered on all 22 absent-event queries in four simulator-footage settings. RGB triggered on two. This is a small research-only test, not a Nightbench feature.
 
-**[Fall-detection follow-up (NB-015)](evidence/gripper-drop/README.md):** relative motion caught 20/24 independently labeled simulated fall episodes and alerted on 0/24 negatives in each of two paired Godot physics backends. Marker occlusion and distractors still caused misses. Research only.
+**[Two gripper markers (NB-016)](evidence/two-gripper-markers/README.md)** recovered the four simulated falls missed in [NB-015](evidence/gripper-drop/README.md). In fresh trials with one marker briefly hidden and a small distractor, a backup raised detections from 0/32 to 32/32 per physics backend. With two similar objects all 64 outcomes were unknown. This research is separate from the diagnostic.
 
 ## Try a recording failure
 

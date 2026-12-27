@@ -55,6 +55,7 @@ The [Stanford Can Paired check](sources/README.md#paired-can-attempts) uses a da
 | [NB-013 · Release quality](completion/README.md) | Three Exylos episodes with positive terminal flags have negative episode annotations and a drop-from-height annotation. | Specify both terminal placement and intended release quality. |
 | [NB-014 · Absent robot events](gam/README.md) | GAM triggered on all 22 absent-event queries in four configurations; RGB triggered on two. | Test negative controls and retain simpler review cues. |
 | [NB-015 · Relative drop motion](gripper-drop/README.md) | Relative motion alerted during 20/24 falls and 0/24 negatives in each of two physics backends; four shared occlusion/distractor misses. | Advance to missing-observation controls, not automated stop. |
+| [NB-016 · Two gripper markers](two-gripper-markers/README.md) | With one marker briefly hidden and a small distractor, a backup raised detections from 0/32 to 32/32 per backend. With similar objects, all 64 outcomes were unknown. | Count unknowns and check timing on recorded footage. |
 
 [Full exploratory study](https://github.com/H-Brian/rumi-research/tree/809bc8b5d75a43cfa059f644bb23d70e80d2a0ff/studies/completion-audit) includes an engineered release test and a negative near-copy comparison. It does not establish safe real-world stopping.
 

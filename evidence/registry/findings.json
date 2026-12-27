@@ -607,5 +607,41 @@
       "accel_godot_negative_alerts": 5,
       "relative_missed_same_release_seeds": 4
     }
+  },
+  {
+    "id": "NB-016",
+    "claim": "Can a backup gripper marker recover fall detections when the first marker is briefly hidden?",
+    "scope": "32 fresh release and retention pairs per Godot 4.8 backend (Jolt and GodotPhysics3D), each shown under eight conditions. Separate replay of 48 earlier episodes per backend.",
+    "evidence_type": "Paired simulation with 120 Hz contact and motion references and 20 Hz color projections",
+    "verdict": "Supported under single-marker cover in simulation only",
+    "observation": "With a brief cover and a small distractor, one marker caught 0/32 falls and two caught 32/32 per backend. Both raised 0/32 false alarms on retained loads. With a clear view both caught 32/32. A similar orange object caused 31/32 false alarms without the object check. With it, all 64 outcomes were unknown, missing every fall.",
+    "interpretation": "Distinguish unknown from no fall detected. Test independently timed recordings before considering a review tool. No automatic stopping.",
+    "caveat": "The cover interrupted every sampled in-flight window for the first marker. The backends shared seeds and stylized views. Alerts extended to or beyond the reference end on 13/32 Jolt and 5/32 GodotPhysics3D falls. No physical trials or external replication.",
+    "checked": "2026-12-27",
+    "inputs": [
+      {
+        "id": "rumi-two-gripper-markers",
+        "ref": "953d44dac7c69fb1207bc27b8c66e2be2acc7f26",
+        "url": "https://github.com/H-Brian/rumi-research/tree/953d44dac7c69fb1207bc27b8c66e2be2acc7f26/studies/two-gripper-markers"
+      }
+    ],
+    "evidence": [
+      "two-gripper-markers/summary.json",
+      "two-gripper-markers/README.md"
+    ],
+    "counts": {
+      "engines": 2,
+      "fresh_pairs_per_engine": 32,
+      "fresh_views_per_episode": 8,
+      "combined_one_marker_hits_per_engine": 0,
+      "combined_two_marker_hits_per_engine": 32,
+      "combined_two_marker_negative_alerts_per_engine": 0,
+      "combined_two_marker_median_delay_ms_per_engine": 75,
+      "combined_two_marker_outside_jolt": 13,
+      "combined_two_marker_outside_godot": 5,
+      "ambiguous_unguarded_negative_alerts_per_engine": 31,
+      "ambiguous_guarded_unknown_per_engine": 64,
+      "prior_misses_recovered_per_engine": 4
+    }
   }
 ]
