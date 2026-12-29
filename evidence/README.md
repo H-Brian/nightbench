@@ -59,6 +59,10 @@ The [Stanford Can Paired check](sources/README.md#paired-can-attempts) uses a da
 
 [Full exploratory study](https://github.com/H-Brian/rumi-research/tree/809bc8b5d75a43cfa059f644bb23d70e80d2a0ff/studies/completion-audit) includes an engineered release test and a negative near-copy comparison. It does not establish safe real-world stopping.
 
+## How should the arm support a load?
+
+[NB-017 · B601 controller](b601-controller/README.md) compares two ways to compensate for weight in simulation. Increasing support late in the move reduced sideways drift on 36/36 lifts and 23/36 lowerings. With a 20% weight underestimate, lowering missed the planned improvement. Keep full compensation as the default and check lifts separately on another arm model.
+
 ## Check the records
 
 Run these commands inside `evidence`. The first four work offline using Python 3.11 or newer and the standard library.

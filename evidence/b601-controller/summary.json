@@ -1,0 +1,97 @@
+{
+  "source_commit": "5365150dc86fc6199920b98601ada54d16d15625",
+  "study": "https://github.com/H-Brian/rumi-research/tree/5365150dc86fc6199920b98601ada54d16d15625/studies/b601-controller",
+  "checked": "2026-12-29",
+  "simulation_only": true,
+  "inputs_sha256": {
+    "weights.csv": "e7a983d5bcd0affdba179d7608ad33c97c87600c452af30e58e7a50d3b1924d2",
+    "test.csv": "45d67286e82b11a54d0e68b728804a30aa63d69913a33f105e0f5f9a899e8405"
+  },
+  "square_test": {
+    "source": "test.csv",
+    "runs": 96,
+    "cases_per_mode_per_tolerance": 16,
+    "completions_by_tolerance_mm": {
+      "1": {
+        "dls": 16,
+        "ppo": 16,
+        "zero": 9
+      },
+      "2": {
+        "dls": 16,
+        "ppo": 16,
+        "zero": 12
+      }
+    }
+  },
+  "vertical_test": {
+    "source": "weights.csv",
+    "runs": 144,
+    "pairs": 72,
+    "correction": "dls",
+    "control": "full",
+    "alternative": "earlier",
+    "loads_g": [
+      50,
+      100,
+      150
+    ],
+    "hold_2mm_1deg_passes_per_method": 72,
+    "hold_1mm_1deg_passes_per_method": 64,
+    "metric": "95th percentile of sideways drift over the middle 80% of travel. Positive reduction favors the schedule. Change in mm is scheduled minus full.",
+    "results": [
+      {
+        "estimate_error_pct": -20,
+        "direction": "up",
+        "pairs": 12,
+        "less_drift": 12,
+        "median_paired_reduction_pct": 23.3,
+        "median_paired_change_mm": -0.1056
+      },
+      {
+        "estimate_error_pct": -20,
+        "direction": "down",
+        "pairs": 12,
+        "less_drift": 5,
+        "median_paired_reduction_pct": -1.4,
+        "median_paired_change_mm": 0.0083
+      },
+      {
+        "estimate_error_pct": 0,
+        "direction": "up",
+        "pairs": 12,
+        "less_drift": 12,
+        "median_paired_reduction_pct": 30.4,
+        "median_paired_change_mm": -0.1512
+      },
+      {
+        "estimate_error_pct": 0,
+        "direction": "down",
+        "pairs": 12,
+        "less_drift": 8,
+        "median_paired_reduction_pct": 27.3,
+        "median_paired_change_mm": -0.121
+      },
+      {
+        "estimate_error_pct": 20,
+        "direction": "up",
+        "pairs": 12,
+        "less_drift": 12,
+        "median_paired_reduction_pct": 33.7,
+        "median_paired_change_mm": -0.1951
+      },
+      {
+        "estimate_error_pct": 20,
+        "direction": "down",
+        "pairs": 12,
+        "less_drift": 10,
+        "median_paired_reduction_pct": 41.7,
+        "median_paired_change_mm": -0.2323
+      }
+    ],
+    "required_median_reduction_pct_per_group": 20,
+    "passed_all_groups": false,
+    "max_added_peak_drift_after_90pct_mm": 0.01847,
+    "extra_peak_drift_over_0_1mm_in_last_30pct": 3
+  }
+}

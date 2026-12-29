@@ -643,5 +643,45 @@
       "ambiguous_guarded_unknown_per_engine": 64,
       "prior_misses_recovered_per_engine": 4
     }
+  },
+  {
+    "id": "NB-017",
+    "claim": "Does increasing gravity compensation late in a move cut median sideways drift by at least 20% for both lifting and lowering at each tested weight estimate?",
+    "scope": "Simulated B601-RS with a rigid 50, 100 or 150 g load. Two classical controllers shared a weight estimate 20% low, correct or 20% high on 72 matched vertical paths. A separate 96-run square test compared classical, learned and disabled correction.",
+    "evidence_type": "Paired MuJoCo simulation and recount of saved trial tables",
+    "verdict": "Missed the target when lowering with an underestimated weight",
+    "observation": "Increasing from half to full compensation over 70–90% of commanded travel reduced drift in 36/36 lifts and 23/36 lowerings. With weight 20% low, median drift fell 23.3% lifting and rose 1.4% lowering. All 144 runs held within 2 mm and 1° for three seconds. In the separate square test DLS and PPO each completed 16/16 at both corner tolerances.",
+    "interpretation": "Keep full compensation as the simulation default. Test lifting alone on a different arm model before reconsidering.",
+    "caveat": "Deterministic paths shared a model family with the controller. No grasp, hardware trial or external replication. Square completion does not establish accuracy between corners.",
+    "checked": "2026-12-29",
+    "inputs": [
+      {
+        "id": "rumi-b601-controller",
+        "ref": "5365150dc86fc6199920b98601ada54d16d15625",
+        "url": "https://github.com/H-Brian/rumi-research/tree/5365150dc86fc6199920b98601ada54d16d15625/studies/b601-controller"
+      }
+    ],
+    "evidence": [
+      "b601-controller/summary.json",
+      "b601-controller/README.md"
+    ],
+    "counts": {
+      "vertical_runs": 144,
+      "vertical_pairs": 72,
+      "lift_pairs": 36,
+      "lift_pairs_less_drift": 36,
+      "lowering_pairs": 36,
+      "lowering_pairs_less_drift": 23,
+      "hold_2mm_1deg_passes_per_method": 72,
+      "hold_1mm_1deg_passes_per_method": 64,
+      "square_runs": 96,
+      "square_cases_per_mode_per_tolerance": 16,
+      "square_dls_1mm_completed": 16,
+      "square_ppo_1mm_completed": 16,
+      "square_zero_1mm_completed": 9,
+      "square_dls_2mm_completed": 16,
+      "square_ppo_2mm_completed": 16,
+      "square_zero_2mm_completed": 12
+    }
   }
 ]
