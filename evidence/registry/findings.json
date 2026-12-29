@@ -683,5 +683,42 @@
       "square_ppo_2mm_completed": 16,
       "square_zero_2mm_completed": 12
     }
+  },
+  {
+    "id": "NB-018",
+    "claim": "Can two visible height marks prevent jams after a camera tilts without losing useful pushes?",
+    "scope": "A 32 mm slot, 320 × 180 simulated camera tilted up 0.5°, 165 placements excluding 15 exact fits. Separate push tests on 201 simulated hand placements.",
+    "evidence_type": "Synthetic RGB decisions with matched MuJoCo and Bullet pushes at two time steps",
+    "verdict": "Avoided jams but skipped six usable parts",
+    "observation": "A fixed line allowed 44 jams and 105 useful pushes. The marks allowed zero jams and 99 useful pushes. Of those 99, 39 had less than 2 mm of clearance. All 15 exact fits passed only in Bullet. At a taller opening only 32 of 107 original task successes finished the push across all four settings.",
+    "interpretation": "Use visible marks as a screening test. Check the actual clearance and score settling separately from crossing.",
+    "caveat": "Synthetic views of a staged orange part. Only the downstream push was repeated in Bullet. Two control conditions failed. No physical validation.",
+    "checked": "2026-12-29",
+    "inputs": [
+      {
+        "id": "rumi-camera-clearance",
+        "ref": "17916ea9cc59acabd90e84b2cc58e189b606bc84",
+        "url": "https://github.com/H-Brian/rumi-research/tree/17916ea9cc59acabd90e84b2cc58e189b606bc84/studies/camera-clearance"
+      }
+    ],
+    "evidence": [
+      "camera-clearance/summary.json",
+      "camera-clearance/README.md"
+    ],
+    "counts": {
+      "staged_placements": 201,
+      "original_task_successes": 107,
+      "original_pass_low_both_steps_both_engines": 3,
+      "original_pass_tall_both_steps_both_engines": 32,
+      "grid_placements": 180,
+      "exact_fits": 15,
+      "nonexact_placements": 165,
+      "useful_nonexact_pushes": 105,
+      "up_320_fixed_jams": 44,
+      "up_320_markers_jams": 0,
+      "up_320_markers_successes": 99,
+      "up_320_markers_skipped_useful": 6,
+      "up_320_markers_under_2mm": 39
+    }
   }
 ]

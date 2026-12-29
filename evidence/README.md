@@ -63,6 +63,10 @@ The [Stanford Can Paired check](sources/README.md#paired-can-attempts) uses a da
 
 [NB-017 · B601 controller](b601-controller/README.md) compares two ways to compensate for weight in simulation. Increasing support late in the move reduced sideways drift on 36/36 lifts and 23/36 lowerings. With a 20% weight underestimate, lowering missed the planned improvement. Keep full compensation as the default and check lifts separately on another arm model.
 
+## Can a side camera prevent a jam?
+
+[NB-018 · Camera clearance](camera-clearance/README.md) compares two visible marks with a fixed line. When a simulated camera tilted up half a degree, the marks avoided 44 jams but skipped six useful pushes. A separate check found that MuJoCo and Bullet disagreed on all 15 exact fits.
+
 ## Check the records
 
 Run these commands inside `evidence`. The first four work offline using Python 3.11 or newer and the standard library.
