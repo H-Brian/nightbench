@@ -18,6 +18,10 @@ The [lab agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md) c
 
 ### New priority · Verifying robot code written by AI
 
+**December 30 · [Rumi Judge research plan](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md#rumi-judge)**
+
+Nightbench checks whether a recording preserves the evidence needed to judge an attempt. Look for a clear view of the object after release, a long enough view to see it settle and timestamps that match the action. If the recording cannot establish where the object ended up, mark the outcome uncertain. Rumi Judge studies these calls against independent measurements in simulation, with bench tests planned. [Try the three placement examples](https://rumirobotics.com/primer/#did-it-work).
+
 **December 29 · [Coffee lid study](https://github.com/H-Brian/rumi-research/tree/b1c3733edce4816aba58ffe8854e4bb39cec0e8b/studies/coffee-lid)**
 
 A one-second wait and a six-second withdrawal produced the same tilt decisions on 11 simulated layouts. Neither lid check could establish whether a pod was inside. Preserve images after release and before closure. Keep the outcome unknown if the pod can move unseen. [Compare the views](https://rumirobotics.com/coffee-lid/)
