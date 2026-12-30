@@ -18,6 +18,10 @@ The [lab agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md) c
 
 ### New priority · Verifying robot code written by AI
 
+**December 29 · [Coffee lid study](https://github.com/H-Brian/rumi-research/tree/b1c3733edce4816aba58ffe8854e4bb39cec0e8b/studies/coffee-lid)**
+
+A one-second wait and a six-second withdrawal produced the same tilt decisions on 11 simulated layouts. Neither lid check could establish whether a pod was inside. Preserve images after release and before closure. Keep the outcome unknown if the pod can move unseen. [Compare the views](https://rumirobotics.com/coffee-lid/)
+
 **December 29 · [Observation age pilot](https://rumirobotics.com/clock-check/)**. In Rumi’s moving-target simulation, 200 ms old observations cut the count of successful placements from 34 to 11 of 50. [Replay the timing control](https://github.com/H-Brian/rumi-research/tree/main/studies/observation-age). The next research question is whether video can distinguish a command to open from the moment the object actually leaves the gripper. Record frame times, command times and observation gaps separately. Flag unresolved cases. No new release detector is part of Nightbench yet.
 
 When a program reports success, did the object end up in the right place and stay there? Rumi’s [agentic robotics program](https://rumirobotics.com/research/agentic-robotics/) proposes to compare an AI-written routine, one revision and a hand-written controller on the same unseen starts in MuJoCo. Separate records of lift, position and contact would show whether the cube stayed on the shelf. Cases with insufficient evidence would remain unknown.

@@ -27,6 +27,8 @@ We also opened a [public dataset discussion](https://huggingface.co/datasets/ara
 
 **[Can a camera tell when a part will fit?](evidence/camera-clearance/README.md)** In a simulated 320 × 180 view tilted up half a degree, two reference marks prevented 44 jams at the cost of skipping six useful pushes. [Try the camera and replay both engines](https://rumirobotics.com/research/briefs/camera-clearance/).
 
+**[Can a closed lid fool a robot?](https://rumirobotics.com/coffee-lid/)** In 11 simulated layouts, the points used to check a closed lid were identical with and without a coffee pod. Save a view of the pod before the lid hides it. [Rumi Research code and results](https://github.com/H-Brian/rumi-research/tree/b1c3733edce4816aba58ffe8854e4bb39cec0e8b/studies/coffee-lid)
+
 **[Does a camera frame arrive too late?](https://rumirobotics.com/clock-check/)** Rumi Research tested the effect of old observations on a moving target. The [small CPU example](https://github.com/H-Brian/rumi-research/tree/main/studies/observation-age) is a simulation. Nightbench checks the underlying recordings. It cannot verify an object’s release from a command timestamp alone.
 
 **New research · December 27:** [Can AI reject absent robot events?](evidence/gam/README.md) GAM triggered on all 22 absent-event queries in four simulator-footage settings. RGB triggered on two. This is a small research-only test, not a Nightbench feature.
