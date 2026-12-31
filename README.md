@@ -15,6 +15,8 @@ The browser checks motion data and camera declarations. Use Inspect to test vide
 
 **What should you teach next?** [Compare six practice plans](https://rumirobotics.com/primer/#budget-lab) using the lab’s camera simulation. The [experimental planner](experiments/so101-next/) suggests pickup positions. Check its suggestions against an evenly spaced baseline.
 
+**Choosing a controller?** [Change the mix of two SO-101 jobs](https://rumirobotics.com/primer/#workload-lab) in Rumi’s interactive lesson. See how the preferred model changes with the job and the time spent waiting. The [study](https://github.com/H-Brian/rumi-research/tree/main/studies/so101-workload/) uses published trial scores and illustrative timing.
+
 ## Try Nightbench in 60 seconds
 
 [Open the saved PushT report](https://rumirobotics.com/diagnose/?example=pusht), read the evidence and suggested next check, then run the diagnostic on your own public dataset. Copy a pinned link to reproduce the check; a large export may return a bounded, explicitly partial motion sample.

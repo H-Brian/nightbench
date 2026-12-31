@@ -10,6 +10,12 @@ Nightbench is the first product from [Rumi Robotics](https://rumirobotics.com/),
 2. Help builders use [Inspect](INSPECT.md) to verify camera reads, timing and statistics locally. Preserve the original files and give specific examples to review.
 3. Collect [voluntary field reports](https://github.com/H-Brian/nightbench/issues/new?template=inspect.md) about missed problems, false alarms and decisions that changed. Share reproducible software issues with upstream maintainers.
 
+## How we will measure a useful recommendation
+
+An inspection can uncover a camera error. A practice suggestion can save a demonstration. The larger question is whether either helps a builder meet a stated goal sooner. Track elapsed collection and training time, compute costs, independently verified jobs per hour, interventions per 100 assigned jobs and cost per successful job. Keep evaluation and recovery time on the clock.
+
+Rumi's [replay](https://github.com/H-Brian/rumi-research/tree/main/studies/useful-performance/) chose the same plan as a simple fixed baseline after inspecting four times as many development outcomes. Start with simple controls. Test any new recommendation on fresh starts against the same budget, including the time to investigate. [See the research plan](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md#automated-robot-research) and [try the workload comparison](https://rumirobotics.com/primer/#workload-lab). These are research tools. Inspect checks recordings and does not train or operate a robot.
+
 ## Candidate capabilities (not shipped)
 
 Use existing data viewers and training infrastructure where appropriate. Keep studies of recovery-demonstration utility, test selection and policy regression at Rumi Research. Promote a check only when it beats a simple control, is reproducible and changes a practical builder decision. Any automated recommendation must cite the observed signal, uncertainty and next test rather than assert a cause. No automatic robot stops or destructive data changes.
