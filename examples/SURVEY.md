@@ -8,7 +8,7 @@ The December 18, 2026 screen found **one pair of related simulation releases wit
 | Do two datasets share a complete sequence of joint positions and commands? | 26 datasets, 325 possible pairs | 1 pair involving 2 datasets |
 | Do matches cross Hugging Face account or organization names? | 308 pairs, including 259 with the same frame rate and vector widths | 0 pairs |
 
-Mix read 26,559 episodes and excluded one because a motion stream was constant. It compares whole float32 sequences with the same shape. Sharing a movement does not establish that images, instructions or rewards match. It can be intentional. A shared account name is only a rough indicator of a relationship between releases.
+Mix read 26,559 episodes and excluded one because a motion stream was constant. It compares whole float32 sequences with the same shape. Sharing a movement does not establish that images, instructions, or rewards match. It can be intentional. A shared account name is only a rough indicator of a relationship between releases.
 
 ## What made it into the screen?
 
@@ -28,4 +28,4 @@ After installing Nightbench, run the following from the repository root. Allow a
 python examples/verify_survey.py
 ```
 
-Compare the output with [the saved counts](survey-results.json). The [manifest](survey.json) records search ranks, revisions, exclusions, sizes and SHA-256 digests for the 251 inputs. For example, `so101-070` is result 70 from the SO-101 query. The verifier replays the frozen sample using Nightbench’s video checker and Mix fingerprinting code. It stops on missing or changed inputs. The original search ranking and exclusions recorded before download are fixed in the manifest.
+Compare the output with [the saved counts](survey-results.json). The [manifest](survey.json) records search ranks, revisions, exclusions, sizes, and SHA-256 digests for the 251 inputs. For example, `so101-070` is result 70 from the SO-101 query. The verifier replays the frozen sample using Nightbench’s video checker and Mix fingerprinting code. It stops on missing or changed inputs. The original search ranking and exclusions recorded before download are fixed in the manifest.

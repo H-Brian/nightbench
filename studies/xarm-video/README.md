@@ -14,7 +14,7 @@ Imagine choosing a model to watch a robot arm and tell you whether it finished a
 
 We followed a [public course project](https://github.com/noryve-03/final_project/tree/2949adefe611a7a8d6f64fe6ec56ca36dcd45e05) that combined two LeRobot collections named [Push](https://huggingface.co/datasets/lerobot/xarm_push_medium_replay_image/tree/3a5e05ff2f34d592afbbc25065045fd08e9aca33/data/chunk-000) and [Lift](https://huggingface.co/datasets/lerobot/xarm_lift_medium_replay_image/tree/0b2a77b60b88d5a6e88cdca81fe5fb2c1daa3730/data/chunk-000). In the historical versions we checked, **1,600 entries contained 800 distinct videos**. Each video appeared twice.
 
-The project split the entries into training, validation and test sets. Training teaches the model. Validation helps select which version to keep. Testing is supposed to measure how well that version handles fresh attempts. Splitting by entry number allowed copies of the same video to land in different sets.
+The project split the entries into training, validation, and test sets. Training teaches the model. Validation helps select which version to keep. Testing is supposed to measure how well that version handles fresh attempts. Splitting by entry number allowed copies of the same video to land in different sets.
 
 | Where the second copy went | Test entries |
 |---|---:|
@@ -22,13 +22,13 @@ The project split the entries into training, validation and test sets. Training 
 | Validation | 16 of 160 |
 | Test itself | 12 of 160, forming six pairs |
 
-This is one reconstructed evaluation. The original loader left the dataset versions open. The historical files agree with the saved lengths, rewards and frame order. The results apply to those [specific files](manifest.json).
+This is one reconstructed evaluation. The original loader left the dataset versions open. The historical files agree with the saved lengths, rewards, and frame order. The results apply to those [specific files](manifest.json).
 
 ## What difference did a copy make?
 
 Simply comparing the 132 familiar entries with the remaining 28 could be misleading. One group might contain easier attempts. We wanted to compare **the same video under both conditions**.
 
-We paired recordings of the same length and outcome. For each pair, one training run got the first video and another got the second in the same training slot. Both runs judged both videos. We matched starting weights, example order, validation data and training budget within each model type. We swapped 39 or 40 examples together in each group.
+We paired recordings of the same length and outcome. For each pair, one training run got the first video and another got the second in the same training slot. Both runs judged both videos. We matched starting weights, example order, validation data, and training budget within each model type. We swapped 39 or 40 examples together in each group.
 
 We could pair 798 of 800 videos. Three starting points gave us 2,394 decisions per condition for each model. The two models also summarize each image differently, so the results cannot isolate the effect of frame count alone. The models predicted whether the recorded task score ever reached −0.25. They never steered the arm.
 
@@ -44,7 +44,7 @@ For the final-frame model, familiarity changed 100 wrong calls to right ones and
 
 ## What if we keep recordings together from the start?
 
-We also trained on 640 distinct recordings, used 80 for validation and tested on 80. We rotated the test group ten times so all 800 videos had a turn. Each model received the same training budget as in the combined experiment.
+We also trained on 640 distinct recordings, used 80 for validation, and tested on 80. We rotated the test group ten times so all 800 videos had a turn. Each model received the same training budget as in the combined experiment.
 
 | Evaluation | Final frame | Eight evenly spaced frames |
 |---|---:|---:|
@@ -71,7 +71,7 @@ cd studies/xarm-video
 python compare.py
 ```
 
-With NumPy installed, `python check.py` checks the training assignments and the predictions behind the tables. See the [replication guide](METHODS.md) to rebuild the tables, verify the source data or train the models yourself.
+With NumPy installed, `python check.py` checks the training assignments and the predictions behind the tables. See the [replication guide](METHODS.md) to rebuild the tables, verify the source data, or train the models yourself.
 
 ## Credit and scope
 

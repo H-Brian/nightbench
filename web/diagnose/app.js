@@ -60,7 +60,7 @@ function show(r,saved){
  $('revision').textContent='View source at '+r.revision.slice(0,10)+' ↗'
  $('stats').textContent='Declared · '+fmt(r.count)+' episodes · '+fmt(r.frames)+' frames · '+(r.fps??'?')+' fps · '+r.cameras.length+(r.cameras.length===1?' camera feature':' camera features')
  $('sample-coverage').hidden=!r.sample
- if(r.sample)$('sample-coverage').textContent='Sample scope: '+fmt(r.sample.rows)+' / '+fmt(r.frames)+' declared rows across '+fmt(r.sample.checkedTables)+' / '+fmt(r.tables)+' motion tables. '+fmt(r.sample.episodes)+' episode IDs observed; some episodes may be incomplete. No dataset-wide duplicate, split or training-coverage clearance.'
+ if(r.sample)$('sample-coverage').textContent='Sample scope: '+fmt(r.sample.rows)+' / '+fmt(r.frames)+' declared rows across '+fmt(r.sample.checkedTables)+' / '+fmt(r.tables)+' motion tables. '+fmt(r.sample.episodes)+' episode IDs observed; some episodes may be incomplete. No dataset-wide duplicate, split, or training-coverage clearance.'
  if(!saved)history.replaceState(null,'',shareLink(location.href,r.repo,r.revision))
  $('summary').textContent=Object.entries(labels).map(([k,v])=>v+' '+r.findings.filter(f=>f.status===k).length).join('  /  ')
  $('cards').replaceChildren()

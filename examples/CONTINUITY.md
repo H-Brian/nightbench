@@ -30,13 +30,13 @@ nightbench continuity ./mug
 nightbench continuity ./mug --split split.json
 ```
 
-Supply a LeRobot folder with `meta/info.json` and complete numeric Parquet files in `data/`. Use consistent units, channel order and sampling rates. The [split file](../TOOLS.md#check-a-split) is optional. Each candidate gives a proposed before and after clip, the normalized state distance and the distance to the nearest competing match, if available. A smaller distance indicates a more similar pose. It is not a probability.
+Supply a LeRobot folder with `meta/info.json` and complete numeric Parquet files in `data/`. Use consistent units, channel order, and sampling rates. The [split file](../TOOLS.md#check-a-split) is optional. Each candidate gives a proposed before and after clip, the normalized state distance, and the distance to the nearest competing match, if available. A smaller distance indicates a more similar pose. It is not a probability.
 
 With a split, inspect `crossing_candidates` against video or recording logs. This list contains direct pairs only. The command returns 0 on completion and 2 on input errors. It never proposes a new split or triggers an overlap failure.
 
 ### What the comparison measures
 
-We reassigned episode numbers at random and withheld task names, video references, timestamps, recording IDs and the expected group count from the matcher. Scoring then compared each proposed direction against adjacent clips in the publisher map. A recording counts as intact only if one connected group contains exactly its clips.
+We reassigned episode numbers at random and withheld task names, video references, timestamps, recording IDs, and the expected group count from the matcher. Scoring then compared each proposed direction against adjacent clips in the publisher map. A recording counts as intact only if one connected group contains exactly its clips.
 
 | Mug result | Endpoint baseline | Stricter command |
 |---|---:|---:|

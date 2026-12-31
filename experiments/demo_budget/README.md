@@ -4,7 +4,7 @@
 
 **Keep different moments across demonstrations.** In this simulated push, training on just two randomly chosen frames per demonstration beat training on all 40 in two batches. The first and last frame together performed poorly. Before collecting fewer images, try thinning a copy of your training set and test the resulting policy on fresh starts.
 
-We trained policies to push a cube to within 20 mm of a target in two seconds. Each training set had 128 demonstrations. A frame was a synthetic overhead map with three colored dots for pusher, cube and target. Every policy saw all 40 observations during testing. This measures training selection on a simple state representation. It does not establish that a camera-based arm can discard its live history.
+We trained policies to push a cube to within 20 mm of a target in two seconds. Each training set had 128 demonstrations. A frame was a synthetic overhead map with three colored dots for pusher, cube, and target. Every policy saw all 40 observations during testing. This measures training selection on a simple state representation. It does not establish that a camera-based arm can discard its live history.
 
 ## First comparison
 
@@ -30,7 +30,7 @@ We repeated only the most aggressive reduction with six new fits and 64 new layo
 |256 random|172 (44.8%)|+9.1 points|+2.1 to +16.4|
 |256 staggered|144 (37.5%)|+1.8 points|−5.7 to +9.1|
 
-Random selection turned 73 failures into hits and lost 38 earlier hits. It beat full training in five of six follow-up fits. Its advantage also held at 10 and 30 mm in this batch. Staggering's initial advantage shrank. We did not establish why random thinning helped. These intervals condition on the fitted models. The full-data policy was weak, and other tasks, representations or controllers could behave differently.
+Random selection turned 73 failures into hits and lost 38 earlier hits. It beat full training in five of six follow-up fits. Its advantage also held at 10 and 30 mm in this batch. Staggering's initial advantage shrank. We did not establish why random thinning helped. These intervals condition on the fitted models. The full-data policy was weak, and other tasks, representations, or controllers could behave differently.
 
 **Next check:** repeat with real camera features and a stronger full-data policy. Keep the raw demonstrations until those comparisons justify a change.
 

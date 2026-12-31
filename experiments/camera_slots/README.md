@@ -10,7 +10,7 @@ On 20 separate simulated starts, the arm picked up the cube **7 times with two v
 
 ## What changed in the commands?
 
-Both images were correct throughout. We held the joint readings, words “pick up the cube” and random draw fixed within each start. We compared each intervention against supplying just the two images. The table shows median absolute changes in degrees after applying the simulator’s joint limits. For each start we took the largest difference across the five arm joints, then the median across starts. The gripper hinge is separate.
+Both images were correct throughout. We held the joint readings, words “pick up the cube”, and random draw fixed within each start. We compared each intervention against supplying just the two images. The table shows median absolute changes in degrees after applying the simulator’s joint limits. For each start we took the largest difference across the five arm joints, then the median across starts. The gripper hinge is separate.
 
 | Third input | First arm target | Peak over 50 steps | First gripper target |
 | --- | ---: | ---: | ---: |
@@ -20,7 +20,7 @@ Both images were correct throughout. We held the joint readings, words “pick u
 | Name removed | 0° | 0° | 0° |
 | Unchanged repeat | 0° | 0° | 0° |
 
-The first shoulder difference with a visible black image ranged from 23.0° to 27.4°. These are 12 initial states of one model, one task and one simulator. The 50 predictions per state belong to one plan. Our screen distinguishes numerical changes above 0.00001 radians. That threshold has no safety or physical interpretation.
+The first shoulder difference with a visible black image ranged from 23.0° to 27.4°. These are 12 initial states of one model, one task, and one simulator. The 50 predictions per state belong to one plan. Our screen distinguishes numerical changes above 0.00001 radians. That threshold has no safety or physical interpretation.
 
 ### Is the mask working?
 
@@ -38,7 +38,7 @@ Across **20 matched starts**, the model achieved **7 pickups with the two origin
 | Remaining 16, seeds 205–220 | 5/16 | 0/16 |
 | All planned starts | 7/20 | 0/20 |
 
-A pickup required the gripper to hold the cube at least 30 mm above rest for ten consecutive checks at 50 Hz. Each attempt ran for 600 steps. We counted a qualifying hold even if the arm dropped the cube later. With two views, the arm grasped the cube in 13 attempts, lifted it long enough in seven and still held it up at the final check in five. With black added, the simulator detected no grasps. [See all 20 pairs](evidence/paired.jsonl).
+A pickup required the gripper to hold the cube at least 30 mm above rest for ten consecutive checks at 50 Hz. Each attempt ran for 600 steps. We counted a qualifying hold even if the arm dropped the cube later. With two views, the arm grasped the cube in 13 attempts, lifted it long enough in seven, and still held it up at the final check in five. With black added, the simulator detected no grasps. [See all 20 pairs](evidence/paired.jsonl).
 
 - Both runs started from identical simulator state and pixels. We paired the sampling noise at each replan, every 50 steps. Subsequent images reflect the arm’s own actions.
 - A scripted controller with the cube position held it at all 20 starts. This checks reachability. It had information the model never received.
@@ -48,7 +48,7 @@ A pickup required the gripper to hold the cube at least 30 mm above rest for ten
 
 **Yes for the commands. Pickup success on this model is unknown.** We ran the [aakashv100 SO-101 pick-and-place model](https://huggingface.co/aakashv100/smolvla_so101_pick_place_random/tree/544904b6dcea2dde3fc1a091237c1fd786f30e78) on two moments in each of the publisher’s five [validation recordings](https://huggingface.co/datasets/aakashv100/so101-pick-place-random-trimmed/tree/2163b8ff6999d41556dcfcad28c3954e9f421bf6). This checkpoint comes from a different publisher and training run. Both models share the SmolVLA family.
 
-We kept the top and gripper images, joint readings, requested task and random numbers fixed. Adding a visible black picture changed the predicted arm commands in **10 of 10 windows**. In **9 of 10**, the change exceeded that from drawing fresh random numbers once with the original two images. The exception was episode 39 at frame 174 (0.075 for black, 0.082 for the fresh draw). A single redraw gives a point of comparison, not a bound on ordinary variation.
+We kept the top and gripper images, joint readings, requested task, and random numbers fixed. Adding a visible black picture changed the predicted arm commands in **10 of 10 windows**. In **9 of 10**, the change exceeded that from drawing fresh random numbers once with the original two images. The exception was episode 39 at frame 174 (0.075 for black, 0.082 for the fresh draw). A single redraw gives a point of comparison, not a bound on ordinary variation.
 
 | Input | Change in arm commands | Distance to recorded arm commands | Distance to recorded gripper commands |
 | --- | ---: | ---: | ---: |
@@ -71,7 +71,7 @@ Arm error with black was higher in all ten windows. Gripper error fell once, at 
 | --- | --- |
 | Both documented views work and only a trailing name is unexplained | Start with the publisher’s actual evaluation inputs. Compare predicted commands on saved examples with fixed random draws before changing the recipe. |
 | The third view is real | Keep it. For example, the [bowl model’s card](https://huggingface.co/zero-runtime/smolvla_so101_pick_place_bowl/blob/01696240d9ade44c4cbdf3a6647c520fb3ef3d93/README.md) assigns camera 3 to the side view. We inspected the card only. |
-| An active view is lost, the order is unclear or training used deliberate padding | Stop here. Check the training and evaluation pipeline for that model. This comparison cannot determine a replacement. |
+| An active view is lost, the order is unclear, or training used deliberate padding | Stop here. Check the training and evaluation pipeline for that model. This comparison cannot determine a replacement. |
 
 We are keeping this as a repeatable check inside the experiment. Two releases justify comparing command changes. Only one has matched task outcomes, and other builders report different results. We have no basis for an automatic fix.
 
@@ -88,14 +88,14 @@ We followed the two-view route in the [publisher’s evaluator](https://github.c
 
 ## Repeat the test
 
-For a standard-library check of the saved measurements from this directory, run the two commands below with Python 3.12 and assertions enabled. The tests reject altered controls, masks and unmatched starting states.
+For a standard-library check of the saved measurements from this directory, run the two commands below with Python 3.12 and assertions enabled. The tests reject altered controls, masks, and unmatched starting states.
 
 ```sh
 python -m unittest discover -v
 python recount.py
 ```
 
-For new inference, use a separate Python 3.12 environment with Linux software EGL and Mesa. Install CPU PyTorch 2.8.0 and torchvision 0.23.0 first. The requirements capture the key versions from the working environment. A clean dependency installation has not been validated. The initial download is about 920 MB plus packages. [Model](https://huggingface.co/zwan1003/pickplace_skills_vla_v3_2_ckpt060k/tree/546909c8831512198fb732748a47e9dec11f5222), [normalization reference](https://huggingface.co/datasets/zwan1003/pickplace_skills_v3_2/tree/5b6ee9a080a9f076b45d6a6e7be956941df29178) and processor files are pinned in [sources.json](sources.json). The [simulator adapter](scene.py) uses the publisher’s [MuJoCo task](https://github.com/zwaneiz/so101-vla-pickplace/tree/8df25f827c2141b22a762c4a8ecc33fbbe6a48ca). Review the three digest-checked modules in src before executing them. The simulator needs a writable installation directory for temporary XML.
+For new inference, use a separate Python 3.12 environment with Linux software EGL and Mesa. Install CPU PyTorch 2.8.0 and torchvision 0.23.0 first. The requirements capture the key versions from the working environment. A clean dependency installation has not been validated. The initial download is about 920 MB plus packages. [Model](https://huggingface.co/zwan1003/pickplace_skills_vla_v3_2_ckpt060k/tree/546909c8831512198fb732748a47e9dec11f5222), [normalization reference](https://huggingface.co/datasets/zwan1003/pickplace_skills_v3_2/tree/5b6ee9a080a9f076b45d6a6e7be956941df29178), and processor files are pinned in [sources.json](sources.json). The [simulator adapter](scene.py) uses the publisher’s [MuJoCo task](https://github.com/zwaneiz/so101-vla-pickplace/tree/8df25f827c2141b22a762c4a8ecc33fbbe6a48ca). Review the three digest-checked modules in src before executing them. The simulator needs a writable installation directory for temporary XML.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -113,12 +113,12 @@ python paired.py cache/weights cache/base my_run --limit 20
 python recount.py my_run
 ```
 
-The final paired command resumes from complete rows. Use a fresh directory after any change in settings. Do not merge outputs from different runtimes. Pixel values, numerical residuals and task outcomes can vary with CPU, libraries and rendering. Saved rows are summaries in radians, metres and control steps. No camera frames or weights are included.
+The final paired command resumes from complete rows. Use a fresh directory after any change in settings. Do not merge outputs from different runtimes. Pixel values, numerical residuals, and task outcomes can vary with CPU, libraries, and rendering. Saved rows are summaries in radians, metres, and control steps. No camera frames or weights are included.
 
 
 ### Replaying the second model
 
-Use a separate cache for this model. The extra download is about 1.5 GB. [recorded_sources.json](recorded_sources.json) pins each required file by revision, size and SHA-256. Review the source cards and terms before downloading. These commands run from this directory after installing the same dependencies and setting the same thread counts as above. No simulator is needed for this part.
+Use a separate cache for this model. The extra download is about 1.5 GB. [recorded_sources.json](recorded_sources.json) pins each required file by revision, size, and SHA-256. Review the source cards and terms before downloading. These commands run from this directory after installing the same dependencies and setting the same thread counts as above. No simulator is needed for this part.
 
 ```sh
 python fetch.py cache/recorded cache/base --recorded --download
@@ -127,4 +127,4 @@ python replay.py cache/recorded cache/base my_run/recorded.jsonl
 python -c "from pathlib import Path; from recount import read; from recorded_summary import check_recorded; print(check_recorded(read(Path('my_run/recorded.jsonl'))))"
 ```
 
-[recorded.py](recorded.py) checks frame indices, labels, timestamps and 50-command boundaries. It decodes the two 480 × 640 RGB streams using their own video offsets. A square placeholder ensures that gray scales to zero without a black border. [replay.py](replay.py) runs the model and saves distances only. It requires a new output file. [recorded_summary.py](recorded_summary.py) checks the ten records, including control identities and bounds on paired distances. A recount of saved numbers does not run the model.
+[recorded.py](recorded.py) checks frame indices, labels, timestamps, and 50-command boundaries. It decodes the two 480 × 640 RGB streams using their own video offsets. A square placeholder ensures that gray scales to zero without a black border. [replay.py](replay.py) runs the model and saves distances only. It requires a new output file. [recorded_summary.py](recorded_summary.py) checks the ten records, including control identities and bounds on paired distances. A recount of saved numbers does not run the model.

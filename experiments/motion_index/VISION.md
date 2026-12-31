@@ -36,7 +36,7 @@ No calibrated row above accepted a wrong link with the answer present. The compr
 
 ## Reproduce
 
-Run in experiments/motion_index with Python 3.12, NumPy 2.3.5, PyArrow 25.0.1, ONNX Runtime 1.32.0 and FFmpeg with AV1 decoding. The script checks input digests, downloads missing motion and map files via real.py and writes a local feature cache. The initial decode and inference took about 77 seconds on CPU. We reran scoring on the cached features and reproduced the counts. Do not commit downloaded data, weights or feature caches.
+Run in experiments/motion_index with Python 3.12, NumPy 2.3.5, PyArrow 25.0.1, ONNX Runtime 1.32.0, and FFmpeg with AV1 decoding. The script checks input digests, downloads missing motion and map files via real.py, and writes a local feature cache. The initial decode and inference took about 77 seconds on CPU. We reran scoring on the cached features and reproduced the counts. Do not commit downloaded data, weights, or feature caches.
 
 ```sh
 base=https://huggingface.co/datasets/IgnatiosBekis/so101-cube-into-mug-subtasks/resolve/85a53d6d7f224e083d889e0bd45718c952f95ac1

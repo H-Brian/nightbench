@@ -22,11 +22,11 @@ It reads info.json and episode metadata. It writes nothing. It assumes a constan
 - **short_span** means the recorded duration looks short. Inspect the actual file and time convention.
 - **check_end_convention** means the metadata may give the last frame’s time as the end. An isolated video with 301 pictures at 30 frames per second can have pictures at both 0 and 10 seconds. Multiplying 10 by 30 would undercount it by one.
 
-The checker uses a 0.01-frame tolerance for adjoining intervals. Overlaps, missing or incorrect metadata, variable frame rates, longer gaps, stale pictures and camera synchronization need separate checks. A flagged span cannot tell you where an image was lost. Never automatically delete examples based on these flags.
+The checker uses a 0.01-frame tolerance for adjoining intervals. Overlaps, missing or incorrect metadata, variable frame rates, longer gaps, stale pictures, and camera synchronization need separate checks. A flagged span cannot tell you where an image was lost. Never automatically delete examples based on these flags.
 
 ## What we measured
 
-We created two 40-row synthetic recordings with one camera. Each command label and corresponding picture carried the same number. A used 0–39, B used 100–139. We delayed a video worker after it took the first picture so a real queue timeout would occur. This is an injected stress test. The program submitted frames as fast as possible and assigned 30 Hz timestamps. It did not move hardware, run a simulator, train a model or measure policy success.
+We created two 40-row synthetic recordings with one camera. Each command label and corresponding picture carried the same number. A used 0–39, B used 100–139. We delayed a video worker after it took the first picture so a real queue timeout would occur. This is an injected stress test. The program submitted frames as fast as possible and assigned 30 Hz timestamps. It did not move hardware, run a simulator, train a model, or measure policy success.
 
 | Test | Queue slots | Incorrect images in the affected 40 rows | Last lookup |
 |---|---:|---:|---|
@@ -44,7 +44,7 @@ The [streaming encoder](https://github.com/huggingface/lerobot/blob/v0.7.1/src/l
 
 ## Public metadata check · December 20, 2026
 
-We looked at the first 30 Hugging Face dataset search hits for each of “so101” and “so100” by downloads, then added a second sample sorted by latest modification because only 14 of the original 60 qualified. Of 120 hits, three were gated, 28 had another format, 14 lacked the requested public file, 14 had incomplete coverage in the first metadata shard and one had no video. We screened 60 datasets from 14 publishing accounts, including simulated examples. One account supplied 20 of the 46 recently updated collections. The sample is highly clustered.
+We looked at the first 30 Hugging Face dataset search hits for each of “so101” and “so100” by downloads, then added a second sample sorted by latest modification because only 14 of the original 60 qualified. Of 120 hits, three were gated, 28 had another format, 14 lacked the requested public file, 14 had incomplete coverage in the first metadata shard, and one had no video. We screened 60 datasets from 14 publishing accounts, including simulated examples. One account supplied 20 of the 46 recently updated collections. The sample is highly clustered.
 
 The 60 datasets declared 18,821 episodes. In 57 datasets, 6,681 episodes had an adjacent next segment in the same file for at least one camera. None combined that adjacency with the shortfall that triggered the synthetic result. We did not check the actual pixels at those boundaries or establish how these datasets were recorded.
 
@@ -63,7 +63,7 @@ python -m unittest test_boundary
 python recount.py
 ```
 
-Fresh recording and reading use Python 3.12 on Linux x86-64, a CPU, FFmpeg shared libraries compatible with TorchCodec 0.7.0 and the [0.7.1 PyPI wheel](https://pypi.org/project/lerobot/0.7.1/). Use a fresh environment. The program verifies the selected LeRobot source digests, writes synthetic files into a temporary folder and checks the precise missing IDs. Unexpected extra losses on an overloaded host fail the test. Keep Python assertions enabled.
+Fresh recording and reading use Python 3.12 on Linux x86-64, a CPU, FFmpeg shared libraries compatible with TorchCodec 0.7.0 and the [0.7.1 PyPI wheel](https://pypi.org/project/lerobot/0.7.1/). Use a fresh environment. The program verifies the selected LeRobot source digests, writes synthetic files into a temporary folder, and checks the precise missing IDs. Unexpected extra losses on an overloaded host fail the test. Keep Python assertions enabled.
 
 ```sh
 python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchvision==0.23.0

@@ -11,7 +11,7 @@ We tried two simple predictors on [300 clips from 50 recordings](https://hugging
 
 The location of the frame was worth a closer look. Within 30 frames of either end of a clip, the nearest-neighbor predictor had **18.62% lower error** with siblings across 12,297 rows. On the 22,211 interior rows, its error was **5.28% higher**. Short subtasks like grasping and releasing have no interior rows. This exploratory breakdown mixes task differences and distance to the cut.
 
-These are predictions of logged commands from joint readings. A robot’s success rate, a camera-based policy’s performance and the accuracy of inferred recording groups are separate questions.
+These are predictions of logged commands from joint readings. A robot’s success rate, a camera-based policy’s performance, and the accuracy of inferred recording groups are separate questions.
 
 ## Reproduce
 
@@ -23,5 +23,5 @@ python examples/verify_mug_error.py
 
 1. Start with 50,299 frame rows. Remove 15,000 appended holds, both copies of 250 shared source frames, and 291 remaining rows whose exact joint readings occur in multiple clips. This leaves 34,508 rows across all 300 clips.
 2. Randomly pair the 50 recordings. For each pair, hold out the same subtask from both recordings and rotate through all six subtasks. Train one model per side on 25 recordings, using the same row counts per pair and subtask. Training sizes vary from 12,258 to 12,819 rows per model across rounds. Each retained row is scored once per condition in each repetition.
-3. Standardize the six joint readings using each training set. Predict the difference between the command and the readings at the same frame. The linear fit uses a ridge penalty of 100. The nearest-neighbor fit copies the difference at the closest training state by Euclidean distance. Neither model sees task names, images or source IDs.
+3. Standardize the six joint readings using each training set. Predict the difference between the command and the readings at the same frame. The linear fit uses a ridge penalty of 100. The nearest-neighbor fit copies the difference at the closest training state by Euclidean distance. Neither model sees task names, images, or source IDs.
 4. Average absolute error over the six native command channels and all scored frames. Calculate `100 × (1 − sibling MAE / unseen MAE)` for each seed, then average. The three seeds reuse recordings. The ranges show sensitivity to pairing and do not give confidence intervals. Both the presence of siblings and the other training recordings change between models.

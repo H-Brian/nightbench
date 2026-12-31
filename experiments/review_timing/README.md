@@ -21,7 +21,7 @@ All four methods also use the opening picture to locate both bowls. The two-endp
 
 ## What the study measured
 
-We ran three small image models locally on CPU. They turn pictures into numbers. To predict the outcome we compared each picture with the average for known successes and the average for failures on the same task. Only TinyCLIP can compare pictures with text here. These models did not pilot a robot or learn new weights. We also tried simple checks using pixels, color, position and recording length.
+We ran three small image models locally on CPU. They turn pictures into numbers. To predict the outcome we compared each picture with the average for known successes and the average for failures on the same task. Only TinyCLIP can compare pictures with text here. These models did not pilot a robot or learn new weights. We also tried simple checks using pixels, color, position, and recording length.
 
 The main comparison used **319 scored SO-101 attempts** from three public sources. We also checked direction in 30 physical Koch-arm videos. These are new computations on other people's real-world recordings. Rumi Robotics did no hardware trials or simulation in this study. Known outcomes came from the sources. We measured agreement, not the effect of changing training data on later robot behavior.
 
@@ -39,11 +39,11 @@ We replayed the original 46 success labels for the placement task. To avoid usin
 | DINOv2 Small with labeled photos | 19, 35 | 0 | 5 |
 | Pixels with labeled photos | 4, 31 | 1 | 4 |
 
-A **ranking** orders the review queue. A **threshold** decides which recordings get an alert. The five-clip budget was exploratory. At the fixed decision threshold, the color rule flagged 29, 30 and four genuine successes. Requiring DINOv2 to agree flagged only episode 61, a genuine success. Both errors became disagreements. Sending disagreements for review would be a different workload. TinyCLIP with labeled photos ranked both highly but at its fixed threshold flagged neither. No new label errors are claimed.
+A **ranking** orders the review queue. A **threshold** decides which recordings get an alert. The five-clip budget was exploratory. At the fixed decision threshold, the color rule flagged 29, 30, and four genuine successes. Requiring DINOv2 to agree flagged only episode 61, a genuine success. Both errors became disagreements. Sending disagreements for review would be a different workload. TinyCLIP with labeled photos ranked both highly but at its fixed threshold flagged neither. No new label errors are claimed.
 
 ### 2. A better time to look
 
-The color rule requires a visible blue bowl, a substantially hidden pink bowl, enough blue movement and a finish close to the original pink bowl position. One mistake it can make is to assume that the destination stays put. A moved stack or occlusion can confuse it.
+The color rule requires a visible blue bowl, a substantially hidden pink bowl, enough blue movement, and a finish close to the original pink bowl position. One mistake it can make is to assume that the destination stays put. A moved stack or occlusion can confuse it.
 
 | Frame selection | Successes flagged out of 44 | Failures found out of 23 | Correct out of 67 |
 |---|---:|---:|---:|
@@ -54,7 +54,7 @@ The color rule requires a visible blue bowl, a substantially hidden pink bowl, e
 | Last frame before a marked reset, else last frame | 4 | 23 | 63 |
 | One second before that selected frame | 1 | 23 | 66 |
 
-The first four choices use no reset information to decide. We sampled 21 views at 0.2 second intervals including both ends. Three consecutive positives span 0.4 seconds. Requiring persistence added no benefit here. All ten raw last-frame false alarms occurred among the 11 recordings with marked resets. The window still flagged successful attempts 7, 23 and 57. A temporary placement followed by a fall could fool a short window. An unmarked reset is possible.
+The first four choices use no reset information to decide. We sampled 21 views at 0.2 second intervals including both ends. Three consecutive positives span 0.4 seconds. Requiring persistence added no benefit here. All ten raw last-frame false alarms occurred among the 11 recordings with marked resets. The window still flagged successful attempts 7, 23, and 57. A temporary placement followed by a fall could fool a short window. An unmarked reset is possible.
 
 The final two rows use annotations that a new builder may lack. The control one second earlier was planned before running the local image models. The raw four-second check followed the observation that all four annotated-end errors were on marked clips. All six rules caught the two historical reversals. Excluding both corrected episodes leaves the annotated-end color result at 21 of 21 failures caught and 4 of 44 successes flagged. Removing episode 0 as well leaves 4 of 43 successes flagged. A rule that already helped select two cases for correction cannot serve as independent ground truth for those cases.
 
@@ -71,9 +71,9 @@ Correct decisions out of each column total, using source outcomes. No case in th
 | TinyCLIP, last picture with references | **63** | 40 | 164 |
 | DINOv2 Small, last picture | 57 | **44** | 164 |
 
-**Pens.** In [the wrist-camera data](https://huggingface.co/datasets/TakuyaHiraoka/so101_pick_diverse_objects_rl_round1/tree/1b8ae961e180e288d8e2e043b4026477f613bc85), the first 44 unassisted pen attempts supplied examples and the later 44 supplied tests. The recorded terminal reward is the reference outcome. We excluded five interventions and eight other tasks. Files are an ordering proxy. We cannot confirm independent sessions. Reversing the two halves yielded 44/44 for both final-picture DINOv2 and pixels. An open gripper, a pen on a table and an actual lift might be difficult to distinguish from another angle.
+**Pens.** In [the wrist-camera data](https://huggingface.co/datasets/TakuyaHiraoka/so101_pick_diverse_objects_rl_round1/tree/1b8ae961e180e288d8e2e043b4026477f613bc85), the first 44 unassisted pen attempts supplied examples and the later 44 supplied tests. The recorded terminal reward is the reference outcome. We excluded five interventions and eight other tasks. Files are an ordering proxy. We cannot confirm independent sessions. Reversing the two halves yielded 44/44 for both final-picture DINOv2 and pixels. An open gripper, a pen on a table, and an actual lift might be difficult to distinguish from another angle.
 
-Reference choice matters. We repeated the forward comparison with 100 random subsets for each size. Each draw was without replacement. These are the same 44 test attempts each time. DINOv2's median number of errors was 4 with one example of each outcome, 1 with three and 0 with six or twelve. With one per outcome the range was 0–21 errors. With six per outcome the range was 0–2. We chose this sensitivity test after seeing the perfect result.
+Reference choice matters. We repeated the forward comparison with 100 random subsets for each size. Each draw was without replacement. These are the same 44 test attempts each time. DINOv2's median number of errors was 4 with one example of each outcome, 1 with three, and 0 with six or twelve. With one per outcome the range was 0–21 errors. With six per outcome the range was 0–2. We chose this sensitivity test after seeing the perfect result.
 
 **ArmNet.** We joined all 268 human-labeled SO-101 examples in [RoboJev](https://huggingface.co/datasets/josefchen/RoboJev-evals/tree/5605d71129e4407c85381d2cefbc3c71ed8eeb71) to [ArmNet's front-camera files](https://huggingface.co/datasets/armnet/armnetbench_v01_robometer/tree/087b1d4f42a4e2df4ca79a191a943a4f756865e7). All 268 outcome labels agreed. Six tasks had six successes and six failures available as references from different source session names. We excluded 20 cable clipping and 40 unclipping attempts lacking that support. The 208 scored attempts had 117 failures and 91 successes. The 72 reference recordings were separate. No exact end-image matches crossed reference and test in any main comparison.
 
@@ -83,7 +83,7 @@ ArmNet trims successful and suboptimal recordings at completion. That makes leng
 
 On ArmNet the pixel and DINOv2 checks agreed on 87 failure flags. Of those, 11 were false alarms. For the same 87 reviews, distributed the same way by task, DINOv2 alone produced 10 false alarms and pixels alone produced 12. The checks disagreed 29 times, and both called 20 actual failures successes. The same agreement rule tied both methods in the bowl comparison at nine reviews and tied DINOv2 on pens at 23 reviews. The color and DINOv2 agreement check also tied DINOv2 at 18 bowl reviews.
 
-A separate fixed budget took the highest-ranked fifth of each ArmNet task, rounding up. Of 43 reviews, DINOv2 surfaced 42 recorded failures, reviewing the longest clips surfaced 41, mean ranks of DINOv2 and pixels surfaced 41 and pixels alone surfaced 36. These were known failed attempts. We cannot translate this result into the number of incorrect labels a user would find.
+A separate fixed budget took the highest-ranked fifth of each ArmNet task, rounding up. Of 43 reviews, DINOv2 surfaced 42 recorded failures, reviewing the longest clips surfaced 41, mean ranks of DINOv2 and pixels surfaced 41, and pixels alone surfaced 36. These were known failed attempts. We cannot translate this result into the number of incorrect labels a user would find.
 
 ### 5. Did the robot follow the instruction?
 
@@ -91,14 +91,14 @@ On ten successful [USC Koch cup moves](direction/README.md), the starting positi
 
 ## How this fits existing work
 
-[Prior work and tested recount](landscape.md) covers Shisso's bowl judge and timing work, FailBench, MMPF, LeRobot, RoboJev, Qualia and the request for an instruction viewer that LeRobot already merged. The strongest opportunity here is testing when a cheap reviewer can be trusted by showing its counterexamples. There is no evidence yet that builders would adopt another scoring tool.
+[Prior work and tested recount](landscape.md) covers Shisso's bowl judge and timing work, FailBench, MMPF, LeRobot, RoboJev, Qualia, and the request for an instruction viewer that LeRobot already merged. The strongest opportunity here is testing when a cheap reviewer can be trusted by showing its counterexamples. There is no evidence yet that builders would adopt another scoring tool.
 
-**Recounts only.** Using published decisions, RoboJev-27B matched 200 of our 208 ArmNet outcomes and RoboMeter-4B matched 156. On the 67 bowl placements, Shisso's saved RoboReward-8B predictions matched 63, missing four successes. We ran none of those larger models. Their inputs, protocols, training histories and thresholds differ. The released RoboJev protocol can use more views and frames. Matching a total is not evidence of equal capability.
+**Recounts only.** Using published decisions, RoboJev-27B matched 200 of our 208 ArmNet outcomes and RoboMeter-4B matched 156. On the 67 bowl placements, Shisso's saved RoboReward-8B predictions matched 63, missing four successes. We ran none of those larger models. Their inputs, protocols, training histories, and thresholds differ. The released RoboJev protocol can use more views and frames. Matching a total is not evidence of equal capability.
 
 ## Decision and next test
 
 There was no repeatable reduction in false alarms at the same workload across two sources, and consensus hid real historical errors. This study adds no automatic warning to Inspect.
 
-Try the four-second window unchanged on footage from another camera or operator with **independently recorded outcomes**, marked resets hidden from the check, and attempts where the arm temporarily succeeds and then drops the object. Compare the last frame, both ends of the window, any positive and three consecutive positives. Count false alerts on genuine successes and missed failures separately. If the window misses a failure the endpoint caught, keep it as an aid for humans to select frames instead of a pass/fail check. Stop this line if review workload does not fall across setups.
+Try the four-second window unchanged on footage from another camera or operator with **independently recorded outcomes**, marked resets hidden from the check, and attempts where the arm temporarily succeeds and then drops the object. Compare the last frame, both ends of the window, any positive, and three consecutive positives. Count false alerts on genuine successes and missed failures separately. If the window misses a failure the endpoint caught, keep it as an aid for humans to select frames instead of a pass/fail check. Stop this line if review workload does not fall across setups.
 
-For implementation details, dependencies and checks, see [REPRODUCE.md](REPRODUCE.md). [PLAN.md](PLAN.md) separates the initial protocol from follow-ups.
+For implementation details, dependencies, and checks, see [REPRODUCE.md](REPRODUCE.md). [PLAN.md](PLAN.md) separates the initial protocol from follow-ups.

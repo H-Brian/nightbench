@@ -26,7 +26,7 @@ There is a catch. **95.1% of the examples selected by score came from the second
 
 To test that explanation we ran 1,600 additional trials on the same layouts. First we used the 160 highest episode IDs in each training pool. Then we divided the collection into eight consecutive blocks and picked random examples from each block in the same proportions as the top quarter. Both groups outperformed a uniformly random quarter.
 
-The advantage of selecting by score shrank from 32.5 percentage points over a random quarter to **6.9 points over the order-matched group**. The approximate 95% interval for the latter difference runs from +0.1 to +13.6 points. The score rule won six fits, tied one and lost one. We chose the controls after seeing the initial results, and episode order is only a proxy for time. Another task with fresh layouts would be a stronger test.
+The advantage of selecting by score shrank from 32.5 percentage points over a random quarter to **6.9 points over the order-matched group**. The approximate 95% interval for the latter difference runs from +0.1 to +13.6 points. The score rule won six fits, tied one, and lost one. We chose the controls after seeing the initial results, and episode order is only a proxy for time. Another task with fresh layouts would be a stronger test.
 
 The uneven-copy example comes from an older export where reading every file gave later attempts extra weight. The estimated change was +7 percentage points, with an interval from 0 to +14. We would not use this as evidence that adding duplicates generally improves performance.
 
@@ -37,7 +37,7 @@ In a separate experiment we kept the models fixed and let 132 of 160 exam record
 ## Reproduce or challenge the result
 
 - Run `python studies/xarm-push/check_results.py` from the repository root to recount hits from [the saved outcomes](results/outcomes.csv) without installing anything.
-- See the [methods and full training instructions](METHODS.md) for the pinned inputs, comparisons and uncertainty estimates. The [summary](results/summary.json) contains the results broken down by training run.
+- See the [methods and full training instructions](METHODS.md) for the pinned inputs, comparisons, and uncertainty estimates. The [summary](results/summary.json) contains the results broken down by training run.
 - This is an exploratory study of one small camera-assisted model design on one simulated pushing task. A single copying score can miss important differences in task success. We have no physical robot results here.
 
 A useful independent replication would keep these selection rules fixed and try another task on fresh layouts. Reports with no improvement are welcome.

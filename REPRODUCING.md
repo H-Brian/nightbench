@@ -120,9 +120,9 @@ diff -u "$src/can_pairs.json" "$scratch/can/can_pairs.json"
 | --- | --- | --- |
 | NB-001 | Reads nine files across three FastWAM revisions and computes the scaling of three sample pixel values. | Does not load or evaluate the full policy. [LeRobot already documents the normalization issue](https://github.com/huggingface/lerobot/blob/main/docs/source/policy_fastwam_README.md). |
 | NB-002 | Checks three files, including the authors’ original paired results. Of 50 starts, both versions succeeded on 33, only the earlier version on 14, only the later one on two, and neither on one. | This is a recount. A fresh simulation would need to execute the policy in both environments. [The authors already reported this result](https://github.com/huggingface/LIBERO/pull/6). |
-| NB-010 | Reads all 200 original Stanford Can Paired demonstrations, compares initial states and checks the supplied split. | The pairs are intentional. We inferred scene identifiers from adjacent IDs. The tolerance was chosen on this file. |
+| NB-010 | Reads all 200 original Stanford Can Paired demonstrations, compares initial states, and checks the supplied split. | The pairs are intentional. We inferred scene identifiers from adjacent IDs. The tolerance was chosen on this file. |
 
-See the [original reports, pinned sources and limits](evidence/sources/README.md). The first two checks credit their original reporters. The third illustrates why grouping by exact equality can miss related scenes.
+See the [original reports, pinned sources, and limits](evidence/sources/README.md). The first two checks credit their original reporters. The third illustrates why grouping by exact equality can miss related scenes.
 
 ## Check camera inputs
 

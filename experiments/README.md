@@ -2,7 +2,7 @@
 
 [Research agenda](../RESEARCH.md) · [Field Notes](../FIELD_NOTES.md) · [Search the research library](https://rumirobotics.com/library/)
 
-We study robot learning and evaluation, and test how simulation results depend on the setup. Our [ongoing Field Notes](../FIELD_NOTES.md) cover software issues that builders can investigate independently. We use recordings, software tests and simulation. We haven’t run physical arm trials.
+We study robot learning and evaluation, and test how simulation results depend on the setup. Our [ongoing Field Notes](../FIELD_NOTES.md) cover software issues that builders can investigate independently. We use recordings, software tests, and simulation. We haven’t run physical arm trials.
 
 ## Where to start
 
@@ -10,23 +10,23 @@ We study robot learning and evaluation, and test how simulation results depend o
 
 - **Do timing repairs improve task completion?** [Run the closed-loop cube push](demo_budget/CLOSED.md) with matched starts.
 
-- **Does fixing a timing shift help learning?** [Compare original, shifted and corrected training commands](motion_index/LEARNING.md) on untouched SO-101 recordings.
+- **Does fixing a timing shift help learning?** [Compare original, shifted, and corrected training commands](motion_index/LEARNING.md) on untouched SO-101 recordings.
 
-- **Which stream slipped?** [Estimate timing shifts from camera, joint and command motion](motion_index/SYNC.md).
+- **Which stream slipped?** [Estimate timing shifts from camera, joint, and command motion](motion_index/SYNC.md).
 
 - **Frozen command or deliberate hold?** [Test command faults](command_faults/) with paired pauses and delays already present at the start of the recording window.
 
-- **Can a tag tell you the robot picked up a pen?** [Compare tiny pictures, image vectors and named concepts](concept_tags/) on the same 44 recorded attempts. Includes a separate test of sorting written failure explanations.
+- **Can a tag tell you the robot picked up a pen?** [Compare tiny pictures, image vectors, and named concepts](concept_tags/) on the same 44 recorded attempts. Includes a separate test of sorting written failure explanations.
 
 - **Who gave each command?** [Check whole action sequences for human takeovers](training_targets/). See how much the predictions changed when we trained with and without the corrections.
 
 - **Did the gripper reopen during the attempt?** [Compare the task stop with the end of the recording](review_endpoints/). Check exported evaluation data against the original and see how the last picture affects AI judgments.
 
-- **Did the robot succeed before the scene was reset?** [Compare the last picture with a short window](review_timing/). Includes a small-model comparison, two historical label corrections and a check for misleading shortcuts.
+- **Did the robot succeed before the scene was reset?** [Compare the last picture with a short window](review_timing/). Includes a small-model comparison, two historical label corrections, and a check for misleading shortcuts.
 
-- **Before training**, [try Inspect](../INSPECT.md), [compare three tools on eight recordings](inspect_comparison/) or [see how a one-frame shift changed commands](camera_slots/LAG.md).
-- **A video opens but a training batch fails?** [Check the requested times, views and command ranges](camera_reads/).
-- **Edited or merged recordings?** [Compare actual command and camera pairs, editing failures and possible remedies](merge_intervals/). Includes a read-only local timing prototype and counterexamples.
+- **Before training**, [try Inspect](../INSPECT.md), [compare three tools on eight recordings](inspect_comparison/), or [see how a one-frame shift changed commands](camera_slots/LAG.md).
+- **A video opens but a training batch fails?** [Check the requested times, views, and command ranges](camera_reads/).
+- **Edited or merged recordings?** [Compare actual command and camera pairs, editing failures, and possible remedies](merge_intervals/). Includes a read-only local timing prototype and counterexamples.
 - **Dropped an image?** [Inspect the training batch](video_boundary/#follow-up-on-current-source) and see why a proposed check accepted a recording with nine mismatched commands.
 - **A still sensor appears to move?** [Compare the statistics](action_replay/#follow-up-on-current-source) on three public datasets before investigating the model’s response to a hypothetical offset.
 - **Camera labels look wrong?** [Check two clips](camera_sampling/#try-two-clips) and review uncertain results by eye.
@@ -41,9 +41,9 @@ A robot can get the right instruction and the wrong camera views. We fixed the i
 
 | Builder’s question | Method | Evidence |
 | --- | --- | --- |
-| Which view is on the wrist? | [Compare changes across a handful of frames](camera_sampling/) | Read-only local check, pinned public videos and 102 pairs across three setups |
+| Which view is on the wrist? | [Compare changes across a handful of frames](camera_sampling/) | Read-only local check, pinned public videos, and 102 pairs across three setups |
 | Did swapping views change predictions or pickups? | [Compare SmolVLA and ACT, then inspect a different SmolVLA in simulation](camera_routing/) | Saved results from real model inference and five paired simulated starts, with code to recount the measurements |
-| The model lists three cameras. Should I supply a black picture? | [Compare omission, masking and visible fillers](camera_slots/) | 7/20 simulated pickups with two images, 0/20 with black added. A second model changed its commands on recorded examples. |
+| The model lists three cameras. Should I supply a black picture? | [Compare omission, masking, and visible fillers](camera_slots/) | 7/20 simulated pickups with two images, 0/20 with black added. A second model changed its commands on recorded examples. |
 | Would a later picture help? | [Try different observation times](visual_timing/) | Rerunnable MuJoCo experiment with 736 simulated attempts and a rule-based gripper |
 
 [Illustrated AI primer](https://rumirobotics.com/primer/) · [Interactive results](https://rumirobotics.com/camera-views/)
@@ -84,4 +84,4 @@ Open [Nightbench on Hugging Face](https://huggingface.co/spaces/H-Brian/nightben
 | Can arm movements reveal a successful pickup without its score? | The top 25 were successful pen pickups. Clip length alone found 24. The rule failed to trigger in two green-cube collections. In a separate cube simulation, changing one long reach in the training set helped on fresh scenes. | [SO-101 pickup selection](reports/Nightbench-SO101.html) |
 | How many demonstrations should a camera-based xArm model use? | The top 80 scored 400 hits out of 800, compared with 237 for all 640 and 418 for the top 160. These were new test scenes, so the totals differ from the [earlier xArm experiment](../evidence/xarm/). | [xArm selection study](reports/Nightbench-xArm.html) |
 
-The two earlier studies are report snapshots. The Next directory includes the working planner, training code and simulation protocol. The archive in the SO-101 selection report also supplied the new study’s simulated teacher. The two results share source data.
+The two earlier studies are report snapshots. The Next directory includes the working planner, training code, and simulation protocol. The archive in the SO-101 selection report also supplied the new study’s simulated teacher. The two results share source data.

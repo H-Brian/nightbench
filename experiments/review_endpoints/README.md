@@ -11,7 +11,7 @@ A robot tries to put a marker into a holder. The camera keeps recording after th
 | Marker into holder | 31/50 | 9/50 | 15/50 | 6/50 |
 | Square nut onto peg | 36/50 | 28/50 | 28/50 | 0/50 |
 
-In marker attempt 36, the source reviewer marked frame 64, so the task covered 65 frames counting from zero. The exported recording had 171 valid frames. The extra 106 changed the flag. The other affected attempts were 8, 35, 44, 46 and 48. These are zero-based export IDs.
+In marker attempt 36, the source reviewer marked frame 64, so the task covered 65 frames counting from zero. The exported recording had 171 valid frames. The extra 106 changed the flag. The other affected attempts were 8, 35, 44, 46, and 48. These are zero-based export IDs.
 
 ## What builders can check
 
@@ -34,7 +34,7 @@ Mulligan already [explains the risk of operator resets](https://github.com/ankil
 
 We used the manifest to match each exported attempt to its original evaluation. We applied [Mulligan's outcome edits](https://github.com/ankile/mulligan/blob/bc42da1fe42274e41b59e6d5c84d4fceb7ad5ef8/mulligan/real/eval/outcome_results.py#L203-L210) to the source results, then reran its gripper function on the exported sensor readings through each stop. The original reviewed lengths agreed with the first completed row inclusive, or the end of the valid rows for timeouts, on these files. Do not assume that equivalence for other datasets.
 
-We checked the original and exported records side by side. The frame numbers, gripper readings, completion flags and validity flags matched across all 24,181 rows. We also ran the event preparation command with its Hub reads directed to local copies of the pinned data. The [proposed guard](https://github.com/ankile/mulligan/pull/1) stopped both exports before writing an events file and processed the two original datasets. The verifier below reproduces the comparison using the upstream functions. The pull request includes the command regression test.
+We checked the original and exported records side by side. The frame numbers, gripper readings, completion flags, and validity flags matched across all 24,181 rows. We also ran the event preparation command with its Hub reads directed to local copies of the pinned data. The [proposed guard](https://github.com/ankile/mulligan/pull/1) stopped both exports before writing an events file and processed the two original datasets. The verifier below reproduces the comparison using the upstream functions. The pull request includes the command regression test.
 
 We measured a difference in the event flag for these inputs. We did not reproduce the whole stage labeler or establish that the authors used these exports for scoring. There is no evidence here that their paper's results changed.
 
@@ -51,9 +51,9 @@ We separately asked AI to judge six side-camera pictures per attempt. We scored 
 
 **The checklist broke even.** Requiring all three answers to be yes corrected one verdict and introduced another error. The written definition required the robot to let go and the object to remain fully seated.
 
-**The later picture deserves caution.** After seeing the first results, we kept the first five pictures and switched the sixth to the last valid row. We also changed “equally spaced” to “time-ordered” in the instructions. The three later runs matched 70, 69 and 69 labels. The majority matched all 70 on these same two tasks. Later pictures could reveal how operators end a recording. A high score here cannot justify automatic approval or establish performance on another setup.
+**The later picture deserves caution.** After seeing the first results, we kept the first five pictures and switched the sixth to the last valid row. We also changed “equally spaced” to “time-ordered” in the instructions. The three later runs matched 70, 69, and 69 labels. The majority matched all 70 on these same two tasks. Later pictures could reveal how operators end a recording. A high score here cannot justify automatic approval or establish performance on another setup.
 
-These are reanalyses of other people's recordings and new AI judgments. Nightbench ran no physical trials, simulation or training for this study. Next, test on recordings from a different lab that separately mark the start of the reset, including attempts where an object falls after a brief success.
+These are reanalyses of other people's recordings and new AI judgments. Nightbench ran no physical trials, simulation, or training for this study. Next, test on recordings from a different lab that separately mark the start of the reset, including attempts where an object falls after a brief success.
 
 ## Reproduction and credit
 
@@ -67,7 +67,7 @@ python verify.py --fetch ~/.cache/nightbench-review-endpoints
 python verify.py ~/.cache/nightbench-review-endpoints
 ```
 
-The first run fetches [pinned data files](sources.json) and two upstream Python files. The verifier checks SHA-256 digests before executing the named functions in [verify.py](verify.py). The second run works offline. It checks source IDs, outcomes, episode boundaries and both flags across 24,181 rows. It does not download video, weights or private data.
+The first run fetches [pinned data files](sources.json) and two upstream Python files. The verifier checks SHA-256 digests before executing the named functions in [verify.py](verify.py). The second run works offline. It checks source IDs, outcomes, episode boundaries, and both flags across 24,181 rows. It does not download video, weights, or private data.
 
 - [Marker export](https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval-b01-baseline-dp-policy-rollouts/tree/4db234d3967a3b285a3018c1e634d3a586b4a331) and [original evaluation](https://huggingface.co/datasets/mulligan/real-marker-d2-r00-eval/tree/7a36afcd5632076a7a007fe3978d28dffb38e979)
 - [Nut export](https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval-b01-mulligan-dp-policy-rollouts/tree/3aa8b9644afb4468be7c0d67feb06f2895e445b4) and [original evaluation](https://huggingface.co/datasets/mulligan/real-square-d2-r02-eval/tree/1bff2e537f531447b67565fee11e386521d511a1)

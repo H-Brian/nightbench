@@ -15,7 +15,7 @@ We trained a compact LeRobot Action Chunking Transformer on 48 SO-101 pen attemp
 
 **What survived?** Every fourth start retained 5,110 of 20,373 training examples. Overlap kept 20,728 of 20,805 distinct command positions in at least one sequence. We never deleted footage. The float32 example array shrank from 20.1 to 5.0 MiB. Peak process memory fell only 5.4%. Decoding all recordings took another 28 seconds once, outside the training timer.
 
-**How strong is the result?** At 160 updates every fourth start reduced average normalized error by 1.1% compared with one full pass, winning two of three seeds. Jaw error went the other way. Timing varied across runs, and the no-image comparison showed only a small average vision benefit. Do not assume this transfers to full-resolution ACT, GPU training or another task. The four-pass comparison met the pilot criterion, but the short control weakens the case for a standalone compression product.
+**How strong is the result?** At 160 updates every fourth start reduced average normalized error by 1.1% compared with one full pass, winning two of three seeds. Jaw error went the other way. Timing varied across runs, and the no-image comparison showed only a small average vision benefit. Do not assume this transfers to full-resolution ACT, GPU training, or another task. The four-pass comparison met the pilot criterion, but the short control weakens the case for a standalone compression product.
 
 [Open the interactive calculator on Rumi Robotics](https://rumirobotics.com/training-budget/) or download [calculator.html](calculator.html) and open it locally. It works offline.
 

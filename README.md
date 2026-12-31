@@ -2,14 +2,16 @@
 
 [![Tests](https://github.com/H-Brian/nightbench/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/H-Brian/nightbench/actions/workflows/test.yml) ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue) [![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-Nightbench is the first product from Rumi Robotics, an independent applied research lab. Check robot demonstrations before training. Nightbench helps you find missing camera images, repeated recordings and unexpected sensor statistics in LeRobot datasets.
+Nightbench is the first product from Rumi Robotics, an independent applied research lab. We combine robotics research, computer science, and mathematics to expand what robots can learn, where they can work, and what they can do for people.
+
+Nightbench helps you check demonstrations before training. Use it to find missing camera images, repeated recordings, and unexpected sensor statistics in LeRobot datasets.
 
 | Where are your recordings? | Start here |
 |---|---|
 | Public on Hugging Face | [Run the free browser diagnostic](https://rumirobotics.com/diagnose/). Paste a dataset URL or open the saved PushT example. No sign-in required. |
 | On your computer | [Use Nightbench Inspect](INSPECT.md). Check local files and request specific camera images without changing your recordings. |
 
-[![Saved PushT report showing 206 episodes, 25,650 frames, five checks and one unverified item](docs/pusht.svg)](https://rumirobotics.com/diagnose/)
+[![Saved PushT report showing 206 episodes, 25,650 frames, five checks, and one unverified item](docs/pusht.svg)](https://rumirobotics.com/diagnose/)
 
 The browser checks motion data and camera declarations. Use Inspect to test video reads. A clean report cannot establish that a demonstration succeeded or that every image matches its command. [Browser limits](web/diagnose/README.md) · [Other tools](TOOLS.md)
 
@@ -94,18 +96,18 @@ Nightbench currently ships [browser dataset diagnostics](https://rumirobotics.co
 |---|---|
 | Recording integrity and motion checks | Available within documented limits |
 | Demonstration selection and training efficiency | Research-only experiments |
-| Failure diagnosis, adaptive test selection and policy regression testing | Proposed research; no general automated diagnosis or scoring feature |
+| Failure diagnosis, adaptive test selection, and policy regression testing | Proposed research; no general automated diagnosis or scoring feature |
 
-Make reports easier to act on, verify findings on published recordings and reproduce problems with upstream maintainers. [Toolkit roadmap](RESEARCH.md) · [Field Notes](FIELD_NOTES.md)
+Make reports easier to act on, verify findings on published recordings, and reproduce problems with upstream maintainers. [Toolkit roadmap](RESEARCH.md) · [Field Notes](FIELD_NOTES.md)
 
 **[Explore the cross-simulator evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix)** · Five simulated arms disagreed on 67 of 128 placements. [Inspect each trial](https://rumirobotics.com/research/cross-simulator/#compare) or [run the analysis](https://github.com/H-Brian/rumi-research/tree/main/studies/arm-transfer). This separate study tests how a robot task is scored.
 
-Rumi Robotics publishes its [research agenda and emerging technology experiments](https://github.com/H-Brian/rumi-research) separately. Recent research: [Completion, release and stability audit](https://github.com/H-Brian/rumi-research/tree/809bc8b5d75a43cfa059f644bb23d70e80d2a0ff/studies/completion-audit) (December 25; simulation and virtual recordings; review-only), and [A recording-length baseline and causal replay of an endpoint judge on ArmnetBench](https://github.com/H-Brian/rumi-research/tree/main/studies/robot-judge-audit). These are exploratory evaluation studies, not diagnostic features. [Earlier studies](STUDIES.md) · [Experiment archive](experiments/) · [Reproduction guide](REPRODUCING.md)
+Rumi Robotics publishes its [research agenda and emerging technology experiments](https://github.com/H-Brian/rumi-research) separately. Recent research: [Completion, release, and stability audit](https://github.com/H-Brian/rumi-research/tree/809bc8b5d75a43cfa059f644bb23d70e80d2a0ff/studies/completion-audit) (December 25; simulation and virtual recordings; review-only), and [A recording-length baseline and causal replay of an endpoint judge on ArmnetBench](https://github.com/H-Brian/rumi-research/tree/main/studies/robot-judge-audit). These are exploratory evaluation studies, not diagnostic features. [Earlier studies](STUDIES.md) · [Experiment archive](experiments/) · [Reproduction guide](REPRODUCING.md)
 
 ## Did a check change your decision?
 
 [Share an Inspect field report](https://github.com/H-Brian/nightbench/issues/new?template=inspect.md). A false alarm or a missed problem is useful too. You can report a recording check on its own or include existing simulator or physical trial counts separately.
 
-Contact Rumi Robotics at [hbrian@rumirobotics.com](mailto:hbrian@rumirobotics.com) or [share one public example](https://github.com/H-Brian/nightbench/issues/new). Include what you expected, what happened, the exact dataset or model revision and the decision it affects. Omit private recordings, credentials and personal file paths.
+Contact Rumi Robotics at [hbrian@rumirobotics.com](mailto:hbrian@rumirobotics.com) or [share one public example](https://github.com/H-Brian/nightbench/issues/new). Include what you expected, what happened, the exact dataset or model revision, and the decision it affects. Omit private recordings, credentials, and personal file paths.
 
 [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Citation](CITATION.cff) · [MIT license](LICENSE)

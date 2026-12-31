@@ -8,7 +8,7 @@ A robot starts reaching for a cube. Just before the grasp, a second program take
 
 **For builders** — Save who controlled the arm at each step. Check whether your training filter drops the part where the gripper closes. A rule that looks only at the first command can mix controllers or discard a whole grasp. Keep the source recording so you can compare both choices.
 
-The simulated SO-101 knew the cube’s position. Both teachers were software, and the second had more demonstrations to learn from. Students made their attempts alone. We didn’t test a human operator, a camera policy or a physical arm here.
+The simulated SO-101 knew the cube’s position. Both teachers were software, and the second had more demonstrations to learn from. Students made their attempts alone. We didn’t test a human operator, a camera policy, or a physical arm here.
 
 [Compare the results interactively](https://rumirobotics.com/pickup-handoffs/) · [Sources and prior work](SOURCES.md) · [Repeat the experiment](#reproduction)
 
@@ -25,7 +25,7 @@ Four versions of the student trained from those recordings in each group. All le
 | Keep corrections, remove just as many ordinary targets at matching times | 405/512 (79.1%) | 363/512 (70.9%) |
 | Original commands throughout, with the same eligible starts | 368/512 (71.9%) | 361/512 (70.5%) |
 
-**Main result.** At the later switch, keeping takeover targets won on 51 scenes and lost on nine. The other 452 scenes had identical success or failure. The difference was +8.20 percentage points. A 95% interval from resampling complete training groups spanned +3.71 to +13.09 points. Twelve groups improved, two tied and two declined. Counting even a momentary pickup gave 413 versus 367. The same-clock control scored just one pickup below keeping everything. Replacing the switched commands with the original controller's own commands at unchanged sample count cost 38 successes. The latter contrast is particularly useful because the late handoff happens after the last observation.
+**Main result.** At the later switch, keeping takeover targets won on 51 scenes and lost on nine. The other 452 scenes had identical success or failure. The difference was +8.20 percentage points. A 95% interval from resampling complete training groups spanned +3.71 to +13.09 points. Twelve groups improved, two tied, and two declined. Counting even a momentary pickup gave 413 versus 367. The same-clock control scored just one pickup below keeping everything. Replacing the switched commands with the original controller's own commands at unchanged sample count cost 38 successes. The latter contrast is particularly useful because the late handoff happens after the last observation.
 
 **Earlier switch.** The difference was +0.98 points, with a range from −1.76 to +3.52. This comparison was exploratory. A change in timing also changes which complete windows are eligible. When the second controller took over at step 96, the final example started under its control and was never used. Only 30 issued commands per assisted attempt could now directly benefit from the second controller’s targets. At the later switch, 90 could. See [the counting clarification](DESIGN-NOTE.md).
 
@@ -37,7 +37,7 @@ This gives a concrete reason to inspect who controls the gripper when the arm cl
 
 ## A fresh test of the missing grasp example
 
-We froze the follow-up question, drew 16 new groups from the same underlying archive, switched on the two highest-disagreement attempts per group instead of six, and used 512 new test starts. Steps through 125 were identical across the four students on every start. Only the frequency resembles the five handoffs in 49 successful pen recordings. The two studies use different tasks, inputs and models. [Fresh test design](REPLICATION.md) · [Paired results](fresh-summary.json)
+We froze the follow-up question, drew 16 new groups from the same underlying archive, switched on the two highest-disagreement attempts per group instead of six, and used 512 new test starts. Steps through 125 were identical across the four students on every start. Only the frequency resembles the five handoffs in 49 successful pen recordings. The two studies use different tasks, inputs, and models. [Fresh test design](REPLICATION.md) · [Paired results](fresh-summary.json)
 
 | Final grasp training examples per group | Sustained pickups | Change against skipping |
 |---|---:|---:|
@@ -46,9 +46,9 @@ We froze the follow-up question, drew 16 new groups from the same underlying arc
 | Swap them in for two other examples for 16 total | 397/512 (77.5%) | +5.47 points |
 | Use two replays without a switch for 18 total | 375/512 (73.2%) | +1.17 points |
 
-**The direction held with a smaller effect.** Restoring the two examples won 29 paired starts and lost seven. The 95% interval for the improvement was +0.98 to +8.01 percentage points. Eleven groups improved, two tied and three declined. Two groups contributed 13 of the 22 net additional successes. Counting momentary lifts gave 400 versus 376. Swapping beat skipping at a fixed count, but its difference from simply restoring was uncertain. This does not justify pruning ordinary examples. The new groups share the same archive, model family and task. Changing both scene selection and assistance frequency prevents attributing the smaller effect to frequency alone.
+**The direction held with a smaller effect.** Restoring the two examples won 29 paired starts and lost seven. The 95% interval for the improvement was +0.98 to +8.01 percentage points. Eleven groups improved, two tied, and three declined. Two groups contributed 13 of the 22 net additional successes. Counting momentary lifts gave 400 versus 376. Swapping beat skipping at a fixed count, but its difference from simply restoring was uncertain. This does not justify pruning ordinary examples. The new groups share the same archive, model family, and task. Changing both scene selection and assistance frequency prevents attributing the smaller effect to frequency alone.
 
-Across all three comparisons, the simulator ran 4,096 main, 1,536 exploratory and 2,048 fresh unassisted student trials, for 7,680 total. The total number of different test scenes is **1,024** unique initial test poses. The 256 additional displacement trials, collection runs and reruns are excluded from those totals.
+Across all three comparisons, the simulator ran 4,096 main, 1,536 exploratory, and 2,048 fresh unassisted student trials, for 7,680 total. The total number of different test scenes is **1,024** unique initial test poses. The 256 additional displacement trials, collection runs, and reruns are excluded from those totals.
 
 ## Helping during recording versus learning to do it alone
 
@@ -59,7 +59,7 @@ In a separate check, we moved the virtual cube sideways by 2 cm at step 60. The 
 ## Limits and decisions
 
 - This is a simple phase-based model trained on simulated cubes. The [previous ACT pen study](../training_targets/) involved a camera and human interventions on recorded data. Its small command-prediction difference cannot be converted into a pickup rate.
-- Nothing here establishes whether human corrections generally help or whether a learned arm can handle an unobserved visual failure. The second controller used the same model family and more archive examples. The selection rule, shared reference archive and simulator constrain the inference.
+- Nothing here establishes whether human corrections generally help or whether a learned arm can handle an unobserved visual failure. The second controller used the same model family and more archive examples. The selection rule, shared reference archive, and simulator constrain the inference.
 - The uncertainty intervals cover differences between the 16 groups conditional on that archive. There are 512 different starting scenes per comparison. The arms of a pair share their initial scene. The tests are correlated. Only later keep versus ignore on sustained pickup was primary. Other contrasts were exploratory.
 - A good first diagnostic reports the windows that are lost, who issued the grip and lift commands, and how many targets would actually be used. Save the original data. Leave any removal rule optional.
 
@@ -96,4 +96,4 @@ For a one-block smoke test, use `python run.py --workers 1 --blocks 0 --out samp
 
 [Original design](PLAN.md) · [Implementation correction](DESIGN-NOTE.md) · [Exploratory extension](FOLLOWUP.md) · [Paired main results](pickups.csv) · [Full analysis](summary.json) · [Extension results](extra-summary.json)
 
-The JSON files in `out`, `extra` and `fresh` contain derived outcomes, command digests, initial simulator poses and per-step hit indicators. They omit source commands, third-party media and weights. Collection rows can reuse the same original run when control is unchanged. They should never be counted as independent attempts. The paired CSV uses one line per switch time and test start. A one denotes a sustained pickup.
+The JSON files in `out`, `extra`, and `fresh` contain derived outcomes, command digests, initial simulator poses, and per-step hit indicators. They omit source commands, third-party media, and weights. Collection rows can reuse the same original run when control is unchanged. They should never be counted as independent attempts. The paired CSV uses one line per switch time and test start. A one denotes a sustained pickup.

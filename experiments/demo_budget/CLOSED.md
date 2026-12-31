@@ -22,7 +22,7 @@ Fit the same 96 random features plus linear terms to the middle 30 observations 
 
 ## Reproduce
 
-Run here with Python 3.12, NumPy 2.3.5 and MuJoCo 4.2.0. The first run used seeds 811–813. After observing the late-delay reversal we repeated with 814–816. Aggregates report matched gains and losses relative to the uncorrected row, per-seed completions and correct offset counts across 384 demonstrations per batch.
+Run here with Python 3.12, NumPy 2.3.5, and MuJoCo 4.2.0. The first run used seeds 811–813. After observing the late-delay reversal we repeated with 814–816. Aggregates report matched gains and losses relative to the uncorrected row, per-seed completions, and correct offset counts across 384 demonstrations per batch.
 
 ```sh
 python closed.py > paired.csv

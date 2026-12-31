@@ -27,7 +27,7 @@ Ranges span five rotations of the same data. After seeing weak centered retrieva
 
 Packed signatures occupy 156,480 bytes plus a 65,536-byte rotation versus 2,503,680 bytes for float32, excluding common IDs and overhead. This pilot decodes before scoring and makes no runtime memory or speed claim. Two CPU runs took about 1.2–1.5 seconds each inside the script and produced identical counts.
 
-These queries overlap their sources by 30 frames. No real-world leakage prevalence, camera evidence or physical robot performance measured. Before integration, repeat on independently mapped SO-101 clips with missing sources, coordinate drift and different start positions. Stop if the shortlist loses practical recall against full precision or false referrals overwhelm review.
+These queries overlap their sources by 30 frames. No real-world leakage prevalence, camera evidence, or physical robot performance measured. Before integration, repeat on independently mapped SO-101 clips with missing sources, coordinate drift, and different start positions. Stop if the shortlist loses practical recall against full precision or false referrals overwhelm review.
 
 ## Reproduce
 

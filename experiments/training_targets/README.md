@@ -6,7 +6,7 @@
 
 ## Try it on a recording
 
-Run from this folder with Python 3.12. This read-only prototype is separate from Nightbench Inspect. It needs all the command tables and the dataset description. No video, model or robot is required.
+Run from this folder with Python 3.12. This read-only prototype is separate from Nightbench Inspect. It needs all the command tables and the dataset description. No video, model, or robot is required.
 
 ```sh
 python -m pip install pyarrow==22.0.0
@@ -38,7 +38,7 @@ We trained the output layer of a [public ACT model](https://huggingface.co/Takuy
 | Same starts, hide 807 other targets | 205 | 807 | 0.367878 | 0.09217 |
 | Drop mixed sequences and human starts | 189 | 0 | 0.367894 | 0.09159 |
 
-The matched comparison used the same 205 images, order and update count within each of [five shuffles](results/head.json). Ignoring human commands lowered error by 0.016% to 0.056% across shuffles. Only two of five test files improved on average. All shuffles reused the same recordings. Training on everything gave the best sequence score and used more examples. The unchanged model predicted the first command best. We cannot infer better pickup success or conclude that the two training choices are equivalent.
+The matched comparison used the same 205 images, order, and update count within each of [five shuffles](results/head.json). Ignoring human commands lowered error by 0.016% to 0.056% across shuffles. Only two of five test files improved on average. All shuffles reused the same recordings. Training on everything gave the best sequence score and used more examples. The unchanged model predicted the first command best. We cannot infer better pickup success or conclude that the two training choices are equivalent.
 
 ## What changes if we concentrate on handoffs?
 
@@ -51,4 +51,4 @@ Two exploratory runs updated all 51.6 million parameters. We deliberately used j
 
 Removing 750 early positions instead left 500 human targets and scored 0.58462 in the second run. Each takeover continued to the end, so dropping human targets also dropped the later commands. These tests cannot isolate the effect of human control. They used one observation per test attempt and a different scaling rule that included test rows. Compare values only within a row.
 
-A [separate probe](results/probe.json) changed only the human commands. Excluding them from the prediction error left a tiny change in model output after training because ACT also reads targets through a training-only encoder. Hiding them from both paths gave zero measured change on these examples with fixed scaling. [Methods, alternative tests and limitations](METHODS.md)
+A [separate probe](results/probe.json) changed only the human commands. Excluding them from the prediction error left a tiny change in model output after training because ACT also reads targets through a training-only encoder. Hiding them from both paths gave zero measured change on these examples with fixed scaling. [Methods, alternative tests, and limitations](METHODS.md)

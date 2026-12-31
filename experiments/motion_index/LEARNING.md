@@ -16,17 +16,17 @@ Use the [previous timing study](SYNC.md) and its fixed −3 frame reference from
 
 The estimator found the exact relative offset on 71 of 76 clips in each uniform condition. A constant shift translates the correlation peak. The same five clips retained the same one-frame residual, explaining identical corrected errors. The earlier timing study already examined these clips. This is a controlled downstream test, not independent validation of the estimator.
 
-**Cost of unnecessary repairs.** Running correction on the untouched export raised error by 0.12%, 1.49% and 0.58% respectively. A post-hoc rule ignoring estimated changes of one frame or less left all untouched clips intact and preserved the gains at the larger offsets tested. Validate on a separate recording setup before recommending that rule. It cannot fix genuine one-frame shifts.
+**Cost of unnecessary repairs.** Running correction on the untouched export raised error by 0.12%, 1.49%, and 0.58% respectively. A post-hoc rule ignoring estimated changes of one frame or less left all untouched clips intact and preserved the gains at the larger offsets tested. Validate on a separate recording setup before recommending that rule. It cannot fix genuine one-frame shifts.
 
 ## Protocol
 
-Use 76 clips of at least 100 nonpadding frames from parents 20–49. Five contiguous folds each hold out six whole parents. Exclude 20 frames per edge to avoid rolled samples. Across folds 14,784 test frames remain. Inputs are current joint positions and differences from one, three and six frames earlier. The visual variant adds 48 grayscale block means from the current front view. Standardize from training inputs only. Predict action minus current state using ridge with penalty 10 or uniform ten-neighbor regression. The implementation solves all label variants as independent output columns with shared input features. No test command enters fitting or feature construction.
+Use 76 clips of at least 100 nonpadding frames from parents 20–49. Five contiguous folds each hold out six whole parents. Exclude 20 frames per edge to avoid rolled samples. Across folds 14,784 test frames remain. Inputs are current joint positions and differences from one, three, and six frames earlier. The visual variant adds 48 grayscale block means from the current front view. Standardize from training inputs only. Predict action minus current state using ridge with penalty 10 or uniform ten-neighbor regression. The implementation solves all label variants as independent output columns with shared input features. No test command enters fitting or feature construction.
 
-Only command timing was corrupted. Unknown clock errors, drift, physical latency, camera offsets and closed-loop task performance require separate checks. Keep original files and treat detected offsets as review suggestions.
+Only command timing was corrupted. Unknown clock errors, drift, physical latency, camera offsets, and closed-loop task performance require separate checks. Keep original files and treat detected offsets as review suggestions.
 
 ## Reproduce
 
-Follow [SYNC.md](SYNC.md) for pinned downloads and grayscale decoding. Use Python 3.12 with NumPy 2.3.5, PyArrow 25.0.1 and scikit-learn 1.8.0. Run here.
+Follow [SYNC.md](SYNC.md) for pinned downloads and grayscale decoding. Use Python 3.12 with NumPy 2.3.5, PyArrow 25.0.1, and scikit-learn 1.8.0. Run here.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1

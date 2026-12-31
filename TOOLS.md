@@ -1,8 +1,8 @@
 # Nightbench tools
 
-**Before training on one dataset**, [run Inspect](INSPECT.md) with `nightbench inspect ./my-dataset --video`. It checks recording times, saved sensor statistics and a sample of pictures. [Try a numbered recording](https://rumirobotics.com/inspect/) without installing anything.
+**Before training on one dataset**, [run Inspect](INSPECT.md) with `nightbench inspect ./my-dataset --video`. It checks recording times, saved sensor statistics, and a sample of pictures. [Try a numbered recording](https://rumirobotics.com/inspect/) without installing anything.
 
-**Check a LeRobot split before publishing a benchmark, or audit a training mixture before merging datasets.** Nightbench shows which clips share frames, which movements you would sample twice and whether the same motion has different labels. It runs locally on a CPU and leaves the recordings untouched.
+**Check a LeRobot split before publishing a benchmark, or audit a training mixture before merging datasets.** Nightbench shows which clips share frames, which movements you would sample twice, and whether the same motion has different labels. It runs locally on a CPU and leaves the recordings untouched.
 
 [Nightbench](README.md) · [Try Mix in your browser](https://h-brian-nightbench.static.hf.space/#mix) · [Run locally](#try-it-with-three-synthetic-clips) · [New to robot training?](TRAINING.md)
 
@@ -16,7 +16,7 @@ One recording can become several short demonstrations, or *episodes*. If you tra
 
 ## What changes when you merge datasets?
 
-[Mix](MIX.md) takes training and evaluation sources separately. It lists every copy, estimates sampling shares and flags differences in instructions, rewards and success labels where available.
+[Mix](MIX.md) takes training and evaluation sources separately. It lists every copy, estimates sampling shares, and flags differences in instructions, rewards, and success labels where available.
 
 - Two [cube-to-bowl releases](MIX.md#try-the-real-examples) contain 800 entries but only 551 distinct movements. The 249 shared movements get **62.25% of draws** under uniform episode sampling, compared with **45.19%** if each distinct movement gets one entry.
 - Across three [PushT releases](MIX.md#compare-public-hugging-face-datasets-directly), 618 entries represent 206 distinct movements. Every group has a reward difference. Check what the labels mean before discarding a copy.
@@ -27,7 +27,7 @@ One recording can become several short demonstrations, or *episodes*. If you tra
 
 | Your question | Start here | What it checks |
 |---|---|---|
-| Which recordings should I inspect first? | [Inspect](INSPECT.md) | Checks timing, constant readings, repeated movements and optional video, model and split inputs. |
+| Which recordings should I inspect first? | [Inspect](INSPECT.md) | Checks timing, constant readings, repeated movements, and optional video, model, and split inputs. |
 | Did I cut one recording into overlapping clips? | [Split checker](#check-a-split) | Looks for shared video intervals or an exact sequence of movements at clip edges. |
 | Could these clips be neighbors even without shared frames? | [Continuity experiment](examples/CONTINUITY.md) | Lists possible joins for manual review. It cannot create a split or trigger an overlap failure. |
 | What will another dataset add? | [Mix](MIX.md) | Compares the robot’s positions and commands from start to finish. Shows which whole episodes repeat and how often they would be sampled. |
@@ -63,7 +63,7 @@ Episodes 0 and 1 share ten frames. Episode 0 is in training and episode 1 is in 
 
 In the cube example, each of the 249 shared movements appears twice. If you choose randomly from all 800 episodes, those movements account for 498 of 800 choices, or **62.25%**. If each distinct movement counts once, their share drops to **45.19%**.
 
-Try the [pinned verification example](examples/verify_mix.py) from the repository root after installing Nightbench. It downloads about 63 MB of public files, checks the simulation releases and tests two sorting splits.
+Try the [pinned verification example](examples/verify_mix.py) from the repository root after installing Nightbench. It downloads about 63 MB of public files, checks the simulation releases, and tests two sorting splits.
 
 ```sh
 python examples/verify_mix.py
@@ -76,7 +76,7 @@ nightbench mix ./collection-a ./collection-b --format text --csv review.csv
 nightbench mix ./training --evaluation ./validation --fail-on-overlap > report.json
 ```
 
-Mix is an experimental, read-only tool. The same motion can carry different instructions, camera views or rewards. Review the evidence before removing anything. The [Mix guide](MIX.md) covers pinned Hugging Face inputs, CSV review lists, interpretation and limits.
+Mix is an experimental, read-only tool. The same motion can carry different instructions, camera views, or rewards. Review the evidence before removing anything. The [Mix guide](MIX.md) covers pinned Hugging Face inputs, CSV review lists, interpretation, and limits.
 
 ## Check a split
 
@@ -94,7 +94,7 @@ Each folder contains files describing the recordings. These descriptions are cal
 
 | Method | What it looks for | Inputs |
 |---|---|---|
-| `--method video` | Shared intervals within the same camera, chunk and video file | Episode metadata and a common frame rate |
+| `--method video` | Shared intervals within the same camera, chunk, and video file | Episode metadata and a common frame rate |
 | `--method motion` | An exact, nonconstant sequence at the end of one clip and start of another | Complete `data/` Parquet files plus `meta/info.json` |
 | `--method both` | The union of those links, with evidence for each method | Both sets of inputs |
 
@@ -119,7 +119,7 @@ For an automated check, add `--fail-on-overlap` with `--split`. The command retu
 
 ## What the checker misses
 
-**Zero matches cannot establish that recordings are independent.** Adjacent cuts, gaps, re-encoding, changed numeric precision and missing provenance can hide shared sources. Repeated scripted motion can also create misleading connections. Prefer trustworthy source IDs when available.
+**Zero matches cannot establish that recordings are independent.** Adjacent cuts, gaps, re-encoding, changed numeric precision, and missing provenance can hide shared sources. Repeated scripted motion can also create misleading connections. Prefer trustworthy source IDs when available.
 
 Two development examples illustrate the difference.
 
@@ -130,7 +130,7 @@ Two development examples illustrate the difference.
 
 On sorting, each method recovered all 50 groups in the publisher’s source map. The nine-frame threshold was chosen after inspecting this collection. The publisher kept a complete recording together for validation. The check illustrates a risk when creating a new split. On the mug data, both defaults missed the short overlaps. Even with the [hold adjustment](examples/CONTINUITY.md#the-mug-recordings), the publisher’s map is needed to keep all six clips together.
 
-To reproduce the sorting comparison, run the optional example below. It downloads four pinned public files (about 7 MB) into a temporary directory, verifies their digests and compares the inferred groups to the publisher's map. The sorting check uses temporary files.
+To reproduce the sorting comparison, run the optional example below. It downloads four pinned public files (about 7 MB) into a temporary directory, verifies their digests, and compares the inferred groups to the publisher's map. The sorting check uses temporary files.
 
 ```sh
 python examples/verify_sorting.py
@@ -142,7 +142,7 @@ Choose based on the evidence you have. The links point to the implementation or 
 
 | Tool | Useful for | Where Nightbench fits |
 |---|---|---|
-| [lerobot-doctor](https://github.com/jashshah999/lerobot-doctor/blob/38681941b6866c6d97d49502ab991c21dfbb9d9b/src/lerobot_doctor/checks/identity.py) | Copied episodes, conflicting labels and declared split conflicts in a dataset | Measure how adding another source changes sampling shares before merging. |
+| [lerobot-doctor](https://github.com/jashshah999/lerobot-doctor/blob/38681941b6866c6d97d49502ab991c21dfbb9d9b/src/lerobot_doctor/checks/identity.py) | Copied episodes, conflicting labels, and declared split conflicts in a dataset | Measure how adding another source changes sampling shares before merging. |
 | [Calibra](https://github.com/Calibra-Robotics/Calibra/blob/5e7954be23affb393c96a04fd49072646cf3d422/calibra/leakage.py) | Exact and near-copy validation episodes compared with training | Inspect partial clip overlaps within a dataset or list every occurrence in a proposed mixture. |
 | [EpisodeFence](https://github.com/Sakura2589/episode-fence/blob/9f494eba3306fe8599822a7c91b89cb10b62c65c/README.md) | Overlapping observation and action windows using supplied source mappings for sliced clips | Look for shared video intervals or identical motion at clip edges when a separate map is missing. |
 | [Retake](https://github.com/TheNandinee/retake/blob/31c9a7ae6cd5811b7ad5a7df3f0825f761b758f0/evidence/HEADLINE.md) | Quality review and a reported scan of 1,754 subsets using [rounded state sequences](https://github.com/TheNandinee/retake/blob/31c9a7ae6cd5811b7ad5a7df3f0825f761b758f0/scripts/13_integrity_scan.py) | Compare complete state and action sequences at float32 precision, with explicit training and evaluation roles. |
@@ -150,16 +150,16 @@ Choose based on the evidence you have. The links point to the implementation or 
 ## Where to find things
 
 - [Training primer](TRAINING.md) walks through a robot learning to pick up a cube.
-- [Mix guide](MIX.md) explains the comparison results, downloads and limits.
+- [Mix guide](MIX.md) explains the comparison results, downloads, and limits.
 - [Examples](examples/) let you repeat the checks on specific public dataset versions.
 - [Python source](nightbench/) contains the commands and the matching logic. Start with [cli.py](nightbench/cli.py) to see how each command runs.
 - [Tests](tests/) use small artificial datasets to check the results without downloading anything.
 
 ## Contributing
 
-For Inspect, [report what you saw](https://github.com/H-Brian/nightbench/issues/new?template=inspect.md). Include the check, the part of the recording it covered and what evidence helped you decide. [Preview the questions](.github/ISSUE_TEMPLATE/inspect.md). A physical trial is optional.
+For Inspect, [report what you saw](https://github.com/H-Brian/nightbench/issues/new?template=inspect.md). Include the check, the part of the recording it covered, and what evidence helped you decide. [Preview the questions](.github/ISSUE_TEMPLATE/inspect.md). A physical trial is optional.
 
-If the checker misses a join or groups unrelated clips, please open an issue with the method, expected grouping and a small synthetic example or a public dataset revision. Please leave private demonstrations and identifying paths out of reports.
+If the checker misses a join or groups unrelated clips, please open an issue with the method, expected grouping, and a small synthetic example or a public dataset revision. Please leave private demonstrations and identifying paths out of reports.
 
 Run the tests with `python -m unittest discover -s tests -v`. They use synthetic inputs and work offline.
 

@@ -13,11 +13,11 @@ The small average improvement in arm error reverses if we leave out the largest 
 
 ## What changed?
 
-A lost image can leave later commands paired with the *next* picture in one video. We tested that specific mismatch by giving [one SO-101 SmolVLA model](https://huggingface.co/aakashv100/smolvla_so101_pick_place_random/tree/544904b6dcea2dde3fc1a091237c1fd786f30e78) a top view one frame ahead, about 33 ms at 30 Hz. We kept the gripper view, joint readings, instruction, target commands and random numbers fixed. We introduced this mismatch deliberately. We have no evidence a frame was lost in [these recordings](https://huggingface.co/datasets/aakashv100/so101-pick-place-random-trimmed/tree/2163b8ff6999d41556dcfcad28c3954e9f421bf6).
+A lost image can leave later commands paired with the *next* picture in one video. We tested that specific mismatch by giving [one SO-101 SmolVLA model](https://huggingface.co/aakashv100/smolvla_so101_pick_place_random/tree/544904b6dcea2dde3fc1a091237c1fd786f30e78) a top view one frame ahead, about 33 ms at 30 Hz. We kept the gripper view, joint readings, instruction, target commands, and random numbers fixed. We introduced this mismatch deliberately. We have no evidence a frame was lost in [these recordings](https://huggingface.co/datasets/aakashv100/so101-pick-place-random-trimmed/tree/2163b8ff6999d41556dcfcad28c3954e9f421bf6).
 
 We ran 20 offline predictions, two at each of ten moments drawn from the publisher's five validation episodes. Both aligned error scores exactly matched [the previous replay](evidence/recorded.jsonl) for every window. The model starts each prediction with random noise. The last column reuses one extra prediction per window from that earlier replay with fresh noise. One draw cannot establish a range of normal variation.
 
-Each score averages absolute differences over 50 predicted commands and either five arm joints or the gripper. We divided by each joint's saved standard deviation. Shift compares two predictions. Error compares a prediction with recorded commands. Neither gives degrees or pickup success. Two windows per episode are related. We tested one offset on one camera. There was no training, simulation or hardware test.
+Each score averages absolute differences over 50 predicted commands and either five arm joints or the gripper. We divided by each joint's saved standard deviation. Shift compares two predictions. Error compares a prediction with recorded commands. Neither gives degrees or pickup success. Two windows per episode are related. We tested one offset on one camera. There was no training, simulation, or hardware test.
 
 ## Check the result
 

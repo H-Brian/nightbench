@@ -2,13 +2,13 @@
 
 “Pick up the cube.” If you move the cube to the other side of the table, the words stay the same. The arm has to move differently.
 
-A **large language model (LLM)** can propose a plan. For example, [SayCan](https://say-can.github.io/) combines language with estimates of which skills the robot can perform. A **vision-language model** can connect the word “cube” to a particular object in an image. A **vision-language-action model (VLA)** such as [SmolVLA](https://huggingface.co/docs/lerobot/en/smolvla) also learns to predict robot movements. It can use the instruction, camera images and joint positions together. A separate chat assistant is optional.
+A **large language model (LLM)** can propose a plan. For example, [SayCan](https://say-can.github.io/) combines language with estimates of which skills the robot can perform. A **vision-language model** can connect the word “cube” to a particular object in an image. A **vision-language-action model (VLA)** such as [SmolVLA](https://huggingface.co/docs/lerobot/en/smolvla) also learns to predict robot movements. It can use the instruction, camera images, and joint positions together. A separate chat assistant is optional.
 
 A **policy** is the rule that maps what the robot observes to what it should do. A controller uses its commands to drive the joints. The next observation can show that the gripper is empty even if the plan looked perfect.
 
 ## What if I already have a pretrained model?
 
-Start with a known recording. Check the expected arm, joint units, camera order and instruction format. Compare two predictions on the same scene after changing one input. Then check actual behavior in a compatible simulator. Further training on your own examples is called **fine-tuning**. A wiring or software mismatch can be worth fixing first.
+Start with a known recording. Check the expected arm, joint units, camera order, and instruction format. Compare two predictions on the same scene after changing one input. Then check actual behavior in a compatible simulator. Further training on your own examples is called **fine-tuning**. A wiring or software mismatch can be worth fixing first.
 
 In our [camera tests](experiments/camera_routing/), the instruction stayed fixed. Changing which picture went to which input changed one model’s predictions. A separate five-start simulation showed why we also score the object’s movement. The tests leave open how much the words themselves matter.
 
@@ -18,7 +18,7 @@ In our [camera tests](experiments/camera_routing/), the instruction stayed fixed
 
 Imagine a robot arm reaching for a cube. Its gripper is still a few inches above the table. Should it close now or move lower?
 
-One way to teach the arm is to show it. You steer it down, close the gripper around the cube, lift it and drop it into a bowl. Then you move the cube to a different spot and try again. Each recorded attempt is a **demonstration**, also called an **episode**.
+One way to teach the arm is to show it. You steer it down, close the gripper around the cube, lift it, and drop it into a bowl. Then you move the cube to a different spot and try again. Each recorded attempt is a **demonstration**, also called an **episode**.
 
 ## What gets recorded?
 
@@ -67,6 +67,6 @@ We trained a simulated robot arm to push a cube to a target by copying recorded 
 
 The later recordings generally had better scores. Almost 95% of the top attempts came from the later half of the collection. Sampling from the same stages captured much of the improvement. **If your demonstrations improved as you collected them, try a simple comparison like this before throwing any away.**
 
-These numbers cover ten training runs per group on the same 80 layouts, all in simulation. A hit means the cube got within 5 cm of the target after any of 25 moves. The best group reached the target more often even though it copied the recorded commands less accurately. [See the xArm results, controls and uncertainty](evidence/xarm/README.md).
+These numbers cover ten training runs per group on the same 80 layouts, all in simulation. A hit means the cube got within 5 cm of the target after any of 25 moves. The best group reached the target more often even though it copied the recorded commands less accurately. [See the xArm results, controls, and uncertainty](evidence/xarm/README.md).
 
 [Choose a check](README.md#three-checks-worth-running) · [Try the three-clip demo](TOOLS.md#try-it-with-three-synthetic-clips)

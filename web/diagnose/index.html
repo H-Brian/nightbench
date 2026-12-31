@@ -9,24 +9,24 @@
 <meta property="og:site_name" content="Rumi Robotics">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rumirobotics.com/diagnose/">
-<meta property="og:description" content="Free LeRobot dataset diagnostic: check recording metadata, frame order, repeated motions and possible split overlap before training.">
+<meta property="og:description" content="Free LeRobot dataset diagnostic: check recording metadata, frame order, repeated motions, and possible split overlap before training.">
 <meta property="og:title" content="Nightbench · Free LeRobot dataset diagnostic">
-<meta name="description" content="Free LeRobot dataset diagnostic: check recording metadata, frame order, repeated motions and possible split overlap before training.">
+<meta name="description" content="Free LeRobot dataset diagnostic: check recording metadata, frame order, repeated motions, and possible split overlap before training.">
 <link rel="canonical" href="https://rumirobotics.com/diagnose/">
 <link rel="stylesheet" href="style.css">
 <header><a href="/">Rumi Robotics</a><a href="/inspect/">Local Inspector ↗</a><nav aria-label="Explore Rumi Robotics" style="display:flex;flex-wrap:wrap;gap:.9rem;padding:.75rem 0"><a href="/">Home</a><a href="/diagnose/">Nightbench</a><a href="/research/highlights/">Studies</a><a href="/workshop/">Workshop</a><a href="/library/">Journal</a></nav></header>
 <main><section id="start"><small>NIGHTBENCH &nbsp; / &nbsp; FREE DATASET DIAGNOSTIC</small>
 <h1>Check your robot data<span>.</span></h1>
-<p>Spot recording errors, repeated demonstrations and potential train/test leaks before you train.</p>
+<p>Spot recording errors, repeated demonstrations, and potential train/test leaks before you train.</p>
 <form><label for="url">Public LeRobot dataset on Hugging Face</label>
 <div class="row"><input id="url" required maxlength="600" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://huggingface.co/datasets/lerobot/pusht"><button id="run">Run diagnostic →</button></div></form>
 <div class="row"><button class="link" id="example">View saved PushT report</button><button class="link" id="sample">Use PushT URL</button><button id="stop" hidden>Cancel</button></div>
 <p id="status" role="status"></p>
 <details><summary>What gets checked? · Runs in your browser</summary>
-<p>Your browser contacts Hugging Face directly for public metadata and data tables. No sign-in, token or video file download. Tables may contain embedded images. The tool reads motion columns only.</p>
+<p>Your browser contacts Hugging Face directly for public metadata and data tables. No sign-in, token, or video file download. Tables may contain embedded images. The tool reads motion columns only.</p>
 <p>Large datasets get a bounded sample of eligible motion tables when a full check exceeds browser limits. Coverage is explicit; dataset-wide duplicate and training-coverage checks remain unverified. Private or gated datasets? <a href="/inspect/">Check locally</a>.</p></details><details><summary>Try Nightbench in 60 seconds</summary><ol><li>Open the saved PushT report to see the declared cameras and motion checks.</li><li>Read a Review or Unverified item and its suggested next check.</li><li>Run a live scan of your own public dataset, then copy a pinned link to share it.</li></ol><p><a href="?example=pusht">Start with PushT →</a> A clean report cannot verify video alignment or task success.</p></details></section>
 <section id="report" hidden><small id="kind"></small><h2 tabindex="-1" id="name"></h2><a id="revision"></a>
-<p id="stats"></p><p id="sample-coverage" hidden role="status"></p><h3 id="summary"></h3><p>Checks cover declarations and motion data. Video alignment, task success and model quality remain unverified.</p>
+<p id="stats"></p><p id="sample-coverage" hidden role="status"></p><h3 id="summary"></h3><p>Checks cover declarations and motion data. Video alignment, task success, and model quality remain unverified.</p>
 <div class="row actions"><button id="save">Download JSON</button><button id="share">Copy shareable link</button><button class="link" id="print">Print / save PDF</button></div><p id="share-status" role="status"></p>
 <div id="cards"></div>
 <article id="budget"><small>TRAINING BUDGET</small><h3>How many commands stay in training?</h3>

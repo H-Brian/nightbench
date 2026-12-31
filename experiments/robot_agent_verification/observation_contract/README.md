@@ -1,5 +1,5 @@
 # When camera evidence stops supporting a placement claim
-2026-12-21 · CPU-rendered staged MuJoCo images · no learned policy, arm actuation, live robot or dynamic physics paths
+2026-12-21 · CPU-rendered staged MuJoCo images · no learned policy, arm actuation, live robot, or dynamic physics paths
 
 ## Decision
 **Keep the evidence-validity contract as a narrow component; do not build a generic deterministic success oracle.** In sprint 07's real SoTac cup rollout the bowl moved and a camera-based location/shape check wrongly confirmed placement. Here we tested known target/workspace references and capture timing in a separate staged puck-placement task. A correctly applied 2-D predicate can still be false evidence of completed work: references can move together, timestamps can be misleading, and height/support may be missing. This is not a safety control or deployment recommendation.
@@ -60,11 +60,11 @@ Use correct task contract: imposing a fixed world target on a moving-target task
 Run illustrations.py after reproducing the study to generate rendered examples (synthetic originals, not robot photographs or dynamics).
 
 ## Small reusable receipt consumer
-contract.py returns positive/negative/unknown with reason and declared scope. Unsupported/height task, missing object, ambiguous reference, invalid metadata and nonfinite coordinates return unknown. Consumes an already-produced receipt; not source authentication, actuator, or proof of release. No-margin contract exactly reproduces frozen guarded plane outputs on 340 primary cases.
+contract.py returns positive/negative/unknown with reason and declared scope. Unsupported/height task, missing object, ambiguous reference, invalid metadata, and nonfinite coordinates return unknown. Consumes an already-produced receipt; not source authentication, actuator, or proof of release. No-margin contract exactly reproduces frozen guarded plane outputs on 340 primary cases.
 
 Post-hoc sensitivity on primary derived data only: ±2 mm boundary band changes fixed guard false confirms 21→20, positive confirms 49→47; relative false confirms 21→20, positive confirms 114→112. Larger margins reduce coverage and leave remaining 20 false confirmations due to reference/timestamp assumptions. Not validated uncertainty bounds. Resting height always abstains without independent height/support. Intended refusal to overclaim, not solving task verification.
 
-13 tests pass: benign camera shift, target movement and contract scope, marker/object ambiguities, stale sequence/time, and explicit counterexamples for common reference movement, height and identical image/metadata. Expected false positives in tests deliberately document limits. No hardware.
+13 tests pass: benign camera shift, target movement and contract scope, marker/object ambiguities, stale sequence/time, and explicit counterexamples for common reference movement, height, and identical image/metadata. Expected false positives in tests deliberately document limits. No hardware.
 
 ## Prior work and evidence of demand
 - [OpenCV ArUco boards docs](https://github.com/opencv/opencv/blob/5.x/doc/tutorials/objdetect/aruco_board_detection/aruco_board_detection.markdown) and [AprilTag](https://april.eecs.umich.edu/software/apriltag) provide mature fiducial detection/localization. Not a new tracker.
@@ -85,4 +85,4 @@ Post-hoc sensitivity on primary derived data only: ±2 mm boundary band changes 
     LIBGL_ALWAYS_SOFTWARE=1 MUJOCO_GL=egl .venv/bin/python -m unittest -v test_study
     LIBGL_ALWAYS_SOFTWARE=1 MUJOCO_GL=egl .venv/bin/python illustrations.py
 
-Headless EGL/Mesa required; asserted llvmpipe/softpipe. Run the scripts from this directory. study.py regenerates the primary per-case scalar outcomes and receipts; the repository includes the combined aggregate, per-scenario replica totals and contract sensitivity, not individual images or the large primary result file. Geometry XML generated from scene.py; no external simulator models/weights needed. staged_examples.jpg generated after experiments.
+Headless EGL/Mesa required; asserted llvmpipe/softpipe. Run the scripts from this directory. study.py regenerates the primary per-case scalar outcomes and receipts; the repository includes the combined aggregate, per-scenario replica totals, and contract sensitivity, not individual images or the large primary result file. Geometry XML generated from scene.py; no external simulator models/weights needed. staged_examples.jpg generated after experiments.

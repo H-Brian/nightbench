@@ -44,7 +44,7 @@ Look at layout 8. The cube finished **0.37 mm** from the goal in one simulator a
 
 Research can suggest a practical comparison. [DataMIL](https://arxiv.org/abs/2505.09603) studies how to choose training examples for robot imitation. Our pushing tests use a simpler ranking by recorded score or final distance. They do not implement DataMIL. [Robomimic](https://arxiv.org/abs/2108.03298) lets us ask related questions with other tasks and data formats.
 
-The [Stanford Can Paired check](sources/README.md#paired-can-attempts) uses a dataset outside the LeRobot format. Next we want to compare training on all examples, the highest-scoring quarter, a random quarter and a quarter matched by the stage at which the examples were collected, if that information can be verified. [Robomimic Lift](https://robomimic.github.io/docs/v0.3/datasets/robomimic_v0.1.html) would change the task from pushing to grasping and lifting. Keep the training budget equal and measure actual lifts on the same fresh simulated starts. That training comparison is still open.
+The [Stanford Can Paired check](sources/README.md#paired-can-attempts) uses a dataset outside the LeRobot format. Next we want to compare training on all examples, the highest-scoring quarter, a random quarter, and a quarter matched by the stage at which the examples were collected, if that information can be verified. [Robomimic Lift](https://robomimic.github.io/docs/v0.3/datasets/robomimic_v0.1.html) would change the task from pushing to grasping and lifting. Keep the training budget equal and measure actual lifts on the same fresh simulated starts. That training comparison is still open.
 
 ## Can we trust a completion signal?
 
@@ -80,10 +80,10 @@ python verify_all.py --standard-only
 
 For the xArm uncertainty estimates, install NumPy 2.3.5 in a fresh Python 3.12 environment and run `python verify_all.py`. Run `python sources/watch.py --live` to check twelve public model and dataset revisions. The [watcher](sources/README.md#check-upstream-revisions) identifies what needs review. A changed file alone cannot overturn a result.
 
-The [CSV](registry/findings.csv), [JSON](registry/findings.json) and [SQLite database](registry/registry.sqlite3) contain the same findings. The [registry guide](registry/README.md) explains how to add a record and preserve corrections. NB-001 checks settings, NB-002 recounts published results, and NB-005 and NB-010–NB-013 inspect source data. The other records describe model training or simulation. Recounting saved outcomes is a quick check. Repeating the underlying experiment requires the individual study instructions.
+The [CSV](registry/findings.csv), [JSON](registry/findings.json), and [SQLite database](registry/registry.sqlite3) contain the same findings. The [registry guide](registry/README.md) explains how to add a record and preserve corrections. NB-001 checks settings, NB-002 recounts published results, and NB-005 and NB-010–NB-013 inspect source data. The other records describe model training or simulation. Recounting saved outcomes is a quick check. Repeating the underlying experiment requires the individual study instructions.
 
 All studies here use recordings or simulation. None establishes physical robot performance. Raw datasets and pretrained vision weights stay with their publishers.
 
 ## Suggest a test
 
-Open a [GitHub issue](https://github.com/H-Brian/nightbench/issues/new) with the decision you are trying to make, a public source or version, what you changed and the outcome you would count as success. For a correction, include the finding ID and the steps that produced a different result. Leave out credentials and private recordings.
+Open a [GitHub issue](https://github.com/H-Brian/nightbench/issues/new) with the decision you are trying to make, a public source or version, what you changed, and the outcome you would count as success. For a correction, include the finding ID and the steps that produced a different result. Leave out credentials and private recordings.

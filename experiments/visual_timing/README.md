@@ -28,7 +28,7 @@ After those 560 attempts, we added 176 follow-up trials. A **single delayed look
 
 We then started the push at 590 or 640 ms. In the first case the final picture captured very little of the movement. In the second the push happened after that picture. One look at 600 ms, two at 0 and 600 ms, and seven through 600 ms each scored **0/32**. None saw the cube again after 600 ms.
 
-The result depends on the gripper speed, the one push direction, the camera geometry and the absence of processing delay. The 736 attempts reuse 16 positions. This experiment cannot establish a suitable camera rate for a real arm or predict how a vision-language-action model such as SmolVLA will behave.
+The result depends on the gripper speed, the one push direction, the camera geometry, and the absence of processing delay. The 736 attempts reuse 16 positions. This experiment cannot establish a suitable camera rate for a real arm or predict how a vision-language-action model such as SmolVLA will behave.
 
 ## Recount or rerun
 
@@ -51,4 +51,4 @@ python recount.py new-trials.csv
 
 The [scene](bench.xml) uses a 30 g cube with 30 mm sides. The [simulator](simulate.py) samples initial positions uniformly in a 100 mm square with NumPy seed 9002. At each look, a quadratic fit maps the horizontal centers of red pixels in two 128 × 128 images to tabletop coordinates. Each push is a 1 N force along the positive Y axis for 30 ms. Physics runs at 2 ms per step for 1.9 seconds.
 
-In the CSV, `push_ms=-1` denotes the still control. The [schedule definitions](recount.py) give exact observation times. The first 16 hex characters of a SHA-256 digest of initial positions and velocities identify matched starts. The CSV reports minimum lift, contact ticks and minimum force during the final 125 steps. It also records sideways shift at 800 ms and the signed difference between the final aim and cube position along that axis. Scoring uses full precision before rounding measurements to six decimal places. Different graphics drivers can affect rendered pixels.
+In the CSV, `push_ms=-1` denotes the still control. The [schedule definitions](recount.py) give exact observation times. The first 16 hex characters of a SHA-256 digest of initial positions and velocities identify matched starts. The CSV reports minimum lift, contact ticks, and minimum force during the final 125 steps. It also records sideways shift at 800 ms and the signed difference between the final aim and cube position along that axis. Scoring uses full precision before rounding measurements to six decimal places. Different graphics drivers can affect rendered pixels.

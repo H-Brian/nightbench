@@ -6,7 +6,7 @@ For a builder, a useful search tag can be a poor way to score a pickup. Keep the
 
 ## Fresh CPU comparison
 
-We re-decoded [TakuyaHiraoka's real wrist videos](https://huggingface.co/datasets/TakuyaHiraoka/so101_pick_diverse_objects_rl_round1/tree/1b8ae961e180e288d8e2e043b4026477f613bc85), using 44 autonomous pen attempts as examples and 44 later ones as tests. Each method compared an image with the average success and average failure in the examples. We held out complete files. The outcomes below measure agreement with the recorded rewards. No new physical trials, simulation, policy training or command generation took place.
+We re-decoded [TakuyaHiraoka's real wrist videos](https://huggingface.co/datasets/TakuyaHiraoka/so101_pick_diverse_objects_rl_round1/tree/1b8ae961e180e288d8e2e043b4026477f613bc85), using 44 autonomous pen attempts as examples and 44 later ones as tests. Each method compared an image with the average success and average failure in the examples. We held out complete files. The outcomes below measure agreement with the recorded rewards. No new physical trials, simulation, policy training, or command generation took place.
 
 | Representation | Correct on last image, of 44 | Failed attempts called successful, of 23 | Successful attempts called failures, of 21 | Correct on opening image, of 44 |
 |---|---:|---:|---:|---:|
@@ -17,7 +17,7 @@ We re-decoded [TakuyaHiraoka's real wrist videos](https://huggingface.co/dataset
 
 The binary method already got 28 of 44 right from the opening view, only two fewer than from the last image. The opening picture can reveal starting difficulty or scene differences. With so few trials this could also be noise. We cannot say these tags tracked the grasp.
 
-This revisits a [known easy setting for pixels](https://github.com/H-Brian/nightbench/tree/4225bf1358864654d0faaec01ade7996a29f1522/experiments/review_timing) and isolates what can disappear as pictures are reduced to named tags. All 44 new last-image pixel predictions matched our saved ones. The one-example gap between pixels and the dense model carries little weight. We studied one task and camera, and files may share the same setup or recording session. Images may reveal shortcuts such as the arm pose. We did not verify each reward by eye. This says little about unfamiliar scenes, contact dynamics or what the robot should do next.
+This revisits a [known easy setting for pixels](https://github.com/H-Brian/nightbench/tree/4225bf1358864654d0faaec01ade7996a29f1522/experiments/review_timing) and isolates what can disappear as pictures are reduced to named tags. All 44 new last-image pixel predictions matched our saved ones. The one-example gap between pixels and the dense model carries little weight. We studied one task and camera, and files may share the same setup or recording session. Images may reveal shortcuts such as the arm pose. We did not verify each reward by eye. This says little about unfamiliar scenes, contact dynamics, or what the robot should do next.
 
 ## What was lost?
 
@@ -31,4 +31,4 @@ This revisits a [known easy setting for pixels](https://github.com/H-Brian/night
 
 The visual comparison uses Google's small 70-token image setting and UCE's default binary threshold. The [UCE authors](https://huggingface.co/klpeng/uce-gemma/blob/250b1e7efac4fc1ff47532fa998bb753738daa73/README.md) report fidelity on text. We supplied visual vectors from their named Google backbone separately. Related approaches include [LeRobot's image reward classifier](https://huggingface.co/docs/lerobot/hilserl) and [RoboJev](https://huggingface.co/collections/josefchen/robojev-robot-task-success). We did not run those methods. The question here is what the extra step from dense image vectors to on/off concept tags preserves.
 
-See the [local plan](VISION_PLAN.md), [repeat instructions](REPRODUCE.md), [per-attempt comparison](image_results.json) and [targeted image-budget check](sensitivity.json).
+See the [local plan](VISION_PLAN.md), [repeat instructions](REPRODUCE.md), [per-attempt comparison](image_results.json), and [targeted image-budget check](sensitivity.json).

@@ -2,7 +2,7 @@
 
 Imagine teaching a two-arm robot to pick up a cup with its right hand. The other hand stays parked. Later, a sensor on the parked arm sends a slightly different number. The software may magnify that tiny change before the model even sees the cup.
 
-[**Open Nightbench Input Lab**](https://rumirobotics.netlify.app/input-lab/) to inspect that effect on your own files. The [offline calculator](Nightbench-Input-Lab.html) opens in a browser after download. It includes a synthetic example and an interactive comparison of two experiments on public recordings. No account, uploads, robot or GPU required.
+[**Open Nightbench Input Lab**](https://rumirobotics.netlify.app/input-lab/) to inspect that effect on your own files. The [offline calculator](Nightbench-Input-Lab.html) opens in a browser after download. It includes a synthetic example and an interactive comparison of two experiments on public recordings. No account, uploads, robot, or GPU required.
 
 **First check whether the input is real.** A constant slot can be padding. A value that always stays zero creates no change. Only a signal that can shift in your setup warrants a closer look.
 
@@ -50,11 +50,11 @@ nightbench stress path/to/policy_preprocessor.json --delta 0.001 --format json
 nightbench stress path/to/policy_preprocessor.json --trace idle.csv
 ```
 
-- `--delta` reports the absolute change at the input from a hypothetical shift on each channel. Dataset estimates assume MEAN_STD and epsilon 1e-8. An equal number can mean different things for angle, position and speed. Read each channel separately.
+- `--delta` reports the absolute change at the input from a hypothetical shift on each channel. Dataset estimates assume MEAN_STD and epsilon 1e-8. An equal number can mean different things for angle, position, and speed. Read each channel separately.
 - `--trace` uses a local CSV of raw sensor readings. Export only the relevant columns in the exact units and order expected by the model. Use zero-based state indices as headers. A subset and reordered columns are fine if their indices are correct. The tool cannot verify sensor mapping.
 - For a trace, the main score is the greatest absolute distance from the training mean after scaling. The separate span is peak-to-peak variation after scaling. A stationary but shifted sensor can have a large distance and zero span. An intentionally different pose can also have a large distance.
 - An optional `--limit` is your own threshold on the main score. Exit 1 means at least one checked channel exceeded it. Exit 0 means the calculation completed without exceeding a supplied limit. Exit 2 indicates invalid or unsupported input. There is no universal safe limit.
-- Only one MEAN_STD state normalizer with matching one-dimensional statistics is supported. Supply the configuration and its sibling tensor file as regular files. The check uses ordinary floating-point arithmetic and does not emulate rounding in low precision, other processing steps, clipping, remapping or any network. No input file is edited.
+- Only one MEAN_STD state normalizer with matching one-dimensional statistics is supported. Supply the configuration and its sibling tensor file as regular files. The check uses ordinary floating-point arithmetic and does not emulate rounding in low precision, other processing steps, clipping, remapping, or any network. No input file is edited.
 
 Try a synthetic trace with no downloads. The second column is state index 4. It stays at 1.0 while the training average was 0.8. Its normalized span is zero, yet its distance from the training mean is about 134,228. Looking only for noisy readings would miss this steady shift.
 
@@ -78,6 +78,6 @@ python experiments/input_stress/reproduce.py --cache ../input-lab-cache
 nightbench stress ../input-lab-cache/act --delta 0.2
 ```
 
-Tested with Python 3.12, NumPy 2.3.5 and 2.5.5, DuckDB 2.0.1 and safetensors 0.8.0. Random seeds are fixed. Numerical libraries can produce small differences. Only summary data and derived measurements are included.
+Tested with Python 3.12, NumPy 2.3.5 and 2.5.5, DuckDB 2.0.1, and safetensors 0.8.0. Random seeds are fixed. Numerical libraries can produce small differences. Only summary data and derived measurements are included.
 
 **Next useful evidence.** A matched log from a parked joint and the same robot's saved processor would tell us which shifts actually occur. A replay through that model with fixed camera inputs would then test whether its commands change. Until then, this remains an experiment.

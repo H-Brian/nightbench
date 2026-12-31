@@ -2,13 +2,13 @@
 
 ## Count the hits offline
 
-Run this from the repository root with Python 3.10 or newer. No packages, network access or robot required.
+Run this from the repository root with Python 3.10 or newer. No packages, network access, or robot required.
 
 ```sh
 python studies/xarm-push/check_results.py
 ```
 
-The script reads [800 paired cases](results/outcomes.csv) and checks them against the [summary](results/summary.json). Each row has a training seed, a starting layout and seven pairs of flags. A 1 in a success column means the cube reached the target after at least one command. A 1 in an end_success column means it was in range after the last command. The checker verifies the fit and layout IDs, totals, counts by fit and changed outcomes compared with one copy. Recounting saved outcomes is separate from retraining.
+The script reads [800 paired cases](results/outcomes.csv) and checks them against the [summary](results/summary.json). Each row has a training seed, a starting layout, and seven pairs of flags. A 1 in a success column means the cube reached the target after at least one command. A 1 in an end_success column means it was in range after the last command. The checker verifies the fit and layout IDs, totals, counts by fit, and changed outcomes compared with one copy. Recounting saved outcomes is separate from retraining.
 
 ## Check the source data with Nightbench Mix
 
@@ -44,7 +44,7 @@ python analyze.py
 python check_results.py rerun
 ```
 
-The last two commands write and check the new results in `rerun/`. Compare that folder with `results/`. Variations in physics, rendering, hardware or numeric libraries can change individual attempts. Inputs are pinned by revision and SHA-256, including the compressed simulator archive. If a host repacks that archive, verify the new bytes independently. The preparation step extracts scene assets only. It does not run code from that archive.
+The last two commands write and check the new results in `rerun/`. Compare that folder with `results/`. Variations in physics, rendering, hardware, or numeric libraries can change individual attempts. Inputs are pinned by revision and SHA-256, including the compressed simulator archive. If a host repacks that archive, verify the new bytes independently. The preparation step extracts scene assets only. It does not run code from that archive.
 
 ## Training choices
 
@@ -64,9 +64,9 @@ We used the same network design for all fits. We fit 56 policies for simulation 
 
 ## What the network sees
 
-The [original study](https://www.yunhaifeng.com/FOWM/paper.pdf#page=18) describes this replay collection as attempts made while an agent was learning. A small neural network with three 96-unit hidden layers predicts three movement commands from 15 inputs. A color tracker detects the cube and target in the 84 × 84 camera image. It estimates table positions using the fixed camera calibration, retains the first visible goal and remembers the last visible cube during occlusion. Default positions apply before detection. Other inputs include the gripper state and command index. The policy receives no exact cube or goal coordinates from the simulator. These are used for scoring and diagnostics.
+The [original study](https://www.yunhaifeng.com/FOWM/paper.pdf#page=18) describes this replay collection as attempts made while an agent was learning. A small neural network with three 96-unit hidden layers predicts three movement commands from 15 inputs. A color tracker detects the cube and target in the 84 × 84 camera image. It estimates table positions using the fixed camera calibration, retains the first visible goal, and remembers the last visible cube during occlusion. Default positions apply before detection. Other inputs include the gripper state and command index. The policy receives no exact cube or goal coordinates from the simulator. These are used for scoring and diagnostics.
 
-This is a MuJoCo 3.3.7 adaptation of [SimXarm in FOWM](https://github.com/yunhaif/fowm/tree/bf7985876eb4baa827f41567cb6fb47b5da93ed4/benchmarks/simxarm/simxarm). The model observes the result of each move before choosing the next one. Reset uses independent NumPy seeds, a closed gripper actuator and 200 settling steps. Each clipped command repeats twice with 40 physics steps per repeat. Following the [evaluation loop](https://github.com/yunhaif/fowm/blob/bf7985876eb4baa827f41567cb6fb47b5da93ed4/src/train_off2on.py#L32-L55), any command endpoint within 5 cm counts, using the 3D center-to-target distance. No layout starts in range.
+This is a MuJoCo 3.3.7 adaptation of [SimXarm in FOWM](https://github.com/yunhaif/fowm/tree/bf7985876eb4baa827f41567cb6fb47b5da93ed4/benchmarks/simxarm/simxarm). The model observes the result of each move before choosing the next one. Reset uses independent NumPy seeds, a closed gripper actuator, and 200 settling steps. Each clipped command repeats twice with 40 physics steps per repeat. Following the [evaluation loop](https://github.com/yunhaif/fowm/blob/bf7985876eb4baa827f41567cb6fb47b5da93ed4/src/train_off2on.py#L32-L55), any command endpoint within 5 cm counts, using the 3D center-to-target distance. No layout starts in range.
 
 For CPU speed the camera uses simplified robot surfaces. Contact physics keeps the original meshes. The optional `python sensitivity.py` check uses original surfaces for the first four conditions on 12 layouts for seed 37. We saw 46 of 48 hit/miss outcomes agree. This is a small sensitivity check. Credits and notices are in [LICENSE-SIMXARM](LICENSE-SIMXARM) and [LICENSE-FOWM](LICENSE-FOWM).
 

@@ -52,4 +52,4 @@ Our [research agenda](RESEARCH.md) separates those two active topics from four e
 
 ## What we leave out for now
 
-We don’t train a general-purpose robot model, rank robots or certify hardware safety. We distinguish what a model predicted from what a simulated arm achieved. Our [experiments](experiments/) include a camera study where those measures tell different parts of the story.
+We don’t train a general-purpose robot model, rank robots, or certify hardware safety. We distinguish what a model predicted from what a simulated arm achieved. Our [experiments](experiments/) include a camera study where those measures tell different parts of the story.

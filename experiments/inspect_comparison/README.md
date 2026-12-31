@@ -23,7 +23,7 @@ The checks answer different questions. [Doctor 0.2.0](https://pypi.org/project/l
 
 Nightbench uses a half-frame threshold and checks neighboring segments. Short spans left its separate repeat check uncertain because it could only compare the 39 adjacent pairs in B. For intact lengths it compared all 78 pairs within A and B. Consecutive pictures matched pixel for pixel at index 30 in both the duplicate and pause cases. Lossy compression can hide repeats. Some standalone videos use inclusive end times, where a one-frame shortfall can be harmless.
 
-On every case Doctor warned that both recordings were shorter than 50 commands. Lint reported a continuous gripper range (G001, informational). Nightbench skipped camera order, model and split checks because there was one camera, no model and no split. [Saved counts and flags](evidence.json) include these shared results.
+On every case Doctor warned that both recordings were shorter than 50 commands. Lint reported a continuous gripper range (G001, informational). Nightbench skipped camera order, model, and split checks because there was one camera, no model, and no split. [Saved counts and flags](evidence.json) include these shared results.
 
 ## How we checked the answers
 

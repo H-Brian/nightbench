@@ -2,7 +2,7 @@
 
 **Keep evenly spaced samples as the baseline for the upcoming GAM test.** At eight samples per second, chasing the largest movements often skipped the moment the cube finally settled. A novelty score did better than movement but still missed more often than a clock.
 
-We tested an idea from [TimeTD, Liu et al.](https://arxiv.org/abs/2612.03269), which assigns more processing capacity to unusual frames. We adapted its comparison with accumulated history to select whole samples from projected cube positions. This is a CPU proxy. We did not run TimeTD, a video model or GAM.
+We tested an idea from [TimeTD, Liu et al.](https://arxiv.org/abs/2612.03269), which assigns more processing capacity to unusual frames. We adapted its comparison with accumulated history to select whole samples from projected cube positions. This is a CPU proxy. We did not run TimeTD, a video model, or GAM.
 
 ## What an eight-sample reviewer could see
 
@@ -23,6 +23,6 @@ Each engine replayed the same 128 [bin releases](../bin_checks/). The [settling 
 
 ## Repeat the check
 
-Run `python check.py` here with the standard library to recount [saved choices](samples.csv.gz). The [output](summary.txt) gives event count, mean gap in milliseconds and count over 50 ms for each engine. Bowl gaps use 200 ms sample units. Run `python run_budget.py` with the [bin study environment](../bin_checks/) to regenerate both CSV files. See the [initial plan](PLAN.md).
+Run `python check.py` here with the standard library to recount [saved choices](samples.csv.gz). The [output](summary.txt) gives event count, mean gap in milliseconds, and count over 50 ms for each engine. Bowl gaps use 200 ms sample units. Run `python run_budget.py` with the [bin study environment](../bin_checks/) to regenerate both CSV files. See the [initial plan](PLAN.md).
 
-All rules retain endpoints. Front-loading squares evenly spaced fractions and uses the nearest unused index. Adaptive rules inspect every sample offline. Motion uses adjacent Euclidean distance. Novelty compares Gaussian-smoothed coordinate histograms with their cumulative mean using Hellinger distance. Grid and smoothing width are 5 mm for ideal rounded xyz coordinates. Bowl margins are clipped to ±1 and scaled by 100. No pixels or model tokens are processed. The bins, bandwidth and common start time limit generalization. Test full clips with independent event labels before adopting adaptive selection.
+All rules retain endpoints. Front-loading squares evenly spaced fractions and uses the nearest unused index. Adaptive rules inspect every sample offline. Motion uses adjacent Euclidean distance. Novelty compares Gaussian-smoothed coordinate histograms with their cumulative mean using Hellinger distance. Grid and smoothing width are 5 mm for ideal rounded xyz coordinates. Bowl margins are clipped to ±1 and scaled by 100. No pixels or model tokens are processed. The bins, bandwidth, and common start time limit generalization. Test full clips with independent event labels before adopting adaptive selection.

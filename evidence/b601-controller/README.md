@@ -6,7 +6,7 @@ December 29, 2026 · H-Brian · MuJoCo simulation
 
 ## Moving a fixed load
 
-The simulated B601-RS moved 160 mm vertically with 50, 100 or 150 g attached. Both controllers used the same classical correction and weight estimate. The control compensated for the full estimated weight throughout. The alternative started at half and increased smoothly to full between 70% and 90% of the commanded move.
+The simulated B601-RS moved 160 mm vertically with 50, 100, or 150 g attached. Both controllers used the same classical correction and weight estimate. The control compensated for the full estimated weight throughout. The alternative started at half and increased smoothly to full between 70% and 90% of the commanded move.
 
 | Weight estimate | Lifts with less drift | Median reduction lifting | Lowerings with less drift | Median reduction lowering |
 | --- | ---: | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ The simulated B601-RS moved 160 mm vertically with 50, 100 or 150 g attached. Bo
 | Correct | 12/12 | 30.4% | 8/12 | 27.3% |
 | 20% high | 12/12 | 33.7% | 10/12 | 41.7% |
 
-Each comparison paired two runs at the same offset, load, direction and weight estimate. We measured the 95th percentile of sideways distance over the middle 80% of actual travel, then took the median percentage reduction across pairs. All 144 runs held within 2 mm and 1° for three seconds. Each method passed the tighter 1 mm check on the same 64 of 72 cases.
+Each comparison paired two runs at the same offset, load, direction, and weight estimate. We measured the 95th percentile of sideways distance over the middle 80% of actual travel, then took the median percentage reduction across pairs. All 144 runs held within 2 mm and 1° for three seconds. Each method passed the tighter 1 mm check on the same 64 of 72 cases.
 
 ## Separate square test
 

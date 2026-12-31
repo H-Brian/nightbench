@@ -80,10 +80,10 @@ async function sampleMotion(r,data,base,widths,fps,progress,add){
  }
  scope.episodes=seen.size
  const coverage=scope.rows+' of '+r.frames+' declared rows; '+scope.checkedTables+' of '+data.length+' tables. Some episodes may be incomplete.'
- add('unknown','Dataset-wide motion checks unverified',coverage,'Use the local Inspector for full-episode order, duplicates, split overlap and training coverage. Sample selection is deterministic by table path, not statistically representative.')
+ add('unknown','Dataset-wide motion checks unverified',coverage,'Use the local Inspector for full-episode order, duplicates, split overlap, and training coverage. Sample selection is deterministic by table path, not statistically representative.')
  if(scope.rows){
   const brief=xs=>[...new Set(xs)].slice(0,6).join(' · ')
-  add(problems.length?'review':'ok','Sampled table row integrity',coverage+' '+(problems.length?brief(problems):'No invalid IDs, consecutive-frame gaps or nonfinite motion values detected within checked tables.'),'Inspect the sampled paths and check the entire local export. Table boundaries were not adjudicated.')
+  add(problems.length?'review':'ok','Sampled table row integrity',coverage+' '+(problems.length?brief(problems):'No invalid IDs, consecutive-frame gaps, or nonfinite motion values detected within checked tables.'),'Inspect the sampled paths and check the entire local export. Table boundaries were not adjudicated.')
   add(times.length?'review':missing.length||!Number.isFinite(fps)||fps<=0?'unknown':'ok','Sampled adjacent timestamps',times.length?'Irregular adjacent times in episodes '+brief(times):missing.length?'Missing or invalid timestamps in sampled rows.':!Number.isFinite(fps)||fps<=0?'No valid declared frame rate for timestamp comparison.':'No irregular adjacent intervals detected in the sampled tables with valid timestamps.','Check actual video timestamps locally; sample results do not establish synchronization.','/video-boundary/')
  }
  return r
@@ -99,7 +99,7 @@ export async function inspect(input,progress){
  progress('Reading LeRobot metadata…')
  const info=json(await download(base+'meta/info.json',2*MiB))
  const {total_frames:n,total_episodes:e,fps,features}=info
- need([n,e].every(k=>Number.isSafeInteger(k)&&k>0)&&features&&typeof features==='object','Missing or invalid LeRobot episode, frame or feature metadata.')
+ need([n,e].every(k=>Number.isSafeInteger(k)&&k>0)&&features&&typeof features==='object','Missing or invalid LeRobot episode, frame, or feature metadata.')
  const r={repo,revision:api.sha,checked:new Date().toISOString(),frames:n,count:e,fps,version:info.codebase_version,robot:info.robot_type,license:api.cardData?.license,findings:[]}
  const add=(status,title,evidence,next,link='/inspect/')=>r.findings.push({status,title,evidence,next,link})
  const cameras=Object.entries(features).filter(([,f])=>['video','image'].includes(f?.dtype))
@@ -129,7 +129,7 @@ export async function inspect(input,progress){
  }
  if(data.length>48||r.bytes>32*MiB||n>350000||e>5000||widths.reduce((a,b)=>a+b)*n>16000000){
   if(sampleTables(data).length)return sampleMotion(r,data,base,widths,fps,progress,add)
-  add('unknown','Motion tables exceed browser limits',data.length+' tables · '+n+' declared frames. No individually eligible table for sampling.','Run the local Inspector for frame and timestamp checks. No row, duplicate or coverage results here.')
+  add('unknown','Motion tables exceed browser limits',data.length+' tables · '+n+' declared frames. No individually eligible table for sampling.','Run the local Inspector for frame and timestamp checks. No row, duplicate, or coverage results here.')
   return r
  }
  let budget=32*MiB,count=0
@@ -164,17 +164,17 @@ export async function inspect(input,progress){
    }
   }
  }catch(err){
-  add('unknown','Motion scan incomplete',String(err.message).slice(0,220),'Retry or check the export locally. Counts, timestamps, duplicates and coverage remain unverified.')
+  add('unknown','Motion scan incomplete',String(err.message).slice(0,220),'Retry or check the export locally. Counts, timestamps, duplicates, and coverage remain unverified.')
   return r
  }
- progress('Checking frame order, timestamps and repeated motions…')
+ progress('Checking frame order, timestamps, and repeated motions…')
  const ids=[...groups.keys()].sort((a,b)=>a-b)
  const structure=[],time=[],missing=[],flat=[],hashes=new Map(),lengths=[]
  if(count!==n||groups.size!==e||ids.some((id,i)=>id!==i))structure.push('Expected '+e+' consecutive episodes and '+n+' rows. Read '+ids.length+' episodes and '+count+' rows.')
  for(const id of ids){
   const rows=groups.get(id)
   lengths.push(rows.length)
-  if(rows.some((row,i)=>row.frame_index==null||Number(row.frame_index)!==i))structure.push('Episode '+id+' has missing, repeated or out-of-order frame indices.')
+  if(rows.some((row,i)=>row.frame_index==null||Number(row.frame_index)!==i))structure.push('Episode '+id+' has missing, repeated, or out-of-order frame indices.')
   if(rows.some(row=>row.timestamp==null))missing.push(id)
   else if(validRate&&rows.some((row,i)=>!Number.isFinite(row.timestamp)||(i>0&&(row.timestamp<=rows[i-1].timestamp||Math.abs((row.timestamp-rows[i-1].timestamp)*fps-1)>.1))))time.push(id)
   if(!rows.every(row=>vectors.every((k,j)=>Array.isArray(row[k])&&row[k].length===widths[j]&&row[k].every(Number.isFinite)))){
@@ -189,7 +189,7 @@ export async function inspect(input,progress){
   hashes.get(key).push(id)
  }
  const brief=a=>a.slice(0,12).join(', ')+(a.length>12?' …':'')
- add(structure.length?'review':'ok','Recording integrity',structure.length?structure.slice(0,6).join('\n'):count+' rows match the metadata. Episode IDs, frame order and finite state and action vectors checked.','Inspect affected exports before training. A valid table does not guarantee readable video.')
+ add(structure.length?'review':'ok','Recording integrity',structure.length?structure.slice(0,6).join('\n'):count+' rows match the metadata. Episode IDs, frame order, and finite state and action vectors checked.','Inspect affected exports before training. A valid table does not guarantee readable video.')
  add(time.length?'review':missing.length||!validRate?'unknown':'ok','Recording timestamps',!validRate?'Missing rate.':[(time.length?time.length+' episodes have irregular times. IDs '+brief(time):'No irregular intervals found in the episodes checked.'),missing.length?'No timestamp series for '+missing.length+' episodes.':''].join(' '),'Compare consecutive timestamps to 1/fps. The check allows 10% variation and does not read video presentation times.','/video-boundary/')
  if(structure.length)return r
  r.lengths=lengths

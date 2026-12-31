@@ -1,4 +1,4 @@
-// Public Hugging Face inputs only. No tokens, external media files or local uploads.
+// Public Hugging Face inputs only. No tokens, external media files, or local uploads.
 
 const MiB = 1024 ** 2
 const limits = 'Browser download limit reached. Use Nightbench Inspect locally.'
@@ -30,13 +30,13 @@ export async function download(path, maxBytes) {
       await response.body?.cancel()
     } catch (error) {
       if (error.name === 'TimeoutError') throw new Error('The Hub took too long to respond. Try a smaller dataset.')
-      if (attempt) throw new Error('The browser could not reach the Hub. Try again, use an example or run the local CLI.')
+      if (attempt) throw new Error('The browser could not reach the Hub. Try again, use an example, or run the local CLI.')
     }
     await new Promise(resolve => setTimeout(resolve, 750))
   }
   requireThat(response.ok, response.status === 429
     ? 'Hugging Face is rate limiting downloads. Please try again later.'
-    : 'Could not read this public dataset. Check its ID, revision and access settings.')
+    : 'Could not read this public dataset. Check its ID, revision, and access settings.')
   const reader = response.body.getReader()
   const chunks = []
   let total = 0
