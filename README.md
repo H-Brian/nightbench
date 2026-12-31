@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/H-Brian/nightbench/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/H-Brian/nightbench/actions/workflows/test.yml) ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue) [![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-Check robot demonstrations before training. Nightbench helps you find missing camera images, repeated recordings and unexpected sensor statistics in LeRobot datasets.
+Nightbench is the first product from Rumi Robotics, an independent applied research lab. Check robot demonstrations before training. Nightbench helps you find missing camera images, repeated recordings and unexpected sensor statistics in LeRobot datasets.
 
 | Where are your recordings? | Start here |
 |---|---|
@@ -12,6 +12,8 @@ Check robot demonstrations before training. Nightbench helps you find missing ca
 [![Saved PushT report showing 206 episodes, 25,650 frames, five checks and one unverified item](docs/pusht.svg)](https://rumirobotics.com/diagnose/)
 
 The browser checks motion data and camera declarations. Use Inspect to test video reads. A clean report cannot establish that a demonstration succeeded or that every image matches its command. [Browser limits](web/diagnose/README.md) · [Other tools](TOOLS.md)
+
+**What should you teach next?** [Compare six practice plans](https://rumirobotics.com/primer/#budget-lab) using the lab’s camera simulation. The [experimental planner](experiments/so101-next/) suggests pickup positions. Check its suggestions against an evenly spaced baseline.
 
 ## Try Nightbench in 60 seconds
 

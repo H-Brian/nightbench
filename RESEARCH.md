@@ -1,6 +1,8 @@
 # Nightbench toolkit roadmap
 
-[Rumi Robotics](https://rumirobotics.com/) builds Nightbench to help people decide which robot recordings to inspect before training.
+Nightbench is the first product from [Rumi Robotics](https://rumirobotics.com/), an independent applied research lab. A builder’s question guides the toolkit. **My robot works some of the time. What should I change next, and how can I tell whether it helped?**
+
+[Inspect](INSPECT.md) checks what was recorded. The experimental [Next planner](experiments/so101-next/) suggests positions to demonstrate. In [Rumi’s camera simulation](https://github.com/H-Brian/rumi-research/tree/main/studies/camera-practice/), four evenly spaced demonstrations matched a plan that first looked for failures, with half the extra robot motion. Use that simple baseline before claiming better recommendations. [Try the practice comparison](https://rumirobotics.com/primer/#budget-lab).
 
 ## Current priorities
 
@@ -14,7 +16,7 @@ Use existing data viewers and training infrastructure where appropriate. Keep st
 
 ## Research at Rumi Robotics
 
-The [lab agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md) covers robot learning, simulation, evaluation and emerging technology. New exploratory experiments belong in [H-Brian/rumi-research](https://github.com/H-Brian/rumi-research). Nightbench adopts a check when builders can reproduce it, understand its limitations and use it to make a decision about their data.
+The [lab agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md) covers data efficiency, learning from failure, evaluation validity, hybrid intelligence, simulation fidelity and operational performance. New exploratory experiments belong in [H-Brian/rumi-research](https://github.com/H-Brian/rumi-research). Nightbench adopts a check when builders can reproduce it, understand its limitations and use it to make a decision about their data.
 
 ### New priority · Verifying robot code written by AI
 
