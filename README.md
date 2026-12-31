@@ -31,6 +31,8 @@ We also opened a [public dataset discussion](https://huggingface.co/datasets/ara
 
 ## Research at Rumi Robotics
 
+**[Can a gripper make better use of a second try?](https://rumirobotics.com/research/adaptive-grasp/)** On 512 simulated pickups per engine, Rumi’s experimental controller completed three extra jobs in Jolt and seven in Godot Physics over each engine’s best baseline. Both gains fell short of the target. [Inspect the outcomes and scoring code](https://github.com/H-Brian/rumi-research/tree/main/studies/adaptive-grasp).
+
 **[Can a camera tell when a part will fit?](evidence/camera-clearance/README.md)** In a simulated 320 × 180 view tilted up half a degree, two reference marks prevented 44 jams at the cost of skipping six useful pushes. [Try the camera and replay both engines](https://rumirobotics.com/research/briefs/camera-clearance/).
 
 **[Can a closed lid fool a robot?](https://rumirobotics.com/coffee-lid/)** In 11 simulated layouts, the points used to check a closed lid were identical with and without a coffee pod. Save a view of the pod before the lid hides it. [Rumi Research code and results](https://github.com/H-Brian/rumi-research/tree/b1c3733edce4816aba58ffe8854e4bb39cec0e8b/studies/coffee-lid)
