@@ -26,6 +26,12 @@ Use existing data viewers and training infrastructure where appropriate. Keep st
 
 The [lab agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md) covers data efficiency, learning from failure, evaluation validity, hybrid intelligence, simulation fidelity, and operational performance. New exploratory experiments belong in [H-Brian/rumi-research](https://github.com/H-Brian/rumi-research). Nightbench adopts a check when builders can reproduce it, understand its limitations, and use it to make a decision about their data.
 
+### January 2 · Keep the original stop time
+
+Save the full recording. Log the final frame chosen by the reviewer separately, along with the reason for the edit. Keep uncertain outcomes distinct from known failures.
+
+In [350 recorded marker attempts](https://github.com/H-Brian/rumi-research/tree/main/studies/marker-evaluation/), reviewers moved the endpoint earlier 297 times. Rumi evaluated images at those reviewed times. A score on that footage leaves open how a system would perform if it had to choose its own stopping point. [Change the scoring rule on the same attempts](https://rumirobotics.com/research/marker-evaluation/#ranking) to see why withheld successes can change which software looks better. The study is separate from Nightbench’s recording checks.
+
 ### January 1 · What to keep in a placement recording
 
 Keep the rack, the intended slot and a fixed reference in view after release. Label the final slot independently. In [Rumi’s simulated marker study](https://github.com/H-Brian/rumi-research/tree/main/studies/marker-verification/), a 15° turn made correctly seated square caps look wider. Another cap of the same color could also confuse an area check. [Turn the rack](https://rumirobotics.com/research/marker-verification/) to see why a recording can be intact while a success label is wrong. This is guidance for manual review. Nightbench does not classify marker placements.
