@@ -31,7 +31,7 @@ We also opened a [public dataset discussion](https://huggingface.co/datasets/ara
 
 ## Research at Rumi Robotics
 
-**[Why keep the original stop time?](RESEARCH.md#january-2--keep-the-original-stop-time)** Reviewers shortened 297 of 350 marker recordings. Save both the raw timeline and the review decision. [See how scoring changes the comparison](https://rumirobotics.com/research/marker-evaluation/#ranking).
+**[Why keep the original stop time?](RESEARCH.md#january-2--keep-the-original-stop-time)** When we timed shorter clips, 151 successful placements looked 21.4% faster. Keep the full timeline alongside each review decision. [Try both clocks](https://rumirobotics.com/research/robot-progress/#compare).
 
 **[Can a gripper make better use of a second try?](https://rumirobotics.com/research/adaptive-grasp/)** On 512 simulated pickups per engine, Rumi’s experimental controller completed three extra jobs in Jolt and seven in Godot Physics over each engine’s best baseline. Both gains fell short of the target. [Inspect the outcomes and scoring code](https://github.com/H-Brian/rumi-research/tree/main/studies/adaptive-grasp).
 

@@ -28,6 +28,10 @@ The [lab agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md) c
 
 ### January 2 · Keep the original stop time
 
+In the [follow-up study](https://github.com/H-Brian/rumi-research/tree/main/studies/robot-progress/), requiring a usable sensor reading at the original stop excluded 76 failures or timeouts and just one success. The apparent success rate went from 43.1% to 54.9%. In a separate comparison with all 350 attempts, shortening the recorded time raised successes per recorded minute by 21.4%. [Compare both changes](https://rumirobotics.com/research/robot-progress/#compare).
+
+For each attempt, save the assignment time, original stop, reviewed endpoint, result, time spent helping or resetting, and time ready for the next job. Mark missing evidence explicitly and keep the assignment in the total. The study illustrates what to log. Nightbench cannot recover events outside the recording.
+
 Save the full recording. Log the final frame chosen by the reviewer separately, along with the reason for the edit. Keep uncertain outcomes distinct from known failures.
 
 In [350 recorded marker attempts](https://github.com/H-Brian/rumi-research/tree/main/studies/marker-evaluation/), reviewers moved the endpoint earlier 297 times. Rumi evaluated images at those reviewed times. A score on that footage leaves open how a system would perform if it had to choose its own stopping point. [Change the scoring rule on the same attempts](https://rumirobotics.com/research/marker-evaluation/#ranking) to see why withheld successes can change which software looks better. The study is separate from Nightbench’s recording checks.
