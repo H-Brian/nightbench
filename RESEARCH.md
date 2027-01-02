@@ -26,6 +26,10 @@ Use existing data viewers and training infrastructure where appropriate. Keep st
 
 The [lab agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md) covers data efficiency, learning from failure, evaluation validity, hybrid intelligence, simulation fidelity, and operational performance. New exploratory experiments belong in [H-Brian/rumi-research](https://github.com/H-Brian/rumi-research). Nightbench adopts a check when builders can reproduce it, understand its limitations, and use it to make a decision about their data.
 
+### January 1 · What to keep in a placement recording
+
+Keep the rack, the intended slot and a fixed reference in view after release. Label the final slot independently. In [Rumi’s simulated marker study](https://github.com/H-Brian/rumi-research/tree/main/studies/marker-verification/), a 15° turn made correctly seated square caps look wider. Another cap of the same color could also confuse an area check. [Turn the rack](https://rumirobotics.com/research/marker-verification/) to see why a recording can be intact while a success label is wrong. This is guidance for manual review. Nightbench does not classify marker placements.
+
 ### New priority · Verifying robot code written by AI
 
 **December 30 · [Rumi Judge research plan](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md#rumi-judge)**
